@@ -43,9 +43,9 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>250</TitleWidth>
+        <TitleWidth>300</TitleWidth>
         <TitleHeight>18</TitleHeight>
-        <Width>250</Width>
+        <Width>300</Width>
         <Height>256</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -67,7 +67,7 @@
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>250</Width>
+            <Width>300</Width>
             <Height>256</Height>
         </FullResizeImageDef>
 
@@ -78,7 +78,7 @@
                 <Y>0</Y>
             </Position>
             <TemplateName>tokazerk_titlebar</TemplateName>
-            <Width>250</Width>
+            <Width>300</Width>
         </HorizontalResizeImageDef>
 
 
@@ -88,7 +88,7 @@
                 <Y>102</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
-            <Width>162</Width>
+            <Width>212</Width>
             <Height>104</Height>
         </FullResizeImageDef>
 
@@ -108,7 +108,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>250</Width>
+            <Width>300</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Adapter>siege_title</Adapter>
@@ -224,7 +224,7 @@
                 <Y>49</Y>
             </Position>
             <TemplateName>tokazerk_bar_back_13</TemplateName>
-            <Width>162</Width>
+            <Width>212</Width>
         </HorizontalResizeImageDef>
 
 
@@ -236,7 +236,7 @@
             </Position>
             <TemplateName>tokazerk_xp_level_13</TemplateName>
             <AdapterName>siege_timer</AdapterName>
-            <Width>162</Width>
+            <Width>212</Width>
         </StatusBarDef>
 
 
@@ -266,7 +266,7 @@
             </Position>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>siege_hits</AdapterName>
-            <Width>162</Width>
+            <Width>212</Width>
         </StatusBarDef>
 
 
@@ -283,7 +283,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>170</Width>
+            <Width>220</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data> For more damage, swing your </Data>
@@ -303,7 +303,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>170</Width>
+            <Width>220</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data> ram when the timer bar </Data>
@@ -323,7 +323,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>170</Width>
+            <Width>220</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data> reaches full. </Data>
@@ -336,7 +336,7 @@
                 <X>82</X>
                 <Y>104</Y>
             </Position>
-            <Width>158</Width>
+            <Width>208</Width>
             <Height>100</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>siege_ammo</AdapterName>
