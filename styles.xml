@@ -2813,15 +2813,15 @@
                 <A>255</A>
             </ColorNormal>
             <ColorPressed>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorDisabled>
@@ -2880,15 +2880,15 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorDisabled>
@@ -2947,15 +2947,15 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorDisabled>
@@ -3014,15 +3014,15 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorDisabled>
@@ -3081,15 +3081,15 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorDisabled>

@@ -119,7 +119,7 @@ for i,sz in enumerate((12,14,16)):
         o=2 if sz==16 else 1
         if k=='off':rr(B,'Outline',x+o,y+o,sz-2*o,sz-2*o,2,W+((150,) if st=='normal' else (230,)),1)
         else:
-            rr(B,'Accent',x+o,y+o,sz-2*o,sz-2*o,2,TEAL if st=='normal' else TEAL_L)
+            rr(B,'Accent',x+o,y+o,sz-2*o,sz-2*o,2,C('CCCDD2' if st=='normal' else 'DFDFE4'))
             poly(B,'Icons',x,y,sz,((.27,.52),(.43,.68),(.74,.33)),C('121212'),1.6)
 IC={'close':(((.3,.3),(.7,.7)),((.7,.3),(.3,.7))),'minimize':(((.28,.5),(.72,.5)),),'up':(((.28,.6),(.5,.38),(.72,.6)),),'down':(((.28,.4),(.5,.62),(.72,.4)),),'left':(((.6,.28),(.38,.5),(.6,.72)),),'right':(((.4,.28),(.62,.5),(.4,.72)),)}
 for r,(sz,ks) in enumerate(((16,list(IC)),(11,list(IC)),(14,['close']),(9,['left','right']))):
