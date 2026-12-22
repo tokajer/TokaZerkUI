@@ -18,7 +18,7 @@
         <TitleWidth>285</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>285</Width>
-        <Height>96</Height>
+        <Height>102</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -39,26 +39,36 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>285</Width>
-            <Height>96</Height>
+            <Height>102</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>285</Width>
+        </HorizontalResizeImageDef>
 
 
         <StatusBarDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>17</X>
-                <Y>34</Y>
+                <X>12</X>
+                <Y>35</Y>
             </Position>
-            <TemplateName>b_bar_xp3_grey</TemplateName>
+            <TemplateName>tokazerk_silver_9</TemplateName>
             <AdapterName>release_timer_time</AdapterName>
-            <Width>250</Width>
+            <Width>261</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>12</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -70,7 +80,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>300</Width>
+            <Width>285</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Bizquit</Data>
@@ -80,48 +90,48 @@
 
         <HorizontalResizeButtonDef>
             <Position>
-                <X>15</X>
-                <Y>48</Y>
+                <X>12</X>
+                <Y>52</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE</Label>
-            <Width>120</Width>
+            <Width>127</Width>
             <OnClickEvent>Release</OnClickEvent>
         </HorizontalResizeButtonDef>
 
 
         <HorizontalResizeButtonDef>
             <Position>
-                <X>148</X>
-                <Y>70</Y>
+                <X>146</X>
+                <Y>74</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE BIND</Label>
-            <Width>120</Width>
+            <Width>127</Width>
             <OnClickEvent>ReleaseToBind</OnClickEvent>
         </HorizontalResizeButtonDef>
 
 
         <HorizontalResizeButtonDef>
             <Position>
-                <X>148</X>
-                <Y>48</Y>
+                <X>146</X>
+                <Y>52</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE CITY</Label>
-            <Width>120</Width>
+            <Width>127</Width>
             <OnClickEvent>ReleaseToCity</OnClickEvent>
         </HorizontalResizeButtonDef>
 
 
         <HorizontalResizeButtonDef>
             <Position>
-                <X>15</X>
-                <Y>70</Y>
+                <X>12</X>
+                <Y>74</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE HOUSE</Label>
-            <Width>120</Width>
+            <Width>127</Width>
             <OnClickEvent>ReleaseToHouse</OnClickEvent>
         </HorizontalResizeButtonDef>
 

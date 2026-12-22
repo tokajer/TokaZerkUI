@@ -18,7 +18,7 @@
         <TitleWidth>200</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>200</Width>
-        <Height>57</Height>
+        <Height>60</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,14 +40,24 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
-            <Height>57</Height>
+            <Height>60</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>200</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>6</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -69,8 +79,8 @@
 
         <ButtonDef>
             <Position>
-                <X>70</X>
-                <Y>28</Y>
+                <X>59</X>
+                <Y>34</Y>
             </Position>
             <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>REPAIR</Label>

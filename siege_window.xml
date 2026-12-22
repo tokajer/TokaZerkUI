@@ -46,7 +46,7 @@
         <TitleWidth>250</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>250</Width>
-        <Height>250</Height>
+        <Height>256</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -68,14 +68,35 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>250</Width>
-            <Height>250</Height>
+            <Height>256</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>250</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>80</X>
+                <Y>102</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>162</Width>
+            <Height>104</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -87,7 +108,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>200</Width>
+            <Width>250</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Adapter>siege_title</Adapter>
@@ -97,8 +118,8 @@
         <ButtonDef>
             <ControlId>1102</ControlId>
             <Position>
-                <X>7</X>
-                <Y>25</Y>
+                <X>8</X>
+                <Y>34</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>AIM</Label>
@@ -109,8 +130,8 @@
         <ButtonDef>
             <ControlId>1101</ControlId>
             <Position>
-                <X>7</X>
-                <Y>61</Y>
+                <X>8</X>
+                <Y>67</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>FIRE</Label>
@@ -121,8 +142,8 @@
         <ButtonDef>
             <ControlId>1101</ControlId>
             <Position>
-                <X>7</X>
-                <Y>80</Y>
+                <X>8</X>
+                <Y>89</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>ARM</Label>
@@ -133,8 +154,8 @@
         <ButtonDef>
             <ControlId>1100</ControlId>
             <Position>
-                <X>7</X>
-                <Y>118</Y>
+                <X>8</X>
+                <Y>122</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>MOVE</Label>
@@ -145,8 +166,8 @@
         <ButtonDef>
             <ControlId>1104</ControlId>
             <Position>
-                <X>7</X>
-                <Y>137</Y>
+                <X>8</X>
+                <Y>144</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>RELEASE</Label>
@@ -156,8 +177,8 @@
 
         <ButtonDef>
             <Position>
-                <X>7</X>
-                <Y>156</Y>
+                <X>8</X>
+                <Y>166</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>REPAIR</Label>
@@ -168,8 +189,8 @@
         <ButtonDef>
             <ControlId>1103</ControlId>
             <Position>
-                <X>7</X>
-                <Y>175</Y>
+                <X>8</X>
+                <Y>188</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>SALVAGE</Label>
@@ -179,8 +200,8 @@
 
         <LabelDef>
             <Position>
-                <X>83</X>
-                <Y>25</Y>
+                <X>80</X>
+                <Y>33</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -197,22 +218,32 @@
         </LabelDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>80</X>
+                <Y>49</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_13</TemplateName>
+            <Width>162</Width>
+        </HorizontalResizeImageDef>
+
+
         <StatusBarDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>84</X>
-                <Y>41</Y>
+                <X>80</X>
+                <Y>49</Y>
             </Position>
-            <TemplateName>b_bar_target_smallblue</TemplateName>
+            <TemplateName>tokazerk_xp_level_13</TemplateName>
             <AdapterName>siege_timer</AdapterName>
-            <Width>145</Width>
+            <Width>162</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>83</X>
-                <Y>57</Y>
+                <X>80</X>
+                <Y>67</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -230,20 +261,20 @@
 
         <StatusBarDef>
             <Position>
-                <X>84</X>
-                <Y>73</Y>
+                <X>80</X>
+                <Y>83</Y>
             </Position>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>siege_hits</AdapterName>
-            <Width>145</Width>
+            <Width>162</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <ControlId>1105</ControlId>
             <Position>
-                <X>83</X>
-                <Y>194</Y>
+                <X>77</X>
+                <Y>211</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -252,7 +283,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>150</Width>
+            <Width>170</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data> For more damage, swing your </Data>
@@ -262,8 +293,8 @@
         <LabelDef>
             <ControlId>1106</ControlId>
             <Position>
-                <X>83</X>
-                <Y>206</Y>
+                <X>77</X>
+                <Y>223</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -272,7 +303,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>150</Width>
+            <Width>170</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data> ram when the timer bar </Data>
@@ -282,8 +313,8 @@
         <LabelDef>
             <ControlId>1107</ControlId>
             <Position>
-                <X>83</X>
-                <Y>219</Y>
+                <X>77</X>
+                <Y>235</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -292,7 +323,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>150</Width>
+            <Width>170</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data> reaches full. </Data>
@@ -302,10 +333,10 @@
         <ListBoxDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>83</X>
-                <Y>89</Y>
+                <X>82</X>
+                <Y>104</Y>
             </Position>
-            <Width>159</Width>
+            <Width>158</Width>
             <Height>100</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>siege_ammo</AdapterName>
