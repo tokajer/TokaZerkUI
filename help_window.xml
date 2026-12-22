@@ -43,11 +43,24 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>300</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <ControlId>1003</ControlId>
             <Position>
                 <X>0</X>
-                <Y>6</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -71,19 +84,19 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>5</X>
-                <Y>22</Y>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>help_text</AdapterName>
             <HasHotspots>true</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
             <Width>290</Width>
-            <Height>400</Height>
+            <Height>393</Height>
         </TextAreaDef>
 
 

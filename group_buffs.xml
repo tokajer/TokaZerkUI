@@ -26,7 +26,7 @@
         <TitleWidth>280</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>280</Width>
-        <Height>370</Height>
+        <Height>386</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -47,14 +47,112 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>280</Width>
-            <Height>370</Height>
+            <Height>386</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>280</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>28</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>142</X>
+                <Y>28</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>111</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>142</X>
+                <Y>111</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>194</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>142</X>
+                <Y>194</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>277</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>142</X>
+                <Y>277</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>134</Width>
+            <Height>80</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -76,7 +174,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -97,7 +195,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>37</Y>
+                <Y>43</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -117,7 +215,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>119</X>
-                <Y>37</Y>
+                <Y>43</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -137,7 +235,7 @@
         <IconSetDef>
             <Position>
                 <X>7</X>
-                <Y>50</Y>
+                <Y>56</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -149,7 +247,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>7</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember0</OnClickEvent>
@@ -161,7 +259,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -182,7 +280,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>37</Y>
+                <Y>43</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -202,7 +300,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>257</X>
-                <Y>37</Y>
+                <Y>43</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -222,7 +320,7 @@
         <IconSetDef>
             <Position>
                 <X>145</X>
-                <Y>50</Y>
+                <Y>56</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -234,7 +332,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>145</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember1</OnClickEvent>
@@ -246,7 +344,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>108</Y>
+                <Y>114</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -267,7 +365,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>120</Y>
+                <Y>126</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -287,7 +385,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>119</X>
-                <Y>120</Y>
+                <Y>126</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -307,7 +405,7 @@
         <IconSetDef>
             <Position>
                 <X>7</X>
-                <Y>133</Y>
+                <Y>139</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -319,7 +417,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>7</X>
-                <Y>108</Y>
+                <Y>114</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember2</OnClickEvent>
@@ -331,7 +429,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>108</Y>
+                <Y>114</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -352,7 +450,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>120</Y>
+                <Y>126</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -372,7 +470,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>257</X>
-                <Y>120</Y>
+                <Y>126</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -392,7 +490,7 @@
         <IconSetDef>
             <Position>
                 <X>145</X>
-                <Y>133</Y>
+                <Y>139</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -404,7 +502,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>145</X>
-                <Y>108</Y>
+                <Y>114</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember3</OnClickEvent>
@@ -416,7 +514,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>191</Y>
+                <Y>197</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -437,7 +535,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>203</Y>
+                <Y>209</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -457,7 +555,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>119</X>
-                <Y>203</Y>
+                <Y>209</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -477,7 +575,7 @@
         <IconSetDef>
             <Position>
                 <X>7</X>
-                <Y>216</Y>
+                <Y>222</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -489,7 +587,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>7</X>
-                <Y>191</Y>
+                <Y>197</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember4</OnClickEvent>
@@ -501,7 +599,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>191</Y>
+                <Y>197</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -522,7 +620,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>203</Y>
+                <Y>209</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -542,7 +640,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>257</X>
-                <Y>203</Y>
+                <Y>209</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -562,7 +660,7 @@
         <IconSetDef>
             <Position>
                 <X>145</X>
-                <Y>216</Y>
+                <Y>222</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -574,7 +672,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>145</X>
-                <Y>191</Y>
+                <Y>197</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember5</OnClickEvent>
@@ -586,7 +684,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>274</Y>
+                <Y>280</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -607,7 +705,7 @@
         <LabelDef>
             <Position>
                 <X>7</X>
-                <Y>286</Y>
+                <Y>292</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -627,7 +725,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>119</X>
-                <Y>286</Y>
+                <Y>292</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -647,7 +745,7 @@
         <IconSetDef>
             <Position>
                 <X>7</X>
-                <Y>299</Y>
+                <Y>305</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -659,7 +757,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>7</X>
-                <Y>274</Y>
+                <Y>280</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember6</OnClickEvent>
@@ -671,7 +769,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>274</Y>
+                <Y>280</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -692,7 +790,7 @@
         <LabelDef>
             <Position>
                 <X>145</X>
-                <Y>286</Y>
+                <Y>292</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -712,7 +810,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>257</X>
-                <Y>286</Y>
+                <Y>292</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>128</Width>
@@ -732,7 +830,7 @@
         <IconSetDef>
             <Position>
                 <X>145</X>
-                <Y>299</Y>
+                <Y>305</Y>
             </Position>
             <TemplateName>group_buffs_iconset</TemplateName>
             <Rows>3</Rows>
@@ -744,7 +842,7 @@
         <InvisibleButtonDef>
             <Position>
                 <X>145</X>
-                <Y>274</Y>
+                <Y>280</Y>
             </Position>
             <Label></Label>
             <OnClickEvent>SelectGroupMember7</OnClickEvent>
@@ -756,7 +854,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>78</X>
-                <Y>350</Y>
+                <Y>361</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CONCENTRATION</Label>

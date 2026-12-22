@@ -45,25 +45,35 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>200</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
-                <X>20</X>
-                <Y>15</Y>
+                <X>0</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
-                <TopLeft>true</TopLeft>
+                <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
              <Color>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>175</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
-            <Data>Group Settings:</Data>
+            <Data>Group Settings</Data>
         </LabelDef>
 
 

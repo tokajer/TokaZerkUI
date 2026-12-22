@@ -90,18 +90,68 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>484</Width>
+        </HorizontalResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>300</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Group Finder Results</Data>
+        </LabelDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>468</Width>
+            <Height>378</Height>
+        </FullResizeImageDef>
+
+
         <ListBoxDef>
             <ControlId>1000</ControlId>
             <Position>
                 <X>14</X>
-                <Y>42</Y>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <Width>456</Width>
-            <Height>360</Height>
+            <Height>354</Height>
             <TemplateName>listbox_gr</TemplateName>
             <AdapterName>group_results</AdapterName>
             <Sorting>false</Sorting>
@@ -131,8 +181,8 @@
         <LabelDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>84</X>
-                <Y>7</Y>
+                <X>115</X>
+                <Y>11</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
@@ -153,7 +203,7 @@
         <LabelDef>
             <Position>
                 <X>16</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -172,7 +222,7 @@
         <LabelDef>
             <Position>
                 <X>84</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -191,7 +241,7 @@
         <LabelDef>
             <Position>
                 <X>125</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -210,7 +260,7 @@
         <LabelDef>
             <Position>
                 <X>153</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -229,7 +279,7 @@
         <LabelDef>
             <Position>
                 <X>253</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -248,7 +298,7 @@
         <LabelDef>
             <Position>
                 <X>320</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -267,7 +317,7 @@
         <LabelDef>
             <Position>
                 <X>372</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -287,7 +337,7 @@
             <ControlId>2000</ControlId>
             <Position>
                 <X>14</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
@@ -300,7 +350,7 @@
             <ControlId>2001</ControlId>
             <Position>
                 <X>87</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
@@ -313,7 +363,7 @@
             <ControlId>2002</ControlId>
             <Position>
                 <X>123</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
@@ -326,7 +376,7 @@
             <ControlId>2003</ControlId>
             <Position>
                 <X>147</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
@@ -339,7 +389,7 @@
             <ControlId>2004</ControlId>
             <Position>
                 <X>247</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
@@ -352,7 +402,7 @@
             <ControlId>2005</ControlId>
             <Position>
                 <X>312</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
@@ -365,7 +415,7 @@
             <ControlId>2006</ControlId>
             <Position>
                 <X>362</X>
-                <Y>25</Y>
+                <Y>31</Y>
             </Position>
             <Label></Label>
             <OnClickEvent></OnClickEvent>
