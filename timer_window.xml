@@ -41,7 +41,7 @@
 
         <LabelDef>
             <Position>
-                <X>0</X>
+                <X>6</X>
                 <Y>1</Y>
             </Position>
             <Alignment>
@@ -55,7 +55,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>270</Width>
+            <Width>264</Width>
             <Height>20</Height>
             <MaxCharacters>200</MaxCharacters>
             <Data>Bizquit</Data>
@@ -66,7 +66,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>6</X>
-                <Y>4</Y>
+                <Y>10</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -102,16 +102,16 @@
         <StatusBarDef>
             <ControlId>timer_border</ControlId>
             <Position>
-                <X>3</X>
-                <Y>4</Y>
+                <X>6</X>
+                <Y>6</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>b_bar_xp3_grey</TemplateName>
+            <TemplateName>tokazerk_silver_9</TemplateName>
             <AdapterName>timer_time</AdapterName>
-            <Width>270</Width>
+            <Width>264</Width>
         </StatusBarDef>
 
 

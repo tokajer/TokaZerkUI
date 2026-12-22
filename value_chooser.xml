@@ -18,7 +18,7 @@
         <TitleWidth>135</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>135</Width>
-        <Height>84</Height>
+        <Height>101</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,14 +40,34 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>135</Width>
-            <Height>84</Height>
+            <Height>101</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>135</Width>
+        </HorizontalResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>48</X>
+                <Y>50</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
+            <Width>39</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>2</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -69,7 +89,7 @@
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>17</Y>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -91,8 +111,8 @@
 
         <ButtonDef>
             <Position>
-                <X>32</X>
-                <Y>30</Y>
+                <X>34</X>
+                <Y>54</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -104,8 +124,8 @@
 
         <ButtonDef>
             <Position>
-                <X>82</X>
-                <Y>30</Y>
+                <X>92</X>
+                <Y>54</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -117,14 +137,14 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>55</X>
-                <Y>32</Y>
+                <X>48</X>
+                <Y>51</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <FontName>TokaSmall</FontName>
-            <Width>34</Width>
+            <Width>39</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Color>
@@ -134,6 +154,7 @@
                 <A>255</A>
             </Color>
             <Adapter>value_chooser_qty</Adapter>
+            <TextCentered>true</TextCentered>
         </ScalarLabelDef>
 
 
@@ -142,8 +163,8 @@
 
         <ButtonDef>
             <Position>
-                <X>1</X>
-                <Y>62</Y>
+                <X>4</X>
+                <Y>76</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Accept</Label>
@@ -153,8 +174,8 @@
 
         <ButtonDef>
             <Position>
-                <X>65</X>
-                <Y>62</Y>
+                <X>69</X>
+                <Y>76</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>

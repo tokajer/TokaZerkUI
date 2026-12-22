@@ -133,31 +133,31 @@
 
         <FullResizeImageDef>
             <Position>
-                <X>6</X>
-                <Y>44</Y>
+                <X>4</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>180</Width>
-            <Height>365</Height>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>184</Width>
+            <Height>386</Height>
         </FullResizeImageDef>
 
 
         <TreeControlDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>10</X>
-                <Y>48</Y>
+                <X>8</X>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>generic_tree_control</TemplateName>
             <AdapterName>stats_spells</AdapterName>
-            <Width>171</Width>
-            <Height>355</Height>
+            <Width>177</Width>
+            <Height>379</Height>
             <Column1Width>100</Column1Width>
             <Column1Offset>10</Column1Offset>
             <Column2Width>100</Column2Width>
@@ -167,8 +167,8 @@
 
         <LabelDef>
             <Position>
-                <X>11</X>
-                <Y>28</Y>
+                <X>8</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -180,7 +180,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>164</Width>
+            <Width>56</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Magic</Data>
@@ -190,13 +190,13 @@
         <ButtonDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>96</X>
-                <Y>3</Y>
+                <X>129</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Conc.</Label>
             <OnClickEvent>ToggleConcentration</OnClickEvent>
         </ButtonDef>
@@ -205,13 +205,13 @@
         <ButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>32</X>
-                <Y>3</Y>
+                <X>67</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Pet</Label>
             <OnClickEvent>ToggleMiniPet</OnClickEvent>
         </ButtonDef>

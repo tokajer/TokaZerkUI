@@ -44,11 +44,50 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>300</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>46</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>290</Width>
+            <Height>131</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>198</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>290</Width>
+            <Height>223</Height>
+        </FullResizeImageDef>
+
+
         <ButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>89</X>
-                <Y>9</Y>
+                <X>86</X>
+                <Y>7</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
@@ -62,8 +101,8 @@
         <ButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>153</X>
-                <Y>9</Y>
+                <X>152</X>
+                <Y>7</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
@@ -77,7 +116,7 @@
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -100,13 +139,13 @@
         <ListBoxDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>10</X>
-                <Y>45</Y>
+                <X>8</X>
+                <Y>49</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <Width>280</Width>
+            <Width>284</Width>
             <Height>125</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>train_skills</AdapterName>
@@ -123,15 +162,15 @@
         <ListBoxDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>10</X>
-                <Y>195</Y>
+                <X>8</X>
+                <Y>201</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <Width>280</Width>
-            <Height>225</Height>
+            <Width>284</Width>
+            <Height>217</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>train_realm</AdapterName>
             <Sorting>false</Sorting>
@@ -144,20 +183,10 @@
         </ListBoxDef>
 
 
-        <HorizontalResizeImageDef>
-            <Position>
-                <X>9</X>
-                <Y>27</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>124</Width>
-        </HorizontalResizeImageDef>
-
-
         <LabelDef>
             <Position>
-                <X>16</X>
-                <Y>28</Y>
+                <X>8</X>
+                <Y>29</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -174,20 +203,10 @@
         </LabelDef>
 
 
-        <HorizontalResizeImageDef>
-            <Position>
-                <X>200</X>
-                <Y>27</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>92</Width>
-        </HorizontalResizeImageDef>
-
-
         <LabelDef>
             <Position>
-                <X>207</X>
-                <Y>28</Y>
+                <X>200</X>
+                <Y>29</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -204,20 +223,10 @@
         </LabelDef>
 
 
-        <HorizontalResizeImageDef>
-            <Position>
-                <X>9</X>
-                <Y>177</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>124</Width>
-        </HorizontalResizeImageDef>
-
-
         <LabelDef>
             <Position>
-                <X>16</X>
-                <Y>178</Y>
+                <X>8</X>
+                <Y>181</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -234,20 +243,10 @@
         </LabelDef>
 
 
-        <HorizontalResizeImageDef>
-            <Position>
-                <X>200</X>
-                <Y>177</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>92</Width>
-        </HorizontalResizeImageDef>
-
-
         <LabelDef>
             <Position>
-                <X>207</X>
-                <Y>178</Y>
+                <X>200</X>
+                <Y>181</Y>
             </Position>
             <Color>
                 <R>255</R>

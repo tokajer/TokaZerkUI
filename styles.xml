@@ -2166,7 +2166,7 @@
         <ScrollbarBottomOffset>3</ScrollbarBottomOffset>
         <ScrollbarRightOffset>3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
         <TextFont>
             <Name>TokaSmall</Name>

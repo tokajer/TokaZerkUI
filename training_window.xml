@@ -48,13 +48,34 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>390</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>6</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>378</Width>
+            <Height>100</Height>
+        </FullResizeImageDef>
+
+
         <!--Title-->
 
 
         <LabelDef>
             <Position>
                 <X>38</X>
-                <Y>6</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -73,24 +94,13 @@
         </LabelDef>
 
 
-        <FullResizeImageDef>
-            <Position>
-                <X>6</X>
-                <Y>24</Y>
-            </Position>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>377</Width>
-            <Height>110</Height>
-        </FullResizeImageDef>
-
-
         <!--Specialization Points-->
 
 
         <LabelDef>
             <Position>
                 <X>30</X>
-                <Y>30</Y>
+                <Y>35</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -112,7 +122,7 @@
         <LabelDef>
             <Position>
                 <X>40</X>
-                <Y>50</Y>
+                <Y>54</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -131,9 +141,9 @@
         <ScalarLabelDef>
             <Position>
                 <X>120</X>
-                <Y>50</Y>
+                <Y>54</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -174,7 +184,7 @@
                 <X>120</X>
                 <Y>70</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -195,7 +205,7 @@
         <LabelDef>
             <Position>
                 <X>40</X>
-                <Y>90</Y>
+                <Y>86</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -214,9 +224,9 @@
         <ScalarLabelDef>
             <Position>
                 <X>120</X>
-                <Y>90</Y>
+                <Y>86</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -237,7 +247,7 @@
         <LabelDef>
             <Position>
                 <X>210</X>
-                <Y>30</Y>
+                <Y>35</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -259,7 +269,7 @@
         <LabelDef>
             <Position>
                 <X>220</X>
-                <Y>50</Y>
+                <Y>54</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -278,9 +288,9 @@
         <ScalarLabelDef>
             <Position>
                 <X>300</X>
-                <Y>50</Y>
+                <Y>54</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -321,7 +331,7 @@
                 <X>300</X>
                 <Y>70</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -342,7 +352,7 @@
         <LabelDef>
             <Position>
                 <X>220</X>
-                <Y>90</Y>
+                <Y>86</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -361,9 +371,9 @@
         <ScalarLabelDef>
             <Position>
                 <X>300</X>
-                <Y>90</Y>
+                <Y>86</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -384,7 +394,7 @@
         <LabelDef>
             <Position>
                 <X>130</X>
-                <Y>115</Y>
+                <Y>108</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -403,9 +413,9 @@
         <ScalarLabelDef>
             <Position>
                 <X>240</X>
-                <Y>115</Y>
+                <Y>108</Y>
             </Position>
-            <FontName>TokaLarge</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>15</Height>
             <MaxCharacters>50</MaxCharacters>
@@ -424,14 +434,14 @@
 
 
         <TabsDef>
-            <TemplateName>tokajer_tab_xlarge</TemplateName>
+            <TemplateName>tokazerk_tabs_117</TemplateName>
             <ControlId>1000</ControlId>
             <Position>
                 <X>3</X>
-                <Y>70</Y>
+                <Y>67</Y>
             </Position>
-            <Width>377</Width>
-            <Height>350</Height>
+            <Width>378</Width>
+            <Height>353</Height>
         <Tab>
             <Id>1</Id>
             <Name>Specializations</Name>
@@ -1260,13 +1270,13 @@
             <ControlId>1102</ControlId>
             <Position>
                 <X>170</X>
-                <Y>180</Y>
+                <Y>181</Y>
             </Position>
             <Adaptername>spec_level0</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1332,13 +1342,13 @@
             <ControlId>1106</ControlId>
             <Position>
                 <X>170</X>
-                <Y>205</Y>
+                <Y>206</Y>
             </Position>
             <Adaptername>spec_level1</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1404,13 +1414,13 @@
             <ControlId>1110</ControlId>
             <Position>
                 <X>170</X>
-                <Y>230</Y>
+                <Y>231</Y>
             </Position>
             <Adaptername>spec_level2</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1476,13 +1486,13 @@
             <ControlId>1114</ControlId>
             <Position>
                 <X>170</X>
-                <Y>255</Y>
+                <Y>256</Y>
             </Position>
             <Adaptername>spec_level3</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1548,13 +1558,13 @@
             <ControlId>1118</ControlId>
             <Position>
                 <X>170</X>
-                <Y>280</Y>
+                <Y>281</Y>
             </Position>
             <Adaptername>spec_level4</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1620,13 +1630,13 @@
             <ControlId>1122</ControlId>
             <Position>
                 <X>170</X>
-                <Y>305</Y>
+                <Y>306</Y>
             </Position>
             <Adaptername>spec_level5</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1692,13 +1702,13 @@
             <ControlId>1126</ControlId>
             <Position>
                 <X>170</X>
-                <Y>330</Y>
+                <Y>331</Y>
             </Position>
             <Adaptername>spec_level6</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1764,13 +1774,13 @@
             <ControlId>1130</ControlId>
             <Position>
                 <X>170</X>
-                <Y>355</Y>
+                <Y>356</Y>
             </Position>
             <Adaptername>spec_level7</Adaptername>
             <Width>155</Width>
             <Numticks>51</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -1799,9 +1809,9 @@
             <ControlId>1150</ControlId>
             <Position>
                 <X>25</X>
-                <Y>380</Y>
+                <Y>379</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>336</Width>
         </HorizontalResizeImageDef>
 
@@ -2487,9 +2497,9 @@
             <ControlId>1216</ControlId>
             <Position>
                 <X>25</X>
-                <Y>240</Y>
+                <Y>239</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>336</Width>
         </HorizontalResizeImageDef>
 
@@ -2789,9 +2799,9 @@
             <ControlId>1236</ControlId>
             <Position>
                 <X>25</X>
-                <Y>320</Y>
+                <Y>319</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>336</Width>
         </HorizontalResizeImageDef>
 
@@ -3091,9 +3101,9 @@
             <ControlId>1256</ControlId>
             <Position>
                 <X>25</X>
-                <Y>400</Y>
+                <Y>399</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>336</Width>
         </HorizontalResizeImageDef>
 
@@ -3396,13 +3406,13 @@
             <ControlId>1299</ControlId>
             <Position>
                 <X>362</X>
-                <Y>156</Y>
+                <Y>160</Y>
             </Position>
             <Adaptername>summary_slider</Adaptername>
-            <Height>330</Height>
+            <Height>322</Height>
             <Numticks>5</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>generic_vertical_slider</Templatename>
+            <Templatename>tokazerk_vslider</Templatename>
         </VerticalSliderDef>
 
 
@@ -3450,13 +3460,13 @@
             <ControlId>1302</ControlId>
             <Position>
                 <X>185</X>
-                <Y>180</Y>
+                <Y>181</Y>
             </Position>
             <Adaptername>realm_level0</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -3543,13 +3553,13 @@
             <ControlId>1307</ControlId>
             <Position>
                 <X>185</X>
-                <Y>201</Y>
+                <Y>202</Y>
             </Position>
             <Adaptername>realm_level1</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -3636,13 +3646,13 @@
             <ControlId>1312</ControlId>
             <Position>
                 <X>185</X>
-                <Y>222</Y>
+                <Y>223</Y>
             </Position>
             <Adaptername>realm_level2</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -3729,13 +3739,13 @@
             <ControlId>1317</ControlId>
             <Position>
                 <X>185</X>
-                <Y>243</Y>
+                <Y>244</Y>
             </Position>
             <Adaptername>realm_level3</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -3822,13 +3832,13 @@
             <ControlId>1322</ControlId>
             <Position>
                 <X>185</X>
-                <Y>264</Y>
+                <Y>265</Y>
             </Position>
             <Adaptername>realm_level4</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -3915,13 +3925,13 @@
             <ControlId>1327</ControlId>
             <Position>
                 <X>185</X>
-                <Y>285</Y>
+                <Y>286</Y>
             </Position>
             <Adaptername>realm_level5</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4008,13 +4018,13 @@
             <ControlId>1332</ControlId>
             <Position>
                 <X>185</X>
-                <Y>306</Y>
+                <Y>307</Y>
             </Position>
             <Adaptername>realm_level6</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4101,13 +4111,13 @@
             <ControlId>1337</ControlId>
             <Position>
                 <X>185</X>
-                <Y>327</Y>
+                <Y>328</Y>
             </Position>
             <Adaptername>realm_level7</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4194,13 +4204,13 @@
             <ControlId>1342</ControlId>
             <Position>
                 <X>185</X>
-                <Y>348</Y>
+                <Y>349</Y>
             </Position>
             <Adaptername>realm_level8</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4287,13 +4297,13 @@
             <ControlId>1347</ControlId>
             <Position>
                 <X>185</X>
-                <Y>369</Y>
+                <Y>370</Y>
             </Position>
             <Adaptername>realm_level9</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4380,13 +4390,13 @@
             <ControlId>1352</ControlId>
             <Position>
                 <X>185</X>
-                <Y>390</Y>
+                <Y>391</Y>
             </Position>
             <Adaptername>realm_level10</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4473,13 +4483,13 @@
             <ControlId>1357</ControlId>
             <Position>
                 <X>185</X>
-                <Y>411</Y>
+                <Y>412</Y>
             </Position>
             <Adaptername>realm_level11</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4566,13 +4576,13 @@
             <ControlId>1362</ControlId>
             <Position>
                 <X>185</X>
-                <Y>432</Y>
+                <Y>433</Y>
             </Position>
             <Adaptername>realm_level12</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4659,13 +4669,13 @@
             <ControlId>1367</ControlId>
             <Position>
                 <X>185</X>
-                <Y>453</Y>
+                <Y>454</Y>
             </Position>
             <Adaptername>realm_level13</Adaptername>
             <Width>90</Width>
             <Numticks>6</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>toka_hslider_normal</Templatename>
+            <Templatename>tokazerk_hslider</Templatename>
         </HorizontalSliderDef>
 
 
@@ -4718,13 +4728,13 @@
             <ControlId>1399</ControlId>
             <Position>
                 <X>362</X>
-                <Y>156</Y>
+                <Y>160</Y>
             </Position>
             <Adaptername>realm_slider</Adaptername>
-            <Height>330</Height>
+            <Height>322</Height>
             <Numticks>5</Numticks>
             <OnClickEvent></OnClickEvent>
-            <Templatename>generic_vertical_slider</Templatename>
+            <Templatename>tokazerk_vslider</Templatename>
         </VerticalSliderDef>
 
 
@@ -4734,15 +4744,15 @@
         <HorizontalResizeButtonDef>
             <ControlId>1900</ControlId>
             <Position>
-                <X>14</X>
-                <Y>3</Y>
+                <X>6</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TRAIN</Label>
-            <Width>115</Width>
+            <Width>122</Width>
             <OnClickEvent>NewTrain</OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -4750,15 +4760,15 @@
         <HorizontalResizeButtonDef>
             <ControlId>1901</ControlId>
             <Position>
-                <X>135</X>
-                <Y>3</Y>
+                <X>134</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>RESET</Label>
-            <Width>115</Width>
+            <Width>122</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -4766,15 +4776,15 @@
         <HorizontalResizeButtonDef>
             <ControlId>1902</ControlId>
             <Position>
-                <X>257</X>
-                <Y>3</Y>
+                <X>262</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CANCEL</Label>
-            <Width>115</Width>
+            <Width>122</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -4782,15 +4792,15 @@
         <HorizontalResizeButtonDef>
             <ControlId>1900</ControlId>
             <Position>
-                <X>14</X>
-                <Y>25</Y>
+                <X>6</X>
+                <Y>27</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RESPEC ALL</Label>
-            <Width>115</Width>
+            <Width>122</Width>
             <OnClickEvent>RespecAll</OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -4798,15 +4808,15 @@
         <HorizontalResizeButtonDef>
             <ControlId>1900</ControlId>
             <Position>
-                <X>257</X>
-                <Y>25</Y>
+                <X>262</X>
+                <Y>27</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RESPEC BUY</Label>
-            <Width>115</Width>
+            <Width>122</Width>
             <OnClickEvent>RespecBuy</OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -4814,15 +4824,15 @@
         <HorizontalResizeButtonDef>
             <ControlId>1900</ControlId>
             <Position>
-                <X>135</X>
-                <Y>25</Y>
+                <X>134</X>
+                <Y>27</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RESPEC REALM</Label>
-            <Width>115</Width>
+            <Width>122</Width>
             <OnClickEvent>RespecRealm</OnClickEvent>
         </HorizontalResizeButtonDef>
 

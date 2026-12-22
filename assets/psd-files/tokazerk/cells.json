@@ -1154,13 +1154,13 @@
    28,
    28
   ],
-  "index_f_normal": [
+  "index_t_normal": [
    176,
    0,
    14,
    14
   ],
-  "index_f_hover": [
+  "index_t_hover": [
    176,
    16,
    14,
@@ -1345,6 +1345,36 @@
    60,
    16,
    13
+  ],
+  "hslider_left": [
+   168,
+   70,
+   15,
+   15
+  ],
+  "hslider_track": [
+   186,
+   70,
+   8,
+   15
+  ],
+  "hslider_right": [
+   196,
+   70,
+   15,
+   15
+  ],
+  "hslider_knob": [
+   214,
+   70,
+   18,
+   15
+  ],
+  "vault_socket": [
+   168,
+   90,
+   16,
+   18
   ],
   "scroll_up_normal": [
    96,

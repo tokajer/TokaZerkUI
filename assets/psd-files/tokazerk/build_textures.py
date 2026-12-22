@@ -233,13 +233,8 @@ def icons():
     for i,n in enumerate(IDX):
         for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,(196,0)),('selected',GOLD,(168,0)),('selected_hover',GOLD,(196,0)))):
             put(f'index_{n}_{st}',i*28,r*28,28,cut(i*28,0,28),c,ring)
-    # F = freier Platz (custom9), gezeichnet wie das G daneben
-    f=Image.new('L',(14,14),0);ImageDraw.Draw(f).text((7,7),'F',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',13),fill=255,anchor='mm')
-    for y,c,ring in((0,SILVER,None),(16,GOLD,(108,95))):
-        I.cell('index_f_'+('hover' if ring else 'normal'),176,y,14,14)
-        if ring:I.L('Ring')._image.paste(cut(*ring,14),(176,y))
-        I.L('Icon')._image.paste(c[:3]+(255,),(176,y),f)
-    for i,(n,x) in enumerate((('g',93),),1):
+    # T = Menueleiste (ToggleMenuBar), G = Gruppenleiste
+    for i,(n,x) in enumerate((('t',78),('g',93))):
         put(f'index_{n}_normal',176+i*16,0,14,cut(x,95,14),SILVER,None)
         put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),GOLD,(108,95))
     for i,(n,x,y) in enumerate(BAR):
@@ -254,6 +249,14 @@ def icons():
     rect(I.L('Icon'),202,60,4,7,line)
     rect(I.L('Icon'),222,60,4,3,line);poly(I,'Icon',220,64,8,((.12,.25),(.5,.6),(.88,.25)),SILVER,1.4)
     rr(I,'Icon',238,62,12,9,3,SILVER)
+    # Waagerechter Schieberegler: Pfeil links, Spur, Pfeil rechts, Griff
+    for n,x,w in(('left',168,15),('track',186,8),('right',196,15),('knob',214,18)):I.cell('hslider_'+n,x,70,w,15)
+    poly(I,'Icon',171,73,8,((.75,.12),(.4,.5),(.75,.88)),SILVER,1.4);rect(I.L('Icon'),180,75,3,4,line)
+    rect(I.L('Icon'),186,75,8,4,line)
+    rect(I.L('Icon'),196,75,3,4,line);poly(I,'Icon',200,73,8,((.25,.12),(.6,.5),(.25,.88)),SILVER,1.4)
+    rr(I,'Icon',217,73,12,9,3,SILVER)
+    # Bank: leeres Fach, 18 px je Zeile
+    I.cell('vault_socket',168,90,16,18);rr(I,'Ring',168,91,16,16,3,FIELD);rr(I,'Icon',168,91,16,16,3,FLINE,1)
     # Scrollleisten: Pfeile, leere Zelle, Griff (5 px breit wie frueher); Hover der Emoticon-Knoepfe
     for i,(n,c) in enumerate((('normal',SILVER),('hover',GOLD))):
         for j,(d,pts) in enumerate((('up',((.12,.7),(.5,.32),(.88,.7))),('down',((.12,.3),(.5,.68),(.88,.3))))):

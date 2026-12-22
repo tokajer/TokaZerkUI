@@ -44,10 +44,20 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>435</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>3</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -69,7 +79,7 @@
         <LabelDef>
             <Position>
                 <X>10</X>
-                <Y>23</Y>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -88,15 +98,15 @@
         <ListBoxDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>9</X>
-                <Y>37</Y>
+                <X>8</X>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <Width>200</Width>
-            <Height>200</Height>
+            <Width>205</Width>
+            <Height>198</Height>
             <TemplateName>listbox_bg</TemplateName>
             <AdapterName>titles_available_titles</AdapterName>
             <Sorting>false</Sorting>
@@ -111,8 +121,8 @@
 
         <LabelDef>
             <Position>
-                <X>225</X>
-                <Y>23</Y>
+                <X>224</X>
+                <Y>31</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -131,27 +141,27 @@
         <TextAreaDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>225</X>
-                <Y>37</Y>
+                <X>222</X>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>titles_stats</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>200</Width>
-            <Height>200</Height>
+            <Width>205</Width>
+            <Height>198</Height>
         </TextAreaDef>
 
 
         <ButtonDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>148</X>
-                <Y>243</Y>
+                <X>151</X>
+                <Y>254</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -164,8 +174,8 @@
         <ButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>364</X>
-                <Y>243</Y>
+                <X>365</X>
+                <Y>254</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

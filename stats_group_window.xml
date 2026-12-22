@@ -78,7 +78,7 @@
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
         <Width>192</Width>
-        <Height>370</Height>
+        <Height>381</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -102,119 +102,22 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>192</Width>
-            <Height>62</Height>
+            <Height>381</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
-            <ControlId>BackgroundImage</ControlId>
             <Position>
-                <X>0</X>
-                <Y>63</Y>
+                <X>4</X>
+                <Y>70</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>192</Width>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>184</Width>
             <Height>307</Height>
         </FullResizeImageDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>3</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>41</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>79</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>117</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>155</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>193</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>231</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>3</X>
-                <Y>269</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>group_member_graphic</TemplateName>
-        </ImageAreaDef>
 
 
         <!--active elements-->
@@ -226,28 +129,28 @@
         <StatusBarDef>
             <ControlId>member_0_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>65</Y>
+                <X>7</X>
+                <Y>75</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health0</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_0_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>65</Y>
+                <X>107</X>
+                <Y>75</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power0</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -256,64 +159,22 @@
         <StatusBarDef>
             <ControlId>member_0_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>65</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance0</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>66</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
-            <AdapterName>group_health0</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>65</Y>
+                <X>155</X>
+                <Y>75</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance0</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>65</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power0</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>64</Y>
+                <X>27</X>
+                <Y>74</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -335,8 +196,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>64</Y>
+                <X>110</X>
+                <Y>74</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -358,8 +219,8 @@
         <ScalarLabelDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>7</X>
-                <Y>64</Y>
+                <X>10</X>
+                <Y>74</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -380,8 +241,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>80</Y>
+                <X>7</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -395,8 +256,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>80</Y>
+                <X>25</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -410,8 +271,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>80</Y>
+                <X>43</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -425,8 +286,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>80</Y>
+                <X>61</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -440,8 +301,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>80</Y>
+                <X>79</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -455,8 +316,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>80</Y>
+                <X>97</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -470,8 +331,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>80</Y>
+                <X>115</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -485,8 +346,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>80</Y>
+                <X>133</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -500,8 +361,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>80</Y>
+                <X>151</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -515,8 +376,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>80</Y>
+                <X>169</X>
+                <Y>90</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -530,15 +391,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>64</Y>
+                <X>5</X>
+                <Y>74</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember0</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -549,28 +410,28 @@
         <StatusBarDef>
             <ControlId>member_1_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>103</Y>
+                <X>7</X>
+                <Y>113</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health1</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_1_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>103</Y>
+                <X>107</X>
+                <Y>113</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power1</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -579,64 +440,22 @@
         <StatusBarDef>
             <ControlId>member_1_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>103</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance1</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>104</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health1</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>103</Y>
+                <X>155</X>
+                <Y>113</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance1</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>103</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power1</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>102</Y>
+                <X>27</X>
+                <Y>112</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -658,8 +477,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>102</Y>
+                <X>110</X>
+                <Y>112</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -681,8 +500,8 @@
         <ScalarLabelDef>
             <ControlId>2001</ControlId>
             <Position>
-                <X>7</X>
-                <Y>102</Y>
+                <X>10</X>
+                <Y>112</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -703,8 +522,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>118</Y>
+                <X>7</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -718,8 +537,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>118</Y>
+                <X>25</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -733,8 +552,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>118</Y>
+                <X>43</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -748,8 +567,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>118</Y>
+                <X>61</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -763,8 +582,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>118</Y>
+                <X>79</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -778,8 +597,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>118</Y>
+                <X>97</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -793,8 +612,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>118</Y>
+                <X>115</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -808,8 +627,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>118</Y>
+                <X>133</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -823,8 +642,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>118</Y>
+                <X>151</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -838,8 +657,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>118</Y>
+                <X>169</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -853,15 +672,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>102</Y>
+                <X>5</X>
+                <Y>112</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember1</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -872,28 +691,28 @@
         <StatusBarDef>
             <ControlId>member_2_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>141</Y>
+                <X>7</X>
+                <Y>151</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health2</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_2_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>141</Y>
+                <X>107</X>
+                <Y>151</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power2</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -902,64 +721,22 @@
         <StatusBarDef>
             <ControlId>member_2_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>141</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance2</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>142</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health2</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>141</Y>
+                <X>155</X>
+                <Y>151</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance2</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>141</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power2</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>140</Y>
+                <X>27</X>
+                <Y>150</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -981,8 +758,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>140</Y>
+                <X>110</X>
+                <Y>150</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1004,8 +781,8 @@
         <ScalarLabelDef>
             <ControlId>2002</ControlId>
             <Position>
-                <X>7</X>
-                <Y>140</Y>
+                <X>10</X>
+                <Y>150</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1026,8 +803,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>156</Y>
+                <X>7</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1041,8 +818,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>156</Y>
+                <X>25</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1056,8 +833,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>156</Y>
+                <X>43</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1071,8 +848,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>156</Y>
+                <X>61</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1086,8 +863,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>156</Y>
+                <X>79</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1101,8 +878,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>156</Y>
+                <X>97</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1116,8 +893,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>156</Y>
+                <X>115</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1131,8 +908,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>156</Y>
+                <X>133</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1146,8 +923,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>156</Y>
+                <X>151</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1161,8 +938,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>156</Y>
+                <X>169</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1176,15 +953,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>140</Y>
+                <X>5</X>
+                <Y>150</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember2</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -1195,28 +972,28 @@
         <StatusBarDef>
             <ControlId>member_3_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>179</Y>
+                <X>7</X>
+                <Y>189</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health3</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_3_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>179</Y>
+                <X>107</X>
+                <Y>189</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power3</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -1225,64 +1002,22 @@
         <StatusBarDef>
             <ControlId>member_3_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>179</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance3</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>180</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health3</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>179</Y>
+                <X>155</X>
+                <Y>189</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance3</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>179</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power3</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>178</Y>
+                <X>27</X>
+                <Y>188</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1304,8 +1039,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>178</Y>
+                <X>110</X>
+                <Y>188</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1327,8 +1062,8 @@
         <ScalarLabelDef>
             <ControlId>2003</ControlId>
             <Position>
-                <X>7</X>
-                <Y>178</Y>
+                <X>10</X>
+                <Y>188</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1349,8 +1084,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>194</Y>
+                <X>7</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1364,8 +1099,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>194</Y>
+                <X>25</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1379,8 +1114,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>194</Y>
+                <X>43</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1394,8 +1129,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>194</Y>
+                <X>61</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1409,8 +1144,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>194</Y>
+                <X>79</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1424,8 +1159,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>194</Y>
+                <X>97</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1439,8 +1174,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>194</Y>
+                <X>115</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1454,8 +1189,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>194</Y>
+                <X>133</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1469,8 +1204,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>194</Y>
+                <X>151</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1484,8 +1219,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>194</Y>
+                <X>169</X>
+                <Y>204</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1499,15 +1234,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>178</Y>
+                <X>5</X>
+                <Y>188</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember3</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -1518,28 +1253,28 @@
         <StatusBarDef>
             <ControlId>member_4_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>217</Y>
+                <X>7</X>
+                <Y>227</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health4</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_4_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>217</Y>
+                <X>107</X>
+                <Y>227</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power4</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -1548,64 +1283,22 @@
         <StatusBarDef>
             <ControlId>member_4_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>217</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance4</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>218</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health4</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>217</Y>
+                <X>155</X>
+                <Y>227</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance4</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>217</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power4</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>216</Y>
+                <X>27</X>
+                <Y>226</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1627,8 +1320,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>216</Y>
+                <X>110</X>
+                <Y>226</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1650,8 +1343,8 @@
         <ScalarLabelDef>
             <ControlId>2004</ControlId>
             <Position>
-                <X>7</X>
-                <Y>216</Y>
+                <X>10</X>
+                <Y>226</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1672,8 +1365,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>232</Y>
+                <X>7</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1687,8 +1380,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>232</Y>
+                <X>25</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1702,8 +1395,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>232</Y>
+                <X>43</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1717,8 +1410,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>232</Y>
+                <X>61</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1732,8 +1425,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>232</Y>
+                <X>79</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1747,8 +1440,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>232</Y>
+                <X>97</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1762,8 +1455,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>232</Y>
+                <X>115</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1777,8 +1470,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>232</Y>
+                <X>133</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1792,8 +1485,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>232</Y>
+                <X>151</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1807,8 +1500,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>232</Y>
+                <X>169</X>
+                <Y>242</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1822,15 +1515,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>216</Y>
+                <X>5</X>
+                <Y>226</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember4</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -1841,28 +1534,28 @@
         <StatusBarDef>
             <ControlId>member_5_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>255</Y>
+                <X>7</X>
+                <Y>265</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health5</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_5_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>255</Y>
+                <X>107</X>
+                <Y>265</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power5</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -1871,64 +1564,22 @@
         <StatusBarDef>
             <ControlId>member_5_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>255</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance5</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>256</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health5</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>255</Y>
+                <X>155</X>
+                <Y>265</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance5</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>255</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power5</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>254</Y>
+                <X>27</X>
+                <Y>264</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1950,8 +1601,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>254</Y>
+                <X>110</X>
+                <Y>264</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1973,8 +1624,8 @@
         <ScalarLabelDef>
             <ControlId>2005</ControlId>
             <Position>
-                <X>7</X>
-                <Y>254</Y>
+                <X>10</X>
+                <Y>264</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1995,8 +1646,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>270</Y>
+                <X>7</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2010,8 +1661,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>270</Y>
+                <X>25</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2025,8 +1676,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>270</Y>
+                <X>43</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2040,8 +1691,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>270</Y>
+                <X>61</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2055,8 +1706,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>270</Y>
+                <X>79</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2070,8 +1721,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>270</Y>
+                <X>97</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2085,8 +1736,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>270</Y>
+                <X>115</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2100,8 +1751,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>270</Y>
+                <X>133</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2115,8 +1766,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>270</Y>
+                <X>151</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2130,8 +1781,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>270</Y>
+                <X>169</X>
+                <Y>280</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2145,15 +1796,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>254</Y>
+                <X>5</X>
+                <Y>264</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember5</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -2164,28 +1815,28 @@
         <StatusBarDef>
             <ControlId>member_6_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>293</Y>
+                <X>7</X>
+                <Y>303</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health6</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_6_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>293</Y>
+                <X>107</X>
+                <Y>303</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power6</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -2194,64 +1845,22 @@
         <StatusBarDef>
             <ControlId>member_6_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>293</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance6</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>294</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health6</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>293</Y>
+                <X>155</X>
+                <Y>303</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance6</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>293</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power6</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>292</Y>
+                <X>27</X>
+                <Y>302</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2273,8 +1882,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>292</Y>
+                <X>110</X>
+                <Y>302</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2296,8 +1905,8 @@
         <ScalarLabelDef>
             <ControlId>2006</ControlId>
             <Position>
-                <X>7</X>
-                <Y>292</Y>
+                <X>10</X>
+                <Y>302</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2318,8 +1927,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>308</Y>
+                <X>7</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2333,8 +1942,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>308</Y>
+                <X>25</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2348,8 +1957,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>308</Y>
+                <X>43</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2363,8 +1972,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>308</Y>
+                <X>61</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2378,8 +1987,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>308</Y>
+                <X>79</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2393,8 +2002,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>308</Y>
+                <X>97</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2408,8 +2017,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>308</Y>
+                <X>115</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2423,8 +2032,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>308</Y>
+                <X>133</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2438,8 +2047,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>308</Y>
+                <X>151</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2453,8 +2062,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>308</Y>
+                <X>169</X>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2468,15 +2077,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>292</Y>
+                <X>5</X>
+                <Y>302</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember6</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -2487,28 +2096,28 @@
         <StatusBarDef>
             <ControlId>member_7_health_frame</ControlId>
             <Position>
-                <X>4</X>
-                <Y>331</Y>
+                <X>7</X>
+                <Y>341</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health7</AdapterName>
-            <Width>99</Width>
+            <Width>98</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>member_7_power_frame</ControlId>
             <Position>
-                <X>104</X>
-                <Y>331</Y>
+                <X>107</X>
+                <Y>341</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power7</AdapterName>
             <Width>46</Width>
         </StatusBarDef>
@@ -2517,64 +2126,22 @@
         <StatusBarDef>
             <ControlId>member_7_end_frame</ControlId>
             <Position>
-                <X>151</X>
-                <Y>331</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>none</TemplateName>
-            <AdapterName>group_endurance7</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>5</X>
-                <Y>332</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>nonefloating_healthbar_13</TemplateName>
-            <AdapterName>group_health7</AdapterName>
-            <Width>97</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>152</X>
-                <Y>331</Y>
+                <X>155</X>
+                <Y>341</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance7</AdapterName>
-            <Width>28</Width>
-        </StatusBarDef>
-
-
-        <StatusBarDef>
-            <Position>
-                <X>105</X>
-                <Y>331</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
-            <AdapterName>group_power7</AdapterName>
-            <Width>44</Width>
+            <Width>30</Width>
         </StatusBarDef>
 
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>330</Y>
+                <X>27</X>
+                <Y>340</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2596,8 +2163,8 @@
 
         <LabelDef>
             <Position>
-                <X>107</X>
-                <Y>330</Y>
+                <X>110</X>
+                <Y>340</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2619,8 +2186,8 @@
         <ScalarLabelDef>
             <ControlId>2007</ControlId>
             <Position>
-                <X>7</X>
-                <Y>330</Y>
+                <X>10</X>
+                <Y>340</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2641,8 +2208,8 @@
 
         <IconDef>
             <Position>
-                <X>5</X>
-                <Y>346</Y>
+                <X>7</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2656,8 +2223,8 @@
 
         <IconDef>
             <Position>
-                <X>23</X>
-                <Y>346</Y>
+                <X>25</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2671,8 +2238,8 @@
 
         <IconDef>
             <Position>
-                <X>41</X>
-                <Y>346</Y>
+                <X>43</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2686,8 +2253,8 @@
 
         <IconDef>
             <Position>
-                <X>59</X>
-                <Y>346</Y>
+                <X>61</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2701,8 +2268,8 @@
 
         <IconDef>
             <Position>
-                <X>77</X>
-                <Y>346</Y>
+                <X>79</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2716,8 +2283,8 @@
 
         <IconDef>
             <Position>
-                <X>95</X>
-                <Y>346</Y>
+                <X>97</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2731,8 +2298,8 @@
 
         <IconDef>
             <Position>
-                <X>113</X>
-                <Y>346</Y>
+                <X>115</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2746,8 +2313,8 @@
 
         <IconDef>
             <Position>
-                <X>131</X>
-                <Y>346</Y>
+                <X>133</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2761,8 +2328,8 @@
 
         <IconDef>
             <Position>
-                <X>149</X>
-                <Y>346</Y>
+                <X>151</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2776,8 +2343,8 @@
 
         <IconDef>
             <Position>
-                <X>167</X>
-                <Y>346</Y>
+                <X>169</X>
+                <Y>356</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2791,15 +2358,15 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>3</X>
-                <Y>330</Y>
+                <X>5</X>
+                <Y>340</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>SelectGroupMember7</OnClickEvent>
-            <Width>185</Width>
+            <Width>182</Width>
             <Height>35</Height>
         </InvisibleButtonDef>
 
@@ -2810,13 +2377,13 @@
         <ButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>2</X>
-                <Y>3</Y>
+                <X>5</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Invite</Label>
             <OnClickEvent>GroupInvite</OnClickEvent>
         </ButtonDef>
@@ -2825,13 +2392,13 @@
         <ButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>2</X>
-                <Y>22</Y>
+                <X>5</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Disband</Label>
             <OnClickEvent>GroupDisband</OnClickEvent>
         </ButtonDef>
@@ -2840,13 +2407,13 @@
         <ButtonDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>64</X>
-                <Y>22</Y>
+                <X>67</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Mini</Label>
         </ButtonDef>
 
@@ -2854,13 +2421,13 @@
         <ButtonDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>126</X>
-                <Y>3</Y>
+                <X>129</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Find</Label>
             <OnClickEvent>GroupFind</OnClickEvent>
         </ButtonDef>
@@ -2869,13 +2436,13 @@
         <ButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>126</X>
-                <Y>22</Y>
+                <X>129</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Set LFG</Label>
             <OnClickEvent>GroupFind</OnClickEvent>
         </ButtonDef>
@@ -2884,13 +2451,13 @@
         <ButtonDef>
             <ControlId>1006</ControlId>
             <Position>
-                <X>126</X>
-                <Y>41</Y>
+                <X>129</X>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>CGF</Label>
             <OnClickEvent>ToggleCasualGroupFinder</OnClickEvent>
         </ButtonDef>
@@ -2898,13 +2465,13 @@
 
         <ButtonDef>
             <Position>
-                <X>64</X>
-                <Y>3</Y>
+                <X>67</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Buffs</Label>
             <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
         </ButtonDef>
@@ -2913,13 +2480,13 @@
         <ButtonDef>
             <ControlId>GroupHelper</ControlId>
             <Position>
-                <X>64</X>
-                <Y>41</Y>
+                <X>67</X>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Helper</Label>
             <OnClickEvent>ToggleCustom7</OnClickEvent>
         </ButtonDef>

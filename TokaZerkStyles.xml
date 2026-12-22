@@ -3871,7 +3871,7 @@
 
 
     <ButtonTemplate>
-        <Name>tokazerk_index_f</Name>
+        <Name>tokazerk_index_t</Name>
         <Size>
             <X>14</X>
             <Y>14</Y>
@@ -4979,6 +4979,61 @@
             <Y>50</Y>
         </ActiveZoneOffset>
     </VerticalScrollbarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_hslider_track</Name>
+        <Height>15</Height>
+        <LeftWidth>15</LeftWidth>
+        <RepeatWidth>8</RepeatWidth>
+        <RightWidth>15</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_icons</TextureName>
+            <Left>
+                <X>168</X>
+                <Y>70</Y>
+            </Left>
+            <Repeat>
+                <X>186</X>
+                <Y>70</Y>
+            </Repeat>
+            <Right>
+                <X>196</X>
+                <Y>70</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <ImageAreaTemplate>
+        <Name>tokazerk_hslider_knob</Name>
+        <TextureName>tokazerk_icons</TextureName>
+        <Size>
+            <X>18</X>
+            <Y>15</Y>
+        </Size>
+        <TopLeft>
+            <X>214</X>
+            <Y>70</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
+    <HorizontalSliderTemplate>
+        <Name>tokazerk_hslider</Name>
+        <ImageAreaTemplate>tokazerk_hslider_knob</ImageAreaTemplate>
+        <BackgroundHResizeTemplate>tokazerk_hslider_track</BackgroundHResizeTemplate>
+        <Height>13</Height>
+    </HorizontalSliderTemplate>
+
+
+    <TabsTemplate>
+        <Name>tokazerk_tabs_117</Name>
+        <ControlAreaFullResizeImageTemplate>tokazerk_field</ControlAreaFullResizeImageTemplate>
+        <TabButtonTemplate>tokazerk_button_117x18</TabButtonTemplate>
+        <TabXOffset>-4</TabXOffset>
+        <TabYOffset>-3</TabYOffset>
+    </TabsTemplate>
 
 
 </Root_Element>

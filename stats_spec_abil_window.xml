@@ -43,23 +43,51 @@
 
         <FullResizeImageDef>
             <Position>
-                <X>5</X>
-                <Y>5</Y>
+                <X>4</X>
+                <Y>23</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>182</Width>
-            <Height>123</Height>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>184</Width>
+            <Height>106</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>152</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>184</Width>
+            <Height>121</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>296</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>184</Width>
+            <Height>116</Height>
         </FullResizeImageDef>
 
 
         <ListBoxDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>5</X>
-                <Y>24</Y>
+                <X>7</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -78,25 +106,11 @@
         </ListBoxDef>
 
 
-        <FullResizeImageDef>
-            <Position>
-                <X>5</X>
-                <Y>136</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>182</Width>
-            <Height>142</Height>
-        </FullResizeImageDef>
-
-
         <ListBoxDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>5</X>
-                <Y>156</Y>
+                <X>7</X>
+                <Y>155</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -116,32 +130,18 @@
         </ListBoxDef>
 
 
-        <FullResizeImageDef>
-            <Position>
-                <X>5</X>
-                <Y>287</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>182</Width>
-            <Height>123</Height>
-        </FullResizeImageDef>
-
-
         <ListBoxDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>5</X>
-                <Y>308</Y>
+                <X>7</X>
+                <Y>299</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <Width>178</Width>
-            <Height>96</Height>
+            <Height>110</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>stats_trades</AdapterName>
             <Sorting>false</Sorting>
@@ -156,8 +156,8 @@
 
         <LabelDef>
             <Position>
-                <X>12</X>
-                <Y>9</Y>
+                <X>8</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -181,7 +181,7 @@
             <ControlId>1003</ControlId>
             <Position>
                 <X>110</X>
-                <Y>9</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -203,8 +203,8 @@
 
         <LabelDef>
             <Position>
-                <X>12</X>
-                <Y>141</Y>
+                <X>8</X>
+                <Y>134</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -226,8 +226,8 @@
 
         <LabelDef>
             <Position>
-                <X>12</X>
-                <Y>292</Y>
+                <X>8</X>
+                <Y>278</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

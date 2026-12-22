@@ -164,7 +164,7 @@
 
 
         <ButtonDef>
-            <ControlId>FREE</ControlId>
+            <ControlId>menu bar</ControlId>
             <Position>
                 <X>8</X>
                 <Y>0</Y>
@@ -172,8 +172,8 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_index_f</TemplateName>
-            <OnClickEvent>ToggleCustom9</OnClickEvent>
+            <TemplateName>tokazerk_index_t</TemplateName>
+            <OnClickEvent>ToggleMenuBar</OnClickEvent>
         </ButtonDef>
 
 
