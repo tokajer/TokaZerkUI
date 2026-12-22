@@ -8,7 +8,7 @@
     <EditBoxTemplate>
         <Name>generic_editbox</Name>
         <LinePadding>0</LinePadding>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <TextOffset>
             <X>10</X>
             <Y>5</Y>
@@ -70,7 +70,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>390</Width>
             <Height>400</Height>
         </FullResizeImageDef>
@@ -121,7 +121,7 @@
                 <X>55</X>
                 <Y>373</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>ACCEPT</Label>
             <Width>75</Width>
             <OnClickEvent></OnClickEvent>
@@ -137,7 +137,7 @@
                 <X>143</X>
                 <Y>373</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>RESET</Label>
             <Width>100</Width>
             <OnClickEvent></OnClickEvent>
@@ -153,7 +153,7 @@
                 <X>255</X>
                 <Y>373</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CANCEL</Label>
             <Width>75</Width>
             <OnClickEvent></OnClickEvent>
@@ -330,7 +330,7 @@
                 <X>100</X>
                 <Y>282</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -340,7 +340,7 @@
                 <X>168</X>
                 <Y>282</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -395,7 +395,7 @@
                 <X>100</X>
                 <Y>302</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -405,7 +405,7 @@
                 <X>168</X>
                 <Y>302</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -460,7 +460,7 @@
                 <X>100</X>
                 <Y>322</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -470,7 +470,7 @@
                 <X>168</X>
                 <Y>322</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 

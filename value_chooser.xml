@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>135</Width>
             <Height>84</Height>
         </FullResizeImageDef>
@@ -97,7 +97,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
             <OnClickEvent>ValueChooserDecrease</OnClickEvent>
         </ButtonDef>
 
@@ -110,7 +110,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
             <OnClickEvent>ValueChooserIncrease</OnClickEvent>
         </ButtonDef>
 
@@ -145,7 +145,7 @@
                 <X>1</X>
                 <Y>62</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Accept</Label>
             <OnClickEvent>ValueChooserAccept</OnClickEvent>
         </ButtonDef>
@@ -156,7 +156,7 @@
                 <X>65</X>
                 <Y>62</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>
             <OnClickEvent>ValueChooserCancel</OnClickEvent>
         </ButtonDef>

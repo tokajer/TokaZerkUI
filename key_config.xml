@@ -83,7 +83,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
             <Height>420</Height>
         </FullResizeImageDef>
@@ -201,7 +201,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>Clear Current</Label>
             <OnClickEvent>InGameKeyConfigClearKey</OnClickEvent>
         </ButtonDef>
@@ -215,7 +215,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>RPG Default</Label>
             <OnClickEvent>InGameKeyConfigResetRPG</OnClickEvent>
         </ButtonDef>
@@ -229,7 +229,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>FPS Default</Label>
             <OnClickEvent>InGameKeyConfigResetFPS</OnClickEvent>
         </ButtonDef>
@@ -243,7 +243,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>MMO Default</Label>
             <OnClickEvent>InGameKeyConfigResetMMO</OnClickEvent>
         </ButtonDef>
@@ -258,7 +258,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>
             <OnClickEvent>InGameKeyConfigCancel</OnClickEvent>
         </ButtonDef>
@@ -273,7 +273,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Accept</Label>
             <OnClickEvent>InGameKeyConfigAccept</OnClickEvent>
         </ButtonDef>

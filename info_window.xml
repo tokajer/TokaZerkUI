@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
             <Height>448</Height>
         </FullResizeImageDef>

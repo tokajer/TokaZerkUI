@@ -123,7 +123,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>670</Width>
             <Height>255</Height>
         </FullResizeImageDef>
@@ -496,7 +496,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>668</Width>
         </HorizontalResizeImageDef>
 
@@ -507,7 +507,7 @@
                 <X>10</X>
                 <Y>225</Y>
             </Position>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label> Armor Resists</Label>
             <OnClickEvent>ToggleCustom13</OnClickEvent>
         </ButtonDef>

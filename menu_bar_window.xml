@@ -34,7 +34,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>606</Width>
             <Height>27</Height>
         </FullResizeImageDef>
@@ -45,7 +45,7 @@
                 <X>498</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Menu</Label>
             <Width>40</Width>
             <OnClickEvent>ToggleMainMenu</OnClickEvent>
@@ -57,7 +57,7 @@
                 <X>15</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Warmap</Label>
             <Width>55</Width>
             <OnClickEvent>ShowWarMap</OnClickEvent>
@@ -69,7 +69,7 @@
                 <X>72</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Journal</Label>
             <Width>55</Width>
             <OnClickEvent>ToggleJournal</OnClickEvent>
@@ -81,7 +81,7 @@
                 <X>128</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Map</Label>
             <Width>35</Width>
             <OnClickEvent>ToggleMap</OnClickEvent>
@@ -93,7 +93,7 @@
                 <X>165</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Social</Label>
             <Width>60</Width>
             <OnClickEvent>Community</OnClickEvent>
@@ -106,7 +106,7 @@
                 <Y>5</Y>
             </Position>
             <ToolTipID>23</ToolTipID>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Group</Label>
             <Width>45</Width>
             <OnClickEvent>ToggleStatsGroup</OnClickEvent>
@@ -119,7 +119,7 @@
                 <Y>5</Y>
             </Position>
             <ToolTipID>18</ToolTipID>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Attrib.</Label>
             <Width>50</Width>
             <OnClickEvent>ToggleStatsAttributes</OnClickEvent>
@@ -132,7 +132,7 @@
                 <Y>5</Y>
             </Position>
             <ToolTipID>20</ToolTipID>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Skills</Label>
             <Width>42</Width>
             <OnClickEvent>ToggleStatsSkills</OnClickEvent>
@@ -145,7 +145,7 @@
                 <Y>5</Y>
             </Position>
             <ToolTipID>21</ToolTipID>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Styles</Label>
             <Width>45</Width>
             <OnClickEvent>ToggleStatsStyles</OnClickEvent>
@@ -158,7 +158,7 @@
                 <Y>5</Y>
             </Position>
             <ToolTipID>22</ToolTipID>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Spells</Label>
             <Width>45</Width>
             <OnClickEvent>ToggleStatsSpells</OnClickEvent>
@@ -171,7 +171,7 @@
                 <Y>5</Y>
             </Position>
             <ToolTipID>19</ToolTipID>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>Inv.</Label>
             <Width>32</Width>
             <OnClickEvent>ToggleStatsInventory</OnClickEvent>

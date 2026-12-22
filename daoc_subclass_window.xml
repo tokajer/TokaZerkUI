@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>255</Width>
             <Height>360</Height>
         </FullResizeImageDef>
@@ -94,7 +94,7 @@
                 <X>170</X>
                 <Y>330</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>
         </ButtonDef>
 
@@ -105,7 +105,7 @@
                 <X>100</X>
                 <Y>330</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Buy</Label>
             <OnClickEvent>Train</OnClickEvent>
         </ButtonDef>
@@ -117,7 +117,7 @@
                 <X>30</X>
                 <Y>330</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Info</Label>
             <OnClickEvent>SubclassDelve</OnClickEvent>
         </ButtonDef>

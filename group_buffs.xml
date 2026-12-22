@@ -45,7 +45,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>280</Width>
             <Height>370</Height>
         </FullResizeImageDef>
@@ -758,7 +758,7 @@
                 <X>78</X>
                 <Y>350</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CONCENTRATION</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleConcentration</OnClickEvent>

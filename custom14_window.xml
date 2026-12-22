@@ -87,7 +87,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>645</Width>
             <Height>480</Height>
         </FullResizeImageDef>
@@ -220,7 +220,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -232,7 +232,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -311,7 +311,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -344,7 +344,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>623</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -377,7 +377,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>623</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -410,7 +410,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -443,7 +443,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -476,7 +476,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -509,7 +509,7 @@
                 <X>10</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>625</Width>
             <Height>426</Height>
         </FullResizeImageDef>
@@ -545,7 +545,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>Cancel</Label>
             <OnClickEvent>Togglecustom14</OnClickEvent>
         </ButtonDef>
@@ -560,7 +560,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>Eden Info</Label>
             <OnClickEvent>Togglecustom19</OnClickEvent>
         </ButtonDef>

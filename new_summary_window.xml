@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>160</Width>
             <Height>90</Height>
         </FullResizeImageDef>
@@ -96,7 +96,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_9</TemplateName>
+            <TemplateName>tokazerk_health_9</TemplateName>
             <AdapterName>summary_player_hits</AdapterName>
             <Width>125</Width>
         </StatusBarDef>
@@ -130,7 +130,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_9</TemplateName>
+            <TemplateName>tokazerk_endurance_9</TemplateName>
             <AdapterName>summary_player_end</AdapterName>
             <Width>125</Width>
         </StatusBarDef>
@@ -144,7 +144,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_9</TemplateName>
+            <TemplateName>tokazerk_power_9</TemplateName>
             <AdapterName>summary_player_power</AdapterName>
             <Width>125</Width>
         </StatusBarDef>
@@ -247,7 +247,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_9</TemplateName>
+            <TemplateName>tokazerk_health_9</TemplateName>
             <AdapterName>summary_target_hits</AdapterName>
             <Width>125</Width>
         </StatusBarDef>

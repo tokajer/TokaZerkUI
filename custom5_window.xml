@@ -39,7 +39,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>floating_healthbar_21</TemplateName>
+            <TemplateName>tokazerk_health_21</TemplateName>
             <AdapterName>summary_player_hits</AdapterName>
             <Width>300</Width>
         </StatusBarDef>

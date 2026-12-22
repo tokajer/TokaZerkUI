@@ -98,26 +98,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>page2</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>177</X>
-                <Y>165</Y>
+                <X>168</X>
+                <Y>80</Y>
             </Normal>
             <Pressed>
-                <X>177</X>
-                <Y>177</Y>
+                <X>202</X>
+                <Y>80</Y>
             </Pressed>
             <NormalHighlit>
-                <X>177</X>
-                <Y>153</Y>
+                <X>185</X>
+                <Y>80</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>177</X>
-                <Y>153</Y>
+                <X>202</X>
+                <Y>80</Y>
             </PressedHighlit>
             <Disabled>
-                <X>177</X>
-                <Y>177</Y>
+                <X>219</X>
+                <Y>80</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -806,26 +806,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>2</X>
-                <Y>133</Y>
+                <X>372</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>40</X>
-                <Y>133</Y>
+                <X>406</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>40</X>
-                <Y>133</Y>
+                <X>389</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>2</X>
-                <Y>133</Y>
+                <X>406</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>423</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -865,26 +865,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>21</X>
-                <Y>133</Y>
+                <X>440</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>59</X>
-                <Y>133</Y>
+                <X>474</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>59</X>
-                <Y>133</Y>
+                <X>457</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>21</X>
-                <Y>133</Y>
+                <X>474</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>491</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -924,26 +924,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>116</X>
-                <Y>133</Y>
+                <X>304</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>135</X>
-                <Y>133</Y>
+                <X>338</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>135</X>
-                <Y>133</Y>
+                <X>321</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>116</X>
-                <Y>133</Y>
+                <X>338</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>355</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -983,26 +983,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>78</X>
-                <Y>133</Y>
+                <X>236</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>97</X>
-                <Y>133</Y>
+                <X>270</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>97</X>
-                <Y>133</Y>
+                <X>253</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>78</X>
-                <Y>133</Y>
+                <X>270</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>287</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1042,26 +1042,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
                 <X>0</X>
-                <Y>17</Y>
+                <Y>20</Y>
             </Normal>
             <Pressed>
-                <X>155</X>
-                <Y>46</Y>
+                <X>168</X>
+                <Y>20</Y>
             </Pressed>
             <NormalHighlit>
-                <X>79</X>
-                <Y>46</Y>
+                <X>84</X>
+                <Y>20</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>155</X>
-                <Y>46</Y>
+                <X>168</X>
+                <Y>20</Y>
             </PressedHighlit>
             <Disabled>
-                <X>3</X>
-                <Y>46</Y>
+                <X>252</X>
+                <Y>20</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1954,7 +1954,7 @@
             <Y>0</Y>
         </Menuoffset>
         <DownButtonTemplate>button_down</DownButtonTemplate>
-        <LabelButtonTemplate>button_tokajer_xlarge</LabelButtonTemplate>
+        <LabelButtonTemplate>tokazerk_button_117x18</LabelButtonTemplate>
         <MenuTemplate>generic_menu_transparent</MenuTemplate>
     </ComboBoxTemplate>
 
@@ -1966,7 +1966,7 @@
             <Y>0</Y>
         </Menuoffset>
         <DownButtonTemplate>button_down</DownButtonTemplate>
-        <LabelButtonTemplate>button_tokajer_xlarge</LabelButtonTemplate>
+        <LabelButtonTemplate>tokazerk_button_117x18</LabelButtonTemplate>
         <MenuTemplate>generic_menu_transparent</MenuTemplate>
     </ComboBoxTemplate>
 
@@ -2166,7 +2166,7 @@
         <ScrollbarBottomOffset>0</ScrollbarBottomOffset>
         <ScrollbarRightOffset>0</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
         <TextFont>
             <Name>TokaSmall</Name>
@@ -2433,7 +2433,7 @@
 
     <TextAreaTemplate>
         <Name>generic_textarea</Name>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <LinePadding>0</LinePadding>
         <TextOffset>
@@ -2793,7 +2793,7 @@
     <ChatControlTemplate>
         <Name>chat</Name>
         <FontName>TokaSmall</FontName>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
     </ChatControlTemplate>
 
@@ -2840,26 +2840,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>154</X>
-                <Y>152</Y>
+                <X>0</X>
+                <Y>98</Y>
             </Normal>
             <Pressed>
-                <X>173</X>
-                <Y>152</Y>
+                <X>40</X>
+                <Y>98</Y>
             </Pressed>
             <NormalHighlit>
-                <X>154</X>
-                <Y>152</Y>
+                <X>20</X>
+                <Y>98</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>173</X>
-                <Y>152</Y>
+                <X>60</X>
+                <Y>98</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>98</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -2907,26 +2907,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>149</X>
-                <Y>81</Y>
+                <X>0</X>
+                <Y>80</Y>
             </Normal>
             <Pressed>
-                <X>166</X>
-                <Y>81</Y>
+                <X>40</X>
+                <Y>80</Y>
             </Pressed>
             <NormalHighlit>
-                <X>149</X>
-                <Y>81</Y>
+                <X>20</X>
+                <Y>80</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>166</X>
-                <Y>81</Y>
+                <X>60</X>
+                <Y>80</Y>
             </PressedHighlit>
             <Disabled>
-                <X>149</X>
-                <Y>81</Y>
+                <X>0</X>
+                <Y>80</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -2974,26 +2974,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>page1</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>76</X>
-                <Y>241</Y>
+                <X>0</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>63</X>
-                <Y>241</Y>
+                <X>40</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>102</X>
-                <Y>241</Y>
+                <X>20</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>89</X>
-                <Y>241</Y>
+                <X>60</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>76</X>
-                <Y>241</Y>
+                <X>0</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -3041,26 +3041,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>page1</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>76</X>
-                <Y>241</Y>
+                <X>0</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>63</X>
-                <Y>241</Y>
+                <X>40</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>102</X>
-                <Y>241</Y>
+                <X>20</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>89</X>
-                <Y>241</Y>
+                <X>60</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>76</X>
-                <Y>241</Y>
+                <X>0</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -3108,26 +3108,26 @@
             <ChangeFontColor>false</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>154</X>
-                <Y>152</Y>
+                <X>0</X>
+                <Y>98</Y>
             </Normal>
             <Pressed>
-                <X>173</X>
-                <Y>152</Y>
+                <X>40</X>
+                <Y>98</Y>
             </Pressed>
             <NormalHighlit>
-                <X>154</X>
-                <Y>152</Y>
+                <X>20</X>
+                <Y>98</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>173</X>
-                <Y>152</Y>
+                <X>60</X>
+                <Y>98</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>98</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -3232,8 +3232,8 @@
 
     <TabsTemplate>
         <Name>generic_tabs</Name>
-        <ControlAreaFullResizeImageTemplate>g_window_background_tokajer</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>button_tokajer_82x18</TabButtonTemplate>
+        <ControlAreaFullResizeImageTemplate>tokazerk_window</ControlAreaFullResizeImageTemplate>
+        <TabButtonTemplate>tokazerk_button_82x18</TabButtonTemplate>
         <TabXOffset>1</TabXOffset>
         <TabYOffset>0</TabYOffset>
     </TabsTemplate>
@@ -3427,11 +3427,11 @@
                 <A>255</A>
             </ColorDisabled>
         </Font>
-        <Normal>hr_tokajer</Normal>
-        <Pressed>hr_tokajer</Pressed>
-        <NormalHighlit>hr_tokajer</NormalHighlit>
-        <PressedHighlit>hr_tokajer</PressedHighlit>
-        <Disabled>generic_hr_image_disabled</Disabled>
+        <Normal>tokazerk_hr_normal</Normal>
+        <Pressed>tokazerk_hr_pressed</Pressed>
+        <NormalHighlit>tokazerk_hr_hover</NormalHighlit>
+        <PressedHighlit>tokazerk_hr_pressed</PressedHighlit>
+        <Disabled>tokazerk_hr_disabled</Disabled>
 </HorizontalResizeButtonTemplate>
 
 
@@ -3938,10 +3938,10 @@
                 <A>255</A>
             </ColorDisabled>
         </Font>
-        <Normal>hr_toka</Normal>
-        <Pressed>hr_toka</Pressed>
-        <NormalHighlit>hr_toka</NormalHighlit>
-        <PressedHighlit>hr_toka</PressedHighlit>
+        <Normal>tokazerk_hr_normal</Normal>
+        <Pressed>tokazerk_hr_pressed</Pressed>
+        <NormalHighlit>tokazerk_hr_hover</NormalHighlit>
+        <PressedHighlit>tokazerk_hr_pressed</PressedHighlit>
         <Disabled></Disabled>
 </HorizontalResizeButtonTemplate>
 
@@ -5470,1026 +5470,128 @@
     <!-- HEALTH -->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_9px_bg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>215</Y>
-            </Left>
-            <Repeat>
-                <X>181</X>
-                <Y>215</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>215</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_13px_bg</Name>
-        <Height>13</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>167</Y>
-            </Left>
-            <Repeat>
-                <X>163</X>
-                <Y>167</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>167</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_17px_bg</Name>
-        <Height>17</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>103</Y>
-            </Left>
-            <Repeat>
-                <X>186</X>
-                <Y>103</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>103</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_21px_bg</Name>
-        <Height>21</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>23</Y>
-            </Left>
-            <Repeat>
-                <X>179</X>
-                <Y>23</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>23</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_23px_bg</Name>
-        <Height>23</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>4</X>
-                <Y>193</Y>
-            </Left>
-            <Repeat>
-                <X>60</X>
-                <Y>193</Y>
-            </Repeat>
-            <Right>
-                <X>125</X>
-                <Y>193</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_9px_fg</Name>
-        <Height>5</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>140</X>
-                <Y>207</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_13px_fg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>131</X>
-                <Y>155</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_17px_fg</Name>
-        <Height>13</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>240</Y>
-            </Left>
-            <Repeat>
-                <X>138</X>
-                <Y>87</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>240</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_21px_fg</Name>
-        <Height>17</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>239</Y>
-            </Left>
-            <Repeat>
-                <X>136</X>
-                <Y>3</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>239</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_healthbar_23px_fg</Name>
-        <Height>19</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_healthbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>237</Y>
-            </Left>
-            <Repeat>
-                <X>5</X>
-                <Y>171</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>237</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_healthbar_9</Name>
-        <ForegroundHResizeTemplate>floating_healthbar_9px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_healthbar_9px_bg</BackgroundHResizeTemplate>
-        <Height>9</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_healthbar_13</Name>
-        <ForegroundHResizeTemplate>floating_healthbar_13px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_healthbar_13px_bg</BackgroundHResizeTemplate>
-        <Height>13</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_healthbar_17</Name>
-        <ForegroundHResizeTemplate>floating_healthbar_17px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_healthbar_17px_bg</BackgroundHResizeTemplate>
-        <Height>17</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_healthbar_21</Name>
-        <ForegroundHResizeTemplate>floating_healthbar_21px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_healthbar_21px_bg</BackgroundHResizeTemplate>
-        <Height>21</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_healthbar_23</Name>
-        <ForegroundHResizeTemplate>floating_healthbar_23px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_healthbar_23px_bg</BackgroundHResizeTemplate>
-        <Height>23</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <!-- TARGET -->
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_targetbar_11px_bg</Name>
-        <Height>11</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_targetbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>193</Y>
-            </Left>
-            <Repeat>
-                <X>175</X>
-                <Y>193</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>193</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_targetbar_19px_bg</Name>
-        <Height>19</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_targetbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>65</Y>
-            </Left>
-            <Repeat>
-                <X>151</X>
-                <Y>65</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>65</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_targetbar_11px_fg</Name>
-        <Height>7</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_targetbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>131</X>
-                <Y>183</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_targetbar_19px_fg</Name>
-        <Height>15</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_targetbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>241</Y>
-            </Left>
-            <Repeat>
-                <X>134</X>
-                <Y>47</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>241</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_targetbar_11</Name>
-        <ForegroundHResizeTemplate>floating_targetbar_11px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_targetbar_11px_bg</BackgroundHResizeTemplate>
-        <Height>11</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_targetbar_19</Name>
-        <ForegroundHResizeTemplate>floating_targetbar_19px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_targetbar_19px_bg</BackgroundHResizeTemplate>
-        <Height>19</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
 
 
     <!-- ENDO -->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>floating_endobar_9px_bg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_endobar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>215</Y>
-            </Left>
-            <Repeat>
-                <X>181</X>
-                <Y>215</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>215</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_endobar_13px_bg</Name>
-        <Height>13</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_endobar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>167</Y>
-            </Left>
-            <Repeat>
-                <X>163</X>
-                <Y>167</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>167</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_endobar_9px_fg</Name>
-        <Height>5</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_endobar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>140</X>
-                <Y>207</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_endobar_13px_fg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_endobar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>131</X>
-                <Y>155</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_endobar_9</Name>
-        <ForegroundHResizeTemplate>floating_endobar_9px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_endobar_9px_bg</BackgroundHResizeTemplate>
-        <Height>9</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_endobar_13</Name>
-        <ForegroundHResizeTemplate>floating_endobar_13px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_endobar_13px_bg</BackgroundHResizeTemplate>
-        <Height>13</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <!-- POWER -->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_9px_bg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
+    <ButtonTemplate>
+        <Name>tokazerk_arrow_right</Name>
+        <Size>
+            <X>9</X>
+            <Y>9</Y>
+        </Size>
+        <Font>
+            <Name></Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
         <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>215</Y>
-            </Left>
-            <Repeat>
-                <X>181</X>
-                <Y>215</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>215</Y>
-            </Right>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Normal>
+                <X>168</X>
+                <Y>116</Y>
+            </Normal>
+            <Pressed>
+                <X>202</X>
+                <Y>116</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>185</X>
+                <Y>116</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>202</X>
+                <Y>116</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>219</X>
+                <Y>116</Y>
+            </Disabled>
         </Texture>
-    </HorizontalResizeImageTemplate>
+    </ButtonTemplate>
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_11px_bg</Name>
-        <Height>11</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
+    <ButtonTemplate>
+        <Name>tokazerk_arrow_left</Name>
+        <Size>
+            <X>9</X>
+            <Y>9</Y>
+        </Size>
+        <Font>
+            <Name></Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
         <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>193</Y>
-            </Left>
-            <Repeat>
-                <X>175</X>
-                <Y>193</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>193</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_13px_bg</Name>
-        <Height>13</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>167</Y>
-            </Left>
-            <Repeat>
-                <X>163</X>
-                <Y>167</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>167</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_19px_bg</Name>
-        <Height>19</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>132</X>
-                <Y>65</Y>
-            </Left>
-            <Repeat>
-                <X>151</X>
-                <Y>65</Y>
-            </Repeat>
-            <Right>
-                <X>253</X>
-                <Y>65</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_11px_fg</Name>
-        <Height>7</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>131</X>
-                <Y>183</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_9px_fg</Name>
-        <Height>5</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>140</X>
-                <Y>207</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_13px_fg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>245</Y>
-            </Left>
-            <Repeat>
-                <X>131</X>
-                <Y>155</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>245</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>floating_powerbar_19px_fg</Name>
-        <Height>15</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>64</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>241</Y>
-            </Left>
-            <Repeat>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Normal>
+                <X>100</X>
+                <Y>116</Y>
+            </Normal>
+            <Pressed>
                 <X>134</X>
-                <Y>47</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>241</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_powerbar_9</Name>
-        <ForegroundHResizeTemplate>floating_powerbar_9px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_powerbar_9px_bg</BackgroundHResizeTemplate>
-        <Height>9</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_powerbar_11</Name>
-        <ForegroundHResizeTemplate>floating_powerbar_11px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_powerbar_11px_bg</BackgroundHResizeTemplate>
-        <Height>11</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_powerbar_13</Name>
-        <ForegroundHResizeTemplate>floating_powerbar_13px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_powerbar_13px_bg</BackgroundHResizeTemplate>
-        <Height>13</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>floating_powerbar_19</Name>
-        <ForegroundHResizeTemplate>floating_powerbar_19px_fg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>floating_powerbar_19px_bg</BackgroundHResizeTemplate>
-        <Height>19</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <ButtonTemplate>
-        <Name>toka_button_left</Name>
-        <Size>
-            <X>9</X>
-            <Y>9</Y>
-        </Size>
-        <Font>
-            <Name></Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>toka_texture</TextureName>
-            <Normal>
-                <X>925</X>
-                <Y>896</Y>
-            </Normal>
-            <Pressed>
-                <X>904</X>
-                <Y>896</Y>
+                <Y>116</Y>
             </Pressed>
             <NormalHighlit>
-                <X>904</X>
-                <Y>896</Y>
+                <X>117</X>
+                <Y>116</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>925</X>
-                <Y>896</Y>
+                <X>134</X>
+                <Y>116</Y>
             </PressedHighlit>
             <Disabled>
-                <X>767</X>
-                <Y>963</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
-        <Name>toka_button_right</Name>
-        <Size>
-            <X>9</X>
-            <Y>9</Y>
-        </Size>
-        <Font>
-            <Name></Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>toka_texture</TextureName>
-            <Normal>
-                <X>966</X>
-                <Y>896</Y>
-            </Normal>
-            <Pressed>
-                <X>945</X>
-                <Y>896</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>945</X>
-                <Y>896</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>966</X>
-                <Y>896</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>767</X>
-                <Y>963</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
-        <Name>toka_button_right_filled</Name>
-        <Size>
-            <X>9</X>
-            <Y>9</Y>
-        </Size>
-        <Font>
-            <Name></Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>toka_texture</TextureName>
-            <Normal>
-                <X>885</X>
-                <Y>897</Y>
-            </Normal>
-            <Pressed>
-                <X>864</X>
-                <Y>897</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>864</X>
-                <Y>897</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>885</X>
-                <Y>897</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>764</X>
-                <Y>965</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
-        <Name>toka_button_left_filled</Name>
-        <Size>
-            <X>9</X>
-            <Y>9</Y>
-        </Size>
-        <Font>
-            <Name></Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>toka_texture</TextureName>
-            <Normal>
-                <X>839</X>
-                <Y>897</Y>
-            </Normal>
-            <Pressed>
-                <X>818</X>
-                <Y>897</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>818</X>
-                <Y>897</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>839</X>
-                <Y>897</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>764</X>
-                <Y>965</Y>
+                <X>151</X>
+                <Y>116</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -8180,8 +7282,8 @@
 
     <TabsTemplate>
         <Name>tokajer_tab</Name>
-        <ControlAreaFullResizeImageTemplate>g_window_background_tokajer</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>button_tokajer_62x18</TabButtonTemplate>
+        <ControlAreaFullResizeImageTemplate>tokazerk_window</ControlAreaFullResizeImageTemplate>
+        <TabButtonTemplate>tokazerk_button_62x18</TabButtonTemplate>
         <TabXOffset>5</TabXOffset>
         <TabYOffset>2</TabYOffset>
     </TabsTemplate>
@@ -8190,14 +7292,14 @@
     <TabsTemplate>
         <Name>tokajer_tab_large</Name>
         <ControlAreaFullResizeImageTemplate>g_window_background_blackflat</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>button_tokajer_82x18</TabButtonTemplate>
+        <TabButtonTemplate>tokazerk_button_82x18</TabButtonTemplate>
         <TabXOffset>5</TabXOffset>
         <TabYOffset>2</TabYOffset>
     </TabsTemplate>
 
 
     <ButtonTemplate>
-        <Name>button_tokajer_62x18</Name>
+        <Name>tokazerk_button_62x18</Name>
         <Size>
             <X>62</X>
             <Y>18</Y>
@@ -8230,25 +7332,25 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
                 <X>0</X>
                 <Y>0</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
+                <X>128</X>
                 <Y>0</Y>
             </Pressed>
             <NormalHighlit>
-                <X>0</X>
+                <X>64</X>
                 <Y>0</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
+                <X>128</X>
                 <Y>0</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
+                <X>192</X>
                 <Y>0</Y>
             </Disabled>
         </Texture>
@@ -8256,7 +7358,7 @@
 
 
     <ButtonTemplate>
-        <Name>button_tokajer_82x18</Name>
+        <Name>tokazerk_button_82x18</Name>
         <Size>
             <X>82</X>
             <Y>18</Y>
@@ -8289,57 +7391,33 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
                 <X>0</X>
-                <Y>17</Y>
+                <Y>20</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
-                <Y>17</Y>
+                <X>168</X>
+                <Y>20</Y>
             </Pressed>
             <NormalHighlit>
-                <X>0</X>
-                <Y>17</Y>
+                <X>84</X>
+                <Y>20</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>17</Y>
+                <X>168</X>
+                <Y>20</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>17</Y>
+                <X>252</X>
+                <Y>20</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>hr_tokajer</Name>
-        <Height>18</Height>
-        <LeftWidth>20</LeftWidth>
-        <RepeatWidth>40</RepeatWidth>
-        <RightWidth>10</RightWidth>
-        <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>10</X>
-                <Y>0</Y>
-            </Repeat>
-            <Right>
-                <X>52</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <HorizontalResizeButtonTemplate>
-        <Name>hr_button_tokajer</Name>
+        <Name>tokazerk_hr_button</Name>
         <Height>18</Height>
         <Font>
             <Name>TokaSmall</Name>
@@ -8368,25 +7446,25 @@
                 <A>255</A>
             </ColorDisabled>
         </Font>
-        <Normal>hr_tokajer</Normal>
-        <Pressed>hr_tokajer</Pressed>
-        <NormalHighlit>hr_tokajer</NormalHighlit>
-        <PressedHighlit>hr_tokajer</PressedHighlit>
-        <Disabled>hr_tokajer</Disabled>
+        <Normal>tokazerk_hr_normal</Normal>
+        <Pressed>tokazerk_hr_pressed</Pressed>
+        <NormalHighlit>tokazerk_hr_hover</NormalHighlit>
+        <PressedHighlit>tokazerk_hr_pressed</PressedHighlit>
+        <Disabled>tokazerk_hr_disabled</Disabled>
 </HorizontalResizeButtonTemplate>
 
 
     <TabsTemplate>
         <Name>tokajer_tab_xlarge</Name>
         <ControlAreaFullResizeImageTemplate>g_window_background_blackflat</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>button_tokajer_xlarge</TabButtonTemplate>
+        <TabButtonTemplate>tokazerk_button_117x18</TabButtonTemplate>
         <TabXOffset>5</TabXOffset>
         <TabYOffset>2</TabYOffset>
     </TabsTemplate>
 
 
     <ButtonTemplate>
-        <Name>button_tokajer_xlarge</Name>
+        <Name>tokazerk_button_117x18</Name>
         <Size>
             <X>117</X>
             <Y>18</Y>
@@ -8419,26 +7497,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
                 <X>0</X>
-                <Y>35</Y>
+                <Y>40</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
-                <Y>35</Y>
+                <X>238</X>
+                <Y>40</Y>
             </Pressed>
             <NormalHighlit>
-                <X>0</X>
-                <Y>35</Y>
+                <X>119</X>
+                <Y>40</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>35</Y>
+                <X>238</X>
+                <Y>40</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>35</Y>
+                <X>357</X>
+                <Y>40</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -8618,30 +7696,6 @@
             <Y>81</Y>
         </TopLeft>
     </ImageAreaTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>hr_toka</Name>
-        <Height>18</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>9</RepeatWidth>
-        <RightWidth>11</RightWidth>
-        <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>26</X>
-                <Y>0</Y>
-            </Repeat>
-            <Right>
-                <X>52</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <CompassControlTemplate>

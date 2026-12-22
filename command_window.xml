@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>129</Width>
             <Height>230</Height>
         </FullResizeImageDef>
@@ -55,7 +55,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Attack</Label>
             <OnClickEvent>ToggleAttackMode</OnClickEvent>
         </ButtonDef>
@@ -70,7 +70,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Sprint</Label>
             <OnClickEvent>Sprint</OnClickEvent>
         </ButtonDef>
@@ -85,7 +85,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Sit</Label>
             <OnClickEvent>ToggleSitting</OnClickEvent>
         </ButtonDef>
@@ -100,7 +100,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Follow</Label>
             <OnClickEvent>Follow</OnClickEvent>
         </ButtonDef>
@@ -115,7 +115,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Stick</Label>
             <OnClickEvent>Stick</OnClickEvent>
         </ButtonDef>
@@ -130,7 +130,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Face</Label>
             <OnClickEvent>Face</OnClickEvent>
         </ButtonDef>
@@ -145,7 +145,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Pray</Label>
             <OnClickEvent>Pray</OnClickEvent>
         </ButtonDef>
@@ -160,7 +160,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Release</Label>
             <OnClickEvent>Release</OnClickEvent>
         </ButtonDef>
@@ -175,7 +175,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Bonuses</Label>
             <OnClickEvent>Bonuses</OnClickEvent>
         </ButtonDef>
@@ -190,7 +190,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Bind</Label>
             <OnClickEvent>Bind</OnClickEvent>
         </ButtonDef>
@@ -204,7 +204,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Clock</Label>
             <OnClickEvent>ToggleClock</OnClickEvent>
         </ButtonDef>
@@ -222,7 +222,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Keeps</Label>
             <OnClickEvent>Realm</OnClickEvent>
         </ButtonDef>
@@ -237,7 +237,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Relics</Label>
             <OnClickEvent>Relic</OnClickEvent>
         </ButtonDef>
@@ -252,7 +252,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Task</Label>
             <OnClickEvent>Task</OnClickEvent>
         </ButtonDef>
@@ -267,7 +267,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Friends</Label>
             <OnClickEvent>Friends</OnClickEvent>
         </ButtonDef>
@@ -282,7 +282,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>AFK</Label>
             <OnClickEvent>Afk</OnClickEvent>
         </ButtonDef>
@@ -297,7 +297,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Compass</Label>
             <OnClickEvent>ToggleCompass</OnClickEvent>
         </ButtonDef>
@@ -312,7 +312,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Help</Label>
             <OnClickEvent>Help</OnClickEvent>
         </ButtonDef>
@@ -327,7 +327,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Journal</Label>
             <OnClickEvent>Journal</OnClickEvent>
         </ButtonDef>
@@ -342,7 +342,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Quit</Label>
             <OnClickEvent>Quit</OnClickEvent>
         </ButtonDef>
@@ -357,7 +357,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Keyboard</Label>
             <OnClickEvent>ShowKeyboardConfig</OnClickEvent>
         </ButtonDef>
@@ -371,7 +371,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Map</Label>
             <OnClickEvent>ToggleMap</OnClickEvent>
         </ButtonDef>

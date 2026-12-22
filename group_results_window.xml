@@ -84,7 +84,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>484</Width>
             <Height>448</Height>
         </FullResizeImageDef>
@@ -123,7 +123,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>CONTACT</Label>
         </ButtonDef>
 

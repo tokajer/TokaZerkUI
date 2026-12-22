@@ -37,7 +37,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>250</Width>
             <Height>44</Height>
         </FullResizeImageDef>
@@ -78,7 +78,7 @@
                 <X>6</X>
                 <Y>22</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>DROP</Label>
             <OnClickEvent>MinoRelicDrop</OnClickEvent>
         </ButtonDef>

@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>256</Width>
             <Height>128</Height>
         </FullResizeImageDef>
@@ -170,7 +170,7 @@
                 <X>190</X>
                 <Y>70</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>RELEASE</Label>
             <OnClickEvent>KeepUpgradeRelease</OnClickEvent>
         </ButtonDef>
@@ -181,7 +181,7 @@
                 <X>98</X>
                 <Y>105</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>CANCEL</Label>
             <OnClickEvent>KeepUpgradeCancel</OnClickEvent>
         </ButtonDef>

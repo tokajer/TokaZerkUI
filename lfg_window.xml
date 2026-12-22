@@ -87,7 +87,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>440</Width>
             <Height>314</Height>
         </FullResizeImageDef>
@@ -127,7 +127,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.1</Data>
@@ -145,7 +145,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.2</Data>
@@ -163,7 +163,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.3</Data>
@@ -181,7 +181,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.4</Data>
@@ -199,7 +199,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.5</Data>
@@ -217,7 +217,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.6</Data>
@@ -235,7 +235,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.7</Data>
@@ -253,7 +253,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.8</Data>
@@ -271,7 +271,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.9</Data>
@@ -289,7 +289,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML0.10</Data>
@@ -307,7 +307,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>ML EXP</Data>
@@ -350,7 +350,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>All</Label>
         </ButtonDef>
 
@@ -364,7 +364,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Fighter</Label>
         </ButtonDef>
 
@@ -378,7 +378,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Mage</Label>
         </ButtonDef>
 
@@ -392,7 +392,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Rogue</Label>
         </ButtonDef>
 
@@ -406,7 +406,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Healer</Label>
         </ButtonDef>
 
@@ -420,7 +420,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>None</Label>
         </ButtonDef>
 
@@ -437,7 +437,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class0</Data>
@@ -455,7 +455,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class1</Data>
@@ -473,7 +473,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class2</Data>
@@ -491,7 +491,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class3</Data>
@@ -509,7 +509,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class4</Data>
@@ -527,7 +527,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class5</Data>
@@ -545,7 +545,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class6</Data>
@@ -563,7 +563,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class7</Data>
@@ -581,7 +581,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class8</Data>
@@ -599,7 +599,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class9</Data>
@@ -617,7 +617,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class10</Data>
@@ -635,7 +635,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class11</Data>
@@ -653,7 +653,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class12</Data>
@@ -671,7 +671,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class13</Data>
@@ -689,7 +689,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class14</Data>
@@ -707,7 +707,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class15</Data>
@@ -725,7 +725,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class16</Data>
@@ -743,7 +743,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class17</Data>
@@ -761,7 +761,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class18</Data>
@@ -779,7 +779,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class19</Data>
@@ -797,7 +797,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class20</Data>
@@ -815,7 +815,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class21</Data>
@@ -833,7 +833,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class22</Data>
@@ -851,7 +851,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class23</Data>
@@ -869,7 +869,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class24</Data>
@@ -887,7 +887,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class25</Data>
@@ -905,7 +905,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class26</Data>
@@ -923,7 +923,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class27</Data>
@@ -941,7 +941,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class28</Data>
@@ -959,7 +959,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class29</Data>
@@ -977,7 +977,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class30</Data>
@@ -995,7 +995,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class31</Data>
@@ -1013,7 +1013,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class32</Data>
@@ -1031,7 +1031,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class33</Data>
@@ -1049,7 +1049,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class34</Data>
@@ -1067,7 +1067,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class35</Data>
@@ -1085,7 +1085,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class36</Data>
@@ -1103,7 +1103,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class37</Data>
@@ -1121,7 +1121,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class38</Data>
@@ -1139,7 +1139,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class39</Data>
@@ -1157,7 +1157,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class40</Data>
@@ -1175,7 +1175,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class41</Data>
@@ -1193,7 +1193,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class42</Data>
@@ -1211,7 +1211,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class43</Data>
@@ -1229,7 +1229,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>class44</Data>
@@ -1251,7 +1251,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Search</Label>
         </ButtonDef>
 
@@ -1287,7 +1287,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -1300,7 +1300,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -1358,7 +1358,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -1371,7 +1371,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -1408,7 +1408,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Clear</Label>
         </ButtonDef>
 
@@ -1423,7 +1423,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Submit</Label>
         </ButtonDef>
 

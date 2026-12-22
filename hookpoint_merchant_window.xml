@@ -41,7 +41,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>256</Width>
             <Height>428</Height>
         </FullResizeImageDef>
@@ -119,7 +119,7 @@
                 <X>192</X>
                 <Y>320</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>COIN</Label>
             <OnClickEvent>HookpointStoreCoin</OnClickEvent>
         </ButtonDef>
@@ -150,7 +150,7 @@
                 <X>192</X>
                 <Y>339</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>BP</Label>
             <OnClickEvent>HookpointStoreBP</OnClickEvent>
         </ButtonDef>
@@ -181,7 +181,7 @@
                 <X>192</X>
                 <Y>358</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>GBP</Label>
             <OnClickEvent>HookpointStoreGBP</OnClickEvent>
         </ButtonDef>
@@ -212,7 +212,7 @@
                 <X>172</X>
                 <Y>377</Y>
             </Position>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>CONTRACT</Label>
             <OnClickEvent>HookpointStoreContract</OnClickEvent>
         </ButtonDef>
@@ -246,7 +246,7 @@
                 <X>192</X>
                 <Y>405</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>BUY</Label>
             <OnClickEvent>HookpointStoreBuy</OnClickEvent>
         </ButtonDef>

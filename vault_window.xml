@@ -61,7 +61,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
             <Height>430</Height>
         </FullResizeImageDef>
@@ -76,7 +76,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>290</Width>
             <Height>375</Height>
         </FullResizeImageDef>
@@ -168,7 +168,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -182,7 +182,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -221,7 +221,7 @@
                 <OffsetBottom>true</OffsetBottom>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Pages</Label>
         </ButtonDef>
 

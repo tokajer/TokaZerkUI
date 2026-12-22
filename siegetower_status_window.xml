@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
             <Height>57</Height>
         </FullResizeImageDef>
@@ -72,7 +72,7 @@
                 <X>70</X>
                 <Y>28</Y>
             </Position>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>REPAIR</Label>
             <OnClickEvent>KeepStatusRepair</OnClickEvent>
         </ButtonDef>

@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>302</Width>
             <Height>35</Height>
         </FullResizeImageDef>

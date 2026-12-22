@@ -41,7 +41,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>333</Width>
             <Height>436</Height>
         </FullResizeImageDef>
@@ -62,7 +62,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>145</Width>
             <Height>283</Height>
         </FullResizeImageDef>
@@ -80,7 +80,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>145</Width>
             <Height>283</Height>
         </FullResizeImageDef>
@@ -179,7 +179,7 @@
                 <X>104</X>
                 <Y>398</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Accept</Label>
         </ButtonDef>
 
@@ -190,7 +190,7 @@
                 <X>170</X>
                 <Y>398</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>
         </ButtonDef>
 

@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>235</Width>
             <Height>354</Height>
         </FullResizeImageDef>
@@ -71,7 +71,7 @@
                 <X>58</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>hr_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 

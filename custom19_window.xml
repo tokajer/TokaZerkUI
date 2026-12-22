@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>1045</Width>
             <Height>605</Height>
         </FullResizeImageDef>
@@ -67,7 +67,7 @@
                 <X>9</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>1024</Width>
             <Height>516</Height>
         </FullResizeImageDef>
@@ -165,7 +165,7 @@
                 <X>8</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>1025</Width>
             <Height>546</Height>
         </FullResizeImageDef>
@@ -201,7 +201,7 @@
                 <X>8</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>1025</Width>
             <Height>546</Height>
         </FullResizeImageDef>
@@ -237,7 +237,7 @@
                 <X>8</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>1025</Width>
             <Height>546</Height>
         </FullResizeImageDef>
@@ -270,7 +270,7 @@
                 <X>8</X>
                 <Y>44</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>1025</Width>
             <Height>546</Height>
         </FullResizeImageDef>

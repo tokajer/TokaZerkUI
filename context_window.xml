@@ -131,7 +131,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>139</Width>
             <Height>155</Height>
         </FullResizeImageDef>
@@ -159,7 +159,7 @@
                 <X>9</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -191,7 +191,7 @@
                 <X>9</X>
                 <Y>39</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -223,7 +223,7 @@
                 <X>9</X>
                 <Y>58</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -255,7 +255,7 @@
                 <X>9</X>
                 <Y>77</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -287,7 +287,7 @@
                 <X>9</X>
                 <Y>96</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -314,7 +314,7 @@
                 <X>9</X>
                 <Y>115</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -341,7 +341,7 @@
                 <X>9</X>
                 <Y>134</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -397,7 +397,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>136</Width>
             <Height>136</Height>
         </FullResizeImageDef>
@@ -425,7 +425,7 @@
                 <X>9</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -457,7 +457,7 @@
                 <X>9</X>
                 <Y>39</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -489,7 +489,7 @@
                 <X>9</X>
                 <Y>58</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -521,7 +521,7 @@
                 <X>9</X>
                 <Y>77</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -553,7 +553,7 @@
                 <X>9</X>
                 <Y>96</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -580,7 +580,7 @@
                 <X>9</X>
                 <Y>115</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>120</Width>
         </HorizontalResizeImageDef>
 
@@ -636,7 +636,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>106</Width>
             <Height>116</Height>
         </FullResizeImageDef>
@@ -664,7 +664,7 @@
                 <X>9</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -696,7 +696,7 @@
                 <X>9</X>
                 <Y>39</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -728,7 +728,7 @@
                 <X>9</X>
                 <Y>58</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -760,7 +760,7 @@
                 <X>9</X>
                 <Y>77</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -792,7 +792,7 @@
                 <X>9</X>
                 <Y>96</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -848,7 +848,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>106</Width>
             <Height>98</Height>
         </FullResizeImageDef>
@@ -876,7 +876,7 @@
                 <X>9</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -908,7 +908,7 @@
                 <X>9</X>
                 <Y>39</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -940,7 +940,7 @@
                 <X>9</X>
                 <Y>58</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -972,7 +972,7 @@
                 <X>9</X>
                 <Y>77</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>88</Width>
         </HorizontalResizeImageDef>
 
@@ -1033,7 +1033,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>96</Width>
             <Height>22</Height>
         </FullResizeImageDef>
@@ -1095,7 +1095,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>96</Width>
             <Height>41</Height>
         </FullResizeImageDef>
@@ -1128,7 +1128,7 @@
                 <X>9</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>78</Width>
         </HorizontalResizeImageDef>
 
@@ -1192,7 +1192,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>25</Width>
             <Height>160</Height>
         </FullResizeImageDef>
@@ -1268,7 +1268,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>25</Width>
             <Height>160</Height>
         </FullResizeImageDef>
@@ -1344,7 +1344,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>44</Width>
             <Height>184</Height>
         </FullResizeImageDef>
@@ -1380,7 +1380,7 @@
                 <X>4</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1415,7 +1415,7 @@
                 <X>4</X>
                 <Y>38</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1450,7 +1450,7 @@
                 <X>4</X>
                 <Y>56</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1485,7 +1485,7 @@
                 <X>4</X>
                 <Y>74</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1520,7 +1520,7 @@
                 <X>4</X>
                 <Y>92</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1555,7 +1555,7 @@
                 <X>4</X>
                 <Y>110</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1590,7 +1590,7 @@
                 <X>4</X>
                 <Y>128</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1625,7 +1625,7 @@
                 <X>4</X>
                 <Y>146</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1660,7 +1660,7 @@
                 <X>4</X>
                 <Y>164</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>35</Width>
         </HorizontalResizeImageDef>
 
@@ -1724,7 +1724,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>95</Width>
             <Height>148</Height>
         </FullResizeImageDef>
@@ -1760,7 +1760,7 @@
                 <X>4</X>
                 <Y>20</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 
@@ -1795,7 +1795,7 @@
                 <X>4</X>
                 <Y>38</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 
@@ -1865,7 +1865,7 @@
                 <X>4</X>
                 <Y>74</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 
@@ -1900,7 +1900,7 @@
                 <X>4</X>
                 <Y>92</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 
@@ -1935,7 +1935,7 @@
                 <X>4</X>
                 <Y>110</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 
@@ -1970,7 +1970,7 @@
                 <X>4</X>
                 <Y>128</Y>
             </Position>
-            <TemplateName>g_horizontal_line</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 

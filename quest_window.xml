@@ -80,7 +80,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>512</Width>
             <Height>256</Height>
         </FullResizeImageDef>
@@ -115,7 +115,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>REMOVE</Label>
             <OnClickEvent>RemoveQuest</OnClickEvent>
         </ButtonDef>
@@ -129,7 +129,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>360</Width>
         </HorizontalResizeImageDef>
 

@@ -1,0 +1,26 @@
+"""Prueft alle XML-Dateien: fehlende Dateien, Texturen, Templates und doppelte tokazerk-Namen.
+
+Aufruf: python3 assets/psd-files/tokazerk/check_ui.py
+"""
+import os
+os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
+import glob,re,collections,os,xml.etree.ElementTree as E
+FS=glob.glob('*.xml')+glob.glob('Options/**/*.xml',recursive=True)+glob.glob('NF/*.xml')+glob.glob('OF/*.xml')
+N=collections.Counter();T=set();R=[]
+for p in FS:
+    for d in E.parse(p).getroot():
+        n=(d.findtext('Name')or'').strip().lower()
+        if d.tag=='Texture':
+            T.add(n);f=d.findtext('File').strip()
+            if f.lower().startswith('custom/') and not os.path.exists(f[7:]):print('DATEI FEHLT',p,f)
+        else:N[d.tag,n]+=1
+        for e in d.iter():
+            if e.text and e.text.strip():R.append((p,e.tag,e.text.strip().lower()))
+names={n for _,n in N}
+print('fehlende Texturen',{(p,t) for p,g,t in R if g=='TextureName' and t not in T and t!='none'})
+print('fehlende Templates',{(p,g,t) for p,g,t in R if ('emplate' in g) and t not in names and t not in('none','true','false') and not t.isdigit()})
+print('doppelt',[k for k,v in N.items() if v>1 and 'tokazerk' in k[1]])
+for p in glob.glob('assets/**/tokazerk*.tga',recursive=True):
+    b=open(p,'rb').read();w,h=b[12]|b[13]<<8,b[14]|b[15]<<8
+    if b[-18:-2]!=b'TRUEVISION-XFILE':print('TGA-KENNUNG FEHLT',p)
+    if w&(w-1) or h&(h-1):print('KEINE ZWEIERPOTENZ',p,w,h)

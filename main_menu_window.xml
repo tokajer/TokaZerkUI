@@ -34,7 +34,7 @@
                 <X>1</X>
                 <Y>1</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>224</Width>
             <Height>270</Height>
         </FullResizeImageDef>
@@ -68,7 +68,7 @@
                 <X>30</X>
                 <Y>60</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HELP</Label>
             <Width>160</Width>
             <OnClickEvent>ToggleHelp</OnClickEvent>
@@ -81,7 +81,7 @@
                 <X>30</X>
                 <Y>60</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HELP</Label>
             <Width>160</Width>
             <OnClickEvent>ToggleHelp</OnClickEvent>
@@ -94,7 +94,7 @@
                 <X>30</X>
                 <Y>90</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>INTERFACE ELEMENTS</Label>
             <Width>160</Width>
             <OnClickEvent>ToggleInterfaceElements</OnClickEvent>
@@ -107,7 +107,7 @@
                 <X>30</X>
                 <Y>120</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>IN-GAME OPTIONS</Label>
             <Width>160</Width>
             <OnClickEvent>ToggleOptions</OnClickEvent>
@@ -120,7 +120,7 @@
                 <X>30</X>
                 <Y>150</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CONFIGURE KEYBOARD</Label>
             <Width>160</Width>
             <OnClickEvent>ShowKeyboardConfig</OnClickEvent>
@@ -133,7 +133,7 @@
                 <X>30</X>
                 <Y>180</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TOKA UI MANAGER</Label>
             <Width>160</Width>
             <OnClickEvent>ToggleCustom0</OnClickEvent>
@@ -146,7 +146,7 @@
                 <X>30</X>
                 <Y>210</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>QUIT</Label>
             <Width>160</Width>
             <OnClickEvent>Quit</OnClickEvent>

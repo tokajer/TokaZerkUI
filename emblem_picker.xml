@@ -36,7 +36,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>230</Width>
             <Height>300</Height>
         </FullResizeImageDef>
@@ -73,7 +73,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Accept</Label>
         </ButtonDef>
 
@@ -87,7 +87,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>
         </ButtonDef>
 
@@ -101,7 +101,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -133,7 +133,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -146,7 +146,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -178,7 +178,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -191,7 +191,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -223,7 +223,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -236,7 +236,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -268,7 +268,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 

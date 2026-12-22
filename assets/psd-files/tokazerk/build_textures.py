@@ -1,0 +1,139 @@
+"""Baut alle tokazerk_*-Texturen (TGA) und ihre Ebenen-Quellen (PSD) neu.
+
+Aufruf: python3 assets/psd-files/tokazerk/build_textures.py   (braucht Pillow)
+ACHTUNG: ueberschreibt von Hand geaenderte PSD- und TGA-Dateien gleichen Namens.
+cells.json enthaelt danach Position und Groesse jeder Zelle fuer die XML-Koordinaten.
+"""
+import struct,json
+from PIL import Image,ImageDraw,ImageFont
+def C(h,a=255):h=h.lstrip('#');return tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
+TEAL,TEAL_L=C('38A59D'),C('63C6C9')
+DARK=C('181717',235);EDGE=C('3A4242');BLACK=C('0A0A0A')
+class Atlas:
+    def __init__(s,name,size):s.name=name;s.size=size;s.layers=[];s.map={};s.cells=[]
+    def L(s,n):
+        for k,i in s.layers:
+            if k==n:return ImageDraw.Draw(i)
+        i=Image.new('RGBA',s.size,(0,0,0,0));s.layers.append((n,i));return ImageDraw.Draw(i)
+    def cell(s,n,x,y,w,h):
+        assert x+w<=s.size[0] and y+h<=s.size[1],n
+        for m,(a,b,c,d) in s.map.items():assert x>=a+c or a>=x+w or y>=b+d or b>=y+h,(n,m)
+        s.map[n]=[x,y,w,h]
+    def flat(s):
+        o=Image.new('RGBA',s.size,(0,0,0,0))
+        for _,i in s.layers:o=Image.alpha_composite(o,i)
+        return o
+def rect(d,x,y,w,h,c):d.rectangle((x,y,x+w-1,y+h-1),fill=c)
+def border(d,x,y,w,h,c):d.rectangle((x,y,x+w-1,y+h-1),outline=c)
+def tga(p,im):
+    px=im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).tobytes('raw','BGRA')
+    open(p,'wb').write(struct.pack('<BBBHHBHHHHBB',0,0,2,0,0,0,0,0,*im.size,32,8)+px+bytes(8)+b'TRUEVISION-XFILE.\0')
+def psd(p,a):
+    # unterste Ebene zuerst; zusätzlich ausgeblendete Hilfsebene mit den Zellgrenzen
+    guide=Image.new('RGBA',a.size,(0,0,0,0));g=ImageDraw.Draw(guide)
+    for x,y,w,h in a.map.values():border(g,x,y,w,h,(255,0,255,255))
+    rec=b'';dat=b''
+    ls=[(n,i,False) for n,i in a.layers]+[('GUIDE cells (hidden, do not export)',guide,True)]
+    for n,i,hid in ls:
+        bb=i.getbbox();c=i.crop(bb);l,t,r,b=bb;ch=c.split();sz=c.size[0]*c.size[1]+2
+        rec+=struct.pack('>4iH',t,l,b,r,4)
+        for cid in(-1,0,1,2):rec+=struct.pack('>hI',cid,sz)
+        nm=n.encode('ascii');ps=bytes([len(nm)])+nm;ps+=bytes(-len(ps)%4)
+        ex=struct.pack('>II',0,0)+ps
+        rec+=b'8BIMnorm'+bytes([255,0,2 if hid else 0,0])+struct.pack('>I',len(ex))+ex
+        for k in(3,0,1,2):dat+=b'\0\0'+ch[k].tobytes()
+    li=struct.pack('>h',-len(ls))+rec+dat;li+=bytes(len(li)%2)
+    lm=struct.pack('>I',len(li))+li+struct.pack('>I',0)
+    f=a.flat();w,h=a.size
+    open(p,'wb').write(b'8BPS'+struct.pack('>H6xHIIHH',1,4,h,w,8,3)+struct.pack('>II',0,0)+struct.pack('>I',len(lm))+lm+b'\0\0'+b''.join(c.tobytes() for c in f.split()))
+
+
+W=(255,255,255)
+def rr(a,layer,x,y,w,h,r,c,width=0):
+    # weich gerundetes Rechteck, 8-fach überabgetastet; width>0 = nur Umriss
+    a.L(layer);k=8;m=Image.new('L',(w*k,h*k),0);d=ImageDraw.Draw(m)
+    d.rounded_rectangle((0,0,w*k-1,h*k-1),r*k,fill=255)
+    if width:d.rounded_rectangle((width*k,width*k,(w-width)*k-1,(h-width)*k-1),max(0,r-width)*k,fill=0)
+    stamp(a,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
+def stamp(a,layer,m,x,y,c):
+    al=c[3] if len(c)>3 else 255;i=Image.new('RGBA',m.size,tuple(c[:3])+(0,));i.putalpha(m.point(lambda v:round(v*al/255)))
+    dict(a.layers)[layer].alpha_composite(i,(x,y))
+def poly(a,layer,x,y,s,pts,c,wd):
+    a.L(layer);k=8;m=Image.new('L',(s*k,s*k),0);d=ImageDraw.Draw(m);p=[(u*s*k,v*s*k) for u,v in pts]
+    d.line(p,fill=255,width=round(wd*k),joint='curve')
+    for u,v in p:q=wd*k/2;d.ellipse((u-q,v-q,u+q,v+q),fill=255)
+    stamp(a,layer,m.resize((s,s),Image.Resampling.BOX),x,y,c)
+
+F=Atlas('tokazerk_frames',(256,128))
+for n in('Surface','Hairline','Accent'):F.L(n)
+def frame(n,x,y,w,h,r,fill,line):
+    F.cell(n,x,y,w,h)
+    if fill:rr(F,'Surface',x,y,w,h,r,fill)
+    if line:rr(F,'Hairline',x,y,w,h,r,line,1)
+frame('window',0,0,62,62,5,C('151515',212),W+(36,))
+frame('panel',64,0,62,62,4,C('000000',150),None)
+frame('panel_raised',128,0,62,62,4,C('1C1C1C',235),None)
+frame('tooltip',192,0,62,62,4,C('0C0C0C',245),W+(44,))
+frame('outline',0,64,62,62,4,None,W+(140,))
+frame('selection',64,64,62,20,4,W+(20,),None)
+F.cell('divider',64,86,62,1);rect(F.L('Hairline'),64,86,62,1,W+(36,))
+F.cell('divider3',128,86,62,3);rect(F.L('Hairline'),128,87,62,1,W+(48,))
+F.cell('tab_active',64,90,62,18);rect(F.L('Accent'),64,106,62,2,TEAL)
+
+B=Atlas('tokazerk_buttons',(512,256))
+for n in('Container','State layer','Outline','Accent','Icons'):B.L(n)
+ST=('normal','hover','pressed','disabled')
+OV={'hover':W+(30,),'pressed':W+(58,)}
+def btn(n,x,y,w,h,st,r=4):
+    B.cell(n+'_'+st,x,y,w,h);rr(B,'Container',x,y,w,h,r,C('000000') if st!='disabled' else C('101010'))
+    rr(B,'Outline',x,y,w,h,r,W+(22 if st=='disabled' else 48,),1)
+    if st in OV:rr(B,'State layer',x,y,w,h,r,OV[st])
+for r,w in enumerate((62,82,117)):
+    for c,st in enumerate(ST):btn(f'button{w}x18',c*(w+2),r*20,w,18,st)
+for i,sz in enumerate((12,14,16)):
+    y=62+i*18
+    for c,(k,st) in enumerate((('off','normal'),('off','hover'),('on','normal'),('on','hover'))):
+        x=c*20;B.cell(f'check{sz}_{k}_{st}',x,y,sz,sz)
+        o=2 if sz==16 else 1
+        if k=='off':rr(B,'Outline',x+o,y+o,sz-2*o,sz-2*o,2,W+((150,) if st=='normal' else (230,)),1)
+        else:
+            rr(B,'Accent',x+o,y+o,sz-2*o,sz-2*o,2,TEAL if st=='normal' else TEAL_L)
+            poly(B,'Icons',x,y,sz,((.27,.52),(.43,.68),(.74,.33)),C('121212'),1.6)
+IC={'close':(((.3,.3),(.7,.7)),((.7,.3),(.3,.7))),'minimize':(((.28,.5),(.72,.5)),),'up':(((.28,.6),(.5,.38),(.72,.6)),),'down':(((.28,.4),(.5,.62),(.72,.4)),),'left':(((.6,.28),(.38,.5),(.6,.72)),),'right':(((.4,.28),(.62,.5),(.4,.72)),)}
+for r,(sz,ks) in enumerate(((16,list(IC)),(11,list(IC)),(14,['close']),(9,['left','right']))):
+    for i,k in enumerate(ks):
+        for c,st in enumerate(ST):
+            x=100+(i*4+c)*17;y=62+r*18;B.cell(f'{k}{sz}_{st}',x,y,sz,sz)
+            if st in OV and sz>9:rr(B,'State layer',x,y,sz,sz,sz/2,OV[st])
+            for p in IC[k]:poly(B,'Icons',x,y,sz,p,W+({'normal':190,'hover':255,'pressed':255,'disabled':80}[st],),1.5 if sz>12 else 1.25)
+
+HS=(9,11,13,17,19,21,23)
+def ys():
+    y=0
+    for h in HS:yield h,y,min(4,h//3);y+=h+1
+R=Atlas('tokazerk_bars',(256,256))
+for n in('Track','Fill'):R.L(n)
+for h,y,r in ys():
+    R.cell(f'back{h}',0,y,62,h);rr(R,'Track',0,y,62,h,r,C('000000',213))
+    for c,(n,k) in enumerate((('pet','93541C'),('experience','38A59D'),('target_blue','1F4169'))):
+        R.cell(f'{n}{h}',64+c*64,y,62,h);rr(R,'Fill',64+c*64,y,62,h,r,C(k))
+def fill(name,col):
+    a=Atlas(name,(64,128));a.L('Fill')
+    for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
+    return a
+BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
+if __name__=='__main__':
+    import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
+    m={}
+    for a in(F,B,R):
+        tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a);m[a.name]=a.map
+    json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
+
+    import glob,os
+    base='assets/textures/Bars/'
+    for k,(d,f) in BARS.items():
+        for src in [base+f+'.tga']+sorted(glob.glob(f'{base}{d}/*/{f}.tga')):
+            col=Image.open(src).convert('RGBA').getpixel((140,10));a=fill('tokazerk_'+k,col)
+            tga(os.path.dirname(src)+f'/tokazerk_{k}.tga',a.flat())
+            if src==base+f+'.tga':psd(f'assets/psd-files/tokazerk/tokazerk_{k}.psd',a);m['tokazerk_'+k]=a.map
+    json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)

@@ -29,7 +29,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>440</Width>
             <Height>580</Height>
         </FullResizeImageDef>
@@ -75,7 +75,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>42</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HEALTH (FLOAT)</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom5</OnClickEvent>
@@ -83,7 +83,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>62</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TARGET HEALTH</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom2</OnClickEvent>
@@ -91,7 +91,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>82</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>ENDURANCE (FLOAT)</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom16</OnClickEvent>
@@ -99,7 +99,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>102</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>POWER (FLOAT)</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom17</OnClickEvent>
@@ -118,7 +118,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>142</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>LEVEL XP</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleFloatLevelXP</OnClickEvent>
@@ -126,7 +126,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>162</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CHAMPION XP</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleFloatChampXP</OnClickEvent>
@@ -134,7 +134,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>182</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REALM XP</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleFloatRealmXP</OnClickEvent>
@@ -153,7 +153,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>222</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SUMMARY</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleSummary</OnClickEvent>
@@ -161,7 +161,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>242</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>NEW SUMMARY</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleNewSummary</OnClickEvent>
@@ -169,7 +169,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>262</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FLOATING TARGET</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleFloatTarget</OnClickEvent>
@@ -177,7 +177,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>282</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>STATUS WINDOW</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom4</OnClickEvent>
@@ -196,7 +196,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>322</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MENU BAR</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleMenuBar</OnClickEvent>
@@ -204,7 +204,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>342</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>COMMANDS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCommandWindow</OnClickEvent>
@@ -212,7 +212,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>362</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PERFORMANCE</Label>
             <Width>125</Width>
             <OnClickEvent>TogglePerformanceMeter</OnClickEvent>
@@ -220,7 +220,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>382</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>KEY CONFIG</Label>
             <Width>125</Width>
             <OnClickEvent>ShowKeyboardConfig</OnClickEvent>
@@ -228,7 +228,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>402</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>OPTIONS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleOptions</OnClickEvent>
@@ -236,7 +236,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>422</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TITLE WINDOW</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleTitle</OnClickEvent>
@@ -244,7 +244,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>15</X><Y>442</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MOUNT WINDOW</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleMount</OnClickEvent>
@@ -267,7 +267,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>42</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CLOCK</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleClock</OnClickEvent>
@@ -275,7 +275,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>62</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>COMPASS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCompassWindow</OnClickEvent>
@@ -283,7 +283,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>82</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>ALT. COMPASS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom11</OnClickEvent>
@@ -291,7 +291,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>102</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CONCENTRATION</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleConcentration</OnClickEvent>
@@ -299,7 +299,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>122</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PET WINDOW</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleMiniPet</OnClickEvent>
@@ -307,7 +307,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>142</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>QUIVER</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleQuiver</OnClickEvent>
@@ -315,7 +315,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>162</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PULSE</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom18</OnClickEvent>
@@ -323,7 +323,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>182</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TOOLBAR</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom9</OnClickEvent>
@@ -331,7 +331,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>202</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MINI TOOLBAR</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom8</OnClickEvent>
@@ -339,7 +339,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>222</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MINI STATS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom6</OnClickEvent>
@@ -347,7 +347,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>242</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MINI RESISTS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom15</OnClickEvent>
@@ -366,7 +366,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>302</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MAP</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleMap</OnClickEvent>
@@ -374,7 +374,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>322</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>WARMAP</Label>
             <Width>125</Width>
             <OnClickEvent>ShowWarmap</OnClickEvent>
@@ -382,7 +382,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>342</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>QUEST JOURNAL</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleJournal</OnClickEvent>
@@ -401,7 +401,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>382</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>BONUSES</Label>
             <Width>125</Width>
             <OnClickEvent>Bonuses</OnClickEvent>
@@ -409,7 +409,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>402</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>ARMOR RESISTS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom13</OnClickEvent>
@@ -417,7 +417,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>422</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CRAFTING JOURNAL</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom14</OnClickEvent>
@@ -440,7 +440,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>42</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HEALERS HELPER</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom10</OnClickEvent>
@@ -448,7 +448,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>62</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>GROUP BUFFS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
@@ -456,7 +456,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>262</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TARGET  RESISTS</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom12</OnClickEvent>
@@ -464,7 +464,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>82</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>GROUP HELPER</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom7</OnClickEvent>
@@ -472,7 +472,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>102</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>GROUP HELPER V2</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom1</OnClickEvent>
@@ -480,7 +480,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>122</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MINI GROUP</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleMiniGroup</OnClickEvent>
@@ -488,7 +488,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>142</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FLOATING GROUP</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleNewGroup</OnClickEvent>
@@ -496,7 +496,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>162</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FRIENDS</Label>
             <Width>125</Width>
             <OnClickEvent>Friends</OnClickEvent>
@@ -504,7 +504,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>182</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SOCIAL WINDOW</Label>
             <Width>125</Width>
             <OnClickEvent>Community</OnClickEvent>
@@ -523,7 +523,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>222</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>RELIC STATUS</Label>
             <Width>125</Width>
             <OnClickEvent>Relic</OnClickEvent>
@@ -531,7 +531,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>242</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>KEEP STATUS</Label>
             <Width>125</Width>
             <OnClickEvent>Realm</OnClickEvent>
@@ -539,7 +539,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>262</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>RR CHART</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom3</OnClickEvent>
@@ -547,7 +547,7 @@
 
         <HorizontalResizeButtonDef>
             <Position><X>295</X><Y>282</Y></Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>EDEN INFO</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom19</OnClickEvent>

@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
             <Height>125</Height>
         </FullResizeImageDef>
@@ -152,7 +152,7 @@
                 <X>35</X>
                 <Y>102</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>REPAIR</Label>
             <OnClickEvent>KeepStatusRepair</OnClickEvent>
         </ButtonDef>
@@ -166,7 +166,7 @@
             <Alignment>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>HOOKPNTS</Label>
             <OnClickEvent>KeepStatusHookpoints</OnClickEvent>
         </ButtonDef>

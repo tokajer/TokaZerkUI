@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>190</Width>
             <Height>60</Height>
         </FullResizeImageDef>
@@ -231,7 +231,7 @@
                 <X>124</X>
                 <Y>24</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Info</Label>
             <OnClickEvent>Delve</OnClickEvent>
         </ButtonDef>
@@ -243,7 +243,7 @@
                 <X>124</X>
                 <Y>43</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Repair</Label>
             <OnClickEvent>Repair</OnClickEvent>
         </ButtonDef>
@@ -255,7 +255,7 @@
                 <X>124</X>
                 <Y>62</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Craft</Label>
             <OnClickEvent>Craft</OnClickEvent>
         </ButtonDef>
@@ -267,7 +267,7 @@
                 <X>124</X>
                 <Y>85</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Salvage</Label>
             <OnClickEvent>Salvage</OnClickEvent>
         </ButtonDef>

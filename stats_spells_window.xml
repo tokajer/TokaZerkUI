@@ -47,26 +47,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>page1</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>76</X>
-                <Y>241</Y>
+                <X>0</X>
+                <Y>62</Y>
             </Normal>
             <Pressed>
-                <X>63</X>
-                <Y>241</Y>
+                <X>40</X>
+                <Y>62</Y>
             </Pressed>
             <NormalHighlit>
-                <X>102</X>
-                <Y>241</Y>
+                <X>20</X>
+                <Y>62</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>89</X>
-                <Y>241</Y>
+                <X>60</X>
+                <Y>62</Y>
             </PressedHighlit>
             <Disabled>
-                <X>76</X>
-                <Y>241</Y>
+                <X>0</X>
+                <Y>62</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -124,7 +124,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>192</Width>
             <Height>416</Height>
         </FullResizeImageDef>
@@ -195,7 +195,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Conc.</Label>
             <OnClickEvent>ToggleConcentration</OnClickEvent>
         </ButtonDef>
@@ -210,7 +210,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Pet</Label>
             <OnClickEvent>ToggleMiniPet</OnClickEvent>
         </ButtonDef>

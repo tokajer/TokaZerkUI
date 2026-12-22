@@ -581,14 +581,14 @@
         <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
         <ScrollbarRightOffset>-3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
-        <HeaderHorizResizeTemplate>hr_button_tokajer</HeaderHorizResizeTemplate>
+        <HeaderHorizResizeTemplate>tokazerk_hr_button</HeaderHorizResizeTemplate>
         <HeaderLeftOffset>3</HeaderLeftOffset>
         <HeaderRightOffset>3</HeaderRightOffset>
         <HeaderTopOffset>2</HeaderTopOffset>
         <HeaderHeight>39</HeaderHeight>
-        <HeaderBackgroundTemplate>g_window_background_tokajer</HeaderBackgroundTemplate>
+        <HeaderBackgroundTemplate>tokazerk_window</HeaderBackgroundTemplate>
         <HeaderControl>
             <Column>1</Column>
             <TemplateName>listboxheader_name</TemplateName>
@@ -666,14 +666,14 @@
         <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
         <ScrollbarRightOffset>-3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
-        <HeaderHorizResizeTemplate>hr_button_tokajer</HeaderHorizResizeTemplate>
+        <HeaderHorizResizeTemplate>tokazerk_hr_button</HeaderHorizResizeTemplate>
         <HeaderLeftOffset>3</HeaderLeftOffset>
         <HeaderRightOffset>3</HeaderRightOffset>
         <HeaderTopOffset>2</HeaderTopOffset>
         <HeaderHeight>39</HeaderHeight>
-        <HeaderBackgroundTemplate>g_window_background_tokajer</HeaderBackgroundTemplate>
+        <HeaderBackgroundTemplate>tokazerk_window</HeaderBackgroundTemplate>
         <HeaderControl>
             <Column>1</Column>
             <TemplateName>listboxheader_name</TemplateName>
@@ -747,14 +747,14 @@
         <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
         <ScrollbarRightOffset>-3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>g_window_background_tokajer</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
-        <HeaderHorizResizeTemplate>hr_button_tokajer</HeaderHorizResizeTemplate>
+        <HeaderHorizResizeTemplate>tokazerk_hr_button</HeaderHorizResizeTemplate>
         <HeaderLeftOffset>3</HeaderLeftOffset>
         <HeaderRightOffset>3</HeaderRightOffset>
         <HeaderTopOffset>2</HeaderTopOffset>
         <HeaderHeight>39</HeaderHeight>
-        <HeaderBackgroundTemplate>g_window_background_tokajer</HeaderBackgroundTemplate>
+        <HeaderBackgroundTemplate>tokazerk_window</HeaderBackgroundTemplate>
         <HeaderControl>
             <Column>1</Column>
             <TemplateName>listboxheader_name</TemplateName>
@@ -850,7 +850,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>605</Width>
             <Height>410</Height>
         </FullResizeImageDef>
@@ -1381,7 +1381,7 @@
                 <X>517</X>
                 <Y>25</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
             <Width>70</Width>
             <OnClickEvent>ComTabRefresh</OnClickEvent>
@@ -1760,7 +1760,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>COMMANDS</Label>
             <Width>90</Width>
             <OnClickEvent>ComGuildCommands</OnClickEvent>
@@ -1815,7 +1815,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PROMOTE</Label>
             <Width>70</Width>
             <OnClickEvent>ComGuildPromote</OnClickEvent>
@@ -1831,7 +1831,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>DEMOTE</Label>
             <Width>70</Width>
             <OnClickEvent>ComGuildDemote</OnClickEvent>
@@ -1847,7 +1847,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>NOTE</Label>
             <Width>70</Width>
             <OnClickEvent>ComGuildNote</OnClickEvent>
@@ -1863,7 +1863,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SEND</Label>
             <Width>70</Width>
             <OnClickEvent>ComGuildSend</OnClickEvent>
@@ -1879,7 +1879,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
             <OnClickEvent>ComGuildMembersPrev</OnClickEvent>
         </ButtonDef>
 
@@ -1955,7 +1955,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
             <OnClickEvent>ComGuildMembersNext</OnClickEvent>
         </ButtonDef>
 
@@ -1966,7 +1966,7 @@
                 <X>17</X>
                 <Y>301</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>DEPLOY</Label>
             <Width>75</Width>
             <OnClickEvent>ComGuildBannerDeploy</OnClickEvent>
@@ -2019,7 +2019,7 @@
                 <X>518</X>
                 <Y>301</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
             <Width>70</Width>
             <OnClickEvent>ComTabRefresh</OnClickEvent>
@@ -2154,7 +2154,7 @@
                 <X>16</X>
                 <Y>281</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
             <Width>70</Width>
             <OnClickEvent>ComTabRefresh</OnClickEvent>
@@ -2185,7 +2185,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SEND</Label>
             <Width>70</Width>
             <OnClickEvent>ComAllianceSend</OnClickEvent>
@@ -2201,7 +2201,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
             <OnClickEvent>ComAllianceMembersPrev</OnClickEvent>
         </ButtonDef>
 
@@ -2277,7 +2277,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
             <OnClickEvent>ComAllianceMembersNext</OnClickEvent>
         </ButtonDef>
 
@@ -2330,7 +2330,7 @@
                 <X>17</X>
                 <Y>377</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
             <Width>70</Width>
             <OnClickEvent>ComTabRefresh</OnClickEvent>
@@ -2346,7 +2346,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SEND</Label>
             <Width>70</Width>
             <OnClickEvent>ComFriendsSend</OnClickEvent>
@@ -2386,7 +2386,7 @@
                 <X>17</X>
                 <Y>377</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
             <Width>70</Width>
             <OnClickEvent>ComTabRefresh</OnClickEvent>
@@ -2402,7 +2402,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>INVITE</Label>
             <Width>70</Width>
             <OnClickEvent>ComLFGuildInvite</OnClickEvent>
@@ -2418,7 +2418,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SEND</Label>
             <Width>70</Width>
             <OnClickEvent>ComLFGuildSend</OnClickEvent>

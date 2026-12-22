@@ -105,7 +105,7 @@
                 <X>3</X>
                 <Y>24</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Follow</Label>
         </ButtonDef>
 
@@ -116,7 +116,7 @@
                 <X>73</X>
                 <Y>24</Y>
             </Position>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>Quest NPC</Label>
         </ButtonDef>
 

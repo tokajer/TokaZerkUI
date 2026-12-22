@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>350</Width>
             <Height>458</Height>
         </FullResizeImageDef>
@@ -221,7 +221,7 @@
                 <X>220</X>
                 <Y>428</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -231,7 +231,7 @@
                 <X>247</X>
                 <Y>428</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -241,7 +241,7 @@
                 <X>10</X>
                 <Y>425</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>BUY</Label>
         </ButtonDef>
 
@@ -252,7 +252,7 @@
                 <X>80</X>
                 <Y>425</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>SELL</Label>
         </ButtonDef>
 
@@ -263,7 +263,7 @@
                 <X>150</X>
                 <Y>425</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>APPRAISE</Label>
         </ButtonDef>
 
@@ -394,7 +394,7 @@
                 <X>220</X>
                 <Y>399</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -404,7 +404,7 @@
                 <X>247</X>
                 <Y>399</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 

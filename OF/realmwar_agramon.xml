@@ -57,7 +57,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>266</Width>
             <Height>310</Height>
         </FullResizeImageDef>
@@ -265,7 +265,7 @@
                 <X>5</X>
                 <Y>25</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>KEY</Label>
             <OnClickEvent>ToggleWarmapKey</OnClickEvent>
         </ButtonDef>
@@ -277,7 +277,7 @@
                 <X>70</X>
                 <Y>25</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>UPDATE</Label>
             <OnClickEvent>WarmapUpdateBattles</OnClickEvent>
         </ButtonDef>
@@ -288,7 +288,7 @@
                 <X>135</X>
                 <Y>25</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>BONUSES</Label>
             <OnClickEvent>WarmapUpdateBonuses</OnClickEvent>
         </ButtonDef>

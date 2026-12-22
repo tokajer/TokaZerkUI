@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_targetbar_19</TemplateName>
+            <TemplateName>tokazerk_target_19</TemplateName>
             <AdapterName>summary_player_end</AdapterName>
             <Width>200</Width>
         </StatusBarDef>

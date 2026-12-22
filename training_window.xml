@@ -42,7 +42,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>390</Width>
             <Height>536</Height>
         </FullResizeImageDef>
@@ -2426,7 +2426,7 @@
                 <X>80</X>
                 <Y>220</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>PREV</Label>
         </ButtonDef>
 
@@ -2437,7 +2437,7 @@
                 <X>222</X>
                 <Y>220</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>NEXT</Label>
         </ButtonDef>
 
@@ -2728,7 +2728,7 @@
                 <X>80</X>
                 <Y>300</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>PREV</Label>
         </ButtonDef>
 
@@ -2739,7 +2739,7 @@
                 <X>222</X>
                 <Y>300</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>NEXT</Label>
         </ButtonDef>
 
@@ -3030,7 +3030,7 @@
                 <X>80</X>
                 <Y>380</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>PREV</Label>
         </ButtonDef>
 
@@ -3041,7 +3041,7 @@
                 <X>222</X>
                 <Y>380</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>NEXT</Label>
         </ButtonDef>
 
@@ -3332,7 +3332,7 @@
                 <X>80</X>
                 <Y>460</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>PREV</Label>
         </ButtonDef>
 
@@ -3343,7 +3343,7 @@
                 <X>222</X>
                 <Y>460</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>NEXT</Label>
         </ButtonDef>
 
@@ -4740,7 +4740,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TRAIN</Label>
             <Width>115</Width>
             <OnClickEvent>NewTrain</OnClickEvent>
@@ -4756,7 +4756,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>RESET</Label>
             <Width>115</Width>
             <OnClickEvent></OnClickEvent>
@@ -4772,7 +4772,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CANCEL</Label>
             <Width>115</Width>
             <OnClickEvent></OnClickEvent>
@@ -4788,7 +4788,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RESPEC ALL</Label>
             <Width>115</Width>
             <OnClickEvent>RespecAll</OnClickEvent>
@@ -4804,7 +4804,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RESPEC BUY</Label>
             <Width>115</Width>
             <OnClickEvent>RespecBuy</OnClickEvent>
@@ -4820,7 +4820,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RESPEC REALM</Label>
             <Width>115</Width>
             <OnClickEvent>RespecRealm</OnClickEvent>

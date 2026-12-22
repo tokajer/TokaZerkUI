@@ -343,7 +343,7 @@
                 <X>43</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Map Key</Label>
             <OnClickEvent>ToggleWarmapKey</OnClickEvent>
         </ButtonDef>
@@ -355,7 +355,7 @@
                 <X>108</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Update</Label>
             <OnClickEvent>WarmapUpdateBattles</OnClickEvent>
         </ButtonDef>
@@ -367,7 +367,7 @@
                 <X>238</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Teleport</Label>
             <OnClickEvent>WarmapTeleportRequest</OnClickEvent>
         </ButtonDef>
@@ -378,7 +378,7 @@
                 <X>173</X>
                 <Y>5</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Bonuses</Label>
             <OnClickEvent>WarmapUpdateBonuses</OnClickEvent>
         </ButtonDef>

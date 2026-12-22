@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>390</Width>
             <Height>600</Height>
         </FullResizeImageDef>
@@ -67,7 +67,7 @@
                 <X>165</X>
                 <Y>562</Y>
             </Position>
-            <TemplateName>button_tokajer_82x18</TemplateName>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>OK</Label>
         </ButtonDef>
 
@@ -747,7 +747,7 @@
                 <X>86</X>
                 <Y>523</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -757,7 +757,7 @@
                 <X>128</X>
                 <Y>523</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 
@@ -812,7 +812,7 @@
                 <X>211</X>
                 <Y>523</Y>
             </Position>
-            <TemplateName>toka_button_left_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
 
 
@@ -822,7 +822,7 @@
                 <X>253</X>
                 <Y>523</Y>
             </Position>
-            <TemplateName>toka_button_right_filled</TemplateName>
+            <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
 
 

@@ -39,7 +39,7 @@
                 <CenterHorizontally>true</CenterHorizontally>
                 <CenterVertically>true</CenterVertically>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
             <Height>130</Height>
         </FullResizeImageDef>
@@ -135,7 +135,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>SET</Label>
         </ButtonDef>
 
@@ -149,7 +149,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>CANCEL</Label>
         </ButtonDef>
 

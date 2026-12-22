@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
             <Height>150</Height>
         </FullResizeImageDef>
@@ -51,7 +51,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health0</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -65,7 +65,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health1</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -79,7 +79,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health2</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -93,7 +93,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health3</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -107,7 +107,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health4</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -121,7 +121,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health5</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -135,7 +135,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health6</AdapterName>
             <Width>235</Width>
         </StatusBarDef>
@@ -149,7 +149,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_17</TemplateName>
+            <TemplateName>tokazerk_health_17</TemplateName>
             <AdapterName>group_health7</AdapterName>
             <Width>235</Width>
         </StatusBarDef>

@@ -100,7 +100,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>192</Width>
             <Height>62</Height>
         </FullResizeImageDef>
@@ -115,7 +115,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>192</Width>
             <Height>307</Height>
         </FullResizeImageDef>
@@ -232,7 +232,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health0</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -276,7 +276,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health0</AdapterName>
             <Width>97</Width>
         </StatusBarDef>
@@ -290,7 +290,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance0</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -304,7 +304,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power0</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -555,7 +555,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health1</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -613,7 +613,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance1</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -627,7 +627,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power1</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -878,7 +878,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health2</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -936,7 +936,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance2</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -950,7 +950,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power2</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -1201,7 +1201,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health3</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -1259,7 +1259,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance3</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -1273,7 +1273,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power3</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -1524,7 +1524,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health4</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -1582,7 +1582,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance4</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -1596,7 +1596,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power4</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -1847,7 +1847,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health5</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -1905,7 +1905,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance5</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -1919,7 +1919,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power5</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -2170,7 +2170,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health6</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -2228,7 +2228,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance6</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -2242,7 +2242,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power6</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -2493,7 +2493,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>group_health7</AdapterName>
             <Width>99</Width>
         </StatusBarDef>
@@ -2551,7 +2551,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_endobar_13</TemplateName>
+            <TemplateName>tokazerk_endurance_13</TemplateName>
             <AdapterName>group_endurance7</AdapterName>
             <Width>28</Width>
         </StatusBarDef>
@@ -2565,7 +2565,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_powerbar_13</TemplateName>
+            <TemplateName>tokazerk_power_13</TemplateName>
             <AdapterName>group_power7</AdapterName>
             <Width>44</Width>
         </StatusBarDef>
@@ -2816,7 +2816,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Invite</Label>
             <OnClickEvent>GroupInvite</OnClickEvent>
         </ButtonDef>
@@ -2831,7 +2831,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Disband</Label>
             <OnClickEvent>GroupDisband</OnClickEvent>
         </ButtonDef>
@@ -2846,7 +2846,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Mini</Label>
         </ButtonDef>
 
@@ -2860,7 +2860,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Find</Label>
             <OnClickEvent>GroupFind</OnClickEvent>
         </ButtonDef>
@@ -2875,7 +2875,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Set LFG</Label>
             <OnClickEvent>GroupFind</OnClickEvent>
         </ButtonDef>
@@ -2890,7 +2890,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>CGF</Label>
             <OnClickEvent>ToggleCasualGroupFinder</OnClickEvent>
         </ButtonDef>
@@ -2904,7 +2904,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Buffs</Label>
             <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
         </ButtonDef>
@@ -2919,7 +2919,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Helper</Label>
             <OnClickEvent>ToggleCustom7</OnClickEvent>
         </ButtonDef>

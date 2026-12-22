@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>285</Width>
             <Height>96</Height>
         </FullResizeImageDef>
@@ -83,7 +83,7 @@
                 <X>15</X>
                 <Y>48</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE</Label>
             <Width>120</Width>
             <OnClickEvent>Release</OnClickEvent>
@@ -95,7 +95,7 @@
                 <X>148</X>
                 <Y>70</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE BIND</Label>
             <Width>120</Width>
             <OnClickEvent>ReleaseToBind</OnClickEvent>
@@ -107,7 +107,7 @@
                 <X>148</X>
                 <Y>48</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE CITY</Label>
             <Width>120</Width>
             <OnClickEvent>ReleaseToCity</OnClickEvent>
@@ -119,7 +119,7 @@
                 <X>15</X>
                 <Y>70</Y>
             </Position>
-            <TemplateName>hr_button_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>/RELEASE HOUSE</Label>
             <Width>120</Width>
             <OnClickEvent>ReleaseToHouse</OnClickEvent>

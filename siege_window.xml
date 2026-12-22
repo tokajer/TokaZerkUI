@@ -66,7 +66,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>250</Width>
             <Height>250</Height>
         </FullResizeImageDef>
@@ -100,7 +100,7 @@
                 <X>7</X>
                 <Y>25</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>AIM</Label>
             <OnClickEvent>SiegeAim</OnClickEvent>
         </ButtonDef>
@@ -112,7 +112,7 @@
                 <X>7</X>
                 <Y>61</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>FIRE</Label>
             <OnClickEvent>SiegeFire</OnClickEvent>
         </ButtonDef>
@@ -124,7 +124,7 @@
                 <X>7</X>
                 <Y>80</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>ARM</Label>
             <OnClickEvent>SiegeArm</OnClickEvent>
         </ButtonDef>
@@ -136,7 +136,7 @@
                 <X>7</X>
                 <Y>118</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>MOVE</Label>
             <OnClickEvent>SiegeMove</OnClickEvent>
         </ButtonDef>
@@ -148,7 +148,7 @@
                 <X>7</X>
                 <Y>137</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>RELEASE</Label>
             <OnClickEvent>SiegeRelease</OnClickEvent>
         </ButtonDef>
@@ -159,7 +159,7 @@
                 <X>7</X>
                 <Y>156</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>REPAIR</Label>
             <OnClickEvent>SiegeRepair</OnClickEvent>
         </ButtonDef>
@@ -171,7 +171,7 @@
                 <X>7</X>
                 <Y>175</Y>
             </Position>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>SALVAGE</Label>
             <OnClickEvent>SiegeSalvage</OnClickEvent>
         </ButtonDef>
@@ -233,7 +233,7 @@
                 <X>84</X>
                 <Y>73</Y>
             </Position>
-            <TemplateName>floating_healthbar_13</TemplateName>
+            <TemplateName>tokazerk_health_13</TemplateName>
             <AdapterName>siege_hits</AdapterName>
             <Width>145</Width>
         </StatusBarDef>

@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>192</Width>
             <Height>416</Height>
         </FullResizeImageDef>
@@ -107,7 +107,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Quiver</Label>
             <OnClickEvent>ToggleQuiver</OnClickEvent>
         </ButtonDef>
@@ -122,7 +122,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Target</Label>
             <OnClickEvent>ToggleCustom2</OnClickEvent>
         </ButtonDef>

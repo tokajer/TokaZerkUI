@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>202</Width>
             <Height>73</Height>
         </FullResizeImageDef>
@@ -67,7 +67,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>floating_healthbar_21</TemplateName>
+            <TemplateName>tokazerk_health_21</TemplateName>
             <AdapterName>mini_pet_life</AdapterName>
             <Width>200</Width>
         </StatusBarDef>
@@ -141,7 +141,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_combat0</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Aggro</Data>
@@ -159,7 +159,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_combat1</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Defense</Data>
@@ -177,7 +177,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_combat2</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Passive</Data>
@@ -195,7 +195,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_movement0</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Follow</Data>
@@ -213,7 +213,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_movement1</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Stay</Data>
@@ -231,7 +231,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_movement2</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Go Targ.</Data>
@@ -249,7 +249,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_checkbox_smallfont</TemplateName>
+            <TemplateName>tokazerk_checkbox_12</TemplateName>
             <AdapterName>mini_pet_movement3</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Here</Data>
@@ -267,7 +267,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Attack</Label>
             <OnClickEvent>PetAttack</OnClickEvent>
         </ButtonDef>
@@ -282,7 +282,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Release</Label>
             <OnClickEvent>PetRelease</OnClickEvent>
         </ButtonDef>

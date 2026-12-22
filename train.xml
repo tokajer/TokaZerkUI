@@ -38,7 +38,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
             <Height>450</Height>
         </FullResizeImageDef>
@@ -53,7 +53,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>TRAIN</Label>
             <OnClickEvent>Train</OnClickEvent>
         </ButtonDef>
@@ -68,7 +68,7 @@
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>button_tokajer_62x18</TemplateName>
+            <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>INFO</Label>
             <OnClickEvent>TrainInfo</OnClickEvent>
         </ButtonDef>
@@ -149,7 +149,7 @@
                 <X>9</X>
                 <Y>27</Y>
             </Position>
-            <TemplateName>hr_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>124</Width>
         </HorizontalResizeImageDef>
 
@@ -179,7 +179,7 @@
                 <X>200</X>
                 <Y>27</Y>
             </Position>
-            <TemplateName>hr_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>92</Width>
         </HorizontalResizeImageDef>
 
@@ -209,7 +209,7 @@
                 <X>9</X>
                 <Y>177</Y>
             </Position>
-            <TemplateName>hr_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>124</Width>
         </HorizontalResizeImageDef>
 
@@ -239,7 +239,7 @@
                 <X>200</X>
                 <Y>177</Y>
             </Position>
-            <TemplateName>hr_tokajer</TemplateName>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>92</Width>
         </HorizontalResizeImageDef>
 

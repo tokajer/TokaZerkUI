@@ -818,7 +818,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>g_window_background_tokajer</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>166</Width>
             <Height>146</Height>
         </FullResizeImageDef>
