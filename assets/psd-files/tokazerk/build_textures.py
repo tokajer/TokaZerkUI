@@ -254,6 +254,12 @@ def icons():
     I.cell('scroll_blank',176,168,16,16)
     I.cell('scroll_thumb',196,168,16,26);rr(I,'Icon',201,168,5,26,2,SILVER[:3]+(200,))
     I.cell('emote_hover',216,168,22,20);rr(I,'Icon',216,168,22,20,4,W+(58,))
+    # Taschenknopf und Symbolfaecher (Reittier, Quest-Belohnungen)
+    bag=Image.open('assets/ghost/ghost_page2.tga').convert('RGBA').crop((194,61,209,75))
+    for i,(n,c) in enumerate((('normal',SILVER),('hover',GOLD))):
+        I.cell('bag_'+n,96+i*20,200,15,14);I.L('Icon')._image.paste(tint(bag,c),(96+i*20,200))
+    for n,x,w in(('large',140,34),('small',180,18)):
+        I.cell('socket_'+n,x,200,w,w);rr(I,'Ring',x,200,w,w,3,FIELD);rr(I,'Icon',x,200,w,w,3,FLINE,1)
     # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten (daoc_logo.png = Ebene aus Daoc_logo.xcf)
     L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
     h=round(16*L.height/L.width);L=L.resize((16,h),Image.Resampling.LANCZOS)

@@ -50,7 +50,7 @@
     <TreeControlTemplate>
         <Name>quest_tree_control</Name>
         <BackgroundTemplate>none</BackgroundTemplate>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
+        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <CheckBoxTemplate>tree_check</CheckBoxTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
         <FontName>TokaSmall</FontName>
@@ -97,6 +97,7 @@
                 <Y>0</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
@@ -107,18 +108,34 @@
 
         <HorizontalResizeImageDef>
             <Position>
-                <X>8</X>
-                <Y>24</Y>
+                <X>0</X>
+                <Y>0</Y>
             </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>512</Width>
+        </HorizontalResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>10</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
             <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>280</Width>
+            <Width>492</Width>
         </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>13</X>
-                <Y>26</Y>
+                <X>15</X>
+                <Y>32</Y>
             </Position>
             <Color>
                 <R>192</R>
@@ -138,14 +155,15 @@
             <ControlId>BackgroundImage</ControlId>
             <Position>
                 <X>10</X>
-                <Y>47</Y>
+                <Y>52</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>492</Width>
-            <Height>176</Height>
+            <Height>171</Height>
         </FullResizeImageDef>
 
 
@@ -153,15 +171,16 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>14</X>
-                <Y>47</Y>
+                <Y>52</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <TemplateName>quest_tree_control</TemplateName>
             <AdapterName>new_quest_journal_entries</AdapterName>
             <Width>484</Width>
-            <Height>176</Height>
+            <Height>171</Height>
             <Column1Width>470</Column1Width>
             <Column1Offset>10</Column1Offset>
             <Column2Width>355</Column2Width>
@@ -172,7 +191,7 @@
         <ButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>30</X>
+                <X>10</X>
                 <Y>11</Y>
             </Position>
             <Alignment>
@@ -186,21 +205,22 @@
 
         <HorizontalResizeImageDef>
             <Position>
-                <X>94</X>
+                <X>76</X>
                 <Y>11</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>308</Width>
+            <Width>426</Width>
         </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>99</X>
+                <X>81</X>
                 <Y>10</Y>
             </Position>
             <Alignment>
@@ -222,9 +242,13 @@
 
         <LabelDef>
             <Position>
-                <X>209</X>
+                <X>0</X>
                 <Y>5</Y>
             </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -232,7 +256,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>128</Width>
+            <Width>512</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Quest Journal</Data>

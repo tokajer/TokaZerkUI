@@ -145,7 +145,7 @@
             <AdapterName>mini_pet_combat0</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Aggro</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 
@@ -163,7 +163,7 @@
             <AdapterName>mini_pet_combat1</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Defense</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 
@@ -181,7 +181,7 @@
             <AdapterName>mini_pet_combat2</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Passive</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 
@@ -199,7 +199,7 @@
             <AdapterName>mini_pet_movement0</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Follow</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 
@@ -217,7 +217,7 @@
             <AdapterName>mini_pet_movement1</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Stay</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 
@@ -235,7 +235,7 @@
             <AdapterName>mini_pet_movement2</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Go Targ.</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 
@@ -253,7 +253,7 @@
             <AdapterName>mini_pet_movement3</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Here</Data>
-            <LabelWidth>40</LabelWidth>
+            <LabelWidth>48</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
 

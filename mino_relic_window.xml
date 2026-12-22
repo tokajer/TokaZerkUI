@@ -18,7 +18,7 @@
         <TitleWidth>250</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>250</Width>
-        <Height>44</Height>
+        <Height>55</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -39,8 +39,18 @@
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>250</Width>
-            <Height>44</Height>
+            <Height>55</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>250</Width>
+        </HorizontalResizeImageDef>
 
 
         <!-- Title -->
@@ -49,7 +59,7 @@
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -76,7 +86,7 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>6</X>
-                <Y>22</Y>
+                <Y>31</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>DROP</Label>
@@ -90,30 +100,12 @@
         <StatusBarDef>
             <Position>
                 <X>74</X>
-                <Y>26</Y>
+                <Y>36</Y>
             </Position>
-            <TemplateName>yellow_status</TemplateName>
+            <TemplateName>tokazerk_silver_9</TemplateName>
             <AdapterName>mino_relic_time_percent</AdapterName>
-            <Width>166</Width>
+            <Width>168</Width>
         </StatusBarDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>72</X>
-                <Y>26</Y>
-            </Position>
-            <TemplateName>sm_horiz_endcap_left_thin</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>240</X>
-                <Y>26</Y>
-            </Position>
-            <TemplateName>sm_horiz_endcap_right_thin</TemplateName>
-        </ImageAreaDef>
 
 
     </WindowTemplate>

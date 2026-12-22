@@ -1473,28 +1473,28 @@
 
     <ImageAreaTemplate>
         <Name>g_icon_socket_large</Name>
-        <TextureName>ui_tokajer_parts</TextureName>
+        <TextureName>tokazerk_icons</TextureName>
         <Size>
             <X>34</X>
             <Y>34</Y>
         </Size>
         <TopLeft>
-            <X>149</X>
-            <Y>21</Y>
+            <X>140</X>
+            <Y>200</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>g_icon_socket_small</Name>
-        <TextureName>ui_tokajer_parts</TextureName>
+        <TextureName>tokazerk_icons</TextureName>
         <Size>
             <X>18</X>
             <Y>18</Y>
         </Size>
         <TopLeft>
-            <X>149</X>
-            <Y>60</Y>
+            <X>180</X>
+            <Y>200</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -1533,26 +1533,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>g_page2</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>194</X>
-                <Y>61</Y>
+                <X>96</X>
+                <Y>200</Y>
             </Normal>
             <Pressed>
-                <X>194</X>
-                <Y>45</Y>
+                <X>116</X>
+                <Y>200</Y>
             </Pressed>
             <NormalHighlit>
-                <X>194</X>
-                <Y>61</Y>
+                <X>116</X>
+                <Y>200</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>194</X>
-                <Y>45</Y>
+                <X>116</X>
+                <Y>200</Y>
             </PressedHighlit>
             <Disabled>
-                <X>194</X>
-                <Y>61</Y>
+                <X>96</X>
+                <Y>200</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>

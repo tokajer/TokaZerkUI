@@ -18,7 +18,7 @@
         <TitleWidth>235</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>235</Width>
-        <Height>354</Height>
+        <Height>368</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,14 +40,35 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>235</Width>
-            <Height>354</Height>
+            <Height>368</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>235</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>16</X>
+                <Y>59</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>204</Width>
+            <Height>152</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>3</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -69,7 +90,7 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>58</X>
-                <Y>20</Y>
+                <Y>29</Y>
             </Position>
             <TemplateName>tokazerk_hr_normal</TemplateName>
             <Width>120</Width>
@@ -80,7 +101,7 @@
             <ControlId>1004</ControlId>
             <Position>
                 <X>0</X>
-                <Y>22</Y>
+                <Y>31</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -104,7 +125,7 @@
             <ControlId>1005</ControlId>
             <Position>
                 <X>18</X>
-                <Y>52</Y>
+                <Y>60</Y>
             </Position>
             <TextureName>none</TextureName>
             <Dimensions>
@@ -127,7 +148,7 @@
         <ImageAreaDef>
             <Position>
                 <X>32</X>
-                <Y>213</Y>
+                <Y>224</Y>
             </Position>
             <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
@@ -137,7 +158,7 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>33</X>
-                <Y>214</Y>
+                <Y>225</Y>
             </Position>
             <Icontemplatename>plain_icon_large</Icontemplatename>
         </DockableIconDef>
@@ -145,9 +166,12 @@
 
         <LabelDef>
             <Position>
-                <X>33</X>
-                <Y>248</Y>
+                <X>17</X>
+                <Y>259</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -168,7 +192,7 @@
         <ImageAreaDef>
             <Position>
                 <X>102</X>
-                <Y>213</Y>
+                <Y>224</Y>
             </Position>
             <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
@@ -178,7 +202,7 @@
             <ControlId>1002</ControlId>
             <Position>
                 <X>103</X>
-                <Y>214</Y>
+                <Y>225</Y>
             </Position>
             <Icontemplatename>plain_icon_large</Icontemplatename>
         </DockableIconDef>
@@ -186,9 +210,12 @@
 
         <LabelDef>
             <Position>
-                <X>103</X>
-                <Y>248</Y>
+                <X>87</X>
+                <Y>259</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -209,7 +236,7 @@
         <ImageAreaDef>
             <Position>
                 <X>172</X>
-                <Y>213</Y>
+                <Y>224</Y>
             </Position>
             <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
@@ -219,7 +246,7 @@
             <ControlId>1003</ControlId>
             <Position>
                 <X>173</X>
-                <Y>214</Y>
+                <Y>225</Y>
             </Position>
             <Icontemplatename>plain_icon_large</Icontemplatename>
         </DockableIconDef>
@@ -227,9 +254,12 @@
 
         <LabelDef>
             <Position>
-                <X>171</X>
-                <Y>248</Y>
+                <X>157</X>
+                <Y>259</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -250,12 +280,12 @@
         <FullResizeImageDef>
             <Position>
                 <X>5</X>
-                <Y>260</Y>
+                <Y>274</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>225</Width>
             <Height>89</Height>
         </FullResizeImageDef>
@@ -268,7 +298,7 @@
             <ControlId>1014</ControlId>
             <Position>
                 <X>10</X>
-                <Y>266</Y>
+                <Y>280</Y>
             </Position>
             <TemplateName>g_icon_socket_small</TemplateName>
         </ImageAreaDef>
@@ -278,7 +308,7 @@
             <ControlId>1006</ControlId>
             <Position>
                 <X>11</X>
-                <Y>267</Y>
+                <Y>281</Y>
             </Position>
             <Icontemplatename>plain_icon_small</Icontemplatename>
         </DockableIconDef>
@@ -287,7 +317,7 @@
         <LabelDef>
             <Position>
                 <X>30</X>
-                <Y>268</Y>
+                <Y>282</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -314,7 +344,7 @@
             <ControlId>1015</ControlId>
             <Position>
                 <X>10</X>
-                <Y>286</Y>
+                <Y>300</Y>
             </Position>
             <TemplateName>g_icon_socket_small</TemplateName>
         </ImageAreaDef>
@@ -324,7 +354,7 @@
             <ControlId>1007</ControlId>
             <Position>
                 <X>11</X>
-                <Y>287</Y>
+                <Y>301</Y>
             </Position>
             <Icontemplatename>plain_icon_small</Icontemplatename>
         </DockableIconDef>
@@ -333,7 +363,7 @@
         <LabelDef>
             <Position>
                 <X>30</X>
-                <Y>288</Y>
+                <Y>302</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -360,7 +390,7 @@
             <ControlId>1016</ControlId>
             <Position>
                 <X>10</X>
-                <Y>306</Y>
+                <Y>320</Y>
             </Position>
             <TemplateName>g_icon_socket_small</TemplateName>
         </ImageAreaDef>
@@ -370,7 +400,7 @@
             <ControlId>1008</ControlId>
             <Position>
                 <X>11</X>
-                <Y>307</Y>
+                <Y>321</Y>
             </Position>
             <Icontemplatename>plain_icon_small</Icontemplatename>
         </DockableIconDef>
@@ -379,7 +409,7 @@
         <LabelDef>
             <Position>
                 <X>30</X>
-                <Y>308</Y>
+                <Y>322</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -406,7 +436,7 @@
             <ControlId>1017</ControlId>
             <Position>
                 <X>10</X>
-                <Y>326</Y>
+                <Y>340</Y>
             </Position>
             <TemplateName>g_icon_socket_small</TemplateName>
         </ImageAreaDef>
@@ -416,7 +446,7 @@
             <ControlId>1009</ControlId>
             <Position>
                 <X>11</X>
-                <Y>327</Y>
+                <Y>341</Y>
             </Position>
             <Icontemplatename>plain_icon_small</Icontemplatename>
         </DockableIconDef>
@@ -425,7 +455,7 @@
         <LabelDef>
             <Position>
                 <X>30</X>
-                <Y>328</Y>
+                <Y>342</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -452,7 +482,7 @@
             <ControlId>1010</ControlId>
             <Position>
                 <X>210</X>
-                <Y>266</Y>
+                <Y>282</Y>
             </Position>
             <TemplateName>g_button_bag</TemplateName>
         </ButtonDef>
@@ -465,7 +495,7 @@
             <ControlId>1011</ControlId>
             <Position>
                 <X>210</X>
-                <Y>285</Y>
+                <Y>302</Y>
             </Position>
             <TemplateName>g_button_bag</TemplateName>
         </ButtonDef>
@@ -478,7 +508,7 @@
             <ControlId>1012</ControlId>
             <Position>
                 <X>210</X>
-                <Y>304</Y>
+                <Y>322</Y>
             </Position>
             <TemplateName>g_button_bag</TemplateName>
         </ButtonDef>
@@ -491,7 +521,7 @@
             <ControlId>1013</ControlId>
             <Position>
                 <X>210</X>
-                <Y>323</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>g_button_bag</TemplateName>
         </ButtonDef>
@@ -504,7 +534,7 @@
             <ControlId>1018</ControlId>
             <Position>
                 <X>22</X>
-                <Y>199</Y>
+                <Y>212</Y>
             </Position>
             <Color>
                 <R>255</R>

@@ -18,7 +18,7 @@
         <TitleWidth>300</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>300</Width>
-        <Height>400</Height>
+        <Height>428</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -36,23 +36,23 @@
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
-            <Height>400</Height>
+            <Height>428</Height>
         </FullResizeImageDef>
 
 
         <HorizontalResizeImageDef>
             <Position>
-                <X>60</X>
-                <Y>60</Y>
+                <X>0</X>
+                <Y>0</Y>
             </Position>
-            <TemplateName></TemplateName>
-            <Width>10</Width>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>300</Width>
         </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>15</X>
+                <X>0</X>
                 <Y>5</Y>
             </Position>
             <Alignment>
@@ -65,7 +65,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>270</Width>
+            <Width>300</Width>
             <Height>15</Height>
             <MaxCharacters>128</MaxCharacters>
             <Adapter>new_quest_title</Adapter>
@@ -76,34 +76,34 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>7</X>
-                <Y>22</Y>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>new_quest_text</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>282</Width>
-            <Height>192</Height>
+            <Width>286</Width>
+            <Height>184</Height>
         </TextAreaDef>
 
 
         <HorizontalResizeImageDef>
             <Position>
                 <X>7</X>
-                <Y>220</Y>
+                <Y>219</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
-            <Width>285</Width>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
+            <Width>286</Width>
         </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>15</X>
-                <Y>218</Y>
+                <Y>220</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -122,81 +122,81 @@
 
         <ImageAreaDef>
             <Position>
-                <X>13</X>
-                <Y>239</Y>
+                <X>10</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>47</X>
-                <Y>239</Y>
+                <X>45</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>81</X>
-                <Y>239</Y>
+                <X>80</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
                 <X>115</X>
-                <Y>239</Y>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>149</X>
-                <Y>239</Y>
+                <X>150</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>183</X>
-                <Y>239</Y>
+                <X>185</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>217</X>
-                <Y>239</Y>
+                <X>220</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>251</X>
-                <Y>239</Y>
+                <X>255</X>
+                <Y>241</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <IconDef>
             <ControlId>1010</ControlId>
             <Position>
-                <X>13</X>
-                <Y>239</Y>
+                <X>11</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -213,8 +213,8 @@
         <IconDef>
             <ControlId>1011</ControlId>
             <Position>
-                <X>47</X>
-                <Y>239</Y>
+                <X>46</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -232,7 +232,7 @@
             <ControlId>1012</ControlId>
             <Position>
                 <X>81</X>
-                <Y>239</Y>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -249,8 +249,8 @@
         <IconDef>
             <ControlId>1013</ControlId>
             <Position>
-                <X>115</X>
-                <Y>239</Y>
+                <X>116</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -267,8 +267,8 @@
         <IconDef>
             <ControlId>1014</ControlId>
             <Position>
-                <X>149</X>
-                <Y>239</Y>
+                <X>151</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -285,8 +285,8 @@
         <IconDef>
             <ControlId>1015</ControlId>
             <Position>
-                <X>183</X>
-                <Y>239</Y>
+                <X>186</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -303,8 +303,8 @@
         <IconDef>
             <ControlId>1016</ControlId>
             <Position>
-                <X>217</X>
-                <Y>239</Y>
+                <X>221</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -321,8 +321,8 @@
         <IconDef>
             <ControlId>1017</ControlId>
             <Position>
-                <X>251</X>
-                <Y>239</Y>
+                <X>256</X>
+                <Y>242</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -338,8 +338,8 @@
 
         <LabelDef>
             <Position>
-                <X>9</X>
-                <Y>271</Y>
+                <X>12</X>
+                <Y>280</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -359,31 +359,31 @@
         <StatusBarDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>32</X>
-                <Y>276</Y>
+                <X>40</X>
+                <Y>295</Y>
             </Position>
-            <TemplateName>b_bar_xp2_blue</TemplateName>
+            <TemplateName>tokazerk_xp_level_segments_7</TemplateName>
             <AdapterName>new_quest_exp_coarse</AdapterName>
-            <Width>110</Width>
+            <Width>150</Width>
         </StatusBarDef>
 
 
         <StatusBarDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>33</X>
-                <Y>284</Y>
+                <X>40</X>
+                <Y>280</Y>
             </Position>
-            <TemplateName>b_xp_line_blue</TemplateName>
+            <TemplateName>tokazerk_xp_level_13</TemplateName>
             <AdapterName>new_quest_exp_fine</AdapterName>
-            <Width>106</Width>
+            <Width>148</Width>
         </StatusBarDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>54</X>
-                <Y>290</Y>
+                <X>52</X>
+                <Y>324</Y>
             </Position>
             <TemplateName>mithril_decal</TemplateName>
         </ImageAreaDef>
@@ -391,8 +391,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>99</X>
-                <Y>290</Y>
+                <X>97</X>
+                <Y>324</Y>
             </Position>
             <TemplateName>platinum_decal</TemplateName>
         </ImageAreaDef>
@@ -400,8 +400,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>144</X>
-                <Y>290</Y>
+                <X>142</X>
+                <Y>324</Y>
             </Position>
             <TemplateName>gold_decal</TemplateName>
         </ImageAreaDef>
@@ -409,8 +409,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>189</X>
-                <Y>290</Y>
+                <X>187</X>
+                <Y>324</Y>
             </Position>
             <TemplateName>silver_decal</TemplateName>
         </ImageAreaDef>
@@ -418,17 +418,27 @@
 
         <ImageAreaDef>
             <Position>
-                <X>234</X>
-                <Y>290</Y>
+                <X>232</X>
+                <Y>324</Y>
             </Position>
             <TemplateName>copper_decal</TemplateName>
         </ImageAreaDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>40</X>
+                <Y>306</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
+            <Width>38</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
-                <X>48</X>
-                <Y>300</Y>
+                <X>44</X>
+                <Y>307</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -444,10 +454,20 @@
         </LabelDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>85</X>
+                <Y>306</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
+            <Width>38</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
-                <X>93</X>
-                <Y>300</Y>
+                <X>89</X>
+                <Y>307</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -464,10 +484,20 @@
         </LabelDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>130</X>
+                <Y>306</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
+            <Width>38</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
-                <X>138</X>
-                <Y>300</Y>
+                <X>134</X>
+                <Y>307</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -484,10 +514,20 @@
         </LabelDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>175</X>
+                <Y>306</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
+            <Width>38</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
-                <X>186</X>
-                <Y>300</Y>
+                <X>179</X>
+                <Y>307</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -504,10 +544,20 @@
         </LabelDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>220</X>
+                <Y>306</Y>
+            </Position>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
+            <Width>38</Width>
+        </HorizontalResizeImageDef>
+
+
         <LabelDef>
             <Position>
-                <X>228</X>
-                <Y>300</Y>
+                <X>224</X>
+                <Y>307</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -524,39 +574,20 @@
         </LabelDef>
 
 
-        <LabelDef>
-            <Position>
-                <X>200</X>
-                <Y>316</Y>
-            </Position>
-            <Color>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>95</Width>
-            <Height>15</Height>
-            <MaxCharacters>16</MaxCharacters>
-            <Adapter>new_quest_opt_reward_count</Adapter>
-        </LabelDef>
-
-
         <HorizontalResizeImageDef>
             <Position>
                 <X>7</X>
-                <Y>315</Y>
+                <Y>337</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
-            <Width>285</Width>
+            <TemplateName>tokazerk_hr_normal</TemplateName>
+            <Width>286</Width>
         </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>15</X>
-                <Y>313</Y>
+                <Y>338</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -576,7 +607,7 @@
         <LabelDef>
             <Position>
                 <X>200</X>
-                <Y>313</Y>
+                <Y>338</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -594,81 +625,81 @@
 
         <ImageAreaDef>
             <Position>
-                <X>13</X>
-                <Y>334</Y>
+                <X>10</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>47</X>
-                <Y>334</Y>
+                <X>45</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>81</X>
-                <Y>334</Y>
+                <X>80</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
                 <X>115</X>
-                <Y>334</Y>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>149</X>
-                <Y>334</Y>
+                <X>150</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>183</X>
-                <Y>334</Y>
+                <X>185</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>217</X>
-                <Y>334</Y>
+                <X>220</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <Position>
-                <X>251</X>
-                <Y>334</Y>
+                <X>255</X>
+                <Y>359</Y>
             </Position>
-            <TemplateName>reward_frame_template</TemplateName>
+            <TemplateName>g_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
         <IconDef>
             <ControlId>1018</ControlId>
             <Position>
-                <X>13</X>
-                <Y>334</Y>
+                <X>11</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -686,8 +717,8 @@
         <IconDef>
             <ControlId>1019</ControlId>
             <Position>
-                <X>47</X>
-                <Y>334</Y>
+                <X>46</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -706,7 +737,7 @@
             <ControlId>1020</ControlId>
             <Position>
                 <X>81</X>
-                <Y>334</Y>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -724,8 +755,8 @@
         <IconDef>
             <ControlId>1021</ControlId>
             <Position>
-                <X>115</X>
-                <Y>334</Y>
+                <X>116</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -743,8 +774,8 @@
         <IconDef>
             <ControlId>1022</ControlId>
             <Position>
-                <X>149</X>
-                <Y>334</Y>
+                <X>151</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -762,8 +793,8 @@
         <IconDef>
             <ControlId>1023</ControlId>
             <Position>
-                <X>183</X>
-                <Y>334</Y>
+                <X>186</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -781,8 +812,8 @@
         <IconDef>
             <ControlId>1024</ControlId>
             <Position>
-                <X>217</X>
-                <Y>334</Y>
+                <X>221</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
@@ -800,8 +831,8 @@
         <IconDef>
             <ControlId>1025</ControlId>
             <Position>
-                <X>251</X>
-                <Y>334</Y>
+                <X>256</X>
+                <Y>360</Y>
             </Position>
             <ToolTipID>38</ToolTipID>
             <TemplateName>plain_icon_large</TemplateName>
