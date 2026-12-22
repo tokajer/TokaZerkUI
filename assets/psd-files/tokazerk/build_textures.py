@@ -28,24 +28,37 @@ def border(d,x,y,w,h,c):d.rectangle((x,y,x+w-1,y+h-1),outline=c)
 def tga(p,im):
     px=im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).tobytes('raw','BGRA')
     open(p,'wb').write(struct.pack('<BBBHHBHHHHBB',0,0,2,0,0,0,0,0,*im.size,32,8)+px+bytes(8)+b'TRUEVISION-XFILE.\0')
-def psd(p,a):
+def packbits(row):
+    o=bytearray();i=0;n=len(row)
+    while i<n:
+        j=i+1
+        while j<n and j-i<128 and row[j]==row[i]:j+=1
+        if j-i>1:o+=bytes((257-(j-i),row[i]));i=j;continue
+        while j<n and j-i<128 and (j+1>=n or row[j]!=row[j+1]):j+=1
+        o+=bytes((j-i-1,))+row[i:j];i=j
+    return bytes(o)
+def rle(ch):
+    w,h=ch.size;b=ch.tobytes();return [packbits(b[y*w:y*w+w]) for y in range(h)]
+def psd_rle(rows):return struct.pack(f'>{len(rows)}H',*map(len,rows))+b''.join(rows)
+def psd(p,a,pack=False):
     # unterste Ebene zuerst; zusätzlich ausgeblendete Hilfsebene mit den Zellgrenzen
     guide=Image.new('RGBA',a.size,(0,0,0,0));g=ImageDraw.Draw(guide)
     for x,y,w,h in a.map.values():border(g,x,y,w,h,(255,0,255,255))
     rec=b'';dat=b''
     ls=[(n,i,False) for n,i in a.layers]+[('GUIDE cells (hidden, do not export)',guide,True)]
     for n,i,hid in ls:
-        bb=i.getbbox();c=i.crop(bb);l,t,r,b=bb;ch=c.split();sz=c.size[0]*c.size[1]+2
+        bb=i.getbbox();c=i.crop(bb);l,t,r,b=bb;ch=c.split()
+        data=[b'\0\1'+psd_rle(rle(ch[k])) if pack else b'\0\0'+ch[k].tobytes() for k in(3,0,1,2)]
         rec+=struct.pack('>4iH',t,l,b,r,4)
-        for cid in(-1,0,1,2):rec+=struct.pack('>hI',cid,sz)
+        for cid,d in zip((-1,0,1,2),data):rec+=struct.pack('>hI',cid,len(d))
         nm=n.encode('ascii');ps=bytes([len(nm)])+nm;ps+=bytes(-len(ps)%4)
         ex=struct.pack('>II',0,0)+ps
         rec+=b'8BIMnorm'+bytes([255,0,2 if hid else 0,0])+struct.pack('>I',len(ex))+ex
-        for k in(3,0,1,2):dat+=b'\0\0'+ch[k].tobytes()
+        dat+=b''.join(data)
     li=struct.pack('>h',-len(ls))+rec+dat;li+=bytes(len(li)%2)
     lm=struct.pack('>I',len(li))+li+struct.pack('>I',0)
     f=a.flat();w,h=a.size
-    open(p,'wb').write(b'8BPS'+struct.pack('>H6xHIIHH',1,4,h,w,8,3)+struct.pack('>II',0,0)+struct.pack('>I',len(lm))+lm+b'\0\0'+b''.join(c.tobytes() for c in f.split()))
+    open(p,'wb').write(b'8BPS'+struct.pack('>H6xHIIHH',1,4,h,w,8,3)+struct.pack('>II',0,0)+struct.pack('>I',len(lm))+lm+(b'\0\1'+psd_rle([q for c in f.split() for q in rle(c)]) if pack else b'\0\0'+b''.join(c.tobytes() for c in f.split())))
 
 
 W=(255,255,255)
@@ -125,16 +138,38 @@ R.cell('segment_back7',0,142,15,7);rr(R,'Track',0,142,13,7,2,XP_TRACK)
 for c,(n,fine,coarse) in enumerate(XP):
     R.cell(f'xp_{n}13',c*64,128,62,13);rr(R,'Fill',c*64,128,62,13,4,fine)
     R.cell(f'xp_{n}_segment7',16+c*16,142,15,7);rr(R,'Fill',16+c*16,142,13,7,2,coarse)
+R.cell('light_back21',0,150,62,21);rr(R,'Track',0,150,62,21,4,XP_TRACK)
+# Roter Rahmen im Angriffsmodus (custom2): Stufe 0 leer, Stufe 1 Umriss 3 px um den 200x21-Balken
+A=Atlas('tokazerk_attackmode',(256,64));A.cell('off',0,0,206,27);A.cell('on',0,27,206,27);rr(A,'Outline',0,27,206,27,7,C('FF0000'),2)
 def fill(name,col):
     a=Atlas(name,(64,128));a.L('Fill')
     for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
+    return a
+# HUD-Boegen (float_target_window): 21 Stufen je 40x256, Stufe 0-20 nebeneinander
+def arc_mask(level,right):
+    k=8;m=Image.new('L',(40*k,256*k),0);d=ImageDraw.Draw(m);q=5.25;bot=251-q;top=min(bot,251-12.5*level+q)
+    n=max(1,round((bot-top)*4))
+    for i in range(n+1):
+        y=bot-(bot-top)*i/n;x=10.5+337-(337**2-(y-126)**2)**.5   # Kreisbogen, Radius 337
+        if right:x=41.5-x
+        d.ellipse(((x-q)*k,(y-q)*k,(x+q)*k-1,(y+q)*k-1),fill=255)
+    return m.resize((40,256),Image.Resampling.BOX)
+# Name: Farbe, rechte Seite, Spur auch bei Stufe 0 (Ziel und Mana sind bei 0 unsichtbar)
+HUD={'health':('721010',False,True),'endurance':('1C7507',True,True),'power':('F1D032',True,False),'target':('1F4169',False,False)}
+def hud(name):
+    col,right,empty=HUD[name];a=Atlas('tokazerk_hud_'+name,(1024,256));full=arc_mask(20,right)
+    for n in('Track','Fill'):a.L(n)
+    for i in range(21):
+        a.cell(f'level{i}',i*40,0,40,256)
+        if i or empty:stamp(a,'Track',full,i*40,0,XP_TRACK)
+        if i:stamp(a,'Fill',arc_mask(i,right),i*40,0,C(col))
     return a
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R):
-        tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a);m[a.name]=a.map
+    for a in(F,B,R,A,*map(hud,HUD)):
+        tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
     import glob,os

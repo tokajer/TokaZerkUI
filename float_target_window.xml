@@ -5,95 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <!-- Load Images -->
-
-
-    <Texture>
-        <Name>HUDImages_01</Name>
-        <File>custom/Options/HUD/HUDImages_01.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>HUDImages_02</Name>
-        <File>custom/Options/HUD/HUDImages_02.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>HUDImages_03</Name>
-        <File>custom/Options/HUD/HUDImages_03.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>HUDImages_04</Name>
-        <File>custom/Options/HUD/HUDImages_04.tga</File>
-    </Texture>
-
-
-    <!-- Define Templates -->
-
-
-    <StatusIconTemplate>
-        <Name>StatusIcon_HUDHealth</Name>
-        <TextureName>hudimages_01</TextureName>
-        <TextureStart>
-            <X>1</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>40</Width>
-        <Height>256</Height>
-        <MaxLevels>21</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>StatusIcon_HUDEnd</Name>
-        <TextureName>hudimages_02</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>40</Width>
-        <Height>256</Height>
-        <MaxLevels>21</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>StatusIcon_HUDPwr</Name>
-        <TextureName>hudimages_03</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>40</Width>
-        <Height>256</Height>
-        <MaxLevels>21</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>StatusIcon_HUDHealthTarget</Name>
-        <TextureName>hudimages_04</TextureName>
-        <TextureStart>
-            <X>1</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>40</Width>
-        <Height>256</Height>
-        <MaxLevels>21</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <!-- Define Frames -->
-
-
     <!-- Load Summary Window -->
 
 
@@ -128,7 +39,7 @@
                 <X>-217</X>
                 <Y>-270</Y>
             </Position>
-            <TemplateName>statusicon_hudhealthtarget</TemplateName>
+            <TemplateName>tokazerk_hud_target</TemplateName>
             <AdapterName>summary_target_hits</AdapterName>
         </StatusIconDef>
 
@@ -163,7 +74,7 @@
                 <X>-200</X>
                 <Y>-270</Y>
             </Position>
-            <TemplateName>statusicon_hudhealth</TemplateName>
+            <TemplateName>tokazerk_hud_health</TemplateName>
             <AdapterName>summary_player_hits</AdapterName>
         </StatusIconDef>
 
@@ -197,7 +108,7 @@
                 <X>166</X>
                 <Y>-270</Y>
             </Position>
-            <TemplateName>statusicon_hudend</TemplateName>
+            <TemplateName>tokazerk_hud_endurance</TemplateName>
             <AdapterName>summary_player_end</AdapterName>
         </StatusIconDef>
 
@@ -231,7 +142,7 @@
                 <X>183</X>
                 <Y>-270</Y>
             </Position>
-            <TemplateName>statusicon_hudpwr</TemplateName>
+            <TemplateName>tokazerk_hud_power</TemplateName>
             <AdapterName>summary_player_power</AdapterName>
         </StatusIconDef>
 

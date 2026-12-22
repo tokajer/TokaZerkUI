@@ -3097,4 +3097,128 @@
         </ForegroundOffset>
     </StatusBarTemplate>
 
+    <Texture>
+        <Name>tokazerk_hud_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_hud_health.tga</File>
+    </Texture>
+
+    <StatusIconTemplate>
+        <Name>tokazerk_hud_health</Name>
+        <TextureName>tokazerk_hud_health</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>40</Width>
+        <Height>256</Height>
+        <MaxLevels>21</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+    <Texture>
+        <Name>tokazerk_hud_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_hud_endurance.tga</File>
+    </Texture>
+
+    <StatusIconTemplate>
+        <Name>tokazerk_hud_endurance</Name>
+        <TextureName>tokazerk_hud_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>40</Width>
+        <Height>256</Height>
+        <MaxLevels>21</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+    <Texture>
+        <Name>tokazerk_hud_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_hud_power.tga</File>
+    </Texture>
+
+    <StatusIconTemplate>
+        <Name>tokazerk_hud_power</Name>
+        <TextureName>tokazerk_hud_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>40</Width>
+        <Height>256</Height>
+        <MaxLevels>21</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+    <Texture>
+        <Name>tokazerk_hud_target</Name>
+        <File>custom/assets/tokazerk/tokazerk_hud_target.tga</File>
+    </Texture>
+
+    <StatusIconTemplate>
+        <Name>tokazerk_hud_target</Name>
+        <TextureName>tokazerk_hud_target</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>40</Width>
+        <Height>256</Height>
+        <MaxLevels>21</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_bar_back_light_21</Name>
+        <Height>21</Height>
+        <LeftWidth>4</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>4</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>150</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>150</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>150</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+    <StatusBarTemplate>
+        <Name>tokazerk_target_blue_light_21</Name>
+        <ForegroundHResizeTemplate>tokazerk_target_blue_21_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_light_21</BackgroundHResizeTemplate>
+        <Height>21</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+    <Texture>
+        <Name>tokazerk_attackmode</Name>
+        <File>custom/assets/tokazerk/tokazerk_attackmode.tga</File>
+    </Texture>
+
+    <StatusIconTemplate>
+        <Name>tokazerk_attackmode</Name>
+        <TextureName>tokazerk_attackmode</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>206</Width>
+        <Height>27</Height>
+        <MaxLevels>2</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
 </Root_Element>
