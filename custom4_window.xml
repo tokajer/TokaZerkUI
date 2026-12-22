@@ -17,8 +17,8 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>137</Width>
-        <Height>15</Height>
+        <Width>222</Width>
+        <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -28,438 +28,454 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <FullResizeImageDef>
+        <ImageAreaDef>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>dlg_background_transparent</TemplateName>
-            <Width>102</Width>
-            <Height>15</Height>
-        </FullResizeImageDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>0</X>
-                <Y>3</Y>
-            </Position>
-            <TemplateName>b_status_hold</TemplateName>
+            <TemplateName>tokazerk_status_mez_off</TemplateName>
         </ImageAreaDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_mez</TemplateName>
+            <TemplateName>tokazerk_status_mez</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
+        <ImageAreaDef>
+            <Position>
+                <X>56</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_status_diz_off</TemplateName>
+        </ImageAreaDef>
+
+
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>38</X>
+                <X>56</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_diz</TemplateName>
+            <TemplateName>tokazerk_status_diz</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
+        <ImageAreaDef>
+            <Position>
+                <X>112</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_status_ns_off</TemplateName>
+        </ImageAreaDef>
+
+
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>72</X>
-                <Y>-1</Y>
+                <X>112</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_ns</TemplateName>
+            <TemplateName>tokazerk_status_ns</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
+        <ImageAreaDef>
+            <Position>
+                <X>168</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_status_psn_off</TemplateName>
+        </ImageAreaDef>
+
+
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>103</X>
+                <X>168</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>health_status_psn</TemplateName>
+            <TemplateName>tokazerk_status_psn</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 

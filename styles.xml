@@ -3622,62 +3622,6 @@
     </FullResizeImageTemplate>
 
 
-    <StatusIconTemplate>
-        <Name>health_status_mez</Name>
-        <TextureName>status_effect_icon</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>33</Width>
-        <Height>10</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>health_status_diz</Name>
-        <TextureName>status_effect_icon</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>10</Y>
-        </TextureStart>
-        <Width>30</Width>
-        <Height>10</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>health_status_ns</Name>
-        <TextureName>status_effect_icon</TextureName>
-        <TextureStart>
-            <X>27</X>
-            <Y>30</Y>
-        </TextureStart>
-        <Width>27</Width>
-        <Height>12</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>health_status_psn</Name>
-        <TextureName>status_effect_icon</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>20</Y>
-        </TextureStart>
-        <Width>34</Width>
-        <Height>10</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
     <HorizontalResizeImageTemplate>
         <Name>dialog_inset</Name>
         <Height>16</Height>
@@ -4229,20 +4173,6 @@
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>b_status_hold</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>102</X>
-            <Y>12</Y>
-        </Size>
-        <TopLeft>
-            <X>118</X>
-            <Y>58</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
 
 
     <HorizontalResizeImageTemplate>

@@ -303,12 +303,6 @@
 
 
     <Texture>
-        <Name>status_effect_icon</Name>
-        <File>custom/assets/textures/status_effect_icon.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>knapp</Name>
         <File>custom/assets/textures/knapp.tga</File>
     </Texture>

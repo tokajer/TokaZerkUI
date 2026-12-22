@@ -5,7 +5,7 @@ ACHTUNG: ueberschreibt von Hand geaenderte PSD- und TGA-Dateien gleichen Namens.
 cells.json enthaelt danach Position und Groesse jeder Zelle fuer die XML-Koordinaten.
 """
 import struct,json
-from PIL import Image,ImageDraw,ImageFont
+from PIL import Image,ImageChops,ImageDraw,ImageFont
 def C(h,a=255):h=h.lstrip('#');return tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
 TEAL,TEAL_L=C('38A59D'),C('63C6C9')
 DARK=C('181717',235);EDGE=C('3A4242');BLACK=C('0A0A0A')
@@ -396,18 +396,31 @@ def grouptile():
     for n,x,c in(('hover',3000,SILVER),('pressed',3100,GOLD)):a.cell(n,x,0,93,46);rr(a,'Fill',x,0,93,46,5,W+(28,));rr(a,'Outline',x,0,93,46,5,c,1)
     return a
 # Statussymbole aus den Zauberboegen SPL_0/SPL_400 (dieselben Bilder wie die Zauber im Spiel). Je Zeile ein Zustand,
-# die Spalte ist die Stufe, die der Client meldet (1 bis 4). Oben 18x18 fuer custom1, ab y 72 24x24 fuer custom4
-STATUS=(('mez','SPL_0',49),('diz','SPL_0',94),('psn','SPL_0',86),('ns','SPL_400',20))
+# die Spalte ist die Stufe, die der Client meldet (1 bis 4): mez 1, diz (Krankheit) 2, psn 3, ns 4
+STATUS=(('mez','SPL_0',49,'MEZ','00FFFF'),('diz','SPL_0',94,'DIS','FD8F4D'),('psn','SPL_0',86,'PSN','9BFF85'),('ns','SPL_400',20,'NS','D19DFB'))
+def status_symbol(f,i,z):
+    im=Image.open(f+'.bmp').convert('RGB').crop((i%10*32+3,i//10*32+3,i%10*32+29,i//10*32+29)).convert('RGBA')
+    im.putdata([q[:3]+(min(255,max(0,max(q[:3])-28)*5),) for q in zip(*[iter(im.tobytes())]*4)])
+    im=im.crop(im.getbbox());w,h=im.size;e=max(w,h);sq=Image.new('RGBA',(e,e),(0,0,0,0));sq.paste(im,((e-w)//2,(e-h)//2))
+    return sq.resize((z,z),Image.Resampling.LANCZOS)
 def groupstatus():
-    a=Atlas('tokazerk_group_status',(512,256))
+    a=Atlas('tokazerk_group_status',(512,128))
     for n in('Field','Symbol'):a.L(n)
-    for r,(n,f,i) in enumerate(STATUS):
-        im=Image.open(f+'.bmp').convert('RGB').crop((i%10*32+3,i//10*32+3,i%10*32+29,i//10*32+29)).convert('RGBA')
-        im.putdata([q[:3]+(min(255,max(0,max(q[:3])-28)*5),) for q in zip(*[iter(im.tobytes())]*4)])
-        b=im.getbbox();im=im.crop(b);w,h=im.size;e=max(w,h);sq=Image.new('RGBA',(e,e),(0,0,0,0));sq.paste(im,((e-w)//2,(e-h)//2))
-        for z,oy in((18,0),(24,72)):
-            x=(r+1)*z;y=oy+r*z;a.cell(f'{n}{z}',x,y,z,z);rr(a,'Field',x,y,z,z,4,C('0A0A0A',235))
-            a.L('Symbol')._image.alpha_composite(sq.resize((z-2,z-2),Image.Resampling.LANCZOS),(x+1,y+1))
+    for r,(n,f,i,_,_) in enumerate(STATUS):
+        x=(r+1)*18;y=r*18;a.cell(n,x,y,18,18);rr(a,'Field',x,y,18,18,4,C('0A0A0A',235));a.L('Symbol')._image.alpha_composite(status_symbol(f,i,16),(x+1,y+1))
+    return a
+# Statusfenster (custom4): Kacheln 54x28 mit Symbol und Kuerzel, Rahmen und Schrift in der Spielfarbe des Zustands; ab x 300 dieselben im Ruhezustand
+def statustile():
+    a=Atlas('tokazerk_status',(512,128));ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',10*8)
+    for n in('Field','Outline','Symbol','Text'):a.L(n)
+    for r,(n,f,i,s,c) in enumerate(STATUS):
+        for on,x in((True,(r+1)*54),(False,300)):
+            y=r*30;a.cell(n+('_on' if on else '_off'),x,y,54,28);rr(a,'Field',x,y,54,28,5,C('0A0A0A',235 if on else 150));rr(a,'Outline',x,y,54,28,5,C(c) if on else W+(36,),1)
+            im=status_symbol(f,i,22)
+            if not on:c3=im.split();g=ImageChops.lighter(ImageChops.lighter(c3[0],c3[1]),c3[2]);k=im.getchannel('A');im=Image.merge('RGBA',[g.point(lambda v,q=q:v*q//255) for q in SILVER[:3]]+[k.point(lambda v:v*80//255)])
+            a.L('Symbol')._image.alpha_composite(im,(x+3,y+3))
+            m=Image.new('L',(26*8,28*8),0);ImageDraw.Draw(m).text((13*8,14*8),s,font=ft,fill=255,anchor='mm')
+            stamp(a,'Text',m.resize((26,28),Image.Resampling.BOX),x+26,y,C(c) if on else SILVER[:3]+(110,))
     return a
 # Kleinteile, die frueher aus den ghost-Texturen kamen: Muenzen, Gruppenpunkte der Karte, Verschiebegriff, Eckwinkel, leeres Feld
 def parts():
@@ -435,7 +448,7 @@ BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('P
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),grouptile(),groupstatus(),*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),grouptile(),groupstatus(),statustile(),*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
