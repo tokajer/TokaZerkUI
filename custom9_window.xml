@@ -8,17 +8,17 @@
     <WindowTemplate>
         <Name>custom9_window</Name>
         <WindowId>custom9_window</WindowId>
-        <CloseButton>false</CloseButton>
-        <MoveButton>false</MoveButton>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
         <BottomRightResizeButton>false</BottomRightResizeButton>
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>0</TitleWidth>
-        <TitleHeight>0</TitleHeight>
-        <Width>252</Width>
-        <Height>28</Height>
+        <TitleWidth>240</TitleWidth>
+        <TitleHeight>18</TitleHeight>
+        <Width>240</Width>
+        <Height>90</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -28,130 +28,81 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <ButtonDef>
-            <ControlId>rw</ControlId>
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_daoc</TemplateName>
-            <OnClickEvent>ShowWarMap</OnClickEvent>
-        </ButtonDef>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>240</Width>
+            <Height>90</Height>
+        </FullResizeImageDef>
 
 
-        <ButtonDef>
-            <ControlId>map</ControlId>
+        <HorizontalResizeImageDef>
             <Position>
-                <X>56</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_map</TemplateName>
-            <OnClickEvent>ToggleMap</OnClickEvent>
-        </ButtonDef>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>240</Width>
+        </HorizontalResizeImageDef>
 
 
-        <ButtonDef>
-            <ControlId>bonuses</ControlId>
+        <FullResizeImageDef>
             <Position>
-                <X>84</X>
-                <Y>0</Y>
+                <X>8</X>
+                <Y>34</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>224</Width>
+            <Height>48</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
-                <TopLeft>true</TopLeft>
+                <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>tokazerk_icon_bonuses</TemplateName>
-            <OnClickEvent>ToggleBonuses</OnClickEvent>
-        </ButtonDef>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>240</Width>
+            <Height>16</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>FREE</Data>
+        </LabelDef>
 
 
-        <ButtonDef>
-            <ControlId>journal</ControlId>
+        <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>0</Y>
+                <X>0</X>
+                <Y>51</Y>
             </Position>
             <Alignment>
-                <TopLeft>true</TopLeft>
+                <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>tokazerk_icon_journal</TemplateName>
-            <OnClickEvent>Journal</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>mljournal</ControlId>
-            <Position>
-                <X>140</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_mljournal</TemplateName>
-            <OnClickEvent>ToggleCustom14</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>clock</ControlId>
-            <Position>
-                <X>168</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_clock</TemplateName>
-            <OnClickEvent>ToggleClock</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>PhioenixInfo</ControlId>
-            <Position>
-                <X>196</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_friends</TemplateName>
-            <OnClickEvent>ToggleCustom19</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>command</ControlId>
-            <Position>
-                <X>224</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_command</TemplateName>
-            <OnClickEvent>ToggleCommandWindow</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>warmap</ControlId>
-            <Position>
-                <X>28</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_realmwar</TemplateName>
-            <OnClickEvent>Realm</OnClickEvent>
-        </ButtonDef>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>240</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Placeholder: custom9_window.xml</Data>
+        </LabelDef>
 
 
     </WindowTemplate>

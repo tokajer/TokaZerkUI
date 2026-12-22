@@ -324,7 +324,7 @@
         <HorizontalResizeButtonDef>
             <Position><X>155</X><Y>182</Y></Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>TOOLBAR</Label>
+            <Label>FREE</Label>
             <Width>125</Width>
             <OnClickEvent>ToggleCustom9</OnClickEvent>
         </HorizontalResizeButtonDef>

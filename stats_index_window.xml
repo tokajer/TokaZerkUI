@@ -164,7 +164,7 @@
 
 
         <ButtonDef>
-            <ControlId>ghost toolbar</ControlId>
+            <ControlId>FREE</ControlId>
             <Position>
                 <X>8</X>
                 <Y>0</Y>
@@ -172,7 +172,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_index_t</TemplateName>
+            <TemplateName>tokazerk_index_f</TemplateName>
             <OnClickEvent>ToggleCustom9</OnClickEvent>
         </ButtonDef>
 

@@ -232,7 +232,13 @@ def icons():
     for i,n in enumerate(IDX):
         for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,(196,0)),('selected',GOLD,(168,0)),('selected_hover',GOLD,(196,0)))):
             put(f'index_{n}_{st}',i*28,r*28,28,cut(i*28,0,28),c,ring)
-    for i,(n,x) in enumerate((('t',78),('g',93))):
+    # F = freier Platz (custom9), gezeichnet wie das G daneben
+    f=Image.new('L',(14,14),0);ImageDraw.Draw(f).text((7,7),'F',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',13),fill=255,anchor='mm')
+    for y,c,ring in((0,SILVER,None),(16,GOLD,(108,95))):
+        I.cell('index_f_'+('hover' if ring else 'normal'),176,y,14,14)
+        if ring:I.L('Ring')._image.paste(cut(*ring,14),(176,y))
+        I.L('Icon')._image.paste(c[:3]+(255,),(176,y),f)
+    for i,(n,x) in enumerate((('g',93),),1):
         put(f'index_{n}_normal',176+i*16,0,14,cut(x,95,14),SILVER,None)
         put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),GOLD,(108,95))
     for i,(n,x,y) in enumerate(BAR):

@@ -3871,7 +3871,7 @@
 
 
     <ButtonTemplate>
-        <Name>tokazerk_index_t</Name>
+        <Name>tokazerk_index_f</Name>
         <Size>
             <X>14</X>
             <Y>14</Y>
