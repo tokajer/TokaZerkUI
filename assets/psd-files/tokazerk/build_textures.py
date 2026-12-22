@@ -144,6 +144,22 @@ for c,st in enumerate(ST):btn('button76x24',c*78,218,76,24,st)
 for c,(st,col) in enumerate((('normal','CCCDD2'),('hover','DFDFE4'))):
     x=260+c*20;B.cell(f'check16_silver_{st}',x,192,16,16);rr(B,'Accent',x+2,194,12,12,2,C(col));poly(B,'Icons',x,192,16,((.27,.52),(.43,.68),(.74,.33)),C('121212'),1.6)
 
+# Kontextmenues und Chat: Hover-Zeile, Pfeil, Haken (Silber), Symbole fuer Kanal und Emotes
+B.cell('menu_hover',312,218,62,16);rr(B,'State layer',312,218,62,16,3,W+(34,))
+B.cell('menu_normal',312,236,62,16)  # bewusst leer: durchsichtiges Normal-Bild der Menuezeile
+B.cell('menu_arrow',424,218,8,16);poly(B,'Icons',420,218,16,IC['right'][0],W+(190,),1.5)
+B.cell('menu_check',434,218,10,14);poly(B,'Icons',434,220,10,((.12,.5),(.4,.78),(.88,.22)),C('CCCDD2'),1.6)
+def icon(n,x,draw):
+    B.cell(n,x,218,20,20);k=8;m=Image.new('L',(20*k,20*k),0);draw(ImageDraw.Draw(m),k);stamp(B,'Icons',m.resize((20,20),Image.Resampling.BOX),x,218,W+(200,))
+def _bubble(d,k):
+    d.polygon([(6*k,13*k),(6*k,17.5*k),(11*k,13*k)],fill=255);d.rounded_rectangle((3*k,4*k,17*k,14*k),3*k,fill=255)
+    for i in(7,10,13):d.ellipse(((i-1)*k,8*k,(i+1)*k,10*k),fill=0)
+def _smile(d,k):
+    d.ellipse((3*k,3*k,17*k,17*k),fill=255);d.ellipse((4.4*k,4.4*k,15.6*k,15.6*k),fill=0)
+    for i in(7.6,12.4):d.ellipse(((i-1)*k,7.2*k,(i+1)*k,9.2*k),fill=255)
+    d.arc((6.6*k,7*k,13.4*k,13.8*k),20,160,fill=255,width=round(1.4*k))
+icon('chat_channel',380,_bubble);icon('chat_emote',402,_smile)
+
 HS=(9,11,13,17,19,21,23)
 def ys():
     y=0

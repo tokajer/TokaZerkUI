@@ -10,14 +10,14 @@
 
     <ImageAreaTemplate>
         <Name>arrow</Name>
-        <TextureName>page3</TextureName>
+        <TextureName>tokazerk_buttons</TextureName>
         <Size>
             <X>8</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>92</X>
-            <Y>133</Y>
+            <X>424</X>
+            <Y>218</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -27,14 +27,14 @@
 
     <ImageAreaTemplate>
         <Name>check_mark</Name>
-        <TextureName>navigation</TextureName>
+        <TextureName>tokazerk_buttons</TextureName>
         <Size>
             <X>10</X>
             <Y>14</Y>
         </Size>
         <TopLeft>
-            <X>144</X>
-            <Y>43</Y>
+            <X>434</X>
+            <Y>218</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -131,8 +131,8 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>139</Width>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>136</Width>
             <Height>155</Height>
         </FullResizeImageDef>
 
@@ -143,9 +143,9 @@
                 <X>3</X>
                 <Y>3</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Message &amp; Channel</Label>
-            <Width>135</Width>
+            <Width>130</Width>
             <OnClickEvent>ContextOnMessageAndChannel</OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -171,7 +171,7 @@
                 <Y>22</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
@@ -203,7 +203,7 @@
                 <Y>41</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
@@ -235,7 +235,7 @@
                 <Y>60</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
@@ -267,7 +267,7 @@
                 <Y>79</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
@@ -298,7 +298,7 @@
                 <X>3</X>
                 <Y>98</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>New Window</Label>
             <Width>130</Width>
             <OnClickEvent>ContextOnAddChatWindow</OnClickEvent>
@@ -325,7 +325,7 @@
                 <X>3</X>
                 <Y>117</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Delete Window</Label>
             <Width>130</Width>
             <OnClickEvent>ContextOnDeleteChatWindow</OnClickEvent>
@@ -352,7 +352,7 @@
                 <X>3</X>
                 <Y>136</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Rename Window</Label>
             <Width>130</Width>
             <OnClickEvent>ContextOnRenameChatWindow</OnClickEvent>
@@ -397,7 +397,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>136</Width>
             <Height>136</Height>
         </FullResizeImageDef>
@@ -409,9 +409,9 @@
                 <X>3</X>
                 <Y>3</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Message &amp; Channel</Label>
-            <Width>135</Width>
+            <Width>130</Width>
             <OnClickEvent>ContextOnMessageAndChannel</OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -437,8 +437,8 @@
                 <Y>22</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
-            <Width>135</Width>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
+            <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
                 <Y>0</Y>
@@ -469,8 +469,8 @@
                 <Y>41</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
-            <Width>135</Width>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
+            <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
                 <Y>0</Y>
@@ -501,8 +501,8 @@
                 <Y>60</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
-            <Width>135</Width>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
+            <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
                 <Y>0</Y>
@@ -533,8 +533,8 @@
                 <Y>79</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
-            <Width>135</Width>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
+            <Width>130</Width>
             <ImageOffset>
                 <X>90</X>
                 <Y>0</Y>
@@ -564,9 +564,9 @@
                 <X>3</X>
                 <Y>98</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Delete Window</Label>
-            <Width>135</Width>
+            <Width>130</Width>
             <OnClickEvent>ContextOnDeleteChatWindow</OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -591,9 +591,9 @@
                 <X>3</X>
                 <Y>117</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Rename Window</Label>
-            <Width>135</Width>
+            <Width>130</Width>
             <OnClickEvent>ContextOnRenameChatWindow</OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -636,7 +636,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>106</Width>
             <Height>116</Height>
         </FullResizeImageDef>
@@ -648,7 +648,7 @@
                 <X>3</X>
                 <Y>3</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Message &amp; Channel</Label>
             <Width>100</Width>
             <OnClickEvent>ContextOnMessageAndChannel</OnClickEvent>
@@ -676,7 +676,7 @@
                 <Y>22</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -708,7 +708,7 @@
                 <Y>41</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -740,7 +740,7 @@
                 <Y>60</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -772,7 +772,7 @@
                 <Y>79</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -803,7 +803,7 @@
                 <X>3</X>
                 <Y>97</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>New Window</Label>
             <Width>100</Width>
             <OnClickEvent>ContextOnAddChatWindow</OnClickEvent>
@@ -848,7 +848,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>106</Width>
             <Height>98</Height>
         </FullResizeImageDef>
@@ -860,7 +860,7 @@
                 <X>3</X>
                 <Y>3</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>Message &amp; Channel</Label>
             <Width>100</Width>
             <OnClickEvent>ContextOnMessageAndChannel</OnClickEvent>
@@ -888,7 +888,7 @@
                 <Y>22</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -920,7 +920,7 @@
                 <Y>41</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -952,7 +952,7 @@
                 <Y>60</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -984,7 +984,7 @@
                 <Y>79</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>100</Width>
             <ImageOffset>
                 <X>90</X>
@@ -1033,7 +1033,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>96</Width>
             <Height>22</Height>
         </FullResizeImageDef>
@@ -1046,7 +1046,7 @@
                 <Y>3</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>90</Width>
             <ImageOffset>
                 <X>80</X>
@@ -1095,7 +1095,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>96</Width>
             <Height>41</Height>
         </FullResizeImageDef>
@@ -1108,7 +1108,7 @@
                 <Y>3</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>90</Width>
             <ImageOffset>
                 <X>80</X>
@@ -1140,7 +1140,7 @@
                 <Y>22</Y>
             </Position>
             <ImageAreaTemplateName>arrow</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>90</Width>
             <ImageOffset>
                 <X>80</X>
@@ -1192,7 +1192,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>25</Width>
             <Height>160</Height>
         </FullResizeImageDef>
@@ -1268,7 +1268,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>25</Width>
             <Height>160</Height>
         </FullResizeImageDef>
@@ -1344,7 +1344,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>44</Width>
             <Height>184</Height>
         </FullResizeImageDef>
@@ -1360,7 +1360,7 @@
                 <Y>3</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1395,7 +1395,7 @@
                 <Y>21</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1430,7 +1430,7 @@
                 <Y>39</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1465,7 +1465,7 @@
                 <Y>57</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1500,7 +1500,7 @@
                 <Y>75</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1535,7 +1535,7 @@
                 <Y>93</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1570,7 +1570,7 @@
                 <Y>111</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1605,7 +1605,7 @@
                 <Y>129</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1640,7 +1640,7 @@
                 <Y>147</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1675,7 +1675,7 @@
                 <Y>165</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>38</Width>
             <ImageOffset>
                 <X>19</X>
@@ -1724,7 +1724,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tool_tip_background</TemplateName>
             <Width>95</Width>
             <Height>148</Height>
         </FullResizeImageDef>
@@ -1740,7 +1740,7 @@
                 <Y>3</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1775,7 +1775,7 @@
                 <Y>21</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1810,7 +1810,7 @@
                 <Y>39</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1830,7 +1830,7 @@
                 <X>4</X>
                 <Y>56</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>87</Width>
         </HorizontalResizeImageDef>
 
@@ -1845,7 +1845,7 @@
                 <Y>57</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1880,7 +1880,7 @@
                 <Y>75</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1915,7 +1915,7 @@
                 <Y>93</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1950,7 +1950,7 @@
                 <Y>111</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>
@@ -1985,7 +1985,7 @@
                 <Y>129</Y>
             </Position>
             <ImageAreaTemplateName>check_mark</ImageAreaTemplateName>
-            <HRButtonTemplateName>context_hr_button_wtext</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>89</Width>
             <ImageOffset>
                 <X>74</X>

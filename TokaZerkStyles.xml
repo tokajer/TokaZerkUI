@@ -3741,4 +3741,87 @@
         </Texture>
     </ButtonTemplate>
 
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_menu_hover</Name>
+        <Height>16</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>312</X>
+                <Y>218</Y>
+            </Left>
+            <Repeat>
+                <X>317</X>
+                <Y>218</Y>
+            </Repeat>
+            <Right>
+                <X>369</X>
+                <Y>218</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_menu_normal</Name>
+        <Height>16</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>312</X>
+                <Y>236</Y>
+            </Left>
+            <Repeat>
+                <X>317</X>
+                <Y>236</Y>
+            </Repeat>
+            <Right>
+                <X>369</X>
+                <Y>236</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+    <HorizontalResizeButtonTemplate>
+        <Name>tokazerk_menu_button</Name>
+        <Height>16</Height>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Normal>tokazerk_menu_normal</Normal>
+        <Pressed>tokazerk_menu_hover</Pressed>
+        <NormalHighlit>tokazerk_menu_hover</NormalHighlit>
+        <PressedHighlit>tokazerk_menu_hover</PressedHighlit>
+        <Disabled>tokazerk_menu_normal</Disabled>
+</HorizontalResizeButtonTemplate>
+
 </Root_Element>

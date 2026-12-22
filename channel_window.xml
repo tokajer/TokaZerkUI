@@ -34,8 +34,8 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>95</Width>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>93</Width>
             <Height>212</Height>
         </FullResizeImageDef>
 
@@ -49,9 +49,9 @@
                 <X>3</X>
                 <Y>3</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/say</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -76,9 +76,9 @@
                 <X>3</X>
                 <Y>22</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/emote</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -103,9 +103,9 @@
                 <X>3</X>
                 <Y>41</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/broadcast</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -130,9 +130,9 @@
                 <X>3</X>
                 <Y>60</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/group</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -157,9 +157,9 @@
                 <X>3</X>
                 <Y>79</Y>
             </Position>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/guild</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -185,9 +185,9 @@
                 <Y>98</Y>
             </Position>
             <ToolTipID>158</ToolTipID>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/osend</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -213,9 +213,9 @@
                 <Y>117</Y>
             </Position>
             <ToolTipID>159</ToolTipID>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/asend</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -241,9 +241,9 @@
                 <Y>136</Y>
             </Position>
             <ToolTipID>160</ToolTipID>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/chat</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -269,9 +269,9 @@
                 <Y>155</Y>
             </Position>
             <ToolTipID>161</ToolTipID>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/bchat</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -297,9 +297,9 @@
                 <Y>174</Y>
             </Position>
             <ToolTipID>162</ToolTipID>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/send</Label>
-            <Width>90</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>
@@ -325,9 +325,9 @@
                 <Y>193</Y>
             </Position>
             <ToolTipID>163</ToolTipID>
-            <TemplateName>context_hr_button_wtext</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label>/advice</Label>
-            <Width>80</Width>
+            <Width>87</Width>
             <OnClickEvent></OnClickEvent>
             <LabelAlignment>
                 <CenterVertically>true</CenterVertically>

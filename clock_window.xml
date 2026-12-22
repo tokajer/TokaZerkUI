@@ -18,7 +18,7 @@
         <TitleWidth>200</TitleWidth>
         <TitleHeight>1</TitleHeight>
         <Width>200</Width>
-        <Height>15</Height>
+        <Height>20</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -33,16 +33,16 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>dlg_background_transparent</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
-            <Height>16</Height>
+            <Height>20</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>0</X>
-                <Y>2</Y>
+                <X>4</X>
+                <Y>3</Y>
             </Position>
             <Alignment>
                 <OffsetRight>true</OffsetRight>
@@ -64,13 +64,13 @@
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>2</Y>
+                <X>8</X>
+                <Y>3</Y>
             </Position>
             <Color>
-                <R>255</R>
-                <G>153</G>
-                <B>0</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>

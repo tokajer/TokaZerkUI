@@ -16,9 +16,9 @@
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>333</TitleWidth>
-        <TitleHeight>50</TitleHeight>
+        <TitleHeight>26</TitleHeight>
         <Width>333</Width>
-        <Height>436</Height>
+        <Height>432</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -43,8 +43,37 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>333</Width>
-            <Height>436</Height>
+            <Height>432</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>333</Width>
+        </HorizontalResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>14</X>
+                <Y>6</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>293</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>MESSAGES &amp; CHANNELS</Data>
+        </LabelDef>
 
 
         <!-- Interior -->
@@ -56,15 +85,15 @@
         <FullResizeImageDef>
             <Position>
                 <X>19</X>
-                <Y>59</Y>
+                <Y>51</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>145</Width>
-            <Height>283</Height>
+            <Height>279</Height>
         </FullResizeImageDef>
 
 
@@ -74,15 +103,15 @@
         <FullResizeImageDef>
             <Position>
                 <X>169</X>
-                <Y>59</Y>
+                <Y>51</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>145</Width>
-            <Height>283</Height>
+            <Height>279</Height>
         </FullResizeImageDef>
 
 
@@ -91,15 +120,15 @@
 
         <FullResizeImageDef>
             <Position>
-                <X>27</X>
-                <Y>346</Y>
+                <X>19</X>
+                <Y>338</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>278</Width>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>295</Width>
             <Height>48</Height>
         </FullResizeImageDef>
 
@@ -107,26 +136,7 @@
         <!-- Title -->
 
 
-        <LabelDef>
-            <Position>
-                <X>0</X>
-                <Y>16</Y>
-            </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
-            <Color>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>312</Width>
-            <Height>16</Height>
-            <MaxCharacters>128</MaxCharacters>
-            <Data>MESSAGES &amp; CHANNELS</Data>
-        </LabelDef>
+
 
 
         <!-- System Title -->
@@ -135,7 +145,7 @@
         <LabelDef>
             <Position>
                 <X>19</X>
-                <Y>46</Y>
+                <Y>34</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -157,7 +167,7 @@
         <LabelDef>
             <Position>
                 <X>169</X>
-                <Y>46</Y>
+                <Y>34</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -176,11 +186,11 @@
         <ButtonDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>104</X>
-                <Y>398</Y>
+                <X>86</X>
+                <Y>396</Y>
             </Position>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
-            <Label>Accept</Label>
+            <TemplateName>tokazerk_button_76x24</TemplateName>
+            <Label>ACCEPT</Label>
         </ButtonDef>
 
 
@@ -188,10 +198,10 @@
             <ControlId>2001</ControlId>
             <Position>
                 <X>170</X>
-                <Y>398</Y>
+                <Y>396</Y>
             </Position>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
-            <Label>Cancel</Label>
+            <TemplateName>tokazerk_button_76x24</TemplateName>
+            <Label>CANCEL</Label>
         </ButtonDef>
 
 
@@ -202,7 +212,7 @@
             <ControlId>2003</ControlId>
             <Position>
                 <X>26</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -224,7 +234,7 @@
             <ControlId>4000</ControlId>
             <Position>
                 <X>38</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_0</ColorAdapter>
@@ -235,7 +245,7 @@
             <ControlId>4000</ControlId>
             <Position>
                 <X>37</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -245,7 +255,7 @@
             <ControlId>4001</ControlId>
             <Position>
                 <X>58</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_1</ColorAdapter>
@@ -256,7 +266,7 @@
             <ControlId>4001</ControlId>
             <Position>
                 <X>57</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -266,7 +276,7 @@
             <ControlId>4002</ControlId>
             <Position>
                 <X>78</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_2</ColorAdapter>
@@ -277,7 +287,7 @@
             <ControlId>4002</ControlId>
             <Position>
                 <X>77</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -287,7 +297,7 @@
             <ControlId>4003</ControlId>
             <Position>
                 <X>98</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_3</ColorAdapter>
@@ -298,7 +308,7 @@
             <ControlId>4003</ControlId>
             <Position>
                 <X>97</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -308,7 +318,7 @@
             <ControlId>4004</ControlId>
             <Position>
                 <X>118</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_4</ColorAdapter>
@@ -319,7 +329,7 @@
             <ControlId>4004</ControlId>
             <Position>
                 <X>117</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -329,7 +339,7 @@
             <ControlId>4005</ControlId>
             <Position>
                 <X>138</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_5</ColorAdapter>
@@ -340,7 +350,7 @@
             <ControlId>4005</ControlId>
             <Position>
                 <X>137</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -350,7 +360,7 @@
             <ControlId>4006</ControlId>
             <Position>
                 <X>158</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_6</ColorAdapter>
@@ -361,7 +371,7 @@
             <ControlId>4006</ControlId>
             <Position>
                 <X>157</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -371,7 +381,7 @@
             <ControlId>4007</ControlId>
             <Position>
                 <X>178</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_7</ColorAdapter>
@@ -382,7 +392,7 @@
             <ControlId>4007</ControlId>
             <Position>
                 <X>177</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -392,7 +402,7 @@
             <ControlId>4008</ControlId>
             <Position>
                 <X>198</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_8</ColorAdapter>
@@ -403,7 +413,7 @@
             <ControlId>4008</ControlId>
             <Position>
                 <X>197</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -413,7 +423,7 @@
             <ControlId>4009</ControlId>
             <Position>
                 <X>218</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_9</ColorAdapter>
@@ -424,7 +434,7 @@
             <ControlId>4009</ControlId>
             <Position>
                 <X>217</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -434,7 +444,7 @@
             <ControlId>4010</ControlId>
             <Position>
                 <X>238</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_10</ColorAdapter>
@@ -445,7 +455,7 @@
             <ControlId>4010</ControlId>
             <Position>
                 <X>237</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -455,7 +465,7 @@
             <ControlId>4011</ControlId>
             <Position>
                 <X>258</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_11</ColorAdapter>
@@ -466,7 +476,7 @@
             <ControlId>4011</ControlId>
             <Position>
                 <X>257</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -476,7 +486,7 @@
             <ControlId>4012</ControlId>
             <Position>
                 <X>278</X>
-                <Y>351</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_12</ColorAdapter>
@@ -487,7 +497,7 @@
             <ControlId>4012</ControlId>
             <Position>
                 <X>277</X>
-                <Y>350</Y>
+                <Y>342</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -500,7 +510,7 @@
             <ControlId>4013</ControlId>
             <Position>
                 <X>38</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_13</ColorAdapter>
@@ -511,7 +521,7 @@
             <ControlId>4013</ControlId>
             <Position>
                 <X>37</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -521,7 +531,7 @@
             <ControlId>4014</ControlId>
             <Position>
                 <X>58</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_14</ColorAdapter>
@@ -532,7 +542,7 @@
             <ControlId>4014</ControlId>
             <Position>
                 <X>57</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -542,7 +552,7 @@
             <ControlId>4015</ControlId>
             <Position>
                 <X>78</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_15</ColorAdapter>
@@ -553,7 +563,7 @@
             <ControlId>4015</ControlId>
             <Position>
                 <X>77</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -563,7 +573,7 @@
             <ControlId>4016</ControlId>
             <Position>
                 <X>98</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_16</ColorAdapter>
@@ -574,7 +584,7 @@
             <ControlId>4016</ControlId>
             <Position>
                 <X>97</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -584,7 +594,7 @@
             <ControlId>4017</ControlId>
             <Position>
                 <X>118</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_17</ColorAdapter>
@@ -595,7 +605,7 @@
             <ControlId>4017</ControlId>
             <Position>
                 <X>117</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -605,7 +615,7 @@
             <ControlId>4018</ControlId>
             <Position>
                 <X>138</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_18</ColorAdapter>
@@ -616,7 +626,7 @@
             <ControlId>4018</ControlId>
             <Position>
                 <X>137</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -626,7 +636,7 @@
             <ControlId>4019</ControlId>
             <Position>
                 <X>158</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_19</ColorAdapter>
@@ -637,7 +647,7 @@
             <ControlId>4019</ControlId>
             <Position>
                 <X>157</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -647,7 +657,7 @@
             <ControlId>4020</ControlId>
             <Position>
                 <X>178</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_20</ColorAdapter>
@@ -658,7 +668,7 @@
             <ControlId>4020</ControlId>
             <Position>
                 <X>177</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -668,7 +678,7 @@
             <ControlId>4021</ControlId>
             <Position>
                 <X>198</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_21</ColorAdapter>
@@ -679,7 +689,7 @@
             <ControlId>4021</ControlId>
             <Position>
                 <X>197</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -689,7 +699,7 @@
             <ControlId>4022</ControlId>
             <Position>
                 <X>218</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_22</ColorAdapter>
@@ -700,7 +710,7 @@
             <ControlId>4022</ControlId>
             <Position>
                 <X>217</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -710,7 +720,7 @@
             <ControlId>4023</ControlId>
             <Position>
                 <X>238</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_23</ColorAdapter>
@@ -721,7 +731,7 @@
             <ControlId>4023</ControlId>
             <Position>
                 <X>237</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -731,7 +741,7 @@
             <ControlId>4024</ControlId>
             <Position>
                 <X>258</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_24</ColorAdapter>
@@ -742,7 +752,7 @@
             <ControlId>4024</ControlId>
             <Position>
                 <X>257</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -752,7 +762,7 @@
             <ControlId>4025</ControlId>
             <Position>
                 <X>278</X>
-                <Y>371</Y>
+                <Y>363</Y>
             </Position>
             <TemplateName>color_button</TemplateName>
             <ColorAdapter>index_color_25</ColorAdapter>
@@ -763,7 +773,7 @@
             <ControlId>4025</ControlId>
             <Position>
                 <X>277</X>
-                <Y>370</Y>
+                <Y>362</Y>
             </Position>
             <TemplateName>color_highlight_button</TemplateName>
         </ButtonDef>
@@ -779,9 +789,9 @@
             <ControlId>3016</ControlId>
             <Position>
                 <X>27</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -792,9 +802,9 @@
             <ControlId>3017</ControlId>
             <Position>
                 <X>27</X>
-                <Y>83</Y>
+                <Y>75</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -805,9 +815,9 @@
             <ControlId>3018</ControlId>
             <Position>
                 <X>27</X>
-                <Y>100</Y>
+                <Y>92</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -818,9 +828,9 @@
             <ControlId>3019</ControlId>
             <Position>
                 <X>27</X>
-                <Y>117</Y>
+                <Y>109</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -831,9 +841,9 @@
             <ControlId>3020</ControlId>
             <Position>
                 <X>27</X>
-                <Y>134</Y>
+                <Y>126</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -844,9 +854,9 @@
             <ControlId>3021</ControlId>
             <Position>
                 <X>27</X>
-                <Y>151</Y>
+                <Y>143</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -857,9 +867,9 @@
             <ControlId>3022</ControlId>
             <Position>
                 <X>27</X>
-                <Y>168</Y>
+                <Y>160</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -870,9 +880,9 @@
             <ControlId>3023</ControlId>
             <Position>
                 <X>27</X>
-                <Y>185</Y>
+                <Y>177</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -883,9 +893,9 @@
             <ControlId>3024</ControlId>
             <Position>
                 <X>27</X>
-                <Y>202</Y>
+                <Y>194</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -896,9 +906,9 @@
             <ControlId>3025</ControlId>
             <Position>
                 <X>27</X>
-                <Y>219</Y>
+                <Y>211</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -909,9 +919,9 @@
             <ControlId>3026</ControlId>
             <Position>
                 <X>27</X>
-                <Y>236</Y>
+                <Y>228</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -922,9 +932,9 @@
             <ControlId>3027</ControlId>
             <Position>
                 <X>27</X>
-                <Y>253</Y>
+                <Y>245</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -935,9 +945,9 @@
             <ControlId>3028</ControlId>
             <Position>
                 <X>27</X>
-                <Y>270</Y>
+                <Y>262</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -948,9 +958,9 @@
             <ControlId>3029</ControlId>
             <Position>
                 <X>27</X>
-                <Y>287</Y>
+                <Y>279</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -961,9 +971,9 @@
             <ControlId>3030</ControlId>
             <Position>
                 <X>27</X>
-                <Y>304</Y>
+                <Y>296</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -974,9 +984,9 @@
             <ControlId>3031</ControlId>
             <Position>
                 <X>27</X>
-                <Y>321</Y>
+                <Y>313</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -990,9 +1000,9 @@
             <ControlId>1016</ControlId>
             <Position>
                 <X>27</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1005,7 +1015,7 @@
             <ControlId>5016</ControlId>
             <Position>
                 <X>48</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1025,9 +1035,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>81</Y>
+                <Y>73</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1036,9 +1046,9 @@
             <ControlId>1017</ControlId>
             <Position>
                 <X>27</X>
-                <Y>83</Y>
+                <Y>75</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1051,7 +1061,7 @@
             <ControlId>5017</ControlId>
             <Position>
                 <X>48</X>
-                <Y>83</Y>
+                <Y>75</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1071,9 +1081,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>98</Y>
+                <Y>90</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1082,9 +1092,9 @@
             <ControlId>1018</ControlId>
             <Position>
                 <X>27</X>
-                <Y>100</Y>
+                <Y>92</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1097,7 +1107,7 @@
             <ControlId>5018</ControlId>
             <Position>
                 <X>48</X>
-                <Y>100</Y>
+                <Y>92</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1117,9 +1127,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>115</Y>
+                <Y>107</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1128,9 +1138,9 @@
             <ControlId>1019</ControlId>
             <Position>
                 <X>27</X>
-                <Y>117</Y>
+                <Y>109</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1143,7 +1153,7 @@
             <ControlId>5019</ControlId>
             <Position>
                 <X>48</X>
-                <Y>117</Y>
+                <Y>109</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1163,9 +1173,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>132</Y>
+                <Y>124</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1174,9 +1184,9 @@
             <ControlId>1020</ControlId>
             <Position>
                 <X>27</X>
-                <Y>134</Y>
+                <Y>126</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1189,7 +1199,7 @@
             <ControlId>5020</ControlId>
             <Position>
                 <X>48</X>
-                <Y>134</Y>
+                <Y>126</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1209,9 +1219,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>149</Y>
+                <Y>141</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1220,9 +1230,9 @@
             <ControlId>1021</ControlId>
             <Position>
                 <X>27</X>
-                <Y>151</Y>
+                <Y>143</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1235,7 +1245,7 @@
             <ControlId>5021</ControlId>
             <Position>
                 <X>48</X>
-                <Y>151</Y>
+                <Y>143</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1255,9 +1265,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>166</Y>
+                <Y>158</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1266,9 +1276,9 @@
             <ControlId>1022</ControlId>
             <Position>
                 <X>27</X>
-                <Y>168</Y>
+                <Y>160</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1281,7 +1291,7 @@
             <ControlId>5022</ControlId>
             <Position>
                 <X>48</X>
-                <Y>168</Y>
+                <Y>160</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1301,9 +1311,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>183</Y>
+                <Y>175</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1312,9 +1322,9 @@
             <ControlId>1023</ControlId>
             <Position>
                 <X>27</X>
-                <Y>185</Y>
+                <Y>177</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1327,7 +1337,7 @@
             <ControlId>5023</ControlId>
             <Position>
                 <X>48</X>
-                <Y>185</Y>
+                <Y>177</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1347,9 +1357,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>200</Y>
+                <Y>192</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1358,9 +1368,9 @@
             <ControlId>1024</ControlId>
             <Position>
                 <X>27</X>
-                <Y>202</Y>
+                <Y>194</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1373,7 +1383,7 @@
             <ControlId>5024</ControlId>
             <Position>
                 <X>48</X>
-                <Y>203</Y>
+                <Y>195</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1393,9 +1403,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>217</Y>
+                <Y>209</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1404,9 +1414,9 @@
             <ControlId>1025</ControlId>
             <Position>
                 <X>27</X>
-                <Y>219</Y>
+                <Y>211</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1419,7 +1429,7 @@
             <ControlId>5025</ControlId>
             <Position>
                 <X>48</X>
-                <Y>219</Y>
+                <Y>211</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1439,9 +1449,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>234</Y>
+                <Y>226</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1450,9 +1460,9 @@
             <ControlId>1026</ControlId>
             <Position>
                 <X>27</X>
-                <Y>236</Y>
+                <Y>228</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1465,7 +1475,7 @@
             <ControlId>5026</ControlId>
             <Position>
                 <X>48</X>
-                <Y>237</Y>
+                <Y>229</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1485,9 +1495,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>251</Y>
+                <Y>243</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1496,9 +1506,9 @@
             <ControlId>1027</ControlId>
             <Position>
                 <X>27</X>
-                <Y>253</Y>
+                <Y>245</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1511,7 +1521,7 @@
             <ControlId>5027</ControlId>
             <Position>
                 <X>48</X>
-                <Y>253</Y>
+                <Y>245</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1531,9 +1541,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>268</Y>
+                <Y>260</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1542,9 +1552,9 @@
             <ControlId>1028</ControlId>
             <Position>
                 <X>27</X>
-                <Y>270</Y>
+                <Y>262</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1557,7 +1567,7 @@
             <ControlId>5028</ControlId>
             <Position>
                 <X>48</X>
-                <Y>270</Y>
+                <Y>262</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1577,9 +1587,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>285</Y>
+                <Y>277</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1588,9 +1598,9 @@
             <ControlId>1029</ControlId>
             <Position>
                 <X>27</X>
-                <Y>287</Y>
+                <Y>279</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1603,7 +1613,7 @@
             <ControlId>5029</ControlId>
             <Position>
                 <X>48</X>
-                <Y>287</Y>
+                <Y>279</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1623,9 +1633,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>302</Y>
+                <Y>294</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1634,9 +1644,9 @@
             <ControlId>1030</ControlId>
             <Position>
                 <X>27</X>
-                <Y>304</Y>
+                <Y>296</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1649,7 +1659,7 @@
             <ControlId>5030</ControlId>
             <Position>
                 <X>48</X>
-                <Y>304</Y>
+                <Y>296</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1669,9 +1679,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>26</X>
-                <Y>319</Y>
+                <Y>311</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1680,9 +1690,9 @@
             <ControlId>1031</ControlId>
             <Position>
                 <X>27</X>
-                <Y>321</Y>
+                <Y>313</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1695,7 +1705,7 @@
             <ControlId>5031</ControlId>
             <Position>
                 <X>48</X>
-                <Y>321</Y>
+                <Y>313</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1722,9 +1732,9 @@
             <ControlId>3001</ControlId>
             <Position>
                 <X>177</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1735,9 +1745,9 @@
             <ControlId>3002</ControlId>
             <Position>
                 <X>177</X>
-                <Y>83</Y>
+                <Y>75</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1748,9 +1758,9 @@
             <ControlId>3003</ControlId>
             <Position>
                 <X>177</X>
-                <Y>100</Y>
+                <Y>92</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1761,9 +1771,9 @@
             <ControlId>3004</ControlId>
             <Position>
                 <X>177</X>
-                <Y>117</Y>
+                <Y>109</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1774,9 +1784,9 @@
             <ControlId>3005</ControlId>
             <Position>
                 <X>177</X>
-                <Y>134</Y>
+                <Y>126</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1787,9 +1797,9 @@
             <ControlId>3006</ControlId>
             <Position>
                 <X>177</X>
-                <Y>151</Y>
+                <Y>143</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1800,9 +1810,9 @@
             <ControlId>3007</ControlId>
             <Position>
                 <X>177</X>
-                <Y>168</Y>
+                <Y>160</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1813,9 +1823,9 @@
             <ControlId>3008</ControlId>
             <Position>
                 <X>177</X>
-                <Y>185</Y>
+                <Y>177</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1826,9 +1836,9 @@
             <ControlId>3009</ControlId>
             <Position>
                 <X>177</X>
-                <Y>202</Y>
+                <Y>194</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1839,9 +1849,9 @@
             <ControlId>3010</ControlId>
             <Position>
                 <X>177</X>
-                <Y>219</Y>
+                <Y>211</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1852,9 +1862,9 @@
             <ControlId>3011</ControlId>
             <Position>
                 <X>177</X>
-                <Y>236</Y>
+                <Y>228</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1865,9 +1875,9 @@
             <ControlId>3012</ControlId>
             <Position>
                 <X>177</X>
-                <Y>253</Y>
+                <Y>245</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1878,9 +1888,9 @@
             <ControlId>3013</ControlId>
             <Position>
                 <X>177</X>
-                <Y>270</Y>
+                <Y>262</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1891,9 +1901,9 @@
             <ControlId>3014</ControlId>
             <Position>
                 <X>177</X>
-                <Y>287</Y>
+                <Y>279</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1904,9 +1914,9 @@
             <ControlId>3015</ControlId>
             <Position>
                 <X>177</X>
-                <Y>304</Y>
+                <Y>296</Y>
             </Position>
-            <TemplateName>context_hr_button</TemplateName>
+            <TemplateName>tokazerk_menu_button</TemplateName>
             <Label></Label>
             <Width>133</Width>
             <OnClickEvent></OnClickEvent>
@@ -1920,9 +1930,9 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>177</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1935,7 +1945,7 @@
             <ControlId>5001</ControlId>
             <Position>
                 <X>198</X>
-                <Y>66</Y>
+                <Y>58</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1955,9 +1965,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>81</Y>
+                <Y>73</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -1966,9 +1976,9 @@
             <ControlId>1002</ControlId>
             <Position>
                 <X>177</X>
-                <Y>83</Y>
+                <Y>75</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -1981,7 +1991,7 @@
             <ControlId>5002</ControlId>
             <Position>
                 <X>198</X>
-                <Y>83</Y>
+                <Y>75</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2001,9 +2011,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>98</Y>
+                <Y>90</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2012,9 +2022,9 @@
             <ControlId>1003</ControlId>
             <Position>
                 <X>177</X>
-                <Y>100</Y>
+                <Y>92</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2027,7 +2037,7 @@
             <ControlId>5003</ControlId>
             <Position>
                 <X>198</X>
-                <Y>100</Y>
+                <Y>92</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2047,9 +2057,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>115</Y>
+                <Y>107</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2058,9 +2068,9 @@
             <ControlId>1004</ControlId>
             <Position>
                 <X>177</X>
-                <Y>117</Y>
+                <Y>109</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2073,7 +2083,7 @@
             <ControlId>5004</ControlId>
             <Position>
                 <X>198</X>
-                <Y>117</Y>
+                <Y>109</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2093,9 +2103,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>132</Y>
+                <Y>124</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2104,9 +2114,9 @@
             <ControlId>1005</ControlId>
             <Position>
                 <X>177</X>
-                <Y>134</Y>
+                <Y>126</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2119,7 +2129,7 @@
             <ControlId>5005</ControlId>
             <Position>
                 <X>198</X>
-                <Y>134</Y>
+                <Y>126</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2139,9 +2149,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>149</Y>
+                <Y>141</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2150,9 +2160,9 @@
             <ControlId>1006</ControlId>
             <Position>
                 <X>177</X>
-                <Y>151</Y>
+                <Y>143</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2165,7 +2175,7 @@
             <ControlId>5006</ControlId>
             <Position>
                 <X>198</X>
-                <Y>151</Y>
+                <Y>143</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2185,9 +2195,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>166</Y>
+                <Y>158</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2196,9 +2206,9 @@
             <ControlId>1007</ControlId>
             <Position>
                 <X>177</X>
-                <Y>168</Y>
+                <Y>160</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2211,7 +2221,7 @@
             <ControlId>5007</ControlId>
             <Position>
                 <X>198</X>
-                <Y>168</Y>
+                <Y>160</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2231,9 +2241,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>183</Y>
+                <Y>175</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2242,9 +2252,9 @@
             <ControlId>1008</ControlId>
             <Position>
                 <X>177</X>
-                <Y>185</Y>
+                <Y>177</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2257,7 +2267,7 @@
             <ControlId>5008</ControlId>
             <Position>
                 <X>198</X>
-                <Y>185</Y>
+                <Y>177</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2277,9 +2287,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>200</Y>
+                <Y>192</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2288,9 +2298,9 @@
             <ControlId>1009</ControlId>
             <Position>
                 <X>177</X>
-                <Y>202</Y>
+                <Y>194</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2303,7 +2313,7 @@
             <ControlId>5009</ControlId>
             <Position>
                 <X>198</X>
-                <Y>202</Y>
+                <Y>194</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2323,9 +2333,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>217</Y>
+                <Y>209</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2334,9 +2344,9 @@
             <ControlId>1010</ControlId>
             <Position>
                 <X>177</X>
-                <Y>219</Y>
+                <Y>211</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2349,7 +2359,7 @@
             <ControlId>5010</ControlId>
             <Position>
                 <X>198</X>
-                <Y>219</Y>
+                <Y>211</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2369,9 +2379,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>234</Y>
+                <Y>226</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2380,9 +2390,9 @@
             <ControlId>1011</ControlId>
             <Position>
                 <X>177</X>
-                <Y>236</Y>
+                <Y>228</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2395,7 +2405,7 @@
             <ControlId>5011</ControlId>
             <Position>
                 <X>198</X>
-                <Y>236</Y>
+                <Y>228</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2415,9 +2425,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>251</Y>
+                <Y>243</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2426,9 +2436,9 @@
             <ControlId>1012</ControlId>
             <Position>
                 <X>177</X>
-                <Y>253</Y>
+                <Y>245</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2441,7 +2451,7 @@
             <ControlId>5012</ControlId>
             <Position>
                 <X>198</X>
-                <Y>253</Y>
+                <Y>245</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2461,9 +2471,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>268</Y>
+                <Y>260</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2472,9 +2482,9 @@
             <ControlId>1013</ControlId>
             <Position>
                 <X>177</X>
-                <Y>270</Y>
+                <Y>262</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2487,7 +2497,7 @@
             <ControlId>5013</ControlId>
             <Position>
                 <X>198</X>
-                <Y>270</Y>
+                <Y>262</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2510,9 +2520,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>285</Y>
+                <Y>277</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2521,9 +2531,9 @@
             <ControlId>1014</ControlId>
             <Position>
                 <X>177</X>
-                <Y>287</Y>
+                <Y>279</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2536,7 +2546,7 @@
             <ControlId>5014</ControlId>
             <Position>
                 <X>198</X>
-                <Y>287</Y>
+                <Y>279</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -2556,9 +2566,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>176</X>
-                <Y>302</Y>
+                <Y>294</Y>
             </Position>
-            <TemplateName>context_hr_image_divider</TemplateName>
+            <TemplateName>tokazerk_divider</TemplateName>
             <Width>133</Width>
         </HorizontalResizeImageDef>
 
@@ -2567,9 +2577,9 @@
             <ControlId>1015</ControlId>
             <Position>
                 <X>177</X>
-                <Y>304</Y>
+                <Y>296</Y>
             </Position>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -2582,7 +2592,7 @@
             <ControlId>5015</ControlId>
             <Position>
                 <X>198</X>
-                <Y>304</Y>
+                <Y>296</Y>
             </Position>
             <Color>
                 <R>255</R>

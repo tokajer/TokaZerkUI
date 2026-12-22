@@ -7,28 +7,28 @@
 
     <ImageAreaTemplate>
         <Name>emote_button</Name>
-        <TextureName>emoticons</TextureName>
+        <TextureName>tokazerk_buttons</TextureName>
         <Size>
             <X>20</X>
             <Y>20</Y>
         </Size>
         <TopLeft>
-            <X>80</X>
-            <Y>100</Y>
+            <X>402</X>
+            <Y>218</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>channel_button</Name>
-        <TextureName>emoticons</TextureName>
+        <TextureName>tokazerk_buttons</TextureName>
         <Size>
             <X>20</X>
             <Y>20</Y>
         </Size>
         <TopLeft>
-            <X>100</X>
-            <Y>100</Y>
+            <X>380</X>
+            <Y>218</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -71,7 +71,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
+            <TemplateName>none</TemplateName>
             <Width>350</Width>
             <Height>200</Height>
         </FullResizeImageDef>
@@ -107,7 +107,7 @@
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>343</Width>
             <Height>16</Height>
         </FullResizeImageDef>
@@ -175,7 +175,7 @@
             </Position>
             <ToolTipID>156</ToolTipID>
             <ImageAreaTemplateName>emote_button</ImageAreaTemplateName>
-            <HRButtonTemplateName>hr_button</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>20</Width>
             <ImageOffset>
                 <X>0</X>
@@ -194,7 +194,7 @@
             </Position>
             <ToolTipID>157</ToolTipID>
             <ImageAreaTemplateName>channel_button</ImageAreaTemplateName>
-            <HRButtonTemplateName>hr_button</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
             <Width>20</Width>
             <ImageOffset>
                 <X>0</X>
