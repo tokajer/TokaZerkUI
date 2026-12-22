@@ -98,15 +98,14 @@
         </LabelDef>
 
 
-        <FullResizeImageDef>
+        <HorizontalResizeImageDef>
             <Position>
-                <X>5</X>
-                <Y>24</Y>
+                <X>20</X>
+                <Y>239</Y>
             </Position>
-            <TemplateName>none</TemplateName>
-            <Width>380</Width>
-            <Height>340</Height>
-        </FullResizeImageDef>
+            <TemplateName>tokazerk_divider</TemplateName>
+            <Width>350</Width>
+        </HorizontalResizeImageDef>
 
 
         <!--functional elements-->
@@ -118,12 +117,12 @@
         <HorizontalResizeButtonDef>
             <ControlId>1028</ControlId>
             <Position>
-                <X>55</X>
-                <Y>373</Y>
+                <X>30</X>
+                <Y>366</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>ACCEPT</Label>
-            <Width>75</Width>
+            <Width>100</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -134,8 +133,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1027</ControlId>
             <Position>
-                <X>143</X>
-                <Y>373</Y>
+                <X>145</X>
+                <Y>366</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>RESET</Label>
@@ -150,12 +149,12 @@
         <HorizontalResizeButtonDef>
             <ControlId>1029</ControlId>
             <Position>
-                <X>255</X>
-                <Y>373</Y>
+                <X>260</X>
+                <Y>366</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CANCEL</Label>
-            <Width>75</Width>
+            <Width>100</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -185,11 +184,11 @@
         <ClickableEditBoxDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>80</X>
+                <X>95</X>
                 <Y>40</Y>
             </Position>
             <TemplateName>generic_editbox</TemplateName>
-            <Width>165</Width>
+            <Width>275</Width>
             <Height>24</Height>
             <MaxCharacters>32</MaxCharacters>
         </ClickableEditBoxDef>
@@ -201,7 +200,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>234</Y>
+                <Y>250</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -220,9 +219,12 @@
         <LabelDef>
             <ControlId>1012</ControlId>
             <Position>
-                <X>106</X>
-                <Y>234</Y>
+                <X>105</X>
+                <Y>250</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -243,7 +245,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>254</Y>
+                <Y>270</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -262,9 +264,12 @@
         <LabelDef>
             <ControlId>1013</ControlId>
             <Position>
-                <X>106</X>
-                <Y>254</Y>
+                <X>105</X>
+                <Y>270</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -285,7 +290,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>278</Y>
+                <Y>290</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -304,8 +309,8 @@
         <LabelDef>
             <ControlId>1022</ControlId>
             <Position>
-                <X>120</X>
-                <Y>278</Y>
+                <X>105</X>
+                <Y>290</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -317,7 +322,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>40</Width>
+            <Width>90</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>0</Data>
@@ -327,8 +332,8 @@
         <ButtonDef>
             <ControlId>1020</ControlId>
             <Position>
-                <X>100</X>
-                <Y>282</Y>
+                <X>105</X>
+                <Y>294</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -337,8 +342,8 @@
         <ButtonDef>
             <ControlId>1021</ControlId>
             <Position>
-                <X>168</X>
-                <Y>282</Y>
+                <X>186</X>
+                <Y>294</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -350,7 +355,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>298</Y>
+                <Y>310</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -369,8 +374,8 @@
         <LabelDef>
             <ControlId>1025</ControlId>
             <Position>
-                <X>120</X>
-                <Y>298</Y>
+                <X>105</X>
+                <Y>310</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -382,7 +387,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>40</Width>
+            <Width>90</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>52+</Data>
@@ -392,8 +397,8 @@
         <ButtonDef>
             <ControlId>1023</ControlId>
             <Position>
-                <X>100</X>
-                <Y>302</Y>
+                <X>105</X>
+                <Y>314</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -402,8 +407,8 @@
         <ButtonDef>
             <ControlId>1024</ControlId>
             <Position>
-                <X>168</X>
-                <Y>302</Y>
+                <X>186</X>
+                <Y>314</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -415,7 +420,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>318</Y>
+                <Y>330</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -434,8 +439,8 @@
         <LabelDef>
             <ControlId>1016</ControlId>
             <Position>
-                <X>120</X>
-                <Y>318</Y>
+                <X>105</X>
+                <Y>330</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -447,7 +452,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>40</Width>
+            <Width>90</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>None</Data>
@@ -457,8 +462,8 @@
         <ButtonDef>
             <ControlId>1014</ControlId>
             <Position>
-                <X>100</X>
-                <Y>322</Y>
+                <X>105</X>
+                <Y>334</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -467,8 +472,8 @@
         <ButtonDef>
             <ControlId>1015</ControlId>
             <Position>
-                <X>168</X>
-                <Y>322</Y>
+                <X>186</X>
+                <Y>334</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -480,8 +485,8 @@
         <CheckBoxDef>
             <ControlId>1040</ControlId>
             <Position>
-                <X>240</X>
-                <Y>300</Y>
+                <X>236</X>
+                <Y>251</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -498,8 +503,8 @@
         <CheckBoxDef>
             <ControlId>1041</ControlId>
             <Position>
-                <X>240</X>
-                <Y>320</Y>
+                <X>236</X>
+                <Y>271</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -515,8 +520,8 @@
 
         <LabelDef>
             <Position>
-                <X>50</X>
-                <Y>178</Y>
+                <X>20</X>
+                <Y>190</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -535,8 +540,8 @@
         <ComboBoxDef>
             <ControlId>1006</ControlId>
             <Position>
-                <X>35</X>
-                <Y>193</Y>
+                <X>20</X>
+                <Y>205</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -547,8 +552,8 @@
 
         <LabelDef>
             <Position>
-                <X>50</X>
-                <Y>143</Y>
+                <X>20</X>
+                <Y>152</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -567,8 +572,8 @@
         <ComboBoxDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>35</X>
-                <Y>158</Y>
+                <X>20</X>
+                <Y>167</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -579,8 +584,8 @@
 
         <LabelDef>
             <Position>
-                <X>50</X>
-                <Y>108</Y>
+                <X>20</X>
+                <Y>114</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -599,8 +604,8 @@
         <ComboBoxDef>
             <ControlId>1007</ControlId>
             <Position>
-                <X>35</X>
-                <Y>123</Y>
+                <X>20</X>
+                <Y>129</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -611,8 +616,8 @@
 
         <LabelDef>
             <Position>
-                <X>50</X>
-                <Y>73</Y>
+                <X>20</X>
+                <Y>76</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -631,8 +636,8 @@
         <ComboBoxDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>35</X>
-                <Y>88</Y>
+                <X>20</X>
+                <Y>91</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -644,8 +649,8 @@
         <ComboBoxDef>
             <ControlId>1034</ControlId>
             <Position>
-                <X>235</X>
-                <Y>215</Y>
+                <X>236</X>
+                <Y>206</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -657,8 +662,8 @@
         <ComboBoxDef>
             <ControlId>1035</ControlId>
             <Position>
-                <X>235</X>
-                <Y>195</Y>
+                <X>236</X>
+                <Y>187</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -670,8 +675,8 @@
         <ComboBoxDef>
             <ControlId>1032</ControlId>
             <Position>
-                <X>235</X>
-                <Y>160</Y>
+                <X>236</X>
+                <Y>158</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -683,8 +688,8 @@
         <ComboBoxDef>
             <ControlId>1033</ControlId>
             <Position>
-                <X>235</X>
-                <Y>140</Y>
+                <X>236</X>
+                <Y>139</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -696,8 +701,8 @@
         <ComboBoxDef>
             <ControlId>1030</ControlId>
             <Position>
-                <X>235</X>
-                <Y>105</Y>
+                <X>236</X>
+                <Y>110</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
@@ -708,8 +713,8 @@
 
         <LabelDef>
             <Position>
-                <X>250</X>
-                <Y>68</Y>
+                <X>236</X>
+                <Y>76</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -728,8 +733,8 @@
         <ComboBoxDef>
             <ControlId>1031</ControlId>
             <Position>
-                <X>235</X>
-                <Y>85</Y>
+                <X>236</X>
+                <Y>91</Y>
             </Position>
             <TemplateName>generic_combobox_scroll</TemplateName>
         </ComboBoxDef>
