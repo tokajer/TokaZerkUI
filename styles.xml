@@ -1950,7 +1950,7 @@
     <ComboBoxTemplate>
         <Name>generic_combobox</Name>
         <Menuoffset>
-            <X>5</X>
+            <X>0</X>
             <Y>0</Y>
         </Menuoffset>
         <DownButtonTemplate>button_down</DownButtonTemplate>
@@ -5059,8 +5059,8 @@
 
     <MenuTemplate>
         <Name>generic_menu_transparent</Name>
-        <Width>126</Width>
-        <Height>17</Height>
+        <Width>133</Width>
+        <Height>18</Height>
         <LabelLength>200</LabelLength>
         <Font>
             <Name>TokaSmall</Name>
@@ -5078,14 +5078,14 @@
             </ColorHighlit>
         </Font>
         <Texture>
-            <TextureName>floatingimages2</TextureName>
+            <TextureName>tokazerk_buttons</TextureName>
             <Normal>
-                <X>3</X>
-                <Y>142</Y>
+                <X>110</X>
+                <Y>166</Y>
             </Normal>
             <Highlit>
-                <X>3</X>
-                <Y>142</Y>
+                <X>266</X>
+                <Y>166</Y>
             </Highlit>
         </Texture>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>

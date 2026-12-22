@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>129</TitleWidth>
+        <TitleWidth>135</TitleWidth>
         <TitleHeight>18</TitleHeight>
-        <Width>129</Width>
-        <Height>230</Height>
+        <Width>135</Width>
+        <Height>265</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -38,9 +38,41 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>129</Width>
-            <Height>230</Height>
+            <Width>135</Width>
+            <Height>265</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>135</Width>
+        </HorizontalResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>135</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>Commands</Data>
+        </LabelDef>
 
 
         <!--Left Column Buttons-->
@@ -49,8 +81,8 @@
         <ButtonDef>
             <ControlId>0</ControlId>
             <Position>
-                <X>2</X>
-                <Y>13</Y>
+                <X>4</X>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -64,8 +96,8 @@
         <ButtonDef>
             <ControlId>1</ControlId>
             <Position>
-                <X>2</X>
-                <Y>32</Y>
+                <X>4</X>
+                <Y>51</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -79,8 +111,8 @@
         <ButtonDef>
             <ControlId>2</ControlId>
             <Position>
-                <X>2</X>
-                <Y>51</Y>
+                <X>4</X>
+                <Y>72</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -94,8 +126,8 @@
         <ButtonDef>
             <ControlId>3</ControlId>
             <Position>
-                <X>2</X>
-                <Y>70</Y>
+                <X>4</X>
+                <Y>93</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -109,8 +141,8 @@
         <ButtonDef>
             <ControlId>4</ControlId>
             <Position>
-                <X>2</X>
-                <Y>89</Y>
+                <X>4</X>
+                <Y>114</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -124,8 +156,8 @@
         <ButtonDef>
             <ControlId>6</ControlId>
             <Position>
-                <X>2</X>
-                <Y>108</Y>
+                <X>4</X>
+                <Y>135</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -139,8 +171,8 @@
         <ButtonDef>
             <ControlId>7</ControlId>
             <Position>
-                <X>2</X>
-                <Y>127</Y>
+                <X>4</X>
+                <Y>156</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -154,8 +186,8 @@
         <ButtonDef>
             <ControlId>8</ControlId>
             <Position>
-                <X>2</X>
-                <Y>146</Y>
+                <X>4</X>
+                <Y>177</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -169,8 +201,8 @@
         <ButtonDef>
             <ControlId>9</ControlId>
             <Position>
-                <X>2</X>
-                <Y>165</Y>
+                <X>4</X>
+                <Y>198</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -184,8 +216,8 @@
         <ButtonDef>
             <ControlId>10</ControlId>
             <Position>
-                <X>2</X>
-                <Y>184</Y>
+                <X>4</X>
+                <Y>219</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -198,8 +230,8 @@
 
         <ButtonDef>
             <Position>
-                <X>2</X>
-                <Y>203</Y>
+                <X>4</X>
+                <Y>240</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -216,8 +248,8 @@
         <ButtonDef>
             <ControlId>11</ControlId>
             <Position>
-                <X>65</X>
-                <Y>13</Y>
+                <X>69</X>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -231,8 +263,8 @@
         <ButtonDef>
             <ControlId>12</ControlId>
             <Position>
-                <X>65</X>
-                <Y>32</Y>
+                <X>69</X>
+                <Y>51</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -246,8 +278,8 @@
         <ButtonDef>
             <ControlId>13</ControlId>
             <Position>
-                <X>65</X>
-                <Y>51</Y>
+                <X>69</X>
+                <Y>72</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -261,8 +293,8 @@
         <ButtonDef>
             <ControlId>14</ControlId>
             <Position>
-                <X>65</X>
-                <Y>70</Y>
+                <X>69</X>
+                <Y>93</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -276,8 +308,8 @@
         <ButtonDef>
             <ControlId>15</ControlId>
             <Position>
-                <X>65</X>
-                <Y>89</Y>
+                <X>69</X>
+                <Y>114</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -291,8 +323,8 @@
         <ButtonDef>
             <ControlId>16</ControlId>
             <Position>
-                <X>65</X>
-                <Y>108</Y>
+                <X>69</X>
+                <Y>135</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -306,8 +338,8 @@
         <ButtonDef>
             <ControlId>17</ControlId>
             <Position>
-                <X>65</X>
-                <Y>127</Y>
+                <X>69</X>
+                <Y>156</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -321,8 +353,8 @@
         <ButtonDef>
             <ControlId>18</ControlId>
             <Position>
-                <X>65</X>
-                <Y>146</Y>
+                <X>69</X>
+                <Y>177</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -336,8 +368,8 @@
         <ButtonDef>
             <ControlId>19</ControlId>
             <Position>
-                <X>65</X>
-                <Y>165</Y>
+                <X>69</X>
+                <Y>198</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -351,8 +383,8 @@
         <ButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>65</X>
-                <Y>184</Y>
+                <X>69</X>
+                <Y>219</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -365,8 +397,8 @@
 
         <ButtonDef>
             <Position>
-                <X>65</X>
-                <Y>203</Y>
+                <X>69</X>
+                <Y>240</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

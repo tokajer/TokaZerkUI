@@ -113,7 +113,7 @@
         <ButtonDef>
             <ControlId>1009</ControlId>
             <Position>
-                <X>73</X>
+                <X>69</X>
                 <Y>24</Y>
             </Position>
             <TemplateName>tokazerk_button_82x18</TemplateName>
@@ -285,7 +285,7 @@
         <ComboBoxDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>135</X>
+                <X>140</X>
                 <Y>3</Y>
             </Position>
             <Alignment>

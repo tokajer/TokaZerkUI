@@ -79,7 +79,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>112</Width>
+            <Width>135</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Choose Quantity</Data>
@@ -101,7 +101,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>112</Width>
+            <Width>135</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>update me!</Data>

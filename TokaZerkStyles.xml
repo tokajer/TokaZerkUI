@@ -221,50 +221,50 @@
 
 
     <FullResizeImageTemplate>
-        <Name>thicklong bar notches</Name>
+        <Name>tokazerk_notches</Name>
         <TopHeight>0</TopHeight>
-        <MiddleHeight>20</MiddleHeight>
+        <MiddleHeight>6</MiddleHeight>
         <BottomHeight>0</BottomHeight>
         <LeftWidth>0</LeftWidth>
-        <MiddleWidth>202</MiddleWidth>
+        <MiddleWidth>200</MiddleWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>g_statusbars</TextureName>
+            <TextureName>tokazerk_bars</TextureName>
             <TopLeft>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </TopLeft>
             <TopMiddle>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </TopMiddle>
             <TopRight>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </TopRight>
             <MiddleLeft>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </MiddleLeft>
             <MiddleMiddle>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </MiddleMiddle>
             <MiddleRight>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </MiddleRight>
             <BottomLeft>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </BottomLeft>
             <BottomMiddle>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </BottomMiddle>
             <BottomRight>
                 <X>0</X>
-                <Y>149</Y>
+                <Y>248</Y>
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>

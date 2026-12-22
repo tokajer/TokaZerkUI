@@ -799,10 +799,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>166</TitleWidth>
+        <TitleWidth>174</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>166</Width>
-        <Height>146</Height>
+        <Width>174</Width>
+        <Height>154</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -819,6 +819,17 @@
                 <Y>0</Y>
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
+            <Width>174</Width>
+            <Height>154</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>166</Width>
             <Height>146</Height>
         </FullResizeImageDef>
@@ -833,8 +844,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>3</X>
-                <Y>3</Y>
+                <X>7</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>137</ToolTipID>
             <ImageAreaTemplateName>smile</ImageAreaTemplateName>
@@ -852,8 +863,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>23</X>
-                <Y>3</Y>
+                <X>27</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>121</ToolTipID>
             <ImageAreaTemplateName>laugh</ImageAreaTemplateName>
@@ -871,8 +882,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>43</X>
-                <Y>3</Y>
+                <X>47</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>130</ToolTipID>
             <ImageAreaTemplateName>rofl</ImageAreaTemplateName>
@@ -890,8 +901,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>63</X>
-                <Y>3</Y>
+                <X>67</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>119</ToolTipID>
             <ImageAreaTemplateName>kiss</ImageAreaTemplateName>
@@ -909,8 +920,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>83</X>
-                <Y>3</Y>
+                <X>87</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>117</ToolTipID>
             <ImageAreaTemplateName>hug</ImageAreaTemplateName>
@@ -928,8 +939,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>103</X>
-                <Y>3</Y>
+                <X>107</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>104</ToolTipID>
             <ImageAreaTemplateName>blush</ImageAreaTemplateName>
@@ -947,8 +958,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1006</ControlId>
             <Position>
-                <X>123</X>
-                <Y>3</Y>
+                <X>127</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>108</ToolTipID>
             <ImageAreaTemplateName>clap</ImageAreaTemplateName>
@@ -966,8 +977,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1007</ControlId>
             <Position>
-                <X>143</X>
-                <Y>3</Y>
+                <X>147</X>
+                <Y>7</Y>
             </Position>
             <ToolTipID>107</ToolTipID>
             <ImageAreaTemplateName>cheer</ImageAreaTemplateName>
@@ -988,8 +999,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1008</ControlId>
             <Position>
-                <X>3</X>
-                <Y>23</Y>
+                <X>7</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>109</ToolTipID>
             <ImageAreaTemplateName>confuse</ImageAreaTemplateName>
@@ -1007,8 +1018,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1009</ControlId>
             <Position>
-                <X>23</X>
-                <Y>23</Y>
+                <X>27</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>114</ToolTipID>
             <ImageAreaTemplateName>doh</ImageAreaTemplateName>
@@ -1026,8 +1037,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1010</ControlId>
             <Position>
-                <X>43</X>
-                <Y>23</Y>
+                <X>47</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>134</ToolTipID>
             <ImageAreaTemplateName>shrug</ImageAreaTemplateName>
@@ -1045,8 +1056,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1011</ControlId>
             <Position>
-                <X>63</X>
-                <Y>23</Y>
+                <X>67</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>127</ToolTipID>
             <ImageAreaTemplateName>ponder</ImageAreaTemplateName>
@@ -1064,8 +1075,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1012</ControlId>
             <Position>
-                <X>83</X>
-                <Y>23</Y>
+                <X>87</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>128</ToolTipID>
             <ImageAreaTemplateName>present</ImageAreaTemplateName>
@@ -1083,8 +1094,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1013</ControlId>
             <Position>
-                <X>103</X>
-                <Y>23</Y>
+                <X>107</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>118</ToolTipID>
             <ImageAreaTemplateName>induct</ImageAreaTemplateName>
@@ -1102,8 +1113,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1014</ControlId>
             <Position>
-                <X>123</X>
-                <Y>23</Y>
+                <X>127</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>145</ToolTipID>
             <ImageAreaTemplateName>worship</ImageAreaTemplateName>
@@ -1121,8 +1132,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1015</ControlId>
             <Position>
-                <X>143</X>
-                <Y>23</Y>
+                <X>147</X>
+                <Y>27</Y>
             </Position>
             <ToolTipID>105</ToolTipID>
             <ImageAreaTemplateName>bow</ImageAreaTemplateName>
@@ -1143,8 +1154,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1016</ControlId>
             <Position>
-                <X>3</X>
-                <Y>43</Y>
+                <X>7</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>123</ToolTipID>
             <ImageAreaTemplateName>mememe</ImageAreaTemplateName>
@@ -1162,8 +1173,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1017</ControlId>
             <Position>
-                <X>23</X>
-                <Y>43</Y>
+                <X>27</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>132</ToolTipID>
             <ImageAreaTemplateName>salute</ImageAreaTemplateName>
@@ -1181,8 +1192,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1018</ControlId>
             <Position>
-                <X>43</X>
-                <Y>43</Y>
+                <X>47</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>124</ToolTipID>
             <ImageAreaTemplateName>military_salute</ImageAreaTemplateName>
@@ -1200,8 +1211,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1019</ControlId>
             <Position>
-                <X>63</X>
-                <Y>43</Y>
+                <X>67</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>126</ToolTipID>
             <ImageAreaTemplateName>point</ImageAreaTemplateName>
@@ -1219,8 +1230,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1020</ControlId>
             <Position>
-                <X>83</X>
-                <Y>43</Y>
+                <X>87</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>106</ToolTipID>
             <ImageAreaTemplateName>charge</ImageAreaTemplateName>
@@ -1238,8 +1249,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1021</ControlId>
             <Position>
-                <X>103</X>
-                <Y>43</Y>
+                <X>107</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>129</ToolTipID>
             <ImageAreaTemplateName>raise</ImageAreaTemplateName>
@@ -1257,8 +1268,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1022</ControlId>
             <Position>
-                <X>123</X>
-                <Y>43</Y>
+                <X>127</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>144</ToolTipID>
             <ImageAreaTemplateName>wave</ImageAreaTemplateName>
@@ -1276,8 +1287,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1023</ControlId>
             <Position>
-                <X>143</X>
-                <Y>43</Y>
+                <X>147</X>
+                <Y>47</Y>
             </Position>
             <ToolTipID>122</ToolTipID>
             <ImageAreaTemplateName>lookfar</ImageAreaTemplateName>
@@ -1298,8 +1309,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1024</ControlId>
             <Position>
-                <X>3</X>
-                <Y>63</Y>
+                <X>7</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>100</ToolTipID>
             <ImageAreaTemplateName>angry</ImageAreaTemplateName>
@@ -1317,8 +1328,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1025</ControlId>
             <Position>
-                <X>23</X>
-                <Y>63</Y>
+                <X>27</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>110</ToolTipID>
             <ImageAreaTemplateName>cry</ImageAreaTemplateName>
@@ -1336,8 +1347,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1026</ControlId>
             <Position>
-                <X>43</X>
-                <Y>63</Y>
+                <X>47</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>141</ToolTipID>
             <ImageAreaTemplateName>sweat</ImageAreaTemplateName>
@@ -1355,8 +1366,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1027</ControlId>
             <Position>
-                <X>63</X>
-                <Y>63</Y>
+                <X>67</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>113</ToolTipID>
             <ImageAreaTemplateName>dismiss</ImageAreaTemplateName>
@@ -1374,8 +1385,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1028</ControlId>
             <Position>
-                <X>83</X>
-                <Y>63</Y>
+                <X>87</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>131</ToolTipID>
             <ImageAreaTemplateName>rude</ImageAreaTemplateName>
@@ -1393,8 +1404,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1029</ControlId>
             <Position>
-                <X>103</X>
-                <Y>63</Y>
+                <X>107</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>135</ToolTipID>
             <ImageAreaTemplateName>slap</ImageAreaTemplateName>
@@ -1412,8 +1423,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1030</ControlId>
             <Position>
-                <X>123</X>
-                <Y>63</Y>
+                <X>127</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>142</ToolTipID>
             <ImageAreaTemplateName>taunt</ImageAreaTemplateName>
@@ -1431,8 +1442,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1031</ControlId>
             <Position>
-                <X>143</X>
-                <Y>63</Y>
+                <X>147</X>
+                <Y>67</Y>
             </Position>
             <ToolTipID>136</ToolTipID>
             <ImageAreaTemplateName>slit</ImageAreaTemplateName>
@@ -1453,8 +1464,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1032</ControlId>
             <Position>
-                <X>3</X>
-                <Y>83</Y>
+                <X>7</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>146</ToolTipID>
             <ImageAreaTemplateName>yawn</ImageAreaTemplateName>
@@ -1472,8 +1483,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1033</ControlId>
             <Position>
-                <X>23</X>
-                <Y>83</Y>
+                <X>27</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>133</ToolTipID>
             <ImageAreaTemplateName>shiver</ImageAreaTemplateName>
@@ -1491,8 +1502,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1034</ControlId>
             <Position>
-                <X>43</X>
-                <Y>83</Y>
+                <X>47</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>139</ToolTipID>
             <ImageAreaTemplateName>stench</ImageAreaTemplateName>
@@ -1510,8 +1521,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1035</ControlId>
             <Position>
-                <X>63</X>
-                <Y>83</Y>
+                <X>67</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>103</ToolTipID>
             <ImageAreaTemplateName>beg</ImageAreaTemplateName>
@@ -1529,8 +1540,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1036</ControlId>
             <Position>
-                <X>83</X>
-                <Y>83</Y>
+                <X>87</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>102</ToolTipID>
             <ImageAreaTemplateName>beckon</ImageAreaTemplateName>
@@ -1548,8 +1559,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1037</ControlId>
             <Position>
-                <X>103</X>
-                <Y>83</Y>
+                <X>107</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>140</ToolTipID>
             <ImageAreaTemplateName>surrender</ImageAreaTemplateName>
@@ -1567,8 +1578,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1038</ControlId>
             <Position>
-                <X>123</X>
-                <Y>83</Y>
+                <X>127</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>143</ToolTipID>
             <ImageAreaTemplateName>victory</ImageAreaTemplateName>
@@ -1586,8 +1597,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1039</ControlId>
             <Position>
-                <X>143</X>
-                <Y>83</Y>
+                <X>147</X>
+                <Y>87</Y>
             </Position>
             <ToolTipID>116</ToolTipID>
             <ImageAreaTemplateName>flex</ImageAreaTemplateName>
@@ -1608,8 +1619,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1040</ControlId>
             <Position>
-                <X>3</X>
-                <Y>103</Y>
+                <X>7</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>101</ToolTipID>
             <ImageAreaTemplateName>bang</ImageAreaTemplateName>
@@ -1627,8 +1638,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1041</ControlId>
             <Position>
-                <X>23</X>
-                <Y>103</Y>
+                <X>27</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>120</ToolTipID>
             <ImageAreaTemplateName>knock</ImageAreaTemplateName>
@@ -1646,8 +1657,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1042</ControlId>
             <Position>
-                <X>43</X>
-                <Y>103</Y>
+                <X>47</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>111</ToolTipID>
             <ImageAreaTemplateName>curtsey</ImageAreaTemplateName>
@@ -1665,8 +1676,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1043</ControlId>
             <Position>
-                <X>63</X>
-                <Y>103</Y>
+                <X>67</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>112</ToolTipID>
             <ImageAreaTemplateName>dance</ImageAreaTemplateName>
@@ -1684,8 +1695,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1044</ControlId>
             <Position>
-                <X>83</X>
-                <Y>103</Y>
+                <X>87</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>115</ToolTipID>
             <ImageAreaTemplateName>drink</ImageAreaTemplateName>
@@ -1703,8 +1714,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1045</ControlId>
             <Position>
-                <X>103</X>
-                <Y>103</Y>
+                <X>107</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>138</ToolTipID>
             <ImageAreaTemplateName>stagger</ImageAreaTemplateName>
@@ -1722,8 +1733,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1046</ControlId>
             <Position>
-                <X>123</X>
-                <Y>103</Y>
+                <X>127</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>147</ToolTipID>
             <ImageAreaTemplateName>yes</ImageAreaTemplateName>
@@ -1741,8 +1752,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1047</ControlId>
             <Position>
-                <X>143</X>
-                <Y>103</Y>
+                <X>147</X>
+                <Y>107</Y>
             </Position>
             <ToolTipID>125</ToolTipID>
             <ImageAreaTemplateName>no</ImageAreaTemplateName>
@@ -1763,8 +1774,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1048</ControlId>
             <Position>
-                <X>3</X>
-                <Y>123</Y>
+                <X>7</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>149</ToolTipID>
             <ImageAreaTemplateName>graze</ImageAreaTemplateName>
@@ -1782,8 +1793,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1049</ControlId>
             <Position>
-                <X>23</X>
-                <Y>123</Y>
+                <X>27</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>151</ToolTipID>
             <ImageAreaTemplateName>horse_nod</ImageAreaTemplateName>
@@ -1801,8 +1812,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1050</ControlId>
             <Position>
-                <X>43</X>
-                <Y>123</Y>
+                <X>47</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>150</ToolTipID>
             <ImageAreaTemplateName>halt</ImageAreaTemplateName>
@@ -1820,8 +1831,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1051</ControlId>
             <Position>
-                <X>63</X>
-                <Y>123</Y>
+                <X>67</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>148</ToolTipID>
             <ImageAreaTemplateName>courbette</ImageAreaTemplateName>
@@ -1839,8 +1850,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1052</ControlId>
             <Position>
-                <X>83</X>
-                <Y>123</Y>
+                <X>87</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>152</ToolTipID>
             <ImageAreaTemplateName>pet</ImageAreaTemplateName>
@@ -1858,8 +1869,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1053</ControlId>
             <Position>
-                <X>103</X>
-                <Y>123</Y>
+                <X>107</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>155</ToolTipID>
             <ImageAreaTemplateName>tricks</ImageAreaTemplateName>
@@ -1877,8 +1888,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1054</ControlId>
             <Position>
-                <X>123</X>
-                <Y>123</Y>
+                <X>127</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>153</ToolTipID>
             <ImageAreaTemplateName>horse_rear</ImageAreaTemplateName>
@@ -1896,8 +1907,8 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1055</ControlId>
             <Position>
-                <X>143</X>
-                <Y>123</Y>
+                <X>147</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>154</ToolTipID>
             <ImageAreaTemplateName>startle</ImageAreaTemplateName>

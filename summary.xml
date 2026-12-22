@@ -130,13 +130,13 @@
         <StatusIconDef>
             <ControlId>attackmode</ControlId>
             <Position>
-                <X>2</X>
-                <Y>-30</Y>
+                <X>8</X>
+                <Y>-26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_attackmode_status</TemplateName>
+            <TemplateName>tokazerk_attackmode</TemplateName>
             <AdapterName>combat_mode</AdapterName>
         </StatusIconDef>
 
@@ -321,15 +321,15 @@
         <FullResizeImageDef>
             <ControlId>notches</ControlId>
             <Position>
-                <X>10</X>
-                <Y>-2</Y>
+                <X>11</X>
+                <Y>17</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>thicklong bar notches</TemplateName>
-            <Width>202</Width>
-            <Height>20</Height>
+            <TemplateName>tokazerk_notches</TemplateName>
+            <Width>200</Width>
+            <Height>6</Height>
         </FullResizeImageDef>
 
 
