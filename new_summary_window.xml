@@ -46,29 +46,7 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>115</X>
-                <Y>16</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <FontName>TokaSmall</FontName>
-            <Width>24</Width>
-            <Height>18</Height>
-            <MaxCharacters>32</MaxCharacters>
-            <Color>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </Color>
-            <Adapter>master_rank</Adapter>
-        </ScalarLabelDef>
-
-
-        <ScalarLabelDef>
-            <Position>
-                <X>142</X>
+                <X>144</X>
                 <Y>16</Y>
             </Position>
             <Alignment>
@@ -139,7 +117,7 @@
         <StatusBarDef>
             <Position>
                 <X>26</X>
-                <Y>52</Y>
+                <Y>53</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -230,7 +208,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>118</Width>
+            <Width>125</Width>
             <Height>16</Height>
             <MaxCharacters>32</MaxCharacters>
             <ColorAdapter>summary_target_color</ColorAdapter>
@@ -436,7 +414,7 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>115</X>
+                <X>117</X>
                 <Y>16</Y>
             </Position>
             <Alignment>
@@ -481,7 +459,7 @@
 
         <LabelDef>
             <Position>
-                <X>11</X>
+                <X>0</X>
                 <Y>3</Y>
             </Position>
             <Alignment>
@@ -495,7 +473,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>128</Width>
+            <Width>160</Width>
             <Height>16</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Merchant</Data>

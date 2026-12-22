@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>190</TitleWidth>
+        <TitleWidth>206</TitleWidth>
         <TitleHeight>18</TitleHeight>
-        <Width>190</Width>
-        <Height>60</Height>
+        <Width>206</Width>
+        <Height>71</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -39,17 +39,30 @@
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>190</Width>
-            <Height>60</Height>
+            <Width>206</Width>
+            <Height>71</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>206</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>5</X>
-                <Y>13</Y>
+                <X>14</X>
+                <Y>5</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -57,8 +70,8 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>175</Width>
-            <Height>26</Height>
+            <Width>178</Width>
+            <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>MiniInfo0</Data>
             <Adapter>mini_info_string0</Adapter>
@@ -68,8 +81,8 @@
         <LabelDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>39</X>
-                <Y>24</Y>
+                <X>46</X>
+                <Y>30</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -78,7 +91,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>102</Width>
+            <Width>88</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>MiniInfo1</Data>
@@ -89,8 +102,8 @@
         <LabelDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>39</X>
-                <Y>35</Y>
+                <X>46</X>
+                <Y>41</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -99,7 +112,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>102</Width>
+            <Width>88</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>MiniInfo2</Data>
@@ -110,8 +123,8 @@
         <LabelDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>39</X>
-                <Y>46</Y>
+                <X>46</X>
+                <Y>52</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -120,7 +133,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>102</Width>
+            <Width>88</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>MiniInfo3</Data>
@@ -131,8 +144,8 @@
         <LabelDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>5</X>
-                <Y>57</Y>
+                <X>8</X>
+                <Y>67</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -152,8 +165,8 @@
         <LabelDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>5</X>
-                <Y>68</Y>
+                <X>8</X>
+                <Y>79</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -173,8 +186,8 @@
         <LabelDef>
             <ControlId>1006</ControlId>
             <Position>
-                <X>5</X>
-                <Y>79</Y>
+                <X>8</X>
+                <Y>91</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -194,8 +207,8 @@
         <LabelDef>
             <ControlId>1007</ControlId>
             <Position>
-                <X>5</X>
-                <Y>90</Y>
+                <X>8</X>
+                <Y>103</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -215,8 +228,8 @@
         <IconDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>4</X>
-                <Y>24</Y>
+                <X>8</X>
+                <Y>32</Y>
             </Position>
             <TemplateName>plain_icon_large</TemplateName>
             <AdapterName></AdapterName>
@@ -228,8 +241,8 @@
         <ButtonDef>
             <ControlId>1100</ControlId>
             <Position>
-                <X>124</X>
-                <Y>24</Y>
+                <X>136</X>
+                <Y>32</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Info</Label>
@@ -240,8 +253,8 @@
         <ButtonDef>
             <ControlId>1101</ControlId>
             <Position>
-                <X>124</X>
-                <Y>43</Y>
+                <X>136</X>
+                <Y>54</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Repair</Label>
@@ -252,8 +265,8 @@
         <ButtonDef>
             <ControlId>1102</ControlId>
             <Position>
-                <X>124</X>
-                <Y>62</Y>
+                <X>136</X>
+                <Y>76</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Craft</Label>
@@ -264,8 +277,8 @@
         <ButtonDef>
             <ControlId>1103</ControlId>
             <Position>
-                <X>124</X>
-                <Y>85</Y>
+                <X>136</X>
+                <Y>98</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Salvage</Label>
@@ -276,14 +289,14 @@
         <ListBoxDef>
             <ControlId>1200</ControlId>
             <Position>
-                <X>7</X>
-                <Y>95</Y>
+                <X>6</X>
+                <Y>117</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <Width>143</Width>
+            <Width>194</Width>
             <Height>40</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>mini_info_use_list</AdapterName>
