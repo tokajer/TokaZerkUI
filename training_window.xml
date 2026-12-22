@@ -5,15 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <TabsTemplate>
-        <Name>large_tabs</Name>
-        <ControlAreaFullResizeImageTemplate>g_window_background</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>g_combo_label</TabButtonTemplate>
-        <TabXOffset>5</TabXOffset>
-        <TabYOffset>2</TabYOffset>
-    </TabsTemplate>
-
-
     <WindowTemplate>
         <Name>training_window</Name>
         <WindowId>Training</WindowId>

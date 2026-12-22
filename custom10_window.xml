@@ -5,12 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <Texture>
-        <Name>g_page2</Name>
-        <File>custom/assets/ghost/ghost_page2.tga</File>
-    </Texture>
-
-
     <CheckBoxTemplate>
         <Name>group_highlight1</Name>
         <Size>
@@ -53,26 +47,26 @@
             <ChangeFontColor>false</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>g_page2</TextureName>
+            <TextureName>tokazerk_grouphelper</TextureName>
             <Normal>
-                <X>2</X>
-                <Y>143</Y>
+                <X>110</X>
+                <Y>172</Y>
             </Normal>
             <Pressed>
-                <X>2</X>
-                <Y>143</Y>
+                <X>110</X>
+                <Y>172</Y>
             </Pressed>
             <NormalHighlit>
-                <X>0</X>
-                <Y>73</Y>
+                <X>110</X>
+                <Y>100</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>73</Y>
+                <X>110</X>
+                <Y>100</Y>
             </PressedHighlit>
             <Disabled>
-                <X>2</X>
-                <Y>143</Y>
+                <X>110</X>
+                <Y>172</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>

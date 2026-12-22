@@ -5,66 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>green_full_small</Name>
-        <Height>3</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>237</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>237</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>237</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>green_back_small</Name>
-        <Height>3</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>240</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>240</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>240</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>green_status_small</Name>
-        <ForegroundHResizeTemplate>green_full_small</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>green_back_small</BackgroundHResizeTemplate>
-        <Height>3</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <WindowTemplate>
         <Name>stats_group</Name>
         <WindowId>StatsGroup</WindowId>

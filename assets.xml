@@ -177,12 +177,6 @@
 
 
     <Texture>
-        <Name>navigation</Name>
-        <File>custom/assets/ghost/_gh_o_navigation.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>ui_tokajer_parts</Name>
         <File>custom/assets/textures/tokajer_ui_parts.dds</File>
     </Texture>
@@ -304,7 +298,7 @@
 
     <Texture>
         <Name>map_icons_custom</Name>
-        <File>custom/assets/ghost/map_icons.tga</File>
+        <File>custom/assets/textures/map_icons.tga</File>
     </Texture>
 
 
@@ -363,20 +357,8 @@
 
 
     <Texture>
-        <Name>page4b</Name>
-        <File>custom/assets/ghost/_gh_o_atlantis_04b.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>frames_win</Name>
         <File>custom/assets/textures/frames_win.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>g_hh_reverse</Name>
-        <File>custom/assets/ghost/ghost_hh_reverse4.tga</File>
     </Texture>
 
 

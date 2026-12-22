@@ -8,94 +8,10 @@
     <!--                            Exp Bubbles                            -->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>exp_high</Name>
-        <Height>8</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>9</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>206</X>
-                <Y>29</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>exp_low</Name>
-        <Height>8</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>9</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>217</X>
-                <Y>29</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>exp_bubbles</Name>
-        <ForegroundHResizeTemplate>exp_high</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>exp_low</BackgroundHResizeTemplate>
-        <Height>8</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <!--                            Exp Bubbles                            -->
 
 
     <!--                            Red Status Back                            -->
-
-
-    <VerticalResizeImageTemplate>
-        <Name>red_back</Name>
-        <Width>10</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>100</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>122</X>
-                <Y>155</Y>
-            </Top>
-            <Repeat>
-                <X>122</X>
-                <Y>155</Y>
-            </Repeat>
-            <Bottom>
-                <X>122</X>
-                <Y>155</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
 
 
     <!--                            END Red Status Back                            -->

@@ -5,34 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <ImageAreaTemplate>
-        <Name>green1_back_stat</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>100</X>
-            <Y>6</Y>
-        </Size>
-        <TopLeft>
-            <X>154</X>
-            <Y>201</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>green2_back_stat</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>45</X>
-            <Y>6</Y>
-        </Size>
-        <TopLeft>
-            <X>154</X>
-            <Y>201</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
     <WindowTemplate>
         <Name>siege</Name>
         <WindowId></WindowId>

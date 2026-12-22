@@ -1329,174 +1329,6 @@
     </VerticalResizeImageTemplate>
 
 
-    <VerticalResizeImageTemplate>
-        <Name>red_back</Name>
-        <Width>10</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>100</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>122</X>
-                <Y>155</Y>
-            </Top>
-            <Repeat>
-                <X>122</X>
-                <Y>155</Y>
-            </Repeat>
-            <Bottom>
-                <X>122</X>
-                <Y>155</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>red_full</Name>
-        <Height>6</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>219</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>219</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>219</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>red_back</Name>
-        <Height>6</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>225</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>225</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>225</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>yellow_back_small</Name>
-        <Height>3</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>246</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>246</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>246</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>yellow_back</Name>
-        <Height>6</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>213</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>213</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>213</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>yellow_full_small</Name>
-        <Height>3</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>243</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>243</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>243</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>yellow_full</Name>
-        <Height>6</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>207</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>207</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>207</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <FullResizeImageTemplate>
         <Name>menu_background_noresize</Name>
         <TopHeight>32</TopHeight>
@@ -2536,208 +2368,72 @@
     </TextAreaTemplate>
 
 
-    <StatusBarTemplate>
-        <Name>yellow_status_small</Name>
-        <ForegroundHResizeTemplate>yellow_full_small</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>yellow_back_small</BackgroundHResizeTemplate>
-        <Height>3</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>yellow_status</Name>
-        <ForegroundHResizeTemplate>yellow_full</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>yellow_back</BackgroundHResizeTemplate>
-        <Height>6</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>sm_horiz_endcap_left</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>6</X>
-            <Y>6</Y>
-        </Size>
-        <TopLeft>
-            <X>238</X>
-            <Y>29</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>sm_horiz_endcap_right</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>6</X>
-            <Y>6</Y>
-        </Size>
-        <TopLeft>
-            <X>246</X>
-            <Y>29</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>sm_horiz_endcap_left_thin</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>2</X>
-            <Y>6</Y>
-        </Size>
-        <TopLeft>
-            <X>230</X>
-            <Y>29</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>sm_horiz_endcap_right_thin</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>2</X>
-            <Y>6</Y>
-        </Size>
-        <TopLeft>
-            <X>233</X>
-            <Y>29</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>tiny_horiz_endcap_right</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>2</X>
-            <Y>3</Y>
-        </Size>
-        <TopLeft>
-            <X>218</X>
-            <Y>39</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>tiny_horiz_endcap_left</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>2</X>
-            <Y>3</Y>
-        </Size>
-        <TopLeft>
-            <X>213</X>
-            <Y>39</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>top_endcap</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>24</X>
-            <Y>11</Y>
-        </Size>
-        <TopLeft>
-            <X>207</X>
-            <Y>1</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>bottom_endcap</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>24</X>
-            <Y>13</Y>
-        </Size>
-        <TopLeft>
-            <X>207</X>
-            <Y>13</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
     <ImageAreaTemplate>
         <Name>mithril_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>82</Y>
+            <X>0</X>
+            <Y>44</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>platinum_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>73</Y>
+            <X>0</X>
+            <Y>33</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>gold_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>64</Y>
+            <X>0</X>
+            <Y>22</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>silver_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>55</Y>
+            <X>0</X>
+            <Y>11</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>copper_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>46</Y>
+            <X>0</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -3131,97 +2827,6 @@
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
-
-
-    <CheckBoxTemplate>
-        <Name>chat_config_checkbox</Name>
-        <Size>
-            <X>14</X>
-            <Y>16</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-            <TextOffset>
-                <X>0</X>
-                <Y>0</Y>
-            </TextOffset>
-            <TextAlignment>
-                <TopLeft>true</TopLeft>
-            </TextAlignment>
-            <ChangeFontColor>false</ChangeFontColor>
-        </Font>
-        <Texture>
-            <TextureName>navigation</TextureName>
-            <Normal>
-                <X>71</X>
-                <Y>57</Y>
-            </Normal>
-            <Pressed>
-                <X>57</X>
-                <Y>57</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>71</X>
-                <Y>57</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>57</X>
-                <Y>57</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>71</X>
-                <Y>57</Y>
-            </Disabled>
-        </Texture>
-    </CheckBoxTemplate>
-
-
-    <VerticalStatusBarTemplate>
-        <Name>vstatus_red</Name>
-        <ForegroundImage>red_full</ForegroundImage>
-        <BackgroundImage>red_back</BackgroundImage>
-        <Width>10</Width>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </VerticalStatusBarTemplate>
-
-
-    <VerticalStatusBarTemplate>
-        <Name>vstatus_blue</Name>
-        <ForegroundImage>blue_full</ForegroundImage>
-        <BackgroundImage>blue_back</BackgroundImage>
-        <Width>10</Width>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </VerticalStatusBarTemplate>
 
 
     <CompassControlTemplate>
@@ -3653,159 +3258,6 @@
     </ButtonTemplate>
 
 
-    <ImageAreaTemplate>
-        <Name>icon_socket_large</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>34</X>
-            <Y>34</Y>
-        </Size>
-        <TopLeft>
-            <X>110</X>
-            <Y>77</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>icon_socket_large_active</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>34</X>
-            <Y>34</Y>
-        </Size>
-        <TopLeft>
-            <X>148</X>
-            <Y>77</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>icon_socket_small</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>18</X>
-            <Y>18</Y>
-        </Size>
-        <TopLeft>
-            <X>185</X>
-            <Y>75</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>icon_socket_small_active</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>18</X>
-            <Y>18</Y>
-        </Size>
-        <TopLeft>
-            <X>185</X>
-            <Y>96</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>paperdoll_back</Name>
-        <Height>174</Height>
-        <LeftWidth>52</LeftWidth>
-        <RepeatWidth>6</RepeatWidth>
-        <RightWidth>52</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>81</Y>
-            </Left>
-            <Repeat>
-                <X>52</X>
-                <Y>81</Y>
-            </Repeat>
-            <Right>
-                <X>58</X>
-                <Y>81</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <ButtonTemplate>
-        <Name>button_bag</Name>
-        <Size>
-            <X>15</X>
-            <Y>14</Y>
-        </Size>
-        <Font>
-            <Name>none</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>128</R>
-                <G>128</G>
-                <B>128</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Normal>
-                <X>194</X>
-                <Y>61</Y>
-            </Normal>
-            <Pressed>
-                <X>194</X>
-                <Y>45</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>194</X>
-                <Y>61</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>194</X>
-                <Y>45</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>194</X>
-                <Y>61</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>reward_frame_template</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>33</X>
-            <Y>33</Y>
-        </Size>
-        <TopLeft>
-            <X>111</X>
-            <Y>78</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
     <HorizontalSliderTemplate>
         <Name>generic_horizontal_slider</Name>
         <ImageAreaTemplate>hslider_indicator</ImageAreaTemplate>
@@ -3858,54 +3310,6 @@
             <Y>116</Y>
         </TopLeft>
     </ImageAreaTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>tab_button_highlit</Name>
-        <Height>18</Height>
-        <LeftWidth>10</LeftWidth>
-        <RepeatWidth>4</RepeatWidth>
-        <RightWidth>10</RightWidth>
-        <Texture>
-            <TextureName>navigation</TextureName>
-            <Left>
-                <X>176</X>
-                <Y>25</Y>
-            </Left>
-            <Repeat>
-                <X>187</X>
-                <Y>25</Y>
-            </Repeat>
-            <Right>
-                <X>192</X>
-                <Y>25</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>tab_button_normal</Name>
-        <Height>17</Height>
-        <LeftWidth>10</LeftWidth>
-        <RepeatWidth>4</RepeatWidth>
-        <RightWidth>10</RightWidth>
-        <Texture>
-            <TextureName>navigation</TextureName>
-            <Left>
-                <X>202</X>
-                <Y>25</Y>
-            </Left>
-            <Repeat>
-                <X>213</X>
-                <Y>25</Y>
-            </Repeat>
-            <Right>
-                <X>218</X>
-                <Y>25</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <HorizontalResizeButtonTemplate>
@@ -5471,150 +4875,6 @@
     </ButtonTemplate>
 
 
-    <VerticalResizeImageTemplate>
-        <Name>blue_back</Name>
-        <Width>10</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>100</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>142</X>
-                <Y>155</Y>
-            </Top>
-            <Repeat>
-                <X>142</X>
-                <Y>155</Y>
-            </Repeat>
-            <Bottom>
-                <X>142</X>
-                <Y>155</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>blue_full</Name>
-        <Width>10</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>100</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>132</X>
-                <Y>155</Y>
-            </Top>
-            <Repeat>
-                <X>132</X>
-                <Y>155</Y>
-            </Repeat>
-            <Bottom>
-                <X>132</X>
-                <Y>155</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>red_back</Name>
-        <Width>10</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>100</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>122</X>
-                <Y>155</Y>
-            </Top>
-            <Repeat>
-                <X>122</X>
-                <Y>155</Y>
-            </Repeat>
-            <Bottom>
-                <X>122</X>
-                <Y>155</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>red_full</Name>
-        <Width>10</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>100</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>112</X>
-                <Y>155</Y>
-            </Top>
-            <Repeat>
-                <X>112</X>
-                <Y>155</Y>
-            </Repeat>
-            <Bottom>
-                <X>112</X>
-                <Y>155</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>green_back</Name>
-        <Height>6</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>201</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>201</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>201</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>green_full</Name>
-        <Height>6</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Left>
-                <X>154</X>
-                <Y>195</Y>
-            </Left>
-            <Repeat>
-                <X>154</X>
-                <Y>195</Y>
-            </Repeat>
-            <Right>
-                <X>154</X>
-                <Y>195</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <HorizontalResizeImageTemplate>
         <Name>dialog_inset</Name>
         <Height>15</Height>
@@ -6300,94 +5560,58 @@
     </TextAreaTemplate>
 
 
-    <StatusBarTemplate>
-        <Name>green_status</Name>
-        <ForegroundHResizeTemplate>green_full</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>green_back</BackgroundHResizeTemplate>
-        <Height>16</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>red_status</Name>
-        <ForegroundHResizeTemplate>red_full</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>red_back</BackgroundHResizeTemplate>
-        <Height>6</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>blue_status</Name>
-        <ForegroundHResizeTemplate>blue_full</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>blue_back</BackgroundHResizeTemplate>
-        <Height>3</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <ImageAreaTemplate>
         <Name>mithril_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>82</Y>
+            <X>0</X>
+            <Y>44</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>platinum_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>73</Y>
+            <X>0</X>
+            <Y>33</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>gold_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>64</Y>
+            <X>0</X>
+            <Y>22</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>copper_decal</Name>
-        <TextureName>page2</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>13</X>
             <Y>9</Y>
         </Size>
         <TopLeft>
-            <X>212</X>
-            <Y>46</Y>
+            <X>0</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -6672,44 +5896,6 @@
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>bag_bg</Name>
-        <Width>17</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>32</RepeatHeight>
-        <BottomHeight>16</BottomHeight>
-        <Texture>
-            <TextureName>page2</TextureName>
-            <Top>
-                <X>0</X>
-                <Y>0</Y>
-            </Top>
-            <Repeat>
-                <X>232</X>
-                <Y>139</Y>
-            </Repeat>
-            <Bottom>
-                <X>232</X>
-                <Y>171</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>reward_frame_template</Name>
-        <TextureName>page2</TextureName>
-        <Size>
-            <X>33</X>
-            <Y>33</Y>
-        </Size>
-        <TopLeft>
-            <X>111</X>
-            <Y>78</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
 
 
     <HorizontalResizeImageTemplate>
@@ -7214,112 +6400,112 @@
 
     <ImageAreaTemplate>
         <Name>group_location1</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>48</X>
-            <Y>7</Y>
+            <X>16</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location2</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>95</X>
-            <Y>7</Y>
+            <X>34</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location3</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>144</X>
-            <Y>7</Y>
+            <X>52</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location4</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>193</X>
-            <Y>7</Y>
+            <X>70</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location5</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>242</X>
-            <Y>7</Y>
+            <X>16</X>
+            <Y>18</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location7</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>340</X>
-            <Y>7</Y>
+            <X>52</X>
+            <Y>18</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location8</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>389</X>
-            <Y>7</Y>
+            <X>70</X>
+            <Y>18</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>group_location6</Name>
-        <TextureName>g_rrchart</TextureName>
+        <TextureName>tokazerk_parts</TextureName>
         <Size>
             <X>16</X>
             <Y>16</Y>
         </Size>
         <TopLeft>
-            <X>291</X>
-            <Y>7</Y>
+            <X>34</X>
+            <Y>18</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -7336,18 +6522,6 @@
             <Y>81</Y>
         </TopLeft>
     </ImageAreaTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>target_status_bar_color</Name>
-        <ForegroundHResizeTemplate>sidegroup_purple_foreground</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>sidegroup_purple_background</BackgroundHResizeTemplate>
-        <Height>18</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
 
 
 </Root_Element>

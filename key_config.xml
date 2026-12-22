@@ -10,7 +10,7 @@
         <LinePadding>4</LinePadding>
         <CellPadding>4</CellPadding>
         <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>g_vscrollbar</ScrollbarTemplate>
+        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
         <ScrollbarTopOffset>0</ScrollbarTopOffset>
         <ScrollbarBottomOffset>0</ScrollbarBottomOffset>

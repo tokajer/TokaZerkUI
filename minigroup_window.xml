@@ -151,7 +151,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
+            <TemplateName>tokazerk_corners</TemplateName>
             <Width>244</Width>
             <Height>114</Height>
         </FullResizeImageDef>

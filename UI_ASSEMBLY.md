@@ -124,10 +124,3 @@ load order decides which one is used:
 | `selection_box` | `FullResizeImageTemplate` | `styles.xml` (twice) |
 | `vscroll_no_gutter` | `VerticalScrollbarTemplate` | `styles.xml` (twice) |
 | `dialog_inset` | `HorizontalResizeImageTemplate` | `styles.xml` (twice) |
-
-Two texture names point to different files:
-
-| Texture | Files | Used |
-|---|---|---|
-| `page2` | `ghost_page2.tga` (`TokaZerkStyles.xml`), `atlantis_02.tga` (`assets.xml`) | Yes, mostly in `styles.xml` |
-| `page4b` | `_gh_o_atlantis_04b.tga`, `atlantis_04b.tga` (both `assets.xml`) | No `<TextureName>` reference found |

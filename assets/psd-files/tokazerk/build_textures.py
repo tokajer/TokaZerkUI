@@ -184,6 +184,7 @@ R.cell('silver9',0,172,62,9);rr(R,'Fill',0,172,62,9,3,C('CCCDD2'))  # Konzentrat
 # Senkrechte Balken (Meisterstufen)
 for i,(n,l,c) in enumerate((('back','Track',C('000000',213)),('red','Fill',C('721010')),('blue','Fill',C('1F4169')))):
     R.cell('vertical_'+n,i*16,184,10,62);rr(R,l,i*16+1,184,8,62,3,c)
+R.cell('target_purple21',64,150,62,21);rr(R,'Fill',64,150,62,21,4,C('800080'))  # Zielbalken-Variante (Options/TargetWindow/purple)
 R.cell('light_back21',0,150,62,21);rr(R,'Track',0,150,62,21,4,XP_TRACK)
 # Zehntelstriche auf dem 200 px breiten Lebensbalken (summary), Mitte laenger
 R.cell('notches',0,248,200,6);R.L('Notches')
@@ -213,7 +214,7 @@ def hud(name):
         if i or empty:stamp(a,'Track',full,i*40,0,XP_TRACK)
         if i:stamp(a,'Fill',arc_mask(i,right),i*40,0,C(col))
     return a
-# Symbolleisten (stats_index, custom8, custom9): Formen aus ghost_uielements, silber = Standard, gold = ausgewaehlt
+# Symbolleisten (stats_index, custom8, custom9): Formen aus symbol_shapes.png, silber = Standard, gold = ausgewaehlt
 I=Atlas('tokazerk_icons',(256,256))
 IDX=('attributes','inventory','abilities','combat','spells','group')
 BAR=(('realmwar',1,29),('map',30,29),('bonuses',59,29),('journal',88,29),('mljournal',117,29),('clock',146,29),('friends',175,29),('command',204,29),('daoc',117,58),('group_invite',1,58),('group_buffs',30,58),('group_conc',59,58))
@@ -226,7 +227,7 @@ def tint(im,c):
         return tuple(round(q*k) if k<=1 else round(q+(255-q)*min(1,k-1)) for q in c[:3])
     o=Image.new('RGBA',im.size);o.putdata([t(m)+(al,) for m,al in px]);return o
 def icons():
-    src=Image.open('assets/ghost/ghost_uielements.tga').convert('RGBA')
+    src=Image.open('assets/psd-files/tokazerk/symbol_shapes.png')
     cut=lambda x,y,w:src.crop((x,y,x+w,y+w))
     def put(n,x,y,w,im,c,ring):
         I.cell(n,x,y,w,w)
@@ -270,11 +271,14 @@ def icons():
     I.cell('scroll_thumb_inset',236,0,16,34);rr(I,'Icon',238,4,5,26,2,SILVER[:3]+(200,))
     I.cell('emote_hover',216,168,22,20);rr(I,'Icon',216,168,22,20,4,W+(58,))
     # Taschenknopf und Symbolfaecher (Reittier, Quest-Belohnungen)
-    bag=Image.open('assets/ghost/ghost_page2.tga').convert('RGBA').crop((194,61,209,75))
+    bag=Image.open('assets/psd-files/tokazerk/bag_shape.png')
     for i,(n,c) in enumerate((('normal',SILVER),('hover',GOLD))):
         I.cell('bag_'+n,96+i*20,200,15,14);I.L('Icon')._image.paste(tint(bag,c),(96+i*20,200))
     for n,x,w in(('large',140,34),('small',180,18)):
         I.cell('socket_'+n,x,200,w,w);rr(I,'Ring',x,200,w,w,3,FIELD);rr(I,'Icon',x,200,w,w,3,FLINE,1)
+    # Puls-Symbol (custom18): Mitte durchsichtig, immer sichtbare silberne Eckwinkel, beim Drueberfahren goldener Rahmen
+    I.cell('pulse_normal',222,222,34,34);I.cell('pulse_hover',216,188,34,34);rr(I,'Icon',216,188,34,34,3,GOLD,1)
+    rr(I,'Icon',222,222,34,34,3,SILVER,1);im=I.L('Icon')._image;im.paste((0,0,0,0),(231,222,247,256));im.paste((0,0,0,0),(222,231,256,247))
     # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten (daoc_logo.png = Ebene aus Daoc_logo.xcf)
     L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
     h=round(16*L.height/L.width);L=L.resize((16,h),Image.Resampling.LANCZOS)
@@ -361,11 +365,35 @@ for i in range(11):
     GH.cell(f'warn_{i}',0,i*45,106,45)
     if i<10:rr(GH,'Rahmen',0,i*45,106,45,6,(C('FF0000'),C('FFFF00'),C('8080FF'),C('808080',128))[i//3],2)
 GH.cell('hover',110,0,106,45);rr(GH,'Hover',110,0,106,45,6,C('FFFFFF',28));rr(GH,'Hover',110,0,106,45,6,SILVER,1);GH.cell('normal',110,50,106,45)
+# Heilerhilfe (custom10): Hover-Rahmen 70x68, darunter das leere Feld
+GH.cell('healer_hover',110,100,70,68);rr(GH,'Hover',110,100,70,68,6,C('FFFFFF',28));rr(GH,'Hover',110,100,70,68,6,SILVER,1);GH.cell('healer_normal',110,172,70,68)
+# Kleinteile, die frueher aus den ghost-Texturen kamen: Muenzen, Gruppenpunkte der Karte, Verschiebegriff, Eckwinkel, leeres Feld
+def parts():
+    T=Atlas('tokazerk_parts',(128,256))
+    for n in('Grund','Form','Glanz'):T.L(n)
+    def oval(layer,x,y,w,h,c):
+        m=Image.new('L',(w*8,h*8),0);ImageDraw.Draw(m).ellipse((0,0,w*8-1,h*8-1),fill=255);stamp(T,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
+    for i,(n,c) in enumerate((('copper','C07A45'),('silver','CCCDD2'),('gold','E2B862'),('platinum','9CC4DC'),('mithril','8A8F98'))):
+        y=i*11;T.cell('coin_'+n,0,y,13,9);k=C(c)
+        oval('Grund',0,y+2,13,7,tuple(v*45//100 for v in k[:3]));oval('Form',0,y,13,7,k)
+        oval('Glanz',2,y+1,9,5,tuple(v*78//100 for v in k[:3]));oval('Glanz',3,y+2,7,3,k)
+    ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',11*8)
+    for i in range(8):
+        x,y=16+i%4*18,i//4*18;T.cell(f'group_{i+1}',x,y,16,16);oval('Grund',x,y,16,16,W+(110,));oval('Form',x+1,y+1,14,14,BLACK)
+        m=Image.new('L',(128,128),0);ImageDraw.Draw(m).text((64,60),str(i+1),font=ft,fill=255,anchor='mm');stamp(T,'Glanz',m.resize((16,16),Image.Resampling.BOX),x,y,GOLD)
+    for i,(n,c) in enumerate((('normal',SILVER[:3]+(150,)),('hover',GOLD))):
+        T.cell('grip_'+n,92+i*12,0,10,10);g=T.L('Form')
+        for a in(9,12,15):
+            for u in range(3,10):
+                if 3<=a-u<=9:g.point((92+i*12+u,a-u),fill=c)
+    T.cell('corners',0,60,62,62);rr(T,'Form',0,60,62,62,3,SILVER,1);im=T.L('Form')._image;im.paste((0,0,0,0),(9,60,53,122));im.paste((0,0,0,0),(0,69,62,113))
+    T.cell('blank',0,130,97,11)
+    return T
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),SEL,MG,PF,realms(),compass(),GH,*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 

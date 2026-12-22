@@ -406,7 +406,7 @@
                 <Y>127</Y>
             </Position>
             <ToolTipID>1</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -463,7 +463,7 @@
                 <Y>142</Y>
             </Position>
             <ToolTipID>3</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -520,7 +520,7 @@
                 <Y>157</Y>
             </Position>
             <ToolTipID>2</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -577,7 +577,7 @@
                 <Y>172</Y>
             </Position>
             <ToolTipID>4</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -634,7 +634,7 @@
                 <Y>187</Y>
             </Position>
             <ToolTipID>5</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -691,7 +691,7 @@
                 <Y>202</Y>
             </Position>
             <ToolTipID>7</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -748,7 +748,7 @@
                 <Y>217</Y>
             </Position>
             <ToolTipID>6</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -805,7 +805,7 @@
                 <Y>232</Y>
             </Position>
             <ToolTipID>8</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>82</Width>
         </HorizontalResizeImageDef>
 
@@ -1028,7 +1028,7 @@
                 <Y>127</Y>
             </Position>
             <ToolTipID>11</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1079,7 +1079,7 @@
                 <Y>142</Y>
             </Position>
             <ToolTipID>9</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1130,7 +1130,7 @@
                 <Y>157</Y>
             </Position>
             <ToolTipID>10</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1181,7 +1181,7 @@
                 <Y>172</Y>
             </Position>
             <ToolTipID>12</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1232,7 +1232,7 @@
                 <Y>187</Y>
             </Position>
             <ToolTipID>13</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1283,7 +1283,7 @@
                 <Y>202</Y>
             </Position>
             <ToolTipID>14</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1334,7 +1334,7 @@
                 <Y>217</Y>
             </Position>
             <ToolTipID>17</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1385,7 +1385,7 @@
                 <Y>232</Y>
             </Position>
             <ToolTipID>16</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 
@@ -1436,7 +1436,7 @@
                 <Y>247</Y>
             </Position>
             <ToolTipID>15</ToolTipID>
-            <TemplateName>g_smallfontbar_bg</TemplateName>
+            <TemplateName>tokazerk_blank_11</TemplateName>
             <Width>68</Width>
         </HorizontalResizeImageDef>
 

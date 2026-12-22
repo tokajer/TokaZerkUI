@@ -9,44 +9,8 @@
 
 
     <Texture>
-        <Name>g_statusbars</Name>
-        <File>custom/assets/ghost/ghost_statusbars.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>g_uielements</Name>
-        <File>custom/assets/ghost/ghost_uielements.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>g_uielements2</Name>
-        <File>custom/assets/ghost/ghost_uielements2.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>g_extra</Name>
-        <File>custom/assets/ghost/ghost_extra.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>g_bghighlight</Name>
-        <File>custom/assets/ghost/ghost_bghighlight.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>g_rrchart</Name>
-        <File>custom/assets/ghost/ghost_rrchart.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>page2</Name>
-        <File>custom/assets/ghost/ghost_page2.tga</File>
+        <Name>tokazerk_parts</Name>
+        <File>custom/assets/tokazerk/tokazerk_parts.tga</File>
     </Texture>
 
 
@@ -84,24 +48,24 @@
 
 
     <HorizontalResizeImageTemplate>
-        <Name>g_smallfontbar_bg</Name>
+        <Name>tokazerk_blank_11</Name>
         <Height>11</Height>
         <LeftWidth>0</LeftWidth>
         <RepeatWidth>97</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>g_uielements2</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Left>
                 <X>0</X>
-                <Y>142</Y>
+                <Y>130</Y>
             </Left>
             <Repeat>
                 <X>0</X>
-                <Y>142</Y>
+                <Y>130</Y>
             </Repeat>
             <Right>
                 <X>0</X>
-                <Y>142</Y>
+                <Y>130</Y>
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>
@@ -156,65 +120,6 @@
 
 
     <!-- combo button (drop down list) -->
-
-
-    <ButtonTemplate>
-        <Name>g_combo_label</Name>
-        <Size>
-            <X>120</X>
-            <Y>20</Y>
-        </Size>
-        <Font>
-            <Name>TokaLargeBold</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>128</R>
-                <G>128</G>
-                <B>128</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>g_uielements2</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>0</Y>
-            </Normal>
-            <Pressed>
-                <X>0</X>
-                <Y>20</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>0</X>
-                <Y>0</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>0</X>
-                <Y>20</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>0</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
 
 
     <!-- notches -->
@@ -290,20 +195,6 @@
     <!-- status attack mode indicator -->
 
 
-    <StatusIconTemplate>
-        <Name>g_attackmode_status</Name>
-        <TextureName>g_extra</TextureName>
-        <TextureStart>
-            <X>20</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>218</Width>
-        <Height>36</Height>
-        <MaxLevels>2</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
-
-
     <!-- status group (large dot) indicator -->
 
 
@@ -344,26 +235,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>g_uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>58</X>
-                <Y>115</Y>
+                <X>92</X>
+                <Y>0</Y>
             </Normal>
             <Pressed>
-                <X>69</X>
-                <Y>115</Y>
+                <X>104</X>
+                <Y>0</Y>
             </Pressed>
             <NormalHighlit>
-                <X>69</X>
-                <Y>115</Y>
+                <X>104</X>
+                <Y>0</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>69</X>
-                <Y>115</Y>
+                <X>104</X>
+                <Y>0</Y>
             </PressedHighlit>
             <Disabled>
-                <X>58</X>
-                <Y>115</Y>
+                <X>92</X>
+                <Y>0</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -499,208 +390,16 @@
     <!--up button -->
 
 
-    <ButtonTemplate>
-        <Name>g_up_button_noh</Name>
-        <Size>
-            <X>12</X>
-            <Y>11</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>88</Y>
-            </Normal>
-            <Pressed>
-                <X>0</X>
-                <Y>88</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>0</X>
-                <Y>88</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>0</X>
-                <Y>88</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>88</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
     <!--down button -->
-
-
-    <ButtonTemplate>
-        <Name>g_down_button_noh</Name>
-        <Size>
-            <X>12</X>
-            <Y>11</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>131</Y>
-            </Normal>
-            <Pressed>
-                <X>0</X>
-                <Y>131</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>0</X>
-                <Y>131</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>0</X>
-                <Y>131</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>131</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
 
 
     <!--drag bar (part of scroll bar)-->
 
 
-    <VerticalResizeImageTemplate>
-        <Name>g_dragbar</Name>
-        <Width>11</Width>
-        <TopHeight>4</TopHeight>
-        <RepeatHeight>14</RepeatHeight>
-        <BottomHeight>4</BottomHeight>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <Top>
-                <X>0</X>
-                <Y>100</Y>
-            </Top>
-            <Repeat>
-                <X>0</X>
-                <Y>102</Y>
-            </Repeat>
-            <Bottom>
-                <X>0</X>
-                <Y>114</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
     <!--drag bar gutter (part of scroll bar)-->
 
 
-    <VerticalResizeImageTemplate>
-        <Name>g_dragbargutter</Name>
-        <Width>11</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>12</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <Top>
-                <X>0</X>
-                <Y>118</Y>
-            </Top>
-            <Repeat>
-                <X>0</X>
-                <Y>118</Y>
-            </Repeat>
-            <Bottom>
-                <X>0</X>
-                <Y>118</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
     <!--scrollbar-->
-
-
-    <VerticalScrollbarTemplate>
-        <Name>g_vscrollbar</Name>
-        <UpButtonTemplate>g_up_button_noh</UpButtonTemplate>
-        <DownButtonTemplate>g_down_button_noh</DownButtonTemplate>
-        <ThumbVResizeTemplate>g_dragbar</ThumbVResizeTemplate>
-        <GutterVResizeTemplate>g_dragbargutter</GutterVResizeTemplate>
-        <Width>12</Width>
-        <UpButtonOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </UpButtonOffset>
-        <DownButtonOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </DownButtonOffset>
-        <ThumbOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ThumbOffset>
-        <ActiveZoneOffset>
-            <X>50</X>
-            <Y>50</Y>
-        </ActiveZoneOffset>
-    </VerticalScrollbarTemplate>
 
 
     <!--tree control -->
@@ -778,56 +477,6 @@
 
 
     <FullResizeImageTemplate>
-        <Name>g_window_background</Name>
-        <TopHeight>6</TopHeight>
-        <MiddleHeight>50</MiddleHeight>
-        <BottomHeight>6</BottomHeight>
-        <LeftWidth>6</LeftWidth>
-        <MiddleWidth>50</MiddleWidth>
-        <RightWidth>6</RightWidth>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>144</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>6</X>
-                <Y>144</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>56</X>
-                <Y>144</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>150</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>6</X>
-                <Y>150</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>56</X>
-                <Y>150</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>200</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>6</X>
-                <Y>200</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>56</X>
-                <Y>200</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
         <Name>tool_tip_background</Name>
         <TopHeight>6</TopHeight>
         <MiddleHeight>50</MiddleHeight>
@@ -878,7 +527,7 @@
 
 
     <FullResizeImageTemplate>
-        <Name>g_window_background_transparent</Name>
+        <Name>tokazerk_corners</Name>
         <TopHeight>10</TopHeight>
         <MiddleHeight>42</MiddleHeight>
         <BottomHeight>10</BottomHeight>
@@ -886,92 +535,42 @@
         <MiddleWidth>42</MiddleWidth>
         <RightWidth>10</RightWidth>
         <Texture>
-            <TextureName>g_uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <TopLeft>
-                <X>124</X>
-                <Y>144</Y>
+                <X>0</X>
+                <Y>60</Y>
             </TopLeft>
             <TopMiddle>
-                <X>134</X>
-                <Y>144</Y>
+                <X>10</X>
+                <Y>60</Y>
             </TopMiddle>
             <TopRight>
-                <X>176</X>
-                <Y>144</Y>
+                <X>52</X>
+                <Y>60</Y>
             </TopRight>
             <MiddleLeft>
-                <X>124</X>
-                <Y>154</Y>
+                <X>0</X>
+                <Y>70</Y>
             </MiddleLeft>
             <MiddleMiddle>
-                <X>134</X>
-                <Y>154</Y>
+                <X>10</X>
+                <Y>70</Y>
             </MiddleMiddle>
             <MiddleRight>
-                <X>176</X>
-                <Y>154</Y>
+                <X>52</X>
+                <Y>70</Y>
             </MiddleRight>
             <BottomLeft>
-                <X>124</X>
-                <Y>196</Y>
+                <X>0</X>
+                <Y>112</Y>
             </BottomLeft>
             <BottomMiddle>
-                <X>134</X>
-                <Y>196</Y>
+                <X>10</X>
+                <Y>112</Y>
             </BottomMiddle>
             <BottomRight>
-                <X>176</X>
-                <Y>196</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>g_window_background_transparent_small</Name>
-        <TopHeight>8</TopHeight>
-        <MiddleHeight>42</MiddleHeight>
-        <BottomHeight>8</BottomHeight>
-        <LeftWidth>8</LeftWidth>
-        <MiddleWidth>42</MiddleWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <TopLeft>
-                <X>124</X>
-                <Y>144</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>134</X>
-                <Y>144</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>178</X>
-                <Y>144</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>124</X>
-                <Y>154</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>134</X>
-                <Y>154</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>178</X>
-                <Y>154</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>124</X>
-                <Y>198</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>134</X>
-                <Y>198</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>178</X>
-                <Y>198</Y>
+                <X>52</X>
+                <Y>112</Y>
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>
@@ -1122,55 +721,7 @@
     <!-- PURPLE status bar BACKGROUND (empty)-->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>sidegroup_purple_background</Name>
-        <Height>18</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>g_statusbars</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>180</Y>
-            </Left>
-            <Repeat>
-                <X>0</X>
-                <Y>180</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>180</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <!-- PURPLE status bar FOREGROUND (full)-->
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>sidegroup_purple_foreground</Name>
-        <Height>18</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>100</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>g_statusbars</TextureName>
-            <Left>
-                <X>1</X>
-                <Y>79</Y>
-            </Left>
-            <Repeat>
-                <X>1</X>
-                <Y>79</Y>
-            </Repeat>
-            <Right>
-                <X>1</X>
-                <Y>79</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <!-- YELLOW status bar BACKGROUND (empty)-->
@@ -5067,6 +4618,42 @@
         <Name>tokazerk_grouphelper</Name>
         <File>custom/assets/tokazerk/tokazerk_grouphelper.tga</File>
     </Texture>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_target_purple_21_fill</Name>
+        <Height>21</Height>
+        <LeftWidth>4</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>4</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Left>
+                <X>64</X>
+                <Y>150</Y>
+            </Left>
+            <Repeat>
+                <X>68</X>
+                <Y>150</Y>
+            </Repeat>
+            <Right>
+                <X>122</X>
+                <Y>150</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_target_purple_light_21</Name>
+        <ForegroundHResizeTemplate>tokazerk_target_purple_21_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_light_21</BackgroundHResizeTemplate>
+        <Height>21</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
 
 
 </Root_Element>

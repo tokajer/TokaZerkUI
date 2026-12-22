@@ -85,26 +85,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>g_bghighlight</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>64</X>
-                <Y>0</Y>
+                <X>222</X>
+                <Y>222</Y>
             </Normal>
             <Pressed>
-                <X>64</X>
-                <Y>0</Y>
+                <X>222</X>
+                <Y>222</Y>
             </Pressed>
             <NormalHighlit>
-                <X>0</X>
-                <Y>0</Y>
+                <X>216</X>
+                <Y>188</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>0</Y>
+                <X>216</X>
+                <Y>188</Y>
             </PressedHighlit>
             <Disabled>
-                <X>64</X>
-                <Y>0</Y>
+                <X>222</X>
+                <Y>222</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -143,21 +143,6 @@
             </Alignment>
             <TemplateName>g_highlight_pulse</TemplateName>
         </ButtonDef>
-
-
-        <FullResizeImageDef>
-            <ControlId>IconHolder</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>34</Width>
-            <Height>34</Height>
-        </FullResizeImageDef>
 
 
         <ListBoxDef>

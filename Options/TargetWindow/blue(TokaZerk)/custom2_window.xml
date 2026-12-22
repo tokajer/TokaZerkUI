@@ -31,13 +31,13 @@
         <StatusIconDef>
             <ControlId>attackmode</ControlId>
             <Position>
-                <X>2</X>
-                <Y>-8</Y>
+                <X>8</X>
+                <Y>-2</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_attackmode_status</TemplateName>
+            <TemplateName>tokazerk_attackmode</TemplateName>
             <AdapterName>combat_mode</AdapterName>
         </StatusIconDef>
 
@@ -51,7 +51,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>b_bar_target_bigblue2</TemplateName>
+            <TemplateName>tokazerk_target_blue_light_21</TemplateName>
             <AdapterName>summary_target_hits</AdapterName>
             <Width>200</Width>
         </StatusBarDef>
@@ -59,14 +59,14 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>16</X>
+                <X>17</X>
                 <Y>2</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <FontName>TokaLargeBold</FontName>
-            <Width>22</Width>
+            <Width>25</Width>
             <Height>16</Height>
             <MaxCharacters>32</MaxCharacters>
             <Color>
@@ -84,7 +84,7 @@
 
         <LabelDef>
             <Position>
-                <X>38</X>
+                <X>46</X>
                 <Y>2</Y>
             </Position>
             <Color>
