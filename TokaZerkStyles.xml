@@ -5054,6 +5054,15 @@
     </TabsTemplate>
 
 
+    <TabsTemplate>
+        <Name>tokazerk_tabs_82</Name>
+        <ControlAreaFullResizeImageTemplate>tokazerk_field</ControlAreaFullResizeImageTemplate>
+        <TabButtonTemplate>tokazerk_button_82x18</TabButtonTemplate>
+        <TabXOffset>-8</TabXOffset>
+        <TabYOffset>-3</TabYOffset>
+    </TabsTemplate>
+
+
     <Texture>
         <Name>tokazerk_grouphelper</Name>
         <File>custom/assets/tokazerk/tokazerk_grouphelper.tga</File>
