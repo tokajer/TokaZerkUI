@@ -5,11 +5,12 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
+    <!-- TreeControl: Normal = open, Pressed = closed -->
     <CheckBoxTemplate>
         <Name>tree_check</Name>
         <Size>
-            <X>12</X>
-            <Y>12</Y>
+            <X>16</X>
+            <Y>16</Y>
         </Size>
         <Font>
             <Name>TokaMedium</Name>
@@ -38,8 +39,8 @@
                 <A>128</A>
             </ColorDisabled>
             <TextOffset>
-                <X>14</X>
-                <Y>-1</Y>
+                <X>19</X>
+                <Y>0</Y>
             </TextOffset>
             <TextAlignment>
                 <TopLeft>true</TopLeft>
@@ -47,26 +48,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>tokazerk_buttons</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>0</X>
-                <Y>62</Y>
+                <X>196</X>
+                <Y>36</Y>
             </Normal>
             <Pressed>
-                <X>40</X>
-                <Y>62</Y>
+                <X>176</X>
+                <Y>36</Y>
             </Pressed>
             <NormalHighlit>
-                <X>20</X>
-                <Y>62</Y>
+                <X>216</X>
+                <Y>36</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>60</X>
-                <Y>62</Y>
+                <X>216</X>
+                <Y>36</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>62</Y>
+                <X>196</X>
+                <Y>36</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>

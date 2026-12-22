@@ -235,6 +235,11 @@ def icons():
         u,v=i%9*28,112+i//9*56
         put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER,None)
         put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD,(168,0))
+    # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten (daoc_logo.png = Ebene aus Daoc_logo.xcf)
+    L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
+    h=round(16*L.height/L.width);L=L.resize((16,h),Image.Resampling.LANCZOS)
+    for i,(st,c,k) in enumerate((('closed',SILVER,1),('open',SILVER,1.5),('hover',GOLD,1.5))):
+        I.cell('logo16_'+st,176+i*20,36,16,16);I.L('Icon')._image.paste(c[:3]+(255,),(176+i*20,36+(16-h)//2),L.point(lambda v:min(255,int(v*k))))
     return I
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
