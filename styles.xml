@@ -7338,12 +7338,6 @@
     </ImageAreaTemplate>
 
 
-    <CompassControlTemplate>
-        <Name>compass2</Name>
-        <Texture>compass2</Texture>
-    </CompassControlTemplate>
-
-
     <StatusBarTemplate>
         <Name>target_status_bar_color</Name>
         <ForegroundHResizeTemplate>sidegroup_purple_foreground</ForegroundHResizeTemplate>

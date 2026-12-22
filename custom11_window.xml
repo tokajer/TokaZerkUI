@@ -8,17 +8,17 @@
     <WindowTemplate>
         <Name>custom11_window</Name>
         <WindowId>custom11_window</WindowId>
-        <CloseButton>false</CloseButton>
-        <MoveButton>false</MoveButton>
+        <CloseButton>true</CloseButton>
+        <MoveButton>true</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
         <BottomRightResizeButton>false</BottomRightResizeButton>
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>0</TitleWidth>
-        <TitleHeight>0</TitleHeight>
-        <Width>100</Width>
-        <Height>100</Height>
+        <TitleWidth>240</TitleWidth>
+        <TitleHeight>18</TitleHeight>
+        <Width>240</Width>
+        <Height>90</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -28,30 +28,81 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <CompassControlDef>
-            <ControlId>1000</ControlId>
+        <FullResizeImageDef>
+            <ControlId>Background</ControlId>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>compass2</TemplateName>
-            <AdapterName>compass_heading</AdapterName>
-            <Width>64</Width>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>240</Width>
+            <Height>90</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>240</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>34</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>224</Width>
+            <Height>48</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>240</Width>
             <Height>16</Height>
-        </CompassControlDef>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>FREE</Data>
+        </LabelDef>
 
 
-        <CompassControlDef>
-            <ControlId>1001</ControlId>
+        <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>0</Y>
+                <Y>51</Y>
             </Position>
-            <TemplateName>compass2</TemplateName>
-            <AdapterName>compass_heading</AdapterName>
-            <Width>128</Width>
-            <Height>32</Height>
-        </CompassControlDef>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>240</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Placeholder: custom11_window.xml</Data>
+        </LabelDef>
 
 
     </WindowTemplate>

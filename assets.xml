@@ -183,12 +183,6 @@
 
 
     <Texture>
-        <Name>compass2</Name>
-        <File>custom/compass.bmp</File>
-    </Texture>
-
-
-    <Texture>
         <Name>ui_tokajer_parts</Name>
         <File>custom/assets/textures/tokajer_ui_parts.dds</File>
     </Texture>
