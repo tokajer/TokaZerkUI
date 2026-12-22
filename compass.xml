@@ -7,7 +7,7 @@
 
     <Texture>
         <Name>compass</Name>
-        <File>custom/assets/ghost/shazcompass_modg.tga</File>
+        <File>custom/assets/tokazerk/tokazerk_compass.tga</File>
     </Texture>
 
 
@@ -16,7 +16,7 @@
         <TextureName>compass</TextureName>
         <TextureStart>
             <X>0</X>
-            <Y>32</Y>
+            <Y>0</Y>
         </TextureStart>
         <Width>64</Width>
         <Height>64</Height>
@@ -30,7 +30,7 @@
         <TextureName>compass</TextureName>
         <TextureStart>
             <X>0</X>
-            <Y>95</Y>
+            <Y>64</Y>
         </TextureStart>
         <Width>66</Width>
         <Height>66</Height>

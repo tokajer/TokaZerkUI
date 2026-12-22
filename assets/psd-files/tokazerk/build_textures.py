@@ -327,12 +327,39 @@ def realms():
             stamp(RW,'Symbol',realm(n),x,y,C(c))
             RW.L('Text').text((x+32,y+48),'Update',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',11),fill=l,anchor='mm')
     return RW
+# Kompass: 32 Blickrichtungen je 64x64 (0=N, 8=E, 16=S, 24=W), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
+def compass():
+    from math import sin,cos,pi
+    K=Atlas('tokazerk_compass',(2048,256));k=8;ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',12*k)
+    for n in('Flaeche','Kreis','Punkte','Buchstaben','Ring','Logo'):K.L(n)
+    L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
+    L=L.crop(L.getbbox());logo=L.resize((18,round(18*L.height/L.width)),Image.Resampling.LANCZOS).point(lambda v:min(255,int(v*1.6)))
+    def mask(s,fn):
+        m=Image.new('L',(s*k,s*k),0);fn(ImageDraw.Draw(m));return m.resize((s,s),Image.Resampling.BOX)
+    def dot(d,x,y,r,v=255):d.ellipse(((x-r)*k,(y-r)*k,(x+r)*k,(y+r)*k),fill=v)
+    for i in range(32):
+        x=i*64;K.cell(f'dir_{i}',x,0,64,64);at=lambda j,r:(32+r*sin((j*4-i)*pi/16),32-r*cos((j*4-i)*pi/16))
+        col=GOLD if i%8==0 else SILVER
+        stamp(K,'Flaeche',mask(64,lambda d:dot(d,32,32,30.5)),x,0,C('0A0A0A',150))
+        stamp(K,'Kreis',mask(64,lambda d:dot(d,32,12.5,10)),x,0,C('0A0A0A',235))
+        def ring(d):dot(d,32,12.5,10);dot(d,32,12.5,8.8,0)
+        stamp(K,'Kreis',mask(64,ring),x,0,col)
+        stamp(K,'Punkte',mask(64,lambda d:[dot(d,*at(j,21),1.4) for j in(1,3,5,7)]),x,0,C('CCCDD2',170))
+        for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):
+            u,v=at(j,19.5);top=i%8==0 and j*4==i
+            stamp(K,'Buchstaben',mask(64,lambda d:d.text((u*k,v*k),t,font=ft,fill=255,anchor='mm')),x,0,GOLD if top else SILVER)
+    for i,c in enumerate((SILVER,C('FF3030'))):
+        y=64+i*66;K.cell(('idle','combat')[i],0,y,66,66)
+        rr(K,'Ring',1,y+1,64,64,32,SILVER,1.5)
+        # DAoC-Logo in der Mitte: ruhig silber, im Kampf rot
+        stamp(K,'Logo',logo,33-logo.width//2,y+34-logo.height//2,c)
+    return K
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),SEL,MG,PF,realms(),*map(hud,HUD)):
-        tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
+    for a in(F,B,R,A,icons(),SEL,MG,PF,realms(),compass(),*map(hud,HUD)):
+        tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
     import glob,os
