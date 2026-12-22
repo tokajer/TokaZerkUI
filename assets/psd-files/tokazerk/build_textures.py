@@ -180,6 +180,9 @@ for c,(n,fine,coarse) in enumerate(XP):
     R.cell(f'xp_{n}13',c*64,128,62,13);rr(R,'Fill',c*64,128,62,13,4,fine)
     R.cell(f'xp_{n}_segment7',16+c*16,142,15,7);rr(R,'Fill',16+c*16,142,13,7,2,coarse)
 R.cell('silver9',0,172,62,9);rr(R,'Fill',0,172,62,9,3,C('CCCDD2'))  # Konzentration
+# Senkrechte Balken (Meisterstufen)
+for i,(n,l,c) in enumerate((('back','Track',C('000000',213)),('red','Fill',C('721010')),('blue','Fill',C('1F4169')))):
+    R.cell('vertical_'+n,i*16,184,10,62);rr(R,l,i*16+1,184,8,62,3,c)
 R.cell('light_back21',0,150,62,21);rr(R,'Track',0,150,62,21,4,XP_TRACK)
 # Roter Rahmen im Angriffsmodus (custom2): Stufe 0 leer, Stufe 1 Umriss 3 px um den 200x21-Balken
 A=Atlas('tokazerk_attackmode',(256,64));A.cell('off',0,0,206,27);A.cell('on',0,27,206,27);rr(A,'Outline',0,27,206,27,7,C('FF0000'),2)

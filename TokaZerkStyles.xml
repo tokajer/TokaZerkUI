@@ -4766,4 +4766,100 @@
     </VerticalSliderTemplate>
 
 
+    <VerticalResizeImageTemplate>
+        <Name>tokazerk_vbar_back_image</Name>
+        <Width>10</Width>
+        <TopHeight>4</TopHeight>
+        <RepeatHeight>54</RepeatHeight>
+        <BottomHeight>4</BottomHeight>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Top>
+                <X>0</X>
+                <Y>184</Y>
+            </Top>
+            <Repeat>
+                <X>0</X>
+                <Y>188</Y>
+            </Repeat>
+            <Bottom>
+                <X>0</X>
+                <Y>242</Y>
+            </Bottom>
+        </Texture>
+    </VerticalResizeImageTemplate>
+
+
+    <VerticalResizeImageTemplate>
+        <Name>tokazerk_vbar_red_image</Name>
+        <Width>10</Width>
+        <TopHeight>4</TopHeight>
+        <RepeatHeight>54</RepeatHeight>
+        <BottomHeight>4</BottomHeight>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Top>
+                <X>16</X>
+                <Y>184</Y>
+            </Top>
+            <Repeat>
+                <X>16</X>
+                <Y>188</Y>
+            </Repeat>
+            <Bottom>
+                <X>16</X>
+                <Y>242</Y>
+            </Bottom>
+        </Texture>
+    </VerticalResizeImageTemplate>
+
+
+    <VerticalResizeImageTemplate>
+        <Name>tokazerk_vbar_blue_image</Name>
+        <Width>10</Width>
+        <TopHeight>4</TopHeight>
+        <RepeatHeight>54</RepeatHeight>
+        <BottomHeight>4</BottomHeight>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Top>
+                <X>32</X>
+                <Y>184</Y>
+            </Top>
+            <Repeat>
+                <X>32</X>
+                <Y>188</Y>
+            </Repeat>
+            <Bottom>
+                <X>32</X>
+                <Y>242</Y>
+            </Bottom>
+        </Texture>
+    </VerticalResizeImageTemplate>
+
+
+    <VerticalStatusBarTemplate>
+        <Name>tokazerk_vbar_red</Name>
+        <ForegroundImage>tokazerk_vbar_red_image</ForegroundImage>
+        <BackgroundImage>tokazerk_vbar_back_image</BackgroundImage>
+        <Width>10</Width>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </VerticalStatusBarTemplate>
+
+
+    <VerticalStatusBarTemplate>
+        <Name>tokazerk_vbar_blue</Name>
+        <ForegroundImage>tokazerk_vbar_blue_image</ForegroundImage>
+        <BackgroundImage>tokazerk_vbar_back_image</BackgroundImage>
+        <Width>10</Width>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </VerticalStatusBarTemplate>
+
+
 </Root_Element>

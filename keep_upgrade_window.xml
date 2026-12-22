@@ -18,7 +18,7 @@
         <TitleWidth>216</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>256</Width>
-        <Height>128</Height>
+        <Height>130</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,14 +40,35 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>256</Width>
-            <Height>128</Height>
+            <Height>130</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>256</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>29</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>246</Width>
+            <Height>68</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -71,7 +92,7 @@
         <LabelDef>
             <Position>
                 <X>8</X>
-                <Y>32</Y>
+                <Y>34</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -90,7 +111,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>213</X>
-                <Y>32</Y>
+                <Y>34</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>216</Width>
@@ -109,7 +130,7 @@
         <LabelDef>
             <Position>
                 <X>8</X>
-                <Y>52</Y>
+                <Y>54</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -128,7 +149,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>213</X>
-                <Y>52</Y>
+                <Y>54</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>216</Width>
@@ -148,7 +169,7 @@
             <ControlId>1005</ControlId>
             <Position>
                 <X>8</X>
-                <Y>72</Y>
+                <Y>74</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -167,8 +188,8 @@
         <ButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>190</X>
-                <Y>70</Y>
+                <X>184</X>
+                <Y>72</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>RELEASE</Label>

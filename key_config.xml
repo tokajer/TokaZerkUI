@@ -89,17 +89,27 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>300</Width>
+        </HorizontalResizeImageDef>
+
+
         <FullResizeImageDef>
             <Position>
                 <X>5</X>
-                <Y>24</Y>
+                <Y>28</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent_small</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>290</Width>
-            <Height>300</Height>
+            <Height>297</Height>
         </FullResizeImageDef>
 
 
@@ -129,7 +139,7 @@
         <LabelDef>
             <Position>
                 <X>11</X>
-                <Y>28</Y>
+                <Y>31</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -152,13 +162,13 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>10</X>
-                <Y>45</Y>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Width>280</Width>
-            <Height>275</Height>
+            <Height>273</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>key_config</AdapterName>
             <Sorting>false</Sorting>
@@ -174,7 +184,7 @@
         <LabelDef>
             <Position>
                 <X>180</X>
-                <Y>28</Y>
+                <Y>31</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -301,7 +311,7 @@
             <ControlId>1011</ControlId>
             <Position>
                 <X>10</X>
-                <Y>375</Y>
+                <Y>378</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

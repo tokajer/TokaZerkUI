@@ -18,7 +18,7 @@
         <TitleWidth>200</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>200</Width>
-        <Height>125</Height>
+        <Height>134</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,14 +40,35 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
-            <Height>125</Height>
+            <Height>134</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>200</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>29</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>190</Width>
+            <Height>70</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -70,7 +91,7 @@
         <LabelDef>
             <Position>
                 <X>10</X>
-                <Y>24</Y>
+                <Y>32</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -90,7 +111,7 @@
         <LabelDef>
             <Position>
                 <X>10</X>
-                <Y>40</Y>
+                <Y>48</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -110,7 +131,7 @@
         <LabelDef>
             <Position>
                 <X>10</X>
-                <Y>56</Y>
+                <Y>64</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -130,7 +151,7 @@
         <LabelDef>
             <Position>
                 <X>10</X>
-                <Y>72</Y>
+                <Y>80</Y>
             </Position>
              <Color>
                 <R>229</R>
@@ -150,7 +171,7 @@
         <ButtonDef>
             <Position>
                 <X>35</X>
-                <Y>102</Y>
+                <Y>107</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>REPAIR</Label>
@@ -161,7 +182,7 @@
         <ButtonDef>
             <Position>
                 <X>35</X>
-                <Y>102</Y>
+                <Y>107</Y>
             </Position>
             <Alignment>
                 <OffsetRight>true</OffsetRight>

@@ -18,7 +18,7 @@
         <TitleWidth>128</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>128</Width>
-        <Height>96</Height>
+        <Height>107</Height>
         <ResizeableWidth>5</ResizeableWidth>
         <ResizeableHeight>5</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,35 +40,51 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>128</Width>
-            <Height>96</Height>
+            <Height>107</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>128</Width>
+        </HorizontalResizeImageDef>
 
 
         <TextAreaDef>
             <ControlId>1009</ControlId>
             <Position>
-                <X>6</X>
-                <Y>18</Y>
+                <X>5</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
-            <TemplateName>nobg_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>mini_friends_text</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>116</Width>
+            <Width>118</Width>
             <Height>65</Height>
         </TextAreaDef>
 
 
         <LabelDef>
             <Position>
-                <X>16</X>
-                <Y>4</Y>
+                <X>0</X>
+                <Y>5</Y>
             </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -76,7 +92,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>96</Width>
+            <Width>128</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Friends Monitor</Data>

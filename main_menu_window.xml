@@ -18,7 +18,7 @@
         <TitleWidth>225</TitleWidth>
         <TitleHeight>16</TitleHeight>
         <Width>225</Width>
-        <Height>270</Height>
+        <Height>198</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -31,19 +31,29 @@
         <FullResizeImageDef>
             <ControlId>ImageBackground</ControlId>
             <Position>
-                <X>1</X>
-                <Y>1</Y>
+                <X>0</X>
+                <Y>0</Y>
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>224</Width>
-            <Height>270</Height>
+            <Width>225</Width>
+            <Height>198</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>225</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>77</X>
-                <Y>20</Y>
+                <X>0</X>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -55,7 +65,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>100</Width>
+            <Width>225</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
             <Data>MAIN MENU</Data>
@@ -65,8 +75,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>30</X>
-                <Y>60</Y>
+                <X>32</X>
+                <Y>38</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HELP</Label>
@@ -78,21 +88,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>30</X>
-                <Y>60</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>HELP</Label>
-            <Width>160</Width>
-            <OnClickEvent>ToggleHelp</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <ControlId>20</ControlId>
-            <Position>
-                <X>30</X>
-                <Y>90</Y>
+                <X>32</X>
+                <Y>64</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>INTERFACE ELEMENTS</Label>
@@ -104,8 +101,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>30</X>
-                <Y>120</Y>
+                <X>32</X>
+                <Y>90</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>IN-GAME OPTIONS</Label>
@@ -117,8 +114,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>30</X>
-                <Y>150</Y>
+                <X>32</X>
+                <Y>116</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CONFIGURE KEYBOARD</Label>
@@ -130,8 +127,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>30</X>
-                <Y>180</Y>
+                <X>32</X>
+                <Y>142</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TOKA UI MANAGER</Label>
@@ -143,8 +140,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>20</ControlId>
             <Position>
-                <X>30</X>
-                <Y>210</Y>
+                <X>32</X>
+                <Y>168</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>QUIT</Label>

@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>128</TitleWidth>
+        <TitleWidth>220</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>220</Width>
-        <Height>96</Height>
+        <Height>58</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,14 +40,24 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>220</Width>
-            <Height>70</Height>
+            <Height>58</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>220</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>19</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -70,8 +80,8 @@
         <ButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>10</X>
-                <Y>45</Y>
+                <X>11</X>
+                <Y>33</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -85,8 +95,8 @@
         <ButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>78</X>
-                <Y>45</Y>
+                <X>79</X>
+                <Y>33</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Craft</Label>
@@ -97,8 +107,8 @@
         <ButtonDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>148</X>
-                <Y>45</Y>
+                <X>147</X>
+                <Y>33</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Salvage</Label>

@@ -18,7 +18,7 @@
         <TitleWidth>350</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>350</Width>
-        <Height>458</Height>
+        <Height>464</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -40,16 +40,37 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>350</Width>
-            <Height>458</Height>
+            <Height>464</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>350</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>7</X>
+                <Y>28</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>336</Width>
+            <Height>334</Height>
         </FullResizeImageDef>
 
 
         <HorizontalResizeImageDef>
             <Position>
                 <X>64</X>
-                <Y>360</Y>
+                <Y>366</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
             <Width>38</Width>
         </HorizontalResizeImageDef>
 
@@ -57,9 +78,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>109</X>
-                <Y>360</Y>
+                <Y>366</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
             <Width>38</Width>
         </HorizontalResizeImageDef>
 
@@ -67,9 +88,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>154</X>
-                <Y>360</Y>
+                <Y>366</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
             <Width>38</Width>
         </HorizontalResizeImageDef>
 
@@ -77,9 +98,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>199</X>
-                <Y>360</Y>
+                <Y>366</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
             <Width>38</Width>
         </HorizontalResizeImageDef>
 
@@ -87,9 +108,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>244</X>
-                <Y>360</Y>
+                <Y>366</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
             <Width>38</Width>
         </HorizontalResizeImageDef>
 
@@ -97,7 +118,7 @@
         <LabelDef>
             <Position>
                 <X>81</X>
-                <Y>395</Y>
+                <Y>404</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -116,9 +137,9 @@
         <HorizontalResizeImageDef>
             <Position>
                 <X>150</X>
-                <Y>396</Y>
+                <Y>403</Y>
             </Position>
-            <TemplateName>dialog_inset</TemplateName>
+            <TemplateName>tokazerk_bar_back_17</TemplateName>
             <Width>60</Width>
         </HorizontalResizeImageDef>
 
@@ -126,7 +147,7 @@
         <ImageAreaDef>
             <Position>
                 <X>75</X>
-                <Y>378</Y>
+                <Y>384</Y>
             </Position>
             <TemplateName>mithril_decal</TemplateName>
         </ImageAreaDef>
@@ -135,7 +156,7 @@
         <ImageAreaDef>
             <Position>
                 <X>120</X>
-                <Y>378</Y>
+                <Y>384</Y>
             </Position>
             <TemplateName>platinum_decal</TemplateName>
         </ImageAreaDef>
@@ -144,7 +165,7 @@
         <ImageAreaDef>
             <Position>
                 <X>165</X>
-                <Y>378</Y>
+                <Y>384</Y>
             </Position>
             <TemplateName>gold_decal</TemplateName>
         </ImageAreaDef>
@@ -153,7 +174,7 @@
         <ImageAreaDef>
             <Position>
                 <X>210</X>
-                <Y>378</Y>
+                <Y>384</Y>
             </Position>
             <TemplateName>silver_decal</TemplateName>
         </ImageAreaDef>
@@ -162,7 +183,7 @@
         <ImageAreaDef>
             <Position>
                 <X>255</X>
-                <Y>378</Y>
+                <Y>384</Y>
             </Position>
             <TemplateName>copper_decal</TemplateName>
         </ImageAreaDef>
@@ -172,13 +193,13 @@
             <ControlId>1005</ControlId>
             <Position>
                 <X>10</X>
-                <Y>21</Y>
+                <Y>31</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Width>330</Width>
-            <Height>334</Height>
+            <Height>328</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>merchant_page0</AdapterName>
             <Sorting>false</Sorting>
@@ -195,7 +216,7 @@
             <ControlId>1006</ControlId>
             <Position>
                 <X>0</X>
-                <Y>6</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -219,7 +240,7 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>220</X>
-                <Y>428</Y>
+                <Y>436</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -229,7 +250,7 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>247</X>
-                <Y>428</Y>
+                <Y>436</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -239,7 +260,7 @@
             <ControlId>1002</ControlId>
             <Position>
                 <X>10</X>
-                <Y>425</Y>
+                <Y>431</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>BUY</Label>
@@ -250,7 +271,7 @@
             <ControlId>1003</ControlId>
             <Position>
                 <X>80</X>
-                <Y>425</Y>
+                <Y>431</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>SELL</Label>
@@ -261,7 +282,7 @@
             <ControlId>1004</ControlId>
             <Position>
                 <X>150</X>
-                <Y>425</Y>
+                <Y>431</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>APPRAISE</Label>
@@ -270,8 +291,8 @@
 
         <LabelDef>
             <Position>
-                <X>73</X>
-                <Y>360</Y>
+                <X>68</X>
+                <Y>367</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -290,8 +311,8 @@
 
         <LabelDef>
             <Position>
-                <X>116</X>
-                <Y>360</Y>
+                <X>113</X>
+                <Y>367</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -311,7 +332,7 @@
         <LabelDef>
             <Position>
                 <X>158</X>
-                <Y>360</Y>
+                <Y>367</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -330,8 +351,8 @@
 
         <LabelDef>
             <Position>
-                <X>206</X>
-                <Y>360</Y>
+                <X>203</X>
+                <Y>367</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -350,8 +371,8 @@
 
         <LabelDef>
             <Position>
-                <X>251</X>
-                <Y>360</Y>
+                <X>248</X>
+                <Y>367</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -371,7 +392,7 @@
         <LabelDef>
             <Position>
                 <X>265</X>
-                <Y>426</Y>
+                <Y>434</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -392,7 +413,7 @@
             <ControlId>1007</ControlId>
             <Position>
                 <X>220</X>
-                <Y>399</Y>
+                <Y>406</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -402,7 +423,7 @@
             <ControlId>1008</ControlId>
             <Position>
                 <X>247</X>
-                <Y>399</Y>
+                <Y>406</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -411,7 +432,7 @@
         <LabelDef>
             <Position>
                 <X>155</X>
-                <Y>395</Y>
+                <Y>404</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -432,7 +453,7 @@
             <ControlId>1009</ControlId>
             <Position>
                 <X>265</X>
-                <Y>398</Y>
+                <Y>404</Y>
             </Position>
             <TemplateName>narrow_font_check</TemplateName>
             <AdapterName></AdapterName>

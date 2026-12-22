@@ -5,20 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <ImageAreaTemplate>
-        <Name>master_title</Name>
-        <TextureName>page3</TextureName>
-        <Size>
-            <X>79</X>
-            <Y>25</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>55</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
     <WindowTemplate>
         <Name>master_level</Name>
         <WindowId>MasterLevel</WindowId>
@@ -58,93 +44,48 @@
         </FullResizeImageDef>
 
 
-        <ImageAreaDef>
+        <HorizontalResizeImageDef>
             <Position>
                 <X>0</X>
-                <Y>2</Y>
+                <Y>0</Y>
             </Position>
             <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
+                <GrowWidth>true</GrowWidth>
             </Alignment>
-            <TemplateName>master_title</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>-10</X>
-                <Y>13</Y>
-            </Position>
-            <TemplateName>top_endcap</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>-10</X>
-                <Y>15</Y>
-            </Position>
-            <Alignment>
-                <OffsetBottom>true</OffsetBottom>
-            </Alignment>
-            <TemplateName>bottom_endcap</TemplateName>
-        </ImageAreaDef>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>200</Width>
+        </HorizontalResizeImageDef>
 
 
         <VerticalStatusbarDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>-3</X>
-                <Y>23</Y>
+                <X>5</X>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>vstatus_red</TemplateName>
+            <TemplateName>tokazerk_vbar_red</TemplateName>
             <AdapterName>master_rp</AdapterName>
-            <Height>150</Height>
+            <Height>133</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
         </VerticalStatusbarDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>-10</X>
-                <Y>13</Y>
-            </Position>
-            <Alignment>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>top_endcap</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>-10</X>
-                <Y>15</Y>
-            </Position>
-            <Alignment>
-                <OffsetBottom>true</OffsetBottom>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>bottom_endcap</TemplateName>
-        </ImageAreaDef>
 
 
         <VerticalStatusbarDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>-3</X>
-                <Y>23</Y>
+                <X>5</X>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <OffsetRight>true</OffsetRight>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>vstatus_blue</TemplateName>
+            <TemplateName>tokazerk_vbar_blue</TemplateName>
             <AdapterName>master_exp</AdapterName>
-            <Height>150</Height>
+            <Height>133</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
         </VerticalStatusbarDef>
 
@@ -152,26 +93,26 @@
         <TextAreaDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>15</X>
-                <Y>80</Y>
+                <X>18</X>
+                <Y>82</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>master_list</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>170</Width>
-            <Height>83</Height>
+            <Width>164</Width>
+            <Height>81</Height>
         </TextAreaDef>
 
 
         <LabelDef>
             <Position>
-                <X>15</X>
-                <Y>64</Y>
+                <X>20</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -189,8 +130,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
-                <Y>64</Y>
+                <X>70</X>
+                <Y>62</Y>
             </Position>
             <FontName>TokaLargeBold</FontName>
             <Width>180</Width>
@@ -208,8 +149,8 @@
 
         <LabelDef>
             <Position>
-                <X>15</X>
-                <Y>48</Y>
+                <X>20</X>
+                <Y>46</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -227,8 +168,8 @@
 
         <LabelDef>
             <Position>
-                <X>65</X>
-                <Y>48</Y>
+                <X>70</X>
+                <Y>46</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -246,8 +187,30 @@
 
         <LabelDef>
             <Position>
-                <X>15</X>
-                <Y>32</Y>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>200</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Master Levels</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>20</X>
+                <Y>30</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -256,7 +219,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>180</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Adapter>master_window_title</Adapter>
@@ -266,7 +229,7 @@
         <ButtonDef>
             <Position>
                 <X>30</X>
-                <Y>16</Y>
+                <Y>11</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
@@ -280,7 +243,7 @@
         <ButtonDef>
             <Position>
                 <X>30</X>
-                <Y>16</Y>
+                <Y>11</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
