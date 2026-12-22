@@ -1605,6 +1605,11 @@
     </Texture>
 
     <Texture>
+        <Name>tokazerk_performance</Name>
+        <File>custom/assets/tokazerk/tokazerk_performance.tga</File>
+    </Texture>
+
+    <Texture>
         <Name>tokazerk_bars</Name>
         <File>custom/assets/tokazerk/tokazerk_bars.tga</File>
     </Texture>

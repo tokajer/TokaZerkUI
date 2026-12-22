@@ -86,31 +86,44 @@
         </FullResizeImageDef>
 
 
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>512</Width>
+        </HorizontalResizeImageDef>
+
+
         <TextAreaDef>
             <ControlId>1001</ControlId>
             <Position>
                 <X>10</X>
-                <Y>21</Y>
+                <Y>30</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>quest_text</AdapterName>
             <HasHotspots>true</HasHotspots>
             <HotspotDelineator>{</HotspotDelineator>
             <MaxCharacters>32768</MaxCharacters>
             <Width>492</Width>
-            <Height>196</Height>
+            <Height>193</Height>
         </TextAreaDef>
 
 
         <ButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>30</X>
-                <Y>10</Y>
+                <X>10</X>
+                <Y>11</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
@@ -123,22 +136,23 @@
 
         <HorizontalResizeImageDef>
             <Position>
-                <X>94</X>
-                <Y>10</Y>
+                <X>76</X>
+                <Y>11</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
             <TemplateName>tokazerk_hr_normal</TemplateName>
-            <Width>360</Width>
+            <Width>426</Width>
         </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>99</X>
-                <Y>15</Y>
+                <X>81</X>
+                <Y>10</Y>
             </Position>
             <Alignment>
                 <OffsetBottom>true</OffsetBottom>
@@ -149,7 +163,7 @@
                 <B>192</B>
                 <A>192</A>
             </Color>
-            <FontName>TokaMediumBold</FontName>
+            <FontName>TokaMedium</FontName>
             <Width>360</Width>
             <Height>18</Height>
             <MaxCharacters>256</MaxCharacters>
@@ -163,6 +177,7 @@
                 <Y>5</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
             <Color>
@@ -172,7 +187,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>128</Width>
+            <Width>512</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Quest Journal</Data>

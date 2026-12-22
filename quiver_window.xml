@@ -5,6 +5,56 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
+    <FullResizeImageTemplate>
+        <Name>quiver_selected</Name>
+        <TopHeight>5</TopHeight>
+        <MiddleHeight>10</MiddleHeight>
+        <BottomHeight>5</BottomHeight>
+        <LeftWidth>5</LeftWidth>
+        <MiddleWidth>52</MiddleWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_frames</TextureName>
+            <TopLeft>
+                <X>128</X>
+                <Y>64</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>133</X>
+                <Y>64</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>185</X>
+                <Y>64</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>128</X>
+                <Y>69</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>133</X>
+                <Y>69</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>185</X>
+                <Y>69</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>128</X>
+                <Y>79</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>133</X>
+                <Y>79</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>185</X>
+                <Y>79</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
     <WindowTemplate>
         <Name>quiver</Name>
         <WindowId>WindowQuiver</WindowId>
@@ -18,13 +68,13 @@
         <TitleWidth>240</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>240</Width>
-        <Height>100</Height>
+        <Height>119</Height>
         <ResizeableWidth>5</ResizeableWidth>
         <ResizeableHeight>5</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
         <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
         <MinWidth>128</MinWidth>
-        <MinHeight>100</MinHeight>
+        <MinHeight>119</MinHeight>
         <ContextTemplateName></ContextTemplateName>
 
 
@@ -40,21 +90,85 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>240</Width>
-            <Height>100</Height>
+            <Height>119</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>240</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>230</Width>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>8</X>
+                <Y>32</Y>
+            </Position>
+            <TemplateName>g_icon_socket_small</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>8</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>g_icon_socket_small</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>8</X>
+                <Y>72</Y>
+            </Position>
+            <TemplateName>g_icon_socket_small</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>8</X>
+                <Y>92</Y>
+            </Position>
+            <TemplateName>g_icon_socket_small</TemplateName>
+        </ImageAreaDef>
 
 
         <FullResizeImageDef>
             <ControlId>5000</ControlId>
             <Position>
-                <X>1</X>
-                <Y>15</Y>
+                <X>8</X>
+                <Y>32</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>232</Width>
+            <TemplateName>quiver_selected</TemplateName>
+            <Width>224</Width>
             <Height>18</Height>
         </FullResizeImageDef>
 
@@ -62,9 +176,10 @@
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>3</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
             <Color>
@@ -74,7 +189,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>75</Width>
+            <Width>240</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Quiver</Data>
@@ -87,8 +202,8 @@
         <IconDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>4</X>
-                <Y>16</Y>
+                <X>9</X>
+                <Y>33</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -102,20 +217,20 @@
 
         <LabelDef>
             <Position>
-                <X>21</X>
-                <Y>18</Y>
+                <X>30</X>
+                <Y>35</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Color>
-                <R>192</R>
-                <G>192</G>
-                <B>192</B>
-                <A>192</A>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>215</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Adapter>quiver_count_string0</Adapter>
@@ -124,23 +239,23 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>20</X>
-                <Y>16</Y>
+                <X>27</X>
+                <Y>33</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Label></Label>
             <OnClickEvent>QuiverSelect0</OnClickEvent>
-            <Width>220</Width>
+            <Width>205</Width>
             <Height>16</Height>
         </InvisibleButtonDef>
 
 
         <InvisibleButtonDef>
             <Position>
-                <X>4</X>
-                <Y>16</Y>
+                <X>9</X>
+                <Y>33</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -158,8 +273,8 @@
         <IconDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>4</X>
-                <Y>33</Y>
+                <X>9</X>
+                <Y>53</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -173,8 +288,8 @@
 
         <LabelDef>
             <Position>
-                <X>21</X>
-                <Y>35</Y>
+                <X>30</X>
+                <Y>55</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -186,7 +301,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>215</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Adapter>quiver_count_string1</Adapter>
@@ -195,23 +310,23 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>20</X>
-                <Y>33</Y>
+                <X>27</X>
+                <Y>53</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Label></Label>
             <OnClickEvent>QuiverSelect1</OnClickEvent>
-            <Width>220</Width>
+            <Width>205</Width>
             <Height>16</Height>
         </InvisibleButtonDef>
 
 
         <InvisibleButtonDef>
             <Position>
-                <X>4</X>
-                <Y>33</Y>
+                <X>9</X>
+                <Y>53</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -229,8 +344,8 @@
         <IconDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>4</X>
-                <Y>50</Y>
+                <X>9</X>
+                <Y>73</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -244,8 +359,8 @@
 
         <LabelDef>
             <Position>
-                <X>21</X>
-                <Y>52</Y>
+                <X>30</X>
+                <Y>75</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -257,7 +372,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>215</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Adapter>quiver_count_string2</Adapter>
@@ -266,23 +381,23 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>20</X>
-                <Y>50</Y>
+                <X>27</X>
+                <Y>73</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Label></Label>
             <OnClickEvent>QuiverSelect2</OnClickEvent>
-            <Width>220</Width>
+            <Width>205</Width>
             <Height>16</Height>
         </InvisibleButtonDef>
 
 
         <InvisibleButtonDef>
             <Position>
-                <X>4</X>
-                <Y>50</Y>
+                <X>9</X>
+                <Y>73</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -300,8 +415,8 @@
         <IconDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>4</X>
-                <Y>67</Y>
+                <X>9</X>
+                <Y>93</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -315,8 +430,8 @@
 
         <LabelDef>
             <Position>
-                <X>21</X>
-                <Y>69</Y>
+                <X>30</X>
+                <Y>95</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -328,7 +443,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>215</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>87</Data>
@@ -338,23 +453,23 @@
 
         <InvisibleButtonDef>
             <Position>
-                <X>20</X>
-                <Y>67</Y>
+                <X>27</X>
+                <Y>93</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
             <Label></Label>
             <OnClickEvent>QuiverSelect3</OnClickEvent>
-            <Width>220</Width>
+            <Width>205</Width>
             <Height>16</Height>
         </InvisibleButtonDef>
 
 
         <InvisibleButtonDef>
             <Position>
-                <X>4</X>
-                <Y>67</Y>
+                <X>9</X>
+                <Y>93</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

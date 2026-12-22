@@ -7,13 +7,13 @@
 
     <StatusIconTemplate>
         <Name>performance_icon_large</Name>
-        <TextureName>page3</TextureName>
+        <TextureName>tokazerk_performance</TextureName>
         <TextureStart>
-            <X>160</X>
+            <X>0</X>
             <Y>0</Y>
         </TextureStart>
-        <Width>32</Width>
-        <Height>32</Height>
+        <Width>16</Width>
+        <Height>16</Height>
         <MaxLevels>3</MaxLevels>
         <Horizontal>false</Horizontal>
     </StatusIconTemplate>
@@ -21,13 +21,13 @@
 
     <StatusIconTemplate>
         <Name>lag_icon_large</Name>
-        <TextureName>page3</TextureName>
+        <TextureName>tokazerk_performance</TextureName>
         <TextureStart>
-            <X>192</X>
+            <X>0</X>
             <Y>0</Y>
         </TextureStart>
-        <Width>32</Width>
-        <Height>32</Height>
+        <Width>16</Width>
+        <Height>16</Height>
         <MaxLevels>3</MaxLevels>
         <Horizontal>false</Horizontal>
     </StatusIconTemplate>
@@ -35,13 +35,13 @@
 
     <StatusIconTemplate>
         <Name>framerate_icon_large</Name>
-        <TextureName>page3</TextureName>
+        <TextureName>tokazerk_performance</TextureName>
         <TextureStart>
-            <X>224</X>
+            <X>0</X>
             <Y>0</Y>
         </TextureStart>
-        <Width>32</Width>
-        <Height>32</Height>
+        <Width>16</Width>
+        <Height>16</Height>
         <MaxLevels>3</MaxLevels>
         <Horizontal>false</Horizontal>
     </StatusIconTemplate>
@@ -49,10 +49,10 @@
 
     <StatusIconTemplate>
         <Name>performance_icon_small</Name>
-        <TextureName>page3</TextureName>
+        <TextureName>tokazerk_performance</TextureName>
         <TextureStart>
-            <X>208</X>
-            <Y>97</Y>
+            <X>0</X>
+            <Y>0</Y>
         </TextureStart>
         <Width>16</Width>
         <Height>16</Height>
@@ -74,7 +74,7 @@
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
         <Width>96</Width>
-        <Height>32</Height>
+        <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -87,11 +87,71 @@
         <!--large icons-->
 
 
-        <StatusIconDef>
-            <ControlId>1000</ControlId>
+        <LabelDef>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>32</Width>
+            <Height>12</Height>
+            <MaxCharacters>8</MaxCharacters>
+            <Data>Loss</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>32</X>
+                <Y>0</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>32</Width>
+            <Height>12</Height>
+            <MaxCharacters>8</MaxCharacters>
+            <Data>Ping</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>64</X>
+                <Y>0</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>32</Width>
+            <Height>12</Height>
+            <MaxCharacters>8</MaxCharacters>
+            <Data>FPS</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>12</Y>
             </Position>
             <TemplateName>performance_icon_large</TemplateName>
             <AdapterName>performance_meter</AdapterName>
@@ -101,8 +161,8 @@
         <StatusIconDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>32</X>
-                <Y>0</Y>
+                <X>40</X>
+                <Y>12</Y>
             </Position>
             <TemplateName>lag_icon_large</TemplateName>
             <AdapterName>lag_meter</AdapterName>
@@ -112,8 +172,8 @@
         <StatusIconDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>64</X>
-                <Y>0</Y>
+                <X>72</X>
+                <Y>12</Y>
             </Position>
             <TemplateName>framerate_icon_large</TemplateName>
             <AdapterName>framerate_meter</AdapterName>
@@ -126,8 +186,8 @@
         <StatusIconDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>8</X>
+                <Y>12</Y>
             </Position>
             <TemplateName>performance_icon_small</TemplateName>
             <AdapterName>performance_meter</AdapterName>
@@ -137,8 +197,8 @@
         <StatusIconDef>
             <ControlId>2001</ControlId>
             <Position>
-                <X>16</X>
-                <Y>0</Y>
+                <X>40</X>
+                <Y>12</Y>
             </Position>
             <TemplateName>performance_icon_small</TemplateName>
             <AdapterName>lag_meter</AdapterName>
@@ -148,8 +208,8 @@
         <StatusIconDef>
             <ControlId>2002</ControlId>
             <Position>
-                <X>32</X>
-                <Y>0</Y>
+                <X>72</X>
+                <Y>12</Y>
             </Position>
             <TemplateName>performance_icon_small</TemplateName>
             <AdapterName>framerate_meter</AdapterName>

@@ -1441,6 +1441,20 @@
    26
   ]
  },
+ "tokazerk_performance": {
+  "shape": [
+   0,
+   0,
+   16,
+   48
+  ],
+  "signal": [
+   16,
+   0,
+   16,
+   48
+  ]
+ },
  "tokazerk_hud_health": {
   "level0": [
    0,

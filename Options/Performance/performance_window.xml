@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ Editiert mit dem DAoC User Interface Editor v1.80 -->
+<!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
+
+
+    <StatusIconTemplate>
+        <Name>performance_icon_large</Name>
+        <TextureName>tokazerk_performance</TextureName>
+        <TextureStart>
+            <X>16</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>16</Width>
+        <Height>16</Height>
+        <MaxLevels>3</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>lag_icon_large</Name>
+        <TextureName>tokazerk_performance</TextureName>
+        <TextureStart>
+            <X>16</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>16</Width>
+        <Height>16</Height>
+        <MaxLevels>3</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>framerate_icon_large</Name>
+        <TextureName>tokazerk_performance</TextureName>
+        <TextureStart>
+            <X>16</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>16</Width>
+        <Height>16</Height>
+        <MaxLevels>3</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>performance_icon_small</Name>
+        <TextureName>tokazerk_performance</TextureName>
+        <TextureStart>
+            <X>16</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>16</Width>
+        <Height>16</Height>
+        <MaxLevels>3</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <WindowTemplate>
+        <Name>performance</Name>
+        <WindowId>PerformanceWindow</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>false</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>96</Width>
+        <Height>28</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <!--large icons-->
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>32</Width>
+            <Height>12</Height>
+            <MaxCharacters>8</MaxCharacters>
+            <Data>Loss</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>32</X>
+                <Y>0</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>32</Width>
+            <Height>12</Height>
+            <MaxCharacters>8</MaxCharacters>
+            <Data>Ping</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>64</X>
+                <Y>0</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>32</Width>
+            <Height>12</Height>
+            <MaxCharacters>8</MaxCharacters>
+            <Data>FPS</Data>
+            <TextCentered>true</TextCentered>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>12</Y>
+            </Position>
+            <TemplateName>performance_icon_large</TemplateName>
+            <AdapterName>performance_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1001</ControlId>
+            <Position>
+                <X>40</X>
+                <Y>12</Y>
+            </Position>
+            <TemplateName>lag_icon_large</TemplateName>
+            <AdapterName>lag_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1002</ControlId>
+            <Position>
+                <X>72</X>
+                <Y>12</Y>
+            </Position>
+            <TemplateName>framerate_icon_large</TemplateName>
+            <AdapterName>framerate_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <!--small icons-->
+
+
+        <StatusIconDef>
+            <ControlId>2000</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>12</Y>
+            </Position>
+            <TemplateName>performance_icon_small</TemplateName>
+            <AdapterName>performance_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>2001</ControlId>
+            <Position>
+                <X>40</X>
+                <Y>12</Y>
+            </Position>
+            <TemplateName>performance_icon_small</TemplateName>
+            <AdapterName>lag_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>2002</ControlId>
+            <Position>
+                <X>72</X>
+                <Y>12</Y>
+            </Position>
+            <TemplateName>performance_icon_small</TemplateName>
+            <AdapterName>framerate_meter</AdapterName>
+        </StatusIconDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

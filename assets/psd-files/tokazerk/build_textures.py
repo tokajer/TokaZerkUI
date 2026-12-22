@@ -277,11 +277,24 @@ for i in range(1,34):
 MG.cell('health_levels',0,0,100,34*26)
 for i,(n,c) in enumerate((('endurance','1C7507'),('power','F1D032'))):MG.cell(n,104+i*10,0,7,26);rr(MG,'Bars',104+i*10,0,7,26,3,C(c))
 MG.cell('blank',104,40,7,26)
+# Leistungsanzeige, je 3 Stufen (schlecht, mittel, gut): x 0 = Quadrat, Dreieck, Kreis; x 16 = Signalbalken (Options/Performance)
+PF=Atlas('tokazerk_performance',(32,64));PF.cell('shape',0,0,16,48);PF.cell('signal',16,0,16,48)
+for n in('Schatten','Status'):PF.L(n)
+def triangle(layer,x,y,w,h,c):
+    m=Image.new('L',(w*8,h*8),0);ImageDraw.Draw(m).polygon(((w*4,0),(w*8-1,h*8-1),(0,h*8-1)),fill=255);stamp(PF,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
+PFC=C('D03434'),C('F1D032'),C('50DC5A');PFS=C('000000',150)
+rr(PF,'Schatten',3,3,10,10,2,PFS);rr(PF,'Status',4,4,8,8,1,PFC[0])
+triangle('Schatten',1,17,14,13,PFS);triangle('Status',3,19,10,9,PFC[1])
+rr(PF,'Schatten',3,35,10,10,5,PFS);rr(PF,'Status',4,36,8,8,4,PFC[2])
+for i,c in enumerate(PFC):
+    for j,h in enumerate((4,7,10)):
+        x,y=18+j*4,i*16+13-h
+        rr(PF,'Schatten',x-1,y-1,5,h+2,1,PFS);rr(PF,'Status',x,y,3,h,1,c if j<=i else W+(70,))
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),SEL,MG,*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),SEL,MG,PF,*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 

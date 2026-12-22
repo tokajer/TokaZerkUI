@@ -18,7 +18,7 @@
         <TitleWidth>300</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>300</Width>
-        <Height>500</Height>
+        <Height>490</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -39,26 +39,40 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>300</Width>
-            <Height>505</Height>
+            <Height>490</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>300</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>6</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
+                <GrowWidth>true</GrowWidth>
                 <CenterHorizontally>true</CenterHorizontally>
             </Alignment>
             <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>128</Width>
+            <Width>300</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Realm Bonuses</Data>
@@ -74,7 +88,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>280</Width>
             <Height>170</Height>
         </FullResizeImageDef>
@@ -610,7 +624,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>280</Width>
             <Height>72</Height>
         </FullResizeImageDef>
@@ -619,7 +633,7 @@
         <LabelDef>
             <Position>
                 <X>10</X>
-                <Y>225</Y>
+                <Y>224</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -639,7 +653,7 @@
         <LabelDef>
             <Position>
                 <X>22</X>
-                <Y>246</Y>
+                <Y>245</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -659,7 +673,7 @@
         <LabelDef>
             <Position>
                 <X>22</X>
-                <Y>258</Y>
+                <Y>257</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -679,7 +693,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>258</Y>
+                <Y>257</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -699,7 +713,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>270</Y>
+                <Y>269</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -719,7 +733,7 @@
         <LabelDef>
             <Position>
                 <X>22</X>
-                <Y>282</Y>
+                <Y>281</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -739,7 +753,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>282</Y>
+                <Y>281</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -759,7 +773,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>294</Y>
+                <Y>293</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -785,7 +799,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>280</Width>
             <Height>72</Height>
         </FullResizeImageDef>
@@ -954,26 +968,23 @@
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>440</Y>
+                <Y>432</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_field</TemplateName>
             <Width>280</Width>
-            <Height>51</Height>
+            <Height>48</Height>
         </FullResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>12</X>
-                <Y>420</Y>
+                <X>10</X>
+                <Y>416</Y>
             </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -981,7 +992,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>172</Width>
+            <Width>200</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Current Population Bonuses</Data>
@@ -991,7 +1002,7 @@
         <LabelDef>
             <Position>
                 <X>22</X>
-                <Y>447</Y>
+                <Y>437</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1013,7 +1024,7 @@
         <LabelDef>
             <Position>
                 <X>22</X>
-                <Y>460</Y>
+                <Y>449</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1035,7 +1046,7 @@
         <LabelDef>
             <Position>
                 <X>22</X>
-                <Y>474</Y>
+                <Y>461</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1057,7 +1068,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>447</Y>
+                <Y>437</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1080,7 +1091,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>460</Y>
+                <Y>449</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1103,7 +1114,7 @@
         <LabelDef>
             <Position>
                 <X>121</X>
-                <Y>474</Y>
+                <Y>461</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
