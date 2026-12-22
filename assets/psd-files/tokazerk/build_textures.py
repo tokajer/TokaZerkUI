@@ -117,6 +117,14 @@ for h,y,r in ys():
     R.cell(f'back{h}',0,y,62,h);rr(R,'Track',0,y,62,h,r,C('000000',213))
     for c,(n,k) in enumerate((('pet','93541C'),('experience','38A59D'),('target_blue','1F4169'))):
         R.cell(f'{n}{h}',64+c*64,y,62,h);rr(R,'Fill',64+c*64,y,62,h,r,C(k))
+# XP-Balken: 13 px hoch durchgehend, darunter 7 px hohe Segmente (13 px breit + 2 px Luecke)
+XP=(('level',C('1F4169'),C('1F4169')),('realm',C('9F5627',180),C('9F5627',180)),('champion',C('1C7507'),C('297F08',180)))
+XP_TRACK=C('000000',83)  # Deckkraft des Hintergrunds, 0-255
+R.cell('xp_back13',192,128,62,13);rr(R,'Track',192,128,62,13,4,XP_TRACK)
+R.cell('segment_back7',0,142,15,7);rr(R,'Track',0,142,13,7,2,XP_TRACK)
+for c,(n,fine,coarse) in enumerate(XP):
+    R.cell(f'xp_{n}13',c*64,128,62,13);rr(R,'Fill',c*64,128,62,13,4,fine)
+    R.cell(f'xp_{n}_segment7',16+c*16,142,15,7);rr(R,'Fill',16+c*16,142,13,7,2,coarse)
 def fill(name,col):
     a=Atlas(name,(64,128));a.L('Fill')
     for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
