@@ -4497,20 +4497,6 @@
     </MenuTemplate>
 
 
-    <StatusIconTemplate>
-        <Name>hsi_bsn</Name>
-        <TextureName>hsi_bsn</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>64</Width>
-        <Height>64</Height>
-        <MaxLevels>28</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
-
-
     <!-- HEALTH -->
 
 

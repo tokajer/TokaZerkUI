@@ -369,12 +369,6 @@
 
 
     <Texture>
-        <Name>hsi_bsn</Name>
-        <File>custom/assets/textures/hh_statusicon_original_bysan.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>Floating_HealthBar</Name>
         <File>custom/assets/textures/Bars/HealthBar.tga</File>
     </Texture>

@@ -4656,4 +4656,24 @@
     </StatusBarTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_healer</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_tile</Name>
+        <TextureName>tokazerk_healer</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>64</Width>
+        <Height>64</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>

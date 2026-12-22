@@ -365,8 +365,22 @@ for i in range(11):
     GH.cell(f'warn_{i}',0,i*45,106,45)
     if i<10:rr(GH,'Rahmen',0,i*45,106,45,6,(C('FF0000'),C('FFFF00'),C('8080FF'),C('808080',128))[i//3],2)
 GH.cell('hover',110,0,106,45);rr(GH,'Hover',110,0,106,45,6,C('FFFFFF',28));rr(GH,'Hover',110,0,106,45,6,SILVER,1);GH.cell('normal',110,50,106,45)
-# Heilerhilfe (custom10): Hover-Rahmen 70x68, darunter das leere Feld
-GH.cell('healer_hover',110,100,70,68);rr(GH,'Hover',110,100,70,68,6,C('FFFFFF',28));rr(GH,'Hover',110,100,70,68,6,SILVER,1);GH.cell('healer_normal',110,172,70,68)
+# Heilerhilfe (custom10): Hover-Rahmen, darunter das leere Feld
+GH.cell('healer_hover',110,100,64,64);rr(GH,'Hover',110,100,64,64,5,C('FFFFFF',28));rr(GH,'Hover',110,100,64,64,5,SILVER,1);GH.cell('healer_normal',110,172,64,64)
+# Heilerhilfe: 28 Stufen Lebenspunkte 64x64. 0 = leerer Rahmen, 27 = voll; Farben wie die Balken (Leben, Mana, Ziel)
+def healer():
+    a=Atlas('tokazerk_healer',(2048,64))
+    for n in('Track','Fill','Outline','Field'):a.L(n)
+    for i in range(28):
+        x=i*64;a.cell(f'level{i}',x,0,64,64)
+        if i:rr(a,'Track',x,0,64,64,5,C('000000',105 if i==27 else 191))
+        rr(a,'Outline',x,0,64,64,5,SILVER[:3]+(140,) if i==0 else W+(36,),1)
+        for f in(4,33) if i else():rr(a,'Field',x+f,33,27,15,4,FIELD)  # je ein dunkles Feld hinter Ausdauer und Mana
+        if 0<i<27:
+            c=C('721010' if i<12 else 'F1D032' if i<22 else '0B6132');h=round(i*64/27);m=Image.new('L',(64,64),0)
+            t=Atlas('t',(64,64));rr(t,'m',0,0,64,64,5,W+(255,));m.paste(dict(t.layers)['m'].getchannel('A').crop((0,64-h,64,64)),(0,64-h))
+            stamp(a,'Fill',m,x,0,c)
+    return a
 # Kleinteile, die frueher aus den ghost-Texturen kamen: Muenzen, Gruppenpunkte der Karte, Verschiebegriff, Eckwinkel, leeres Feld
 def parts():
     T=Atlas('tokazerk_parts',(128,256))
@@ -393,7 +407,7 @@ BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('P
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
