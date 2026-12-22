@@ -1304,6 +1304,48 @@
    16,
    13
   ],
+  "scroll_up_normal": [
+   96,
+   168,
+   16,
+   16
+  ],
+  "scroll_down_normal": [
+   136,
+   168,
+   16,
+   16
+  ],
+  "scroll_up_hover": [
+   116,
+   168,
+   16,
+   16
+  ],
+  "scroll_down_hover": [
+   156,
+   168,
+   16,
+   16
+  ],
+  "scroll_blank": [
+   176,
+   168,
+   16,
+   16
+  ],
+  "scroll_thumb": [
+   196,
+   168,
+   16,
+   26
+  ],
+  "emote_hover": [
+   216,
+   168,
+   22,
+   20
+  ],
   "logo16_closed": [
    176,
    36,
@@ -1321,6 +1363,14 @@
    36,
    16,
    16
+  ]
+ },
+ "tokazerk_selected": {
+  "frame": [
+   14,
+   14,
+   36,
+   36
   ]
  },
  "tokazerk_hud_health": {

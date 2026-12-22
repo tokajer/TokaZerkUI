@@ -334,26 +334,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>40</X>
-                <Y>114</Y>
+                <X>96</X>
+                <Y>168</Y>
             </Normal>
             <Pressed>
-                <X>40</X>
-                <Y>114</Y>
+                <X>116</X>
+                <Y>168</Y>
             </Pressed>
             <NormalHighlit>
-                <X>40</X>
-                <Y>114</Y>
+                <X>116</X>
+                <Y>168</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>211</X>
-                <Y>133</Y>
+                <X>116</X>
+                <Y>168</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>176</X>
+                <Y>168</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -452,26 +452,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>40</X>
-                <Y>114</Y>
+                <X>96</X>
+                <Y>168</Y>
             </Normal>
             <Pressed>
-                <X>40</X>
-                <Y>114</Y>
+                <X>116</X>
+                <Y>168</Y>
             </Pressed>
             <NormalHighlit>
-                <X>40</X>
-                <Y>114</Y>
+                <X>116</X>
+                <Y>168</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>211</X>
-                <Y>133</Y>
+                <X>116</X>
+                <Y>168</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>176</X>
+                <Y>168</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -511,26 +511,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>59</X>
-                <Y>114</Y>
+                <X>136</X>
+                <Y>168</Y>
             </Normal>
             <Pressed>
-                <X>59</X>
-                <Y>114</Y>
+                <X>156</X>
+                <Y>168</Y>
             </Pressed>
             <NormalHighlit>
-                <X>59</X>
-                <Y>114</Y>
+                <X>156</X>
+                <Y>168</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>192</X>
-                <Y>133</Y>
+                <X>156</X>
+                <Y>168</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>176</X>
+                <Y>168</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -629,26 +629,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>59</X>
-                <Y>114</Y>
+                <X>136</X>
+                <Y>168</Y>
             </Normal>
             <Pressed>
-                <X>59</X>
-                <Y>114</Y>
+                <X>156</X>
+                <Y>168</Y>
             </Pressed>
             <NormalHighlit>
-                <X>59</X>
-                <Y>114</Y>
+                <X>156</X>
+                <Y>168</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>192</X>
-                <Y>133</Y>
+                <X>156</X>
+                <Y>168</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>176</X>
+                <Y>168</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1192,18 +1192,18 @@
         <RepeatHeight>16</RepeatHeight>
         <BottomHeight>5</BottomHeight>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Top>
-                <X>78</X>
-                <Y>115</Y>
+                <X>196</X>
+                <Y>168</Y>
             </Top>
             <Repeat>
-                <X>78</X>
-                <Y>114</Y>
+                <X>196</X>
+                <Y>173</Y>
             </Repeat>
             <Bottom>
-                <X>78</X>
-                <Y>122</Y>
+                <X>196</X>
+                <Y>189</Y>
             </Bottom>
         </Texture>
     </VerticalResizeImageTemplate>
@@ -1216,18 +1216,18 @@
         <RepeatHeight>16</RepeatHeight>
         <BottomHeight>3</BottomHeight>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Top>
-                <X>78</X>
-                <Y>115</Y>
+                <X>196</X>
+                <Y>168</Y>
             </Top>
             <Repeat>
-                <X>78</X>
-                <Y>114</Y>
+                <X>196</X>
+                <Y>173</Y>
             </Repeat>
             <Bottom>
-                <X>78</X>
-                <Y>119</Y>
+                <X>196</X>
+                <Y>191</Y>
             </Bottom>
         </Texture>
     </VerticalResizeImageTemplate>
@@ -1240,18 +1240,18 @@
         <RepeatHeight>16</RepeatHeight>
         <BottomHeight>5</BottomHeight>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Top>
-                <X>78</X>
-                <Y>114</Y>
+                <X>196</X>
+                <Y>168</Y>
             </Top>
             <Repeat>
-                <X>78</X>
-                <Y>114</Y>
+                <X>196</X>
+                <Y>173</Y>
             </Repeat>
             <Bottom>
-                <X>78</X>
-                <Y>125</Y>
+                <X>196</X>
+                <Y>189</Y>
             </Bottom>
         </Texture>
     </VerticalResizeImageTemplate>
@@ -3480,18 +3480,18 @@
         <RepeatWidth>6</RepeatWidth>
         <RightWidth>8</RightWidth>
         <Texture>
-            <TextureName>page1</TextureName>
+            <TextureName>tokazerk_icons</TextureName>
             <Left>
-                <X>75</X>
-                <Y>184</Y>
+                <X>216</X>
+                <Y>168</Y>
             </Left>
             <Repeat>
-                <X>85</X>
-                <Y>184</Y>
+                <X>224</X>
+                <Y>168</Y>
             </Repeat>
             <Right>
-                <X>93</X>
-                <Y>184</Y>
+                <X>230</X>
+                <Y>168</Y>
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>

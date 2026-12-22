@@ -18,13 +18,13 @@
         <TitleWidth>250</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>255</Width>
-        <Height>360</Height>
+        <Height>374</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
         <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
         <MinWidth>250</MinWidth>
-        <MinHeight>360</MinHeight>
+        <MinHeight>374</MinHeight>
         <ContextTemplateName></ContextTemplateName>
 
 
@@ -40,7 +40,28 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>255</Width>
-            <Height>360</Height>
+            <Height>374</Height>
+        </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>255</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>7</X>
+                <Y>27</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>241</Width>
+            <Height>281</Height>
         </FullResizeImageDef>
 
 
@@ -48,7 +69,7 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
@@ -72,7 +93,7 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>18</X>
-                <Y>302</Y>
+                <Y>315</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -91,8 +112,8 @@
         <ButtonDef>
             <ControlId>1100</ControlId>
             <Position>
-                <X>170</X>
-                <Y>330</Y>
+                <X>166</X>
+                <Y>344</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Cancel</Label>
@@ -102,8 +123,8 @@
         <ButtonDef>
             <ControlId>1101</ControlId>
             <Position>
-                <X>100</X>
-                <Y>330</Y>
+                <X>96</X>
+                <Y>344</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Buy</Label>
@@ -114,8 +135,8 @@
         <ButtonDef>
             <ControlId>1102</ControlId>
             <Position>
-                <X>30</X>
-                <Y>330</Y>
+                <X>26</X>
+                <Y>344</Y>
             </Position>
             <TemplateName>tokazerk_button_62x18</TemplateName>
             <Label>Info</Label>

@@ -161,6 +161,13 @@
     </Texture>
 
 
+    <!-- Selection frame of the subclass window. Used by game.dll, do not remove -->
+    <Texture>
+        <Name>selected_icon</Name>
+        <File>custom/assets/tokazerk/tokazerk_selected.tga</File>
+    </Texture>
+
+
     <Texture>
         <Name>emoticons</Name>
         <File>atlantis/emoticons.tga</File>

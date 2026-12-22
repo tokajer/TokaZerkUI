@@ -244,17 +244,26 @@ def icons():
     rect(I.L('Icon'),202,60,4,7,line)
     rect(I.L('Icon'),222,60,4,3,line);poly(I,'Icon',220,64,8,((.12,.25),(.5,.6),(.88,.25)),SILVER,1.4)
     rr(I,'Icon',238,62,12,9,3,SILVER)
+    # Scrollleisten: Pfeile, leere Zelle, Griff (5 px breit wie frueher); Hover der Emoticon-Knoepfe
+    for i,(n,c) in enumerate((('normal',SILVER),('hover',GOLD))):
+        for j,(d,pts) in enumerate((('up',((.12,.7),(.5,.32),(.88,.7))),('down',((.12,.3),(.5,.68),(.88,.3))))):
+            x=96+i*20+j*40;I.cell(f'scroll_{d}_{n}',x,168,16,16);poly(I,'Icon',x+2,170,11,pts,c,1.6)
+    I.cell('scroll_blank',176,168,16,16)
+    I.cell('scroll_thumb',196,168,16,26);rr(I,'Icon',201,168,5,26,2,SILVER[:3]+(200,))
+    I.cell('emote_hover',216,168,22,20);rr(I,'Icon',216,168,22,20,4,W+(58,))
     # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten (daoc_logo.png = Ebene aus Daoc_logo.xcf)
     L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
     h=round(16*L.height/L.width);L=L.resize((16,h),Image.Resampling.LANCZOS)
     for i,(st,c,k) in enumerate((('closed',SILVER,1),('open',SILVER,1.5),('hover',GOLD,1.5))):
         I.cell('logo16_'+st,176+i*20,36,16,16);I.L('Icon')._image.paste(c[:3]+(255,),(176+i*20,36+(16-h)//2),L.point(lambda v:min(255,int(v*k))))
     return I
+# Auswahlrahmen um 32x32-Symbole (Unterklassenfenster). Den Namen selected_icon verlangt game.dll, er steht in keiner Fenster-XML
+SEL=Atlas('tokazerk_selected',(64,64));SEL.cell('frame',14,14,36,36);rr(SEL,'Frame',14,14,36,36,3,GOLD,2)
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),SEL,*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
