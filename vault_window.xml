@@ -144,8 +144,8 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <Width>280</Width>
-            <Height>366</Height>
+            <Width>283</Width>
+            <Height>368</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>vault_items</AdapterName>
             <Sorting>false</Sorting>

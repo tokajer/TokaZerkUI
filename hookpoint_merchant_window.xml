@@ -64,7 +64,7 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>248</Width>
-            <Height>225</Height>
+            <Height>226</Height>
         </FullResizeImageDef>
 
 
@@ -101,7 +101,7 @@
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <Width>241</Width>
+            <Width>242</Width>
             <Height>220</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>hookpoint_store_list</AdapterName>

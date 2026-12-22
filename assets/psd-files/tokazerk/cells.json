@@ -146,6 +146,30 @@
    117,
    18
   ],
+  "button58x18_normal": [
+   256,
+   0,
+   58,
+   18
+  ],
+  "button58x18_hover": [
+   316,
+   0,
+   58,
+   18
+  ],
+  "button58x18_pressed": [
+   376,
+   0,
+   58,
+   18
+  ],
+  "button58x18_disabled": [
+   436,
+   0,
+   58,
+   18
+  ],
   "check12_off_normal": [
    0,
    62,
@@ -1357,6 +1381,12 @@
    168,
    16,
    26
+  ],
+  "scroll_thumb_inset": [
+   236,
+   0,
+   16,
+   34
   ],
   "emote_hover": [
    216,

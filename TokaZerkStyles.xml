@@ -3443,12 +3443,12 @@
             <Y>5</Y>
         </TextOffset>
         <ScrollbarOffset>
-            <X>0</X>
-            <Y>0</Y>
+            <X>-3</X>
+            <Y>4</Y>
         </ScrollbarOffset>
         <ScrollbarSizeOffset>
             <X>0</X>
-            <Y>0</Y>
+            <Y>-7</Y>
         </ScrollbarSizeOffset>
         <Font>
             <Name>TokaSmall</Name>
@@ -4870,6 +4870,115 @@
             <Y>0</Y>
         </ForegroundOffset>
     </VerticalStatusBarTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_button_58x18</Name>
+        <Size>
+            <X>58</X>
+            <Y>18</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Normal>
+                <X>256</X>
+                <Y>0</Y>
+            </Normal>
+            <Pressed>
+                <X>376</X>
+                <Y>0</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>316</X>
+                <Y>0</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>376</X>
+                <Y>0</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>436</X>
+                <Y>0</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
+
+
+    <VerticalResizeImageTemplate>
+        <Name>tokazerk_scroll_thumb_inset</Name>
+        <Width>16</Width>
+        <TopHeight>7</TopHeight>
+        <RepeatHeight>16</RepeatHeight>
+        <BottomHeight>7</BottomHeight>
+        <Texture>
+            <TextureName>tokazerk_icons</TextureName>
+            <Top>
+                <X>236</X>
+                <Y>0</Y>
+            </Top>
+            <Repeat>
+                <X>236</X>
+                <Y>9</Y>
+            </Repeat>
+            <Bottom>
+                <X>236</X>
+                <Y>26</Y>
+            </Bottom>
+        </Texture>
+    </VerticalResizeImageTemplate>
+
+
+    <VerticalScrollbarTemplate>
+        <Name>tokazerk_vscroll_inset</Name>
+        <UpButtonTemplate>scroll_up_no_gutter</UpButtonTemplate>
+        <DownButtonTemplate>scroll_down_no_gutter</DownButtonTemplate>
+        <ThumbVResizeTemplate>tokazerk_scroll_thumb_inset</ThumbVResizeTemplate>
+        <GutterVResizeTemplate>scroll_gutter_no_gutter</GutterVResizeTemplate>
+        <Width>12</Width>
+        <UpButtonOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </UpButtonOffset>
+        <DownButtonOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </DownButtonOffset>
+        <ThumbOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ThumbOffset>
+        <ActiveZoneOffset>
+            <X>50</X>
+            <Y>50</Y>
+        </ActiveZoneOffset>
+    </VerticalScrollbarTemplate>
 
 
 </Root_Element>

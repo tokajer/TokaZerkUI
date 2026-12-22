@@ -2116,8 +2116,8 @@
         <LabelLength>128</LabelLength>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>-4</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>-8</ScrollbarBottomOffset>
+        <ScrollbarTopOffset>1</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>0</ScrollbarBottomOffset>
         <ScrollbarRightOffset>0</ScrollbarRightOffset>
         <Sorting>false</Sorting>
         <BackgroundTemplate>none</BackgroundTemplate>
@@ -2162,9 +2162,9 @@
         <LabelLength>128</LabelLength>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>0</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>0</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>0</ScrollbarRightOffset>
+        <ScrollbarTopOffset>4</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>3</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
         <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
@@ -2441,12 +2441,12 @@
             <Y>5</Y>
         </TextOffset>
         <ScrollbarOffset>
-            <X>0</X>
-            <Y>0</Y>
+            <X>-3</X>
+            <Y>4</Y>
         </ScrollbarOffset>
         <ScrollbarSizeOffset>
             <X>0</X>
-            <Y>0</Y>
+            <Y>-7</Y>
         </ScrollbarSizeOffset>
         <Font>
             <Name>TokaSmall</Name>
@@ -2794,7 +2794,7 @@
         <Name>chat</Name>
         <FontName>TokaSmall</FontName>
         <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
-        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
+        <ScrollbarTemplate>tokazerk_vscroll_inset</ScrollbarTemplate>
     </ChatControlTemplate>
 
 

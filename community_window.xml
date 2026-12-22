@@ -577,9 +577,9 @@
         <LabelLength>128</LabelLength>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
+        <ScrollbarTopOffset>25</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>3</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
         <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
@@ -662,9 +662,9 @@
         <LabelLength>128</LabelLength>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
+        <ScrollbarTopOffset>25</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>3</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
         <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
@@ -743,9 +743,9 @@
         <LabelLength>128</LabelLength>
         <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
+        <ScrollbarTopOffset>25</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>3</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
         <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>

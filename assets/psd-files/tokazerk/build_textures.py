@@ -112,6 +112,7 @@ def btn(n,x,y,w,h,st,r=4):
     if st in OV:rr(B,'State layer',x,y,w,h,r,OV[st])
 for r,w in enumerate((62,82,117)):
     for c,st in enumerate(ST):btn(f'button{w}x18',c*(w+2),r*20,w,18,st)
+for c,st in enumerate(ST):btn('button58x18',256+c*60,0,58,18,st)  # drei nebeneinander im Charakterfenster (192 breit)
 for i,sz in enumerate((12,14,16)):
     y=62+i*18
     for c,(k,st) in enumerate((('off','normal'),('off','hover'),('on','normal'),('on','hover'))):
@@ -259,6 +260,8 @@ def icons():
             x=96+i*20+j*40;I.cell(f'scroll_{d}_{n}',x,168,16,16);poly(I,'Icon',x+2,170,11,pts,c,1.6)
     I.cell('scroll_blank',176,168,16,16)
     I.cell('scroll_thumb',196,168,16,26);rr(I,'Icon',201,168,5,26,2,SILVER[:3]+(200,))
+    # Griff fuer den Chat: ChatControl kennt keine Abstandswerte, darum leerer Rand oben/unten und 3 px weiter links
+    I.cell('scroll_thumb_inset',236,0,16,34);rr(I,'Icon',238,4,5,26,2,SILVER[:3]+(200,))
     I.cell('emote_hover',216,168,22,20);rr(I,'Icon',216,168,22,20,4,W+(58,))
     # Taschenknopf und Symbolfaecher (Reittier, Quest-Belohnungen)
     bag=Image.open('assets/ghost/ghost_page2.tga').convert('RGBA').crop((194,61,209,75))

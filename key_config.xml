@@ -167,8 +167,8 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <Width>280</Width>
-            <Height>273</Height>
+            <Width>282</Width>
+            <Height>274</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>key_config</AdapterName>
             <Sorting>false</Sorting>

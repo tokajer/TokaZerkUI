@@ -49,7 +49,7 @@
         <LabelDef>
             <Position>
                 <X>5</X>
-                <Y>48</Y>
+                <Y>46</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -71,7 +71,7 @@
         <LabelDef>
             <Position>
                 <X>5</X>
-                <Y>63</Y>
+                <Y>61</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -93,7 +93,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>37</X>
-                <Y>63</Y>
+                <Y>61</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -115,7 +115,7 @@
         <LabelDef>
             <Position>
                 <X>5</X>
-                <Y>78</Y>
+                <Y>76</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -127,7 +127,7 @@
                 <A>200</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>64</Width>
+            <Width>72</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Realm Points</Data>
@@ -136,8 +136,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>70</X>
-                <Y>78</Y>
+                <X>74</X>
+                <Y>76</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -162,7 +162,7 @@
         <LabelDef>
             <Position>
                 <X>58</X>
-                <Y>63</Y>
+                <Y>61</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -184,7 +184,7 @@
         <LabelDef>
             <Position>
                 <X>120</X>
-                <Y>63</Y>
+                <Y>61</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -209,7 +209,7 @@
         <LabelDef>
             <Position>
                 <X>5</X>
-                <Y>94</Y>
+                <Y>91</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -231,7 +231,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>62</X>
-                <Y>94</Y>
+                <Y>91</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -253,7 +253,7 @@
         <LabelDef>
             <Position>
                 <X>5</X>
-                <Y>109</Y>
+                <Y>106</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -275,7 +275,7 @@
         <ScalarLabelDef>
             <Position>
                 <X>62</X>
-                <Y>109</Y>
+                <Y>106</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -297,7 +297,7 @@
         <LabelDef>
             <Position>
                 <X>100</X>
-                <Y>94</Y>
+                <Y>91</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -318,8 +318,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
-                <Y>94</Y>
+                <X>160</X>
+                <Y>91</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -341,7 +341,7 @@
         <LabelDef>
             <Position>
                 <X>100</X>
-                <Y>109</Y>
+                <Y>106</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -362,8 +362,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>163</X>
-                <Y>109</Y>
+                <X>160</X>
+                <Y>106</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -387,23 +387,23 @@
 
         <FullResizeImageDef>
             <Position>
-                <X>3</X>
-                <Y>125</Y>
+                <X>4</X>
+                <Y>121</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>97</Width>
-            <Height>148</Height>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>94</Width>
+            <Height>152</Height>
         </FullResizeImageDef>
 
 
         <HorizontalResizeImageDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>12</X>
-                <Y>131</Y>
+                <X>9</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>1</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -413,8 +413,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>131</Y>
+                <X>9</X>
+                <Y>127</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -436,8 +436,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>131</Y>
+                <X>33</X>
+                <Y>127</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -459,8 +459,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>12</X>
-                <Y>146</Y>
+                <X>9</X>
+                <Y>142</Y>
             </Position>
             <ToolTipID>3</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -470,8 +470,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>146</Y>
+                <X>9</X>
+                <Y>142</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -493,8 +493,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>146</Y>
+                <X>33</X>
+                <Y>142</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -516,8 +516,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>12</X>
-                <Y>161</Y>
+                <X>9</X>
+                <Y>157</Y>
             </Position>
             <ToolTipID>2</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -527,8 +527,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>161</Y>
+                <X>9</X>
+                <Y>157</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -550,8 +550,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>161</Y>
+                <X>33</X>
+                <Y>157</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -573,8 +573,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1006</ControlId>
             <Position>
-                <X>12</X>
-                <Y>176</Y>
+                <X>9</X>
+                <Y>172</Y>
             </Position>
             <ToolTipID>4</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -584,8 +584,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>176</Y>
+                <X>9</X>
+                <Y>172</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -607,8 +607,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>176</Y>
+                <X>33</X>
+                <Y>172</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -630,8 +630,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1008</ControlId>
             <Position>
-                <X>12</X>
-                <Y>191</Y>
+                <X>9</X>
+                <Y>187</Y>
             </Position>
             <ToolTipID>5</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -641,8 +641,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>191</Y>
+                <X>9</X>
+                <Y>187</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -664,8 +664,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>191</Y>
+                <X>33</X>
+                <Y>187</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -687,8 +687,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1009</ControlId>
             <Position>
-                <X>12</X>
-                <Y>206</Y>
+                <X>9</X>
+                <Y>202</Y>
             </Position>
             <ToolTipID>7</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -698,8 +698,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>206</Y>
+                <X>9</X>
+                <Y>202</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -721,8 +721,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>206</Y>
+                <X>33</X>
+                <Y>202</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -744,8 +744,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1007</ControlId>
             <Position>
-                <X>12</X>
-                <Y>221</Y>
+                <X>9</X>
+                <Y>217</Y>
             </Position>
             <ToolTipID>6</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -755,8 +755,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>221</Y>
+                <X>9</X>
+                <Y>217</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -778,8 +778,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>221</Y>
+                <X>33</X>
+                <Y>217</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -801,8 +801,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1010</ControlId>
             <Position>
-                <X>12</X>
-                <Y>236</Y>
+                <X>9</X>
+                <Y>232</Y>
             </Position>
             <ToolTipID>8</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -815,8 +815,8 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>12</X>
-                <Y>236</Y>
+                <X>9</X>
+                <Y>232</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -838,8 +838,8 @@
 
         <LabelDef>
             <Position>
-                <X>36</X>
-                <Y>236</Y>
+                <X>33</X>
+                <Y>232</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -864,14 +864,14 @@
         <FullResizeImageDef>
             <ControlId>additional bg</ControlId>
             <Position>
-                <X>3</X>
+                <X>4</X>
                 <Y>276</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>185</Width>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>184</Width>
             <Height>100</Height>
         </FullResizeImageDef>
 
@@ -880,13 +880,13 @@
             <ControlId>1100</ControlId>
             <Position>
                 <X>10</X>
-                <Y>280</Y>
+                <Y>279</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <Width>172</Width>
-            <Height>90</Height>
+            <Width>175</Width>
+            <Height>94</Height>
             <TemplateName>listbox_nobg</TemplateName>
             <AdapterName>stats_additional_info</AdapterName>
             <Sorting>false</Sorting>
@@ -906,12 +906,12 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>5</X>
-                <Y>25</Y>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Commands</Label>
         </ButtonDef>
 
@@ -919,26 +919,26 @@
         <ButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>65</X>
-                <Y>25</Y>
+                <X>67</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Options</Label>
         </ButtonDef>
 
 
         <ButtonDef>
             <Position>
-                <X>125</X>
-                <Y>25</Y>
+                <X>129</X>
+                <Y>26</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Manager</Label>
             <OnClickEvent>ToggleCustom0</OnClickEvent>
         </ButtonDef>
@@ -947,8 +947,8 @@
         <ButtonDef>
             <ControlId>MiniStat</ControlId>
             <Position>
-                <X>19</X>
-                <Y>253</Y>
+                <X>20</X>
+                <Y>250</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -962,13 +962,13 @@
         <ButtonDef>
             <ControlId>1028</ControlId>
             <Position>
-                <X>125</X>
-                <Y>5</Y>
+                <X>129</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Title</Label>
         </ButtonDef>
 
@@ -976,13 +976,13 @@
         <ButtonDef>
             <ControlId>1030</ControlId>
             <Position>
-                <X>65</X>
-                <Y>5</Y>
+                <X>67</X>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Mount</Label>
             <OnClickEvent>Mount</OnClickEvent>
         </ButtonDef>
@@ -992,12 +992,12 @@
             <ControlId>1029</ControlId>
             <Position>
                 <X>5</X>
-                <Y>5</Y>
+                <Y>4</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_58x18</TemplateName>
             <Label>Social</Label>
             <OnClickEvent>Community</OnClickEvent>
         </ButtonDef>
@@ -1006,15 +1006,15 @@
         <FullResizeImageDef>
             <ControlId>resistbg</ControlId>
             <Position>
-                <X>103</X>
-                <Y>125</Y>
+                <X>102</X>
+                <Y>121</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_window_background_transparent</TemplateName>
-            <Width>85</Width>
-            <Height>148</Height>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>86</Width>
+            <Height>152</Height>
         </FullResizeImageDef>
 
 
@@ -1024,8 +1024,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1011</ControlId>
             <Position>
-                <X>112</X>
-                <Y>131</Y>
+                <X>108</X>
+                <Y>127</Y>
             </Position>
             <ToolTipID>11</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1035,8 +1035,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>131</Y>
+                <X>108</X>
+                <Y>127</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1055,8 +1055,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>131</Y>
+                <X>143</X>
+                <Y>127</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1075,8 +1075,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1012</ControlId>
             <Position>
-                <X>112</X>
-                <Y>146</Y>
+                <X>108</X>
+                <Y>142</Y>
             </Position>
             <ToolTipID>9</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1086,8 +1086,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>146</Y>
+                <X>108</X>
+                <Y>142</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1106,8 +1106,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>146</Y>
+                <X>143</X>
+                <Y>142</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1126,8 +1126,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1013</ControlId>
             <Position>
-                <X>112</X>
-                <Y>161</Y>
+                <X>108</X>
+                <Y>157</Y>
             </Position>
             <ToolTipID>10</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1137,8 +1137,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>161</Y>
+                <X>108</X>
+                <Y>157</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1157,8 +1157,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>161</Y>
+                <X>143</X>
+                <Y>157</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1177,8 +1177,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1014</ControlId>
             <Position>
-                <X>112</X>
-                <Y>176</Y>
+                <X>108</X>
+                <Y>172</Y>
             </Position>
             <ToolTipID>12</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1188,8 +1188,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>176</Y>
+                <X>108</X>
+                <Y>172</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1208,8 +1208,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>176</Y>
+                <X>143</X>
+                <Y>172</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1228,8 +1228,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1015</ControlId>
             <Position>
-                <X>112</X>
-                <Y>191</Y>
+                <X>108</X>
+                <Y>187</Y>
             </Position>
             <ToolTipID>13</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1239,8 +1239,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>191</Y>
+                <X>108</X>
+                <Y>187</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1259,8 +1259,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>191</Y>
+                <X>143</X>
+                <Y>187</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1279,8 +1279,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1016</ControlId>
             <Position>
-                <X>112</X>
-                <Y>206</Y>
+                <X>108</X>
+                <Y>202</Y>
             </Position>
             <ToolTipID>14</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1290,8 +1290,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>206</Y>
+                <X>108</X>
+                <Y>202</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1310,8 +1310,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>206</Y>
+                <X>143</X>
+                <Y>202</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1330,8 +1330,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1017</ControlId>
             <Position>
-                <X>112</X>
-                <Y>221</Y>
+                <X>108</X>
+                <Y>217</Y>
             </Position>
             <ToolTipID>17</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1341,8 +1341,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>221</Y>
+                <X>108</X>
+                <Y>217</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1361,8 +1361,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>221</Y>
+                <X>143</X>
+                <Y>217</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1381,8 +1381,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1018</ControlId>
             <Position>
-                <X>112</X>
-                <Y>236</Y>
+                <X>108</X>
+                <Y>232</Y>
             </Position>
             <ToolTipID>16</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1392,8 +1392,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>236</Y>
+                <X>108</X>
+                <Y>232</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1412,8 +1412,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>236</Y>
+                <X>143</X>
+                <Y>232</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1432,8 +1432,8 @@
         <HorizontalResizeImageDef>
             <ControlId>1027</ControlId>
             <Position>
-                <X>112</X>
-                <Y>251</Y>
+                <X>108</X>
+                <Y>247</Y>
             </Position>
             <ToolTipID>15</ToolTipID>
             <TemplateName>g_smallfontbar_bg</TemplateName>
@@ -1443,8 +1443,8 @@
 
         <LabelDef>
             <Position>
-                <X>112</X>
-                <Y>251</Y>
+                <X>108</X>
+                <Y>247</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -1463,8 +1463,8 @@
 
         <LabelDef>
             <Position>
-                <X>147</X>
-                <Y>251</Y>
+                <X>143</X>
+                <Y>247</Y>
             </Position>
             <Color>
                 <R>200</R>
@@ -1483,23 +1483,23 @@
         <InvisibleButtonDef>
             <ControlId>toggle mini resists</ControlId>
             <Position>
-                <X>103</X>
-                <Y>125</Y>
+                <X>102</X>
+                <Y>121</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Label></Label>
             <OnClickEvent>ToggleCustom15</OnClickEvent>
-            <Width>85</Width>
-            <Height>148</Height>
+            <Width>86</Width>
+            <Height>152</Height>
         </InvisibleButtonDef>
 
 
         <InvisibleButtonDef>
             <Position>
                 <X>2</X>
-                <Y>45</Y>
+                <Y>46</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1507,7 +1507,7 @@
             <Label></Label>
             <OnClickEvent>ToggleCustom0</OnClickEvent>
             <Width>188</Width>
-            <Height>30</Height>
+            <Height>28</Height>
         </InvisibleButtonDef>
 
 
