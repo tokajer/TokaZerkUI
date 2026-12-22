@@ -17,8 +17,8 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>375</Width>
-        <Height>93</Height>
+        <Width>378</Width>
+        <Height>94</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -26,6 +26,9 @@
         <MinWidth>0</MinWidth>
         <MinHeight>0</MinHeight>
         <ContextTemplateName></ContextTemplateName>
+
+
+        <!-- GROUP MEMBER 1 -->
 
 
         <StatusIconDef>
@@ -36,15 +39,103 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health0</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
-                <X>7</X>
-                <Y>7</Y>
+                <X>3</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>3</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -55,9 +146,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color0</ColorAdapter>
             <Adapter>group_class0</Adapter>
@@ -66,21 +157,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>2</X>
-                <Y>32</Y>
+                <X>3</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level0</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>3</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level0</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>5</X>
+                <Y>14</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level0</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>5</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level0</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>4</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level0</Adapter>
             <ColorAdapter>group_color0</ColorAdapter>
@@ -91,8 +278,96 @@
 
         <LabelDef>
             <Position>
-                <X>19</X>
-                <Y>32</Y>
+                <X>3</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>3</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -103,10 +378,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color0</ColorAdapter>
             <Adapter>group_name0</Adapter>
         </LabelDef>
@@ -114,21 +389,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
-                <Y>2</Y>
+                <X>63</X>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health0</Adapter>
             <TextCentered>true</TextCentered>
@@ -139,15 +414,15 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
-                <Y>16</Y>
+                <X>63</X>
+                <Y>15</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -164,21 +439,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
-                <Y>30</Y>
+                <X>63</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power0</Adapter>
             <TextCentered>true</TextCentered>
@@ -189,52 +464,52 @@
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>19</Y>
+                <X>43</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>19</Y>
+                <X>43</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>19</Y>
+                <X>43</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>19</Y>
+                <X>43</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
@@ -244,28 +519,123 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
             <OnClickEvent>SelectGroupMember0</OnClickEvent>
         </ButtonDef>
 
 
+        <!-- GROUP MEMBER 2 -->
+
+
         <StatusIconDef>
             <Position>
-                <X>94</X>
+                <X>95</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health1</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
-                <X>101</X>
-                <Y>7</Y>
+                <X>98</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>98</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>99</X>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -276,9 +646,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color1</ColorAdapter>
             <Adapter>group_class1</Adapter>
@@ -287,21 +657,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>96</X>
-                <Y>32</Y>
+                <X>98</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level1</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>98</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level1</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>100</X>
+                <Y>14</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level1</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>100</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level1</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>99</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level1</Adapter>
             <ColorAdapter>group_color1</ColorAdapter>
@@ -312,8 +778,96 @@
 
         <LabelDef>
             <Position>
-                <X>113</X>
-                <Y>32</Y>
+                <X>98</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>98</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>99</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -324,10 +878,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color1</ColorAdapter>
             <Adapter>group_name1</Adapter>
         </LabelDef>
@@ -335,21 +889,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
-                <Y>2</Y>
+                <X>158</X>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health1</Adapter>
             <TextCentered>true</TextCentered>
@@ -360,15 +914,15 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
-                <Y>16</Y>
+                <X>158</X>
+                <Y>15</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -385,21 +939,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
-                <Y>30</Y>
+                <X>158</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power1</Adapter>
             <TextCentered>true</TextCentered>
@@ -410,83 +964,178 @@
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>19</Y>
+                <X>138</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>19</Y>
+                <X>138</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>19</Y>
+                <X>138</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>19</Y>
+                <X>138</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
 
         <ButtonDef>
             <Position>
-                <X>94</X>
-                <Y>0</Y>
-            </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
-            <OnClickEvent>SelectGroupMember1</OnClickEvent>
-        </ButtonDef>
-
-
-        <StatusIconDef>
-            <Position>
-                <X>188</X>
+                <X>95</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember1</OnClickEvent>
+        </ButtonDef>
+
+
+        <!-- GROUP MEMBER 3 -->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>190</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health2</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
+                <X>193</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>193</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
                 <X>195</X>
-                <Y>7</Y>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>195</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>194</X>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -497,9 +1146,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color2</ColorAdapter>
             <Adapter>group_class2</Adapter>
@@ -508,21 +1157,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>190</X>
-                <Y>32</Y>
+                <X>193</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level2</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>193</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level2</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>195</X>
+                <Y>14</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level2</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>195</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level2</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>194</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level2</Adapter>
             <ColorAdapter>group_color2</ColorAdapter>
@@ -533,8 +1278,96 @@
 
         <LabelDef>
             <Position>
-                <X>207</X>
-                <Y>32</Y>
+                <X>193</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>193</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>195</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>195</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>194</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -545,10 +1378,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color2</ColorAdapter>
             <Adapter>group_name2</Adapter>
         </LabelDef>
@@ -557,20 +1390,20 @@
         <ScalarLabelDef>
             <Position>
                 <X>253</X>
-                <Y>2</Y>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health2</Adapter>
             <TextCentered>true</TextCentered>
@@ -582,14 +1415,14 @@
         <ScalarLabelDef>
             <Position>
                 <X>253</X>
-                <Y>16</Y>
+                <Y>15</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -607,20 +1440,20 @@
         <ScalarLabelDef>
             <Position>
                 <X>253</X>
-                <Y>30</Y>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power2</Adapter>
             <TextCentered>true</TextCentered>
@@ -631,83 +1464,178 @@
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>19</Y>
+                <X>233</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>19</Y>
+                <X>233</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>19</Y>
+                <X>233</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>19</Y>
+                <X>233</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
 
         <ButtonDef>
             <Position>
-                <X>188</X>
-                <Y>0</Y>
-            </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
-            <OnClickEvent>SelectGroupMember2</OnClickEvent>
-        </ButtonDef>
-
-
-        <StatusIconDef>
-            <Position>
-                <X>282</X>
+                <X>190</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember2</OnClickEvent>
+        </ButtonDef>
+
+
+        <!-- GROUP MEMBER 4 -->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>285</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health3</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
+                <X>288</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>288</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>2</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
                 <X>289</X>
-                <Y>7</Y>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -718,9 +1646,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color3</ColorAdapter>
             <Adapter>group_class3</Adapter>
@@ -729,21 +1657,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>284</X>
-                <Y>32</Y>
+                <X>288</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level3</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>288</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level3</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>290</X>
+                <Y>14</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level3</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>290</X>
+                <Y>16</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level3</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>289</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level3</Adapter>
             <ColorAdapter>group_color3</ColorAdapter>
@@ -754,8 +1778,96 @@
 
         <LabelDef>
             <Position>
-                <X>301</X>
-                <Y>32</Y>
+                <X>288</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>288</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>28</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>30</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>289</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -766,10 +1878,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color3</ColorAdapter>
             <Adapter>group_name3</Adapter>
         </LabelDef>
@@ -777,21 +1889,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>347</X>
-                <Y>2</Y>
+                <X>348</X>
+                <Y>1</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health3</Adapter>
             <TextCentered>true</TextCentered>
@@ -802,15 +1914,15 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>347</X>
-                <Y>16</Y>
+                <X>348</X>
+                <Y>15</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -827,21 +1939,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>347</X>
-                <Y>30</Y>
+                <X>348</X>
+                <Y>29</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power3</Adapter>
             <TextCentered>true</TextCentered>
@@ -852,83 +1964,178 @@
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>19</Y>
+                <X>328</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>19</Y>
+                <X>328</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>19</Y>
+                <X>328</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>19</Y>
+                <X>328</X>
+                <Y>14</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
 
         <ButtonDef>
             <Position>
-                <X>282</X>
+                <X>285</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
             <OnClickEvent>SelectGroupMember3</OnClickEvent>
         </ButtonDef>
+
+
+        <!-- GROUP MEMBER 5 -->
 
 
         <StatusIconDef>
             <Position>
                 <X>0</X>
-                <Y>47</Y>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health4</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
-                <X>7</X>
-                <Y>54</Y>
+                <X>3</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>3</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -939,9 +2146,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color4</ColorAdapter>
             <Adapter>group_class4</Adapter>
@@ -950,21 +2157,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>2</X>
-                <Y>79</Y>
+                <X>3</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level4</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>3</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level4</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>5</X>
+                <Y>62</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level4</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>5</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level4</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>4</X>
+                <Y>63</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level4</Adapter>
             <ColorAdapter>group_color4</ColorAdapter>
@@ -975,8 +2278,96 @@
 
         <LabelDef>
             <Position>
-                <X>19</X>
-                <Y>79</Y>
+                <X>3</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>3</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>5</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>4</X>
+                <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -987,10 +2378,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color4</ColorAdapter>
             <Adapter>group_name4</Adapter>
         </LabelDef>
@@ -998,21 +2389,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
+                <X>63</X>
                 <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health4</Adapter>
             <TextCentered>true</TextCentered>
@@ -1023,15 +2414,15 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
+                <X>63</X>
                 <Y>63</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -1048,21 +2439,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>65</X>
+                <X>63</X>
                 <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power4</Adapter>
             <TextCentered>true</TextCentered>
@@ -1073,52 +2464,52 @@
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>66</Y>
+                <X>43</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>66</Y>
+                <X>43</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>66</Y>
+                <X>43</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>39</X>
-                <Y>66</Y>
+                <X>43</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
@@ -1126,30 +2517,125 @@
         <ButtonDef>
             <Position>
                 <X>0</X>
-                <Y>47</Y>
-            </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
-            <OnClickEvent>SelectGroupMember4</OnClickEvent>
-        </ButtonDef>
-
-
-        <StatusIconDef>
-            <Position>
-                <X>94</X>
-                <Y>47</Y>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember4</OnClickEvent>
+        </ButtonDef>
+
+
+        <!-- GROUP MEMBER 6 -->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>95</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health5</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
-                <X>101</X>
-                <Y>54</Y>
+                <X>98</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>98</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>99</X>
+                <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1160,9 +2646,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color5</ColorAdapter>
             <Adapter>group_class5</Adapter>
@@ -1171,21 +2657,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>96</X>
-                <Y>79</Y>
+                <X>98</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level5</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>98</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level5</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>100</X>
+                <Y>62</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level5</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>100</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level5</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>99</X>
+                <Y>63</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level5</Adapter>
             <ColorAdapter>group_color5</ColorAdapter>
@@ -1196,8 +2778,96 @@
 
         <LabelDef>
             <Position>
-                <X>113</X>
-                <Y>79</Y>
+                <X>98</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>98</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>100</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>99</X>
+                <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1208,10 +2878,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color5</ColorAdapter>
             <Adapter>group_name5</Adapter>
         </LabelDef>
@@ -1219,21 +2889,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
+                <X>158</X>
                 <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health5</Adapter>
             <TextCentered>true</TextCentered>
@@ -1244,15 +2914,15 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
+                <X>158</X>
                 <Y>63</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -1269,21 +2939,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>159</X>
+                <X>158</X>
                 <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power5</Adapter>
             <TextCentered>true</TextCentered>
@@ -1294,83 +2964,178 @@
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>66</Y>
+                <X>138</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>66</Y>
+                <X>138</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>66</Y>
+                <X>138</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>133</X>
-                <Y>66</Y>
+                <X>138</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
 
         <ButtonDef>
             <Position>
-                <X>94</X>
-                <Y>47</Y>
-            </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
-            <OnClickEvent>SelectGroupMember5</OnClickEvent>
-        </ButtonDef>
-
-
-        <StatusIconDef>
-            <Position>
-                <X>188</X>
-                <Y>47</Y>
+                <X>95</X>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember5</OnClickEvent>
+        </ButtonDef>
+
+
+        <!-- GROUP MEMBER 7 -->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>190</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health6</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
+                <X>193</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>193</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
                 <X>195</X>
-                <Y>54</Y>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>195</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>194</X>
+                <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1381,9 +3146,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color6</ColorAdapter>
             <Adapter>group_class6</Adapter>
@@ -1392,21 +3157,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>190</X>
-                <Y>79</Y>
+                <X>193</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level6</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>193</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level6</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>195</X>
+                <Y>62</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level6</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>195</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level6</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>194</X>
+                <Y>63</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level6</Adapter>
             <ColorAdapter>group_color6</ColorAdapter>
@@ -1417,8 +3278,96 @@
 
         <LabelDef>
             <Position>
-                <X>207</X>
-                <Y>79</Y>
+                <X>193</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>193</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>195</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>195</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>194</X>
+                <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1429,10 +3378,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color6</ColorAdapter>
             <Adapter>group_name6</Adapter>
         </LabelDef>
@@ -1446,15 +3395,15 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health6</Adapter>
             <TextCentered>true</TextCentered>
@@ -1471,9 +3420,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -1496,15 +3445,15 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power6</Adapter>
             <TextCentered>true</TextCentered>
@@ -1515,83 +3464,178 @@
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>66</Y>
+                <X>233</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>66</Y>
+                <X>233</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>66</Y>
+                <X>233</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>227</X>
-                <Y>66</Y>
+                <X>233</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
 
         <ButtonDef>
             <Position>
-                <X>188</X>
-                <Y>47</Y>
-            </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
-            <OnClickEvent>SelectGroupMember6</OnClickEvent>
-        </ButtonDef>
-
-
-        <StatusIconDef>
-            <Position>
-                <X>282</X>
-                <Y>47</Y>
+                <X>190</X>
+                <Y>48</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_hh_standard</TemplateName>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember6</OnClickEvent>
+        </ButtonDef>
+
+
+        <!-- GROUP MEMBER 8 -->
+
+
+        <StatusIconDef>
+            <Position>
+                <X>285</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile</TemplateName>
             <AdapterName>group_health7</AdapterName>
         </StatusIconDef>
 
 
         <LabelDef>
             <Position>
+                <X>288</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>288</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>48</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>50</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_class7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
                 <X>289</X>
-                <Y>54</Y>
+                <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1602,9 +3646,9 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>60</Width>
-            <Height>16</Height>
+            <FontName>TokaSmallBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
             <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color7</ColorAdapter>
             <Adapter>group_class7</Adapter>
@@ -1613,21 +3657,117 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>284</X>
-                <Y>79</Y>
+                <X>288</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>20</Width>
-            <Height>15</Height>
-            <MaxCharacters>3</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level7</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>288</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level7</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>290</X>
+                <Y>62</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level7</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>290</X>
+                <Y>64</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <Adapter>group_level7</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>289</X>
+                <Y>63</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <FontName>TokaMediumBold</FontName>
+            <Width>24</Width>
+            <Height>14</Height>
+            <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_level7</Adapter>
             <ColorAdapter>group_color7</ColorAdapter>
@@ -1638,8 +3778,96 @@
 
         <LabelDef>
             <Position>
-                <X>301</X>
-                <Y>79</Y>
+                <X>288</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>288</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>76</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>290</X>
+                <Y>78</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
+            <Adapter>group_name7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>289</X>
+                <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1650,10 +3878,10 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLarge</FontName>
-            <Width>60</Width>
-            <Height>15</Height>
-            <MaxCharacters>8</MaxCharacters>
+            <FontName>TokaMediumBold</FontName>
+            <Width>58</Width>
+            <Height>12</Height>
+            <MaxCharacters>31</MaxCharacters>
             <ColorAdapter>group_color7</ColorAdapter>
             <Adapter>group_name7</Adapter>
         </LabelDef>
@@ -1661,21 +3889,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>347</X>
+                <X>348</X>
                 <Y>49</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
-                <G>32</G>
-                <B>32</B>
-                <A>196</A>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
             </Color>
             <Adapter>group_health7</Adapter>
             <TextCentered>true</TextCentered>
@@ -1686,15 +3914,15 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>347</X>
+                <X>348</X>
                 <Y>63</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>65</R>
@@ -1711,21 +3939,21 @@
 
         <ScalarLabelDef>
             <Position>
-                <X>347</X>
+                <X>348</X>
                 <Y>77</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <FontName>TokaLarge</FontName>
-            <Width>32</Width>
-            <Height>32</Height>
+            <FontName>TokaMediumBold</FontName>
+            <Width>28</Width>
+            <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
                 <R>255</R>
                 <G>252</G>
                 <B>32</B>
-                <A>196</A>
+                <A>255</A>
             </Color>
             <Adapter>group_power7</Adapter>
             <TextCentered>true</TextCentered>
@@ -1736,62 +3964,66 @@
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>66</Y>
+                <X>328</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_diz</TemplateName>
+            <TemplateName>tokazerk_group_status_diz</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>66</Y>
+                <X>328</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_mez</TemplateName>
+            <TemplateName>tokazerk_group_status_mez</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>66</Y>
+                <X>328</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_ns</TemplateName>
+            <TemplateName>tokazerk_group_status_ns</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
         <StatusIconDef>
             <Position>
-                <X>321</X>
-                <Y>66</Y>
+                <X>328</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>toka_statuseffects_psn</TemplateName>
+            <TemplateName>tokazerk_group_status_psn</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 
 
         <ButtonDef>
             <Position>
-                <X>282</X>
-                <Y>47</Y>
+                <X>285</X>
+                <Y>48</Y>
             </Position>
-            <TemplateName>toka_hh_standard_buttons</TemplateName>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_tile_button</TemplateName>
+            <Label></Label>
             <OnClickEvent>SelectGroupMember7</OnClickEvent>
         </ButtonDef>
 

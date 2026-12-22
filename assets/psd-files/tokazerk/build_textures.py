@@ -381,6 +381,34 @@ def healer():
             t=Atlas('t',(64,64));rr(t,'m',0,0,64,64,5,W+(255,));m.paste(dict(t.layers)['m'].getchannel('A').crop((0,64-h,64,64)),(0,64-h))
             stamp(a,'Fill',m,x,0,c)
     return a
+# Gruppenhilfe V2 (custom1): 31 Stufen Lebenspunkte 93x46, waagrecht. 0 = tot, 30 = voll; dahinter leeres Feld, Hover- und Klickrahmen
+def grouptile():
+    a=Atlas('tokazerk_grouptile',(4096,64))
+    for n in('Track','Fill','Outline','Field'):a.L(n)
+    t=Atlas('t',(93,46));rr(t,'m',0,0,93,46,5,W+(255,));full=dict(t.layers)['m'].getchannel('A')
+    for i in range(31):
+        x=i*93;a.cell(f'level{i}',x,0,93,46)
+        rr(a,'Track',x,0,93,46,5,C('721010',105) if i==0 else C('000000',105 if i==30 else 191))
+        rr(a,'Outline',x,0,93,46,5,W+(36,),1)
+        for y in(3,17,31) if i else():rr(a,'Field',x+63,y,27,12,4,FIELD)  # je ein Feld fuer Leben, Ausdauer, Mana
+        if 0<i<30:m=full.copy();m.paste(0,(round(i*93/30),0,93,46));stamp(a,'Fill',m,x,0,C('721010' if i<11 else 'F1D032' if i<21 else '0B6132'))
+    a.cell('normal',2900,0,93,46)
+    for n,x,c in(('hover',3000,SILVER),('pressed',3100,GOLD)):a.cell(n,x,0,93,46);rr(a,'Fill',x,0,93,46,5,W+(28,));rr(a,'Outline',x,0,93,46,5,c,1)
+    return a
+# Statussymbole aus den Zauberboegen SPL_0/SPL_400 (dieselben Bilder wie die Zauber im Spiel). Je Zeile ein Zustand,
+# die Spalte ist die Stufe, die der Client meldet (1 bis 4). Oben 18x18 fuer custom1, ab y 72 24x24 fuer custom4
+STATUS=(('mez','SPL_0',49),('diz','SPL_0',94),('psn','SPL_0',86),('ns','SPL_400',20))
+def groupstatus():
+    a=Atlas('tokazerk_group_status',(512,256))
+    for n in('Field','Symbol'):a.L(n)
+    for r,(n,f,i) in enumerate(STATUS):
+        im=Image.open(f+'.bmp').convert('RGB').crop((i%10*32+3,i//10*32+3,i%10*32+29,i//10*32+29)).convert('RGBA')
+        im.putdata([q[:3]+(min(255,max(0,max(q[:3])-28)*5),) for q in zip(*[iter(im.tobytes())]*4)])
+        b=im.getbbox();im=im.crop(b);w,h=im.size;e=max(w,h);sq=Image.new('RGBA',(e,e),(0,0,0,0));sq.paste(im,((e-w)//2,(e-h)//2))
+        for z,oy in((18,0),(24,72)):
+            x=(r+1)*z;y=oy+r*z;a.cell(f'{n}{z}',x,y,z,z);rr(a,'Field',x,y,z,z,4,C('0A0A0A',235))
+            a.L('Symbol')._image.alpha_composite(sq.resize((z-2,z-2),Image.Resampling.LANCZOS),(x+1,y+1))
+    return a
 # Kleinteile, die frueher aus den ghost-Texturen kamen: Muenzen, Gruppenpunkte der Karte, Verschiebegriff, Eckwinkel, leeres Feld
 def parts():
     T=Atlas('tokazerk_parts',(128,256))
@@ -407,7 +435,7 @@ BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('P
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),grouptile(),groupstatus(),*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 

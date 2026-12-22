@@ -4676,4 +4676,145 @@
     </StatusIconTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_grouptile</Name>
+        <File>custom/assets/tokazerk/tokazerk_grouptile.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_tile</Name>
+        <TextureName>tokazerk_grouptile</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>93</Width>
+        <Height>46</Height>
+        <MaxLevels>31</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_group_tile_button</Name>
+        <Size>
+            <X>93</X>
+            <Y>46</Y>
+        </Size>
+        <Font>
+            <Name></Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_grouptile</TextureName>
+            <Normal>
+                <X>2900</X>
+                <Y>0</Y>
+            </Normal>
+            <Pressed>
+                <X>3100</X>
+                <Y>0</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>3000</X>
+                <Y>0</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>3100</X>
+                <Y>0</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>2900</X>
+                <Y>0</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_group_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_group_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_status_mez</Name>
+        <TextureName>tokazerk_group_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>18</Width>
+        <Height>18</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_status_diz</Name>
+        <TextureName>tokazerk_group_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>18</Y>
+        </TextureStart>
+        <Width>18</Width>
+        <Height>18</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_status_psn</Name>
+        <TextureName>tokazerk_group_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>36</Y>
+        </TextureStart>
+        <Width>18</Width>
+        <Height>18</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_status_ns</Name>
+        <TextureName>tokazerk_group_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>54</Y>
+        </TextureStart>
+        <Width>18</Width>
+        <Height>18</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>

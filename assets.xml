@@ -405,18 +405,6 @@
 
 
     <Texture>
-        <Name>toka_hh</Name>
-        <File>custom/assets/textures/whatisthishh.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>toka_statuseffects</Name>
-        <File>custom/assets/textures/whatisthisstatuseffects.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>FloatingImages</Name>
         <File>custom/assets/textures/FloatingBars.tga</File>
     </Texture>
