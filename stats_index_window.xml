@@ -56,7 +56,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>g_generic_icon_checkbutton</TemplateName>
+            <TemplateName>tokazerk_index_attributes</TemplateName>
             <AdapterName>none</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -75,7 +75,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>g_generic_icon_checkbutton</TemplateName>
+            <TemplateName>tokazerk_index_inventory</TemplateName>
             <AdapterName>none</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -94,7 +94,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>g_generic_icon_checkbutton</TemplateName>
+            <TemplateName>tokazerk_index_abilities</TemplateName>
             <AdapterName>none</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -113,7 +113,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>g_generic_icon_checkbutton</TemplateName>
+            <TemplateName>tokazerk_index_combat</TemplateName>
             <AdapterName>none</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -132,7 +132,7 @@
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>g_generic_icon_checkbutton</TemplateName>
+            <TemplateName>tokazerk_index_spells</TemplateName>
             <AdapterName>none</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -151,97 +151,13 @@
                 <TopLeft>true</TopLeft>
                 <OffsetRight>true</OffsetRight>
             </Alignment>
-            <TemplateName>g_generic_icon_checkbutton</TemplateName>
+            <TemplateName>tokazerk_index_group</TemplateName>
             <AdapterName>none</AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
             <LabelWidth>0</LabelWidth>
             <OnClickEvent></OnClickEvent>
         </CheckBoxDef>
-
-
-        <ImageAreaDef>
-            <ControlId>inventory</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>g_stats_inventory_bg</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <ControlId>spells</ControlId>
-            <Position>
-                <X>28</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>g_stats_spells_bg</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <ControlId>combat</ControlId>
-            <Position>
-                <X>56</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>g_stats_combat_bg</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <ControlId>abilities</ControlId>
-            <Position>
-                <X>84</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>g_stats_abilities_bg</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <ControlId>attributes</ControlId>
-            <Position>
-                <X>112</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>g_stats_attributes_bg</TemplateName>
-        </ImageAreaDef>
-
-
-        <ImageAreaDef>
-            <ControlId>group</ControlId>
-            <Position>
-                <X>140</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>g_stats_group_bg</TemplateName>
-        </ImageAreaDef>
 
 
         <!-- small 'T' button -->
@@ -256,22 +172,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_small_square_button</TemplateName>
+            <TemplateName>tokazerk_index_t</TemplateName>
             <OnClickEvent>ToggleCustom9</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <ControlId>small T</ControlId>
-            <Position>
-                <X>8</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_smallicon_gtoolbar</TemplateName>
-        </ImageAreaDef>
 
 
         <!-- small 'G' button -->
@@ -287,23 +190,9 @@
                 <TopLeft>true</TopLeft>
                 <OffsetBottom>true</OffsetBottom>
             </Alignment>
-            <TemplateName>g_small_square_button</TemplateName>
+            <TemplateName>tokazerk_index_g</TemplateName>
             <OnClickEvent>ToggleCustom8</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <ControlId>small G</ControlId>
-            <Position>
-                <X>8</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-                <OffsetBottom>true</OffsetBottom>
-            </Alignment>
-            <TemplateName>g_smallicon_groupbar</TemplateName>
-        </ImageAreaDef>
 
 
     </WindowTemplate>

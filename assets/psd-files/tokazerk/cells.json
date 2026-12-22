@@ -961,6 +961,320 @@
    27
   ]
  },
+ "tokazerk_icons": {
+  "index_attributes_normal": [
+   0,
+   0,
+   28,
+   28
+  ],
+  "index_attributes_hover": [
+   0,
+   28,
+   28,
+   28
+  ],
+  "index_attributes_selected": [
+   0,
+   56,
+   28,
+   28
+  ],
+  "index_attributes_selected_hover": [
+   0,
+   84,
+   28,
+   28
+  ],
+  "index_inventory_normal": [
+   28,
+   0,
+   28,
+   28
+  ],
+  "index_inventory_hover": [
+   28,
+   28,
+   28,
+   28
+  ],
+  "index_inventory_selected": [
+   28,
+   56,
+   28,
+   28
+  ],
+  "index_inventory_selected_hover": [
+   28,
+   84,
+   28,
+   28
+  ],
+  "index_abilities_normal": [
+   56,
+   0,
+   28,
+   28
+  ],
+  "index_abilities_hover": [
+   56,
+   28,
+   28,
+   28
+  ],
+  "index_abilities_selected": [
+   56,
+   56,
+   28,
+   28
+  ],
+  "index_abilities_selected_hover": [
+   56,
+   84,
+   28,
+   28
+  ],
+  "index_combat_normal": [
+   84,
+   0,
+   28,
+   28
+  ],
+  "index_combat_hover": [
+   84,
+   28,
+   28,
+   28
+  ],
+  "index_combat_selected": [
+   84,
+   56,
+   28,
+   28
+  ],
+  "index_combat_selected_hover": [
+   84,
+   84,
+   28,
+   28
+  ],
+  "index_spells_normal": [
+   112,
+   0,
+   28,
+   28
+  ],
+  "index_spells_hover": [
+   112,
+   28,
+   28,
+   28
+  ],
+  "index_spells_selected": [
+   112,
+   56,
+   28,
+   28
+  ],
+  "index_spells_selected_hover": [
+   112,
+   84,
+   28,
+   28
+  ],
+  "index_group_normal": [
+   140,
+   0,
+   28,
+   28
+  ],
+  "index_group_hover": [
+   140,
+   28,
+   28,
+   28
+  ],
+  "index_group_selected": [
+   140,
+   56,
+   28,
+   28
+  ],
+  "index_group_selected_hover": [
+   140,
+   84,
+   28,
+   28
+  ],
+  "index_t_normal": [
+   176,
+   0,
+   14,
+   14
+  ],
+  "index_t_hover": [
+   176,
+   16,
+   14,
+   14
+  ],
+  "index_g_normal": [
+   192,
+   0,
+   14,
+   14
+  ],
+  "index_g_hover": [
+   192,
+   16,
+   14,
+   14
+  ],
+  "bar_realmwar_normal": [
+   0,
+   112,
+   28,
+   28
+  ],
+  "bar_realmwar_hover": [
+   0,
+   140,
+   28,
+   28
+  ],
+  "bar_map_normal": [
+   28,
+   112,
+   28,
+   28
+  ],
+  "bar_map_hover": [
+   28,
+   140,
+   28,
+   28
+  ],
+  "bar_bonuses_normal": [
+   56,
+   112,
+   28,
+   28
+  ],
+  "bar_bonuses_hover": [
+   56,
+   140,
+   28,
+   28
+  ],
+  "bar_journal_normal": [
+   84,
+   112,
+   28,
+   28
+  ],
+  "bar_journal_hover": [
+   84,
+   140,
+   28,
+   28
+  ],
+  "bar_mljournal_normal": [
+   112,
+   112,
+   28,
+   28
+  ],
+  "bar_mljournal_hover": [
+   112,
+   140,
+   28,
+   28
+  ],
+  "bar_clock_normal": [
+   140,
+   112,
+   28,
+   28
+  ],
+  "bar_clock_hover": [
+   140,
+   140,
+   28,
+   28
+  ],
+  "bar_friends_normal": [
+   168,
+   112,
+   28,
+   28
+  ],
+  "bar_friends_hover": [
+   168,
+   140,
+   28,
+   28
+  ],
+  "bar_command_normal": [
+   196,
+   112,
+   28,
+   28
+  ],
+  "bar_command_hover": [
+   196,
+   140,
+   28,
+   28
+  ],
+  "bar_daoc_normal": [
+   224,
+   112,
+   28,
+   28
+  ],
+  "bar_daoc_hover": [
+   224,
+   140,
+   28,
+   28
+  ],
+  "bar_group_invite_normal": [
+   0,
+   168,
+   28,
+   28
+  ],
+  "bar_group_invite_hover": [
+   0,
+   196,
+   28,
+   28
+  ],
+  "bar_group_buffs_normal": [
+   28,
+   168,
+   28,
+   28
+  ],
+  "bar_group_buffs_hover": [
+   28,
+   196,
+   28,
+   28
+  ],
+  "bar_group_conc_normal": [
+   56,
+   168,
+   28,
+   28
+  ],
+  "bar_group_conc_hover": [
+   56,
+   196,
+   28,
+   28
+  ]
+ },
  "tokazerk_hud_health": {
   "level0": [
    0,

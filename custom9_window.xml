@@ -37,21 +37,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_daoc</TemplateName>
             <OnClickEvent>ShowWarMap</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>toka_icon_daoc2</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -63,21 +51,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_map</TemplateName>
             <OnClickEvent>ToggleMap</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>56</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_map</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -89,21 +65,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_bonuses</TemplateName>
             <OnClickEvent>ToggleBonuses</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>84</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_bonuses</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -115,21 +79,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_journal</TemplateName>
             <OnClickEvent>Journal</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>112</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_journal</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -141,21 +93,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_mljournal</TemplateName>
             <OnClickEvent>ToggleCustom14</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>140</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_mljournal</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -167,21 +107,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_clock</TemplateName>
             <OnClickEvent>ToggleClock</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>168</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_clock</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -193,21 +121,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_friends</TemplateName>
             <OnClickEvent>ToggleCustom19</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>196</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_friends</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -219,21 +135,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_command</TemplateName>
             <OnClickEvent>ToggleCommandWindow</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>224</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_command</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -245,21 +149,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_realmwar</TemplateName>
             <OnClickEvent>Realm</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>28</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_realmwar</TemplateName>
-        </ImageAreaDef>
 
 
     </WindowTemplate>

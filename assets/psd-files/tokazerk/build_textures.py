@@ -205,11 +205,42 @@ def hud(name):
         if i or empty:stamp(a,'Track',full,i*40,0,XP_TRACK)
         if i:stamp(a,'Fill',arc_mask(i,right),i*40,0,C(col))
     return a
+# Symbolleisten (stats_index, custom8, custom9): Formen aus ghost_uielements, silber = Standard, gold = ausgewaehlt
+I=Atlas('tokazerk_icons',(256,256))
+IDX=('attributes','inventory','abilities','combat','spells','group')
+BAR=(('realmwar',1,29),('map',30,29),('bonuses',59,29),('journal',88,29),('mljournal',117,29),('clock',146,29),('friends',175,29),('command',204,29),('daoc',117,58),('group_invite',1,58),('group_buffs',30,58),('group_conc',59,58))
+SILVER,SILVER_HI,GOLD=C('CCCDD2'),C('DFDFE4'),C('E2B862')
+def tint(im,c):
+    """Helligkeit und Deckkraft bleiben, der Farbton wird c; nur Glanzlichter gehen Richtung Weiss."""
+    px=[(max(q[:3]),q[3]) for q in zip(*[iter(im.tobytes())]*4)];v=sorted(m for m,al in px if al>200 and m>60);ref=v[len(v)*3//4]
+    def t(m):
+        k=m/ref
+        return tuple(round(q*k) if k<=1 else round(q+(255-q)*min(1,k-1)) for q in c[:3])
+    o=Image.new('RGBA',im.size);o.putdata([t(m)+(al,) for m,al in px]);return o
+def icons():
+    src=Image.open('assets/ghost/ghost_uielements.tga').convert('RGBA')
+    cut=lambda x,y,w:src.crop((x,y,x+w,y+w))
+    def put(n,x,y,w,im,c,ring):
+        I.cell(n,x,y,w,w)
+        if ring:I.L('Ring')._image.paste(cut(*ring,w),(x,y))
+        I.L('Icon')._image.paste(tint(im,c),(x,y))
+    for n in('Ring','Icon'):I.L(n)
+    for i,n in enumerate(IDX):
+        for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,(196,0)),('selected',GOLD,(168,0)),('selected_hover',GOLD,(196,0)))):
+            put(f'index_{n}_{st}',i*28,r*28,28,cut(i*28,0,28),c,ring)
+    for i,(n,x) in enumerate((('t',78),('g',93))):
+        put(f'index_{n}_normal',176+i*16,0,14,cut(x,95,14),SILVER,None)
+        put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),GOLD,(108,95))
+    for i,(n,x,y) in enumerate(BAR):
+        u,v=i%9*28,112+i//9*56
+        put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER,None)
+        put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD,(168,0))
+    return I
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 

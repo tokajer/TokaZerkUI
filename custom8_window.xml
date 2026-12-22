@@ -37,21 +37,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_group_invite</TemplateName>
             <OnClickEvent>GroupInvite</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_group_invite</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -63,21 +51,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_group_buffs</TemplateName>
             <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>56</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_group_buffs</TemplateName>
-        </ImageAreaDef>
 
 
         <ButtonDef>
@@ -89,21 +65,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_generic_icon_button</TemplateName>
+            <TemplateName>tokazerk_icon_group_conc</TemplateName>
             <OnClickEvent>ToggleConcentration</OnClickEvent>
         </ButtonDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>28</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>g_icon_group_conc</TemplateName>
-        </ImageAreaDef>
 
 
     </WindowTemplate>
