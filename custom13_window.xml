@@ -5,18 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <!-- Armor Resist Images -->
-
-
-    <Texture>
-        <Name>ArmorResistImages_01</Name>
-        <File>custom/assets/resists.dds</File>
-    </Texture>
-
-
-    <!-- Main Window -->
-
-
     <WindowTemplate>
         <Name>custom13_window</Name>
         <WindowId>custom13_window</WindowId>
@@ -27,48 +15,3548 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>1048</TitleWidth>
-        <TitleHeight>27</TitleHeight>
-        <Width>1048</Width>
-        <Height>428</Height>
+        <TitleWidth>846</TitleWidth>
+        <TitleHeight>26</TitleHeight>
+        <Width>846</Width>
+        <Height>382</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
         <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
-        <MinWidth>1269</MinWidth>
-        <MinHeight>428</MinHeight>
+        <MinWidth>846</MinWidth>
+        <MinHeight>382</MinHeight>
         <ContextTemplateName></ContextTemplateName>
-
-
-        <!-- Background Image -->
 
 
         <FullResizeImageDef>
             <Position>
-                <X>-1</X>
+                <X>0</X>
                 <Y>0</Y>
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>1048</Width>
-            <Height>448</Height>
+            <Width>846</Width>
+            <Height>382</Height>
         </FullResizeImageDef>
 
 
-        <DynamicImageDef>
+        <HorizontalResizeImageDef>
             <Position>
-                <X>10</X>
-                <Y>7</Y>
-            </Position>
-            <TextureName>armorresistimages_01</TextureName>
-            <Dimensions>
-                <X>1024</X>
-                <Y>424</Y>
-            </Dimensions>
-            <TextureCoords>
                 <X>0</X>
                 <Y>0</Y>
-            </TextureCoords>
-        </DynamicImageDef>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>846</Width>
+        </HorizontalResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>846</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>ARMOR RESISTS</Data>
+        </LabelDef>
+
+
+        <!-- Column headers -->
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>32</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>830</Width>
+            <Height>22</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Absorb</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Thrust</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Crush</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Slash</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Cold</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Energy</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Heat</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Matter</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Spirit</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>36</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>70</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Body</Data>
+        </LabelDef>
+
+
+        <!-- Albion -->
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>58</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>830</Width>
+            <Height>114</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>18</X>
+                <Y>63</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>90</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Albion</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Plate</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>34%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>82</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Chain</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>27%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>99</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Studded</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>19%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>116</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>10%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>133</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Cloth</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>0%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>150</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <!-- Midgard -->
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>176</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>830</Width>
+            <Height>97</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>18</X>
+                <Y>181</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>90</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Midgard</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Chain</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>27%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>200</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Studded</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>19%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>217</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>10%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>234</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Cloth</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>0%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>251</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <!-- Hibernia -->
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>277</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>830</Width>
+            <Height>97</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>18</X>
+                <Y>282</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>24</R>
+                <G>117</G>
+                <B>8</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>90</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Hibernia</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Scale</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>27%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>301</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Reinforced</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>19%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>318</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>10%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>115</R>
+                <G>16</G>
+                <B>16</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Vulnerable</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>335</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>26</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Cloth</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>112</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>0%</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>176</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>250</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>324</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>398</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>472</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>546</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>620</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>694</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>93</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Neutral</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>768</X>
+                <Y>352</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>214</R>
+                <G>211</G>
+                <B>214</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>72</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Resistant</Data>
+        </LabelDef>
 
 
     </WindowTemplate>

@@ -153,4 +153,4 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 - All events are **hardcoded in the game engine** — unknown event names are silently ignored
 - There is **no mechanism** to execute slash commands (e.g. `/chatlog`) from a button
 - Empty `<OnClickEvent>` tags are valid — the engine manages the button behavior natively (used in chat_config_window, bazaar_query, etc.)
-- `Togglecustom14` / `Togglecustom19` appear lowercased in custom14_window.xml — event names appear to be case-insensitive in the engine
+- `Togglecustom14` appears lowercased in custom14_window.xml — event names appear to be case-insensitive in the engine

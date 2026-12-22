@@ -8,124 +8,1096 @@
     <WindowTemplate>
         <Name>custom12_window</Name>
         <WindowId>custom12_window</WindowId>
-        <CloseButton>false</CloseButton>
+        <CloseButton>true</CloseButton>
         <MoveButton>true</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
         <BottomRightResizeButton>false</BottomRightResizeButton>
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>0</TitleWidth>
-        <TitleHeight>0</TitleHeight>
-        <Width>250</Width>
-        <Height>125</Height>
+        <TitleWidth>260</TitleWidth>
+        <TitleHeight>26</TitleHeight>
+        <Width>260</Width>
+        <Height>180</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
         <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
-        <MinWidth>240</MinWidth>
-        <MinHeight>125</MinHeight>
+        <MinWidth>260</MinWidth>
+        <MinHeight>180</MinHeight>
         <ContextTemplateName></ContextTemplateName>
 
 
         <FullResizeImageDef>
             <Position>
-                <X>-3</X>
-                <Y>-3</Y>
+                <X>0</X>
+                <Y>0</Y>
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>255</Width>
-            <Height>130</Height>
+            <Width>260</Width>
+            <Height>180</Height>
         </FullResizeImageDef>
 
 
-        <TabsDef>
-            <TemplateName>generic_tabs</TemplateName>
+        <HorizontalResizeImageDef>
             <Position>
-                <X>1</X>
-                <Y>1</Y>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>260</Width>
+        </HorizontalResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>5</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>260</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>TARGET RESISTS</Data>
+        </LabelDef>
+
+
+        <TabsDef>
+            <TemplateName>tokazerk_tabs</TemplateName>
+            <ControlId>1000</ControlId>
+            <Position>
+                <X>4</X>
+                <Y>16</Y>
             </Position>
             <Width>244</Width>
-            <Height>120</Height>
+            <Height>140</Height>
         <Tab>
             <Id>1</Id>
-            <Name>Alb</Name>
+            <Name>Albion</Name>
         </Tab>
         <Tab>
             <Id>2</Id>
-            <Name>Hib</Name>
+            <Name>Hibernia</Name>
         </Tab>
         <Tab>
             <Id>3</Id>
-            <Name>Mid</Name>
+            <Name>Midgard</Name>
         </Tab>
             <TabControl>
                 <TabId>1</TabId>
-                <ControlId>11</ControlId>
+                <ControlId>1101</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1102</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1103</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1104</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1105</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1106</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1107</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1108</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1109</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1110</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1111</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1112</ControlId>
             </TabControl>
             <TabControl>
                 <TabId>2</TabId>
-                <ControlId>22</ControlId>
+                <ControlId>1201</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1202</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1203</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1204</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1205</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1206</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1207</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1208</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1209</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1210</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1211</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1212</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>2</TabId>
+                <ControlId>1213</ControlId>
             </TabControl>
             <TabControl>
                 <TabId>3</TabId>
-                <ControlId>33</ControlId>
+                <ControlId>1301</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1302</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1303</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1304</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1305</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1306</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1307</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1308</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1309</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1310</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1311</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1312</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>3</TabId>
+                <ControlId>1313</ControlId>
             </TabControl>
         </TabsDef>
 
 
-        <DynamicImageDef>
-            <ControlId>11</ControlId>
+        <!-- Column headers: damage type the armor is weak to -->
+
+
+        <FullResizeImageDef>
             <Position>
-                <X>3</X>
-                <Y>22</Y>
+                <X>8</X>
+                <Y>54</Y>
             </Position>
-            <TextureName>resis_alb</TextureName>
-            <Dimensions>
-                <X>244</X>
-                <Y>100</Y>
-            </Dimensions>
-            <TextureCoords>
-                <X>0</X>
-                <Y>0</Y>
-            </TextureCoords>
-        </DynamicImageDef>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>244</Width>
+            <Height>22</Height>
+        </FullResizeImageDef>
 
 
-        <DynamicImageDef>
-            <ControlId>22</ControlId>
+        <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>21</Y>
+                <X>16</X>
+                <Y>58</Y>
             </Position>
-            <TextureName>resis_hib</TextureName>
-            <Dimensions>
-                <X>244</X>
-                <Y>100</Y>
-            </Dimensions>
-            <TextureCoords>
-                <X>0</X>
-                <Y>0</Y>
-            </TextureCoords>
-        </DynamicImageDef>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Weak to</Data>
+        </LabelDef>
 
 
-        <DynamicImageDef>
-            <ControlId>33</ControlId>
+        <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>21</Y>
+                <X>76</X>
+                <Y>58</Y>
             </Position>
-            <TextureName>resis_mid</TextureName>
-            <Dimensions>
-                <X>244</X>
-                <Y>100</Y>
-            </Dimensions>
-            <TextureCoords>
-                <X>0</X>
-                <Y>0</Y>
-            </TextureCoords>
-        </DynamicImageDef>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Slash</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>132</X>
+                <Y>58</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Crush</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>198</X>
+                <Y>58</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>60</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Thrust</Data>
+        </LabelDef>
+
+
+        <!-- Tab 3: playing Midgard -->
+
+
+        <FullResizeImageDef>
+            <ControlId>1301</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1302</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1303</ControlId>
+            <Position>
+                <X>16</X>
+                <Y>95</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>247</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>58</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Albion</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1304</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>87</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Plate</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1305</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>103</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1306</ControlId>
+            <Position>
+                <X>198</X>
+                <Y>87</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Chain</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1307</ControlId>
+            <Position>
+                <X>198</X>
+                <Y>103</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Studded</Data>
+        </LabelDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1308</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1309</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1310</ControlId>
+            <Position>
+                <X>16</X>
+                <Y>143</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>255</G>
+                <B>24</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>58</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Hibernia</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1311</ControlId>
+            <Position>
+                <X>76</X>
+                <Y>143</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Scale</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1312</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>135</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Reinforced</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1313</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>151</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <!-- Tab 2: playing Hibernia -->
+
+
+        <FullResizeImageDef>
+            <ControlId>1201</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1202</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1203</ControlId>
+            <Position>
+                <X>16</X>
+                <Y>95</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>247</R>
+                <G>0</G>
+                <B>0</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>58</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Albion</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1204</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>87</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Plate</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1205</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>103</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1206</ControlId>
+            <Position>
+                <X>198</X>
+                <Y>87</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Chain</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1207</ControlId>
+            <Position>
+                <X>198</X>
+                <Y>103</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Studded</Data>
+        </LabelDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1208</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1209</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1210</ControlId>
+            <Position>
+                <X>16</X>
+                <Y>143</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>105</G>
+                <B>239</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>58</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Midgard</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1211</ControlId>
+            <Position>
+                <X>76</X>
+                <Y>135</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Studded</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1212</ControlId>
+            <Position>
+                <X>76</X>
+                <Y>151</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1213</ControlId>
+            <Position>
+                <X>198</X>
+                <Y>143</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Chain</Data>
+        </LabelDef>
+
+
+        <!-- Tab 1: playing Albion -->
+
+
+        <FullResizeImageDef>
+            <ControlId>1101</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1102</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>80</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1103</ControlId>
+            <Position>
+                <X>16</X>
+                <Y>95</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>105</G>
+                <B>239</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>58</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Midgard</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1104</ControlId>
+            <Position>
+                <X>76</X>
+                <Y>87</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Studded</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1105</ControlId>
+            <Position>
+                <X>76</X>
+                <Y>103</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1106</ControlId>
+            <Position>
+                <X>198</X>
+                <Y>95</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Chain</Data>
+        </LabelDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1107</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1108</ControlId>
+            <Position>
+                <X>8</X>
+                <Y>128</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>244</Width>
+            <Height>44</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <ControlId>1109</ControlId>
+            <Position>
+                <X>16</X>
+                <Y>143</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>0</R>
+                <G>255</G>
+                <B>24</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>58</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Hibernia</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1110</ControlId>
+            <Position>
+                <X>76</X>
+                <Y>143</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Scale</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1111</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>135</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Reinforced</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1112</ControlId>
+            <Position>
+                <X>132</X>
+                <Y>151</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>64</Width>
+            <Height>14</Height>
+            <MaxCharacters>50</MaxCharacters>
+            <Data>Leather</Data>
+        </LabelDef>
 
 
     </WindowTemplate>

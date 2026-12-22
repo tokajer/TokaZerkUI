@@ -15,10 +15,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>350</TitleWidth>
+        <TitleWidth>520</TitleWidth>
         <TitleHeight>18</TitleHeight>
-        <Width>350</Width>
-        <Height>470</Height>
+        <Width>520</Width>
+        <Height>550</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -38,8 +38,8 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>350</Width>
-            <Height>470</Height>
+            <Width>520</Width>
+            <Height>550</Height>
         </FullResizeImageDef>
 
 
@@ -49,7 +49,7 @@
                 <Y>0</Y>
             </Position>
             <TemplateName>tokazerk_titlebar</TemplateName>
-            <Width>350</Width>
+            <Width>520</Width>
         </HorizontalResizeImageDef>
 
 
@@ -60,18 +60,40 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>246</Height>
+            <Height>166</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>282</Y>
+                <Y>202</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>126</Height>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>10</X>
+                <Y>294</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>10</X>
+                <Y>386</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>86</Height>
         </FullResizeImageDef>
 
 
@@ -82,14 +104,47 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>146</Height>
+            <Height>126</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>180</X>
-                <Y>182</Y>
+                <Y>162</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>180</X>
+                <Y>254</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>180</X>
+                <Y>346</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>126</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>350</X>
+                <Y>30</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -99,22 +154,44 @@
 
         <FullResizeImageDef>
             <Position>
-                <X>180</X>
-                <Y>294</Y>
+                <X>350</X>
+                <Y>142</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>114</Height>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>350</X>
+                <Y>234</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>86</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>350</X>
+                <Y>326</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>160</Width>
+            <Height>146</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>414</Y>
+                <Y>478</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
-            <Width>330</Width>
+            <Width>500</Width>
             <Height>46</Height>
         </FullResizeImageDef>
 
@@ -134,131 +211,33 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>350</Width>
+            <Width>520</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
             <Data>INTERFACE ELEMENTS</Data>
         </LabelDef>
 
 
-        <HorizontalResizeButtonDef>
+        <LabelDef>
             <Position>
-                <X>27</X>
-                <Y>304</Y>
+                <X>18</X>
+                <Y>34</Y>
             </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>PERFORMANCE</Label>
-            <Width>125</Width>
-            <OnClickEvent>TogglePerformanceMeter</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>316</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>REALM BONUSES</Label>
-            <Width>125</Width>
-            <OnClickEvent>WarmapUpdateBonuses</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>336</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>RELIC STATUS</Label>
-            <Width>125</Width>
-            <OnClickEvent>Relic</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>356</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>KEEP STATUS</Label>
-            <Width>125</Width>
-            <OnClickEvent>Realm</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>224</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>QUEST JOURNAL</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleJournal</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>244</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>MAP</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMap</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>264</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>WARMAP</Label>
-            <Width>125</Width>
-            <OnClickEvent>ShowWarmap</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>252</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>MOUNT WINDOW</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMount</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>232</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>TITLE WINDOW</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleTitle</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>204</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>MASTER LEVELS</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMasterLevel</OnClickEvent>
-        </HorizontalResizeButtonDef>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Character:</Data>
+        </LabelDef>
 
 
         <HorizontalResizeButtonDef>
@@ -291,6 +270,42 @@
                 <Y>92</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>STATUS WINDOW</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom4</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>112</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MINI STATS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom6</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>132</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MINI RESISTS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom15</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>152</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>BONUSES</Label>
             <Width>125</Width>
             <OnClickEvent>Bonuses</OnClickEvent>
@@ -300,199 +315,19 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>324</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>CLOCK</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleClock</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>344</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>COMPASS</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleCompassWindow</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>132</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>LEVEL EXP.</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleFloatLevelXP</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>152</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>REALM EXP.</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleFloatRealmXP</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
                 <Y>172</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>CHAMPION EXP.</Label>
+            <Label>TITLE WINDOW</Label>
             <Width>125</Width>
-            <OnClickEvent>ToggleFloatChampXP</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>364</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>COMMAND</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleCommandWindow</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>384</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>MENU BAR</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMenuBar</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>152</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>MINI-FRIENDS</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMiniFriends</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>212</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>QUIVER</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleQuiver</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>192</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>PET WINDOW</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMiniPet</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>52</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>CONCENTRATION</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleConcentration</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>132</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>SOCIAL WINDOW</Label>
-            <Width>125</Width>
-            <OnClickEvent>Community</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>72</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>GROUP BENEFITS</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>112</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>MINI-GROUP</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleMiniGroup</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>197</X>
-                <Y>92</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>FLOATING GROUP</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleNewGroup</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
-                <Y>112</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>FLOATING TARGET</Label>
-            <Width>125</Width>
-            <OnClickEvent>ToggleFloatTarget</OnClickEvent>
+            <OnClickEvent>ToggleTitle</OnClickEvent>
         </HorizontalResizeButtonDef>
 
 
         <LabelDef>
             <Position>
                 <X>18</X>
-                <Y>286</Y>
+                <Y>206</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -504,60 +339,52 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>120</Width>
+            <Width>144</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
-            <Data>Miscellaneous:</Data>
+            <Data>Status Bars:</Data>
         </LabelDef>
 
 
-        <LabelDef>
+        <HorizontalResizeButtonDef>
             <Position>
-                <X>188</X>
-                <Y>34</Y>
+                <X>27</X>
+                <Y>224</Y>
             </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaMediumBold</FontName>
-            <Width>120</Width>
-            <Height>15</Height>
-            <MaxCharacters>999</MaxCharacters>
-            <Data>Groups &amp; Buffs:</Data>
-        </LabelDef>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>HEALTH (FLOAT)</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom5</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>244</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>ENDURANCE (FLOAT)</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom16</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>264</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>POWER (FLOAT)</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom17</OnClickEvent>
+        </HorizontalResizeButtonDef>
 
 
         <LabelDef>
             <Position>
                 <X>18</X>
-                <Y>34</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaMediumBold</FontName>
-            <Width>120</Width>
-            <Height>15</Height>
-            <MaxCharacters>999</MaxCharacters>
-            <Data>Personal Info:</Data>
-        </LabelDef>
-
-
-        <LabelDef>
-            <Position>
-                <X>188</X>
                 <Y>298</Y>
             </Position>
             <Alignment>
@@ -570,67 +397,757 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMediumBold</FontName>
-            <Width>120</Width>
+            <Width>144</Width>
             <Height>15</Height>
             <MaxCharacters>999</MaxCharacters>
-            <Data>Realm Info:</Data>
-        </LabelDef>
-
-
-        <LabelDef>
-            <Position>
-                <X>188</X>
-                <Y>186</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaMediumBold</FontName>
-            <Width>120</Width>
-            <Height>15</Height>
-            <MaxCharacters>999</MaxCharacters>
-            <Data>Maps &amp; Journals:</Data>
-        </LabelDef>
-
-
-        <LabelDef>
-            <Position>
-                <X>18</X>
-                <Y>418</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaMediumBold</FontName>
-            <Width>150</Width>
-            <Height>15</Height>
-            <MaxCharacters>999</MaxCharacters>
-            <Data>Custom Windows:</Data>
+            <Data>Experience:</Data>
         </LabelDef>
 
 
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>436</Y>
+                <Y>316</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>TOKA UI MANAGER</Label>
-            <Width>296</Width>
+            <Label>LEVEL XP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleFloatLevelXP</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>336</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>CHAMPION XP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleFloatChampXP</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>356</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>REALM XP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleFloatRealmXP</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>18</X>
+                <Y>390</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Target:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>408</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>TARGET HEALTH</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom2</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>428</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FLOATING TARGET</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleFloatTarget</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>448</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>TARGET RESISTS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom12</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>188</X>
+                <Y>34</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Group:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>GROUP HELPER</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom7</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>72</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>GROUP HELPER V2</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom1</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>92</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>HEALERS HELPER</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom10</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>112</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MINI GROUP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMiniGroup</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>132</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FLOATING GROUP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleNewGroup</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>188</X>
+                <Y>166</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Buffs &amp; Concentration:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>184</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>GROUP BUFFS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleGroupBuffs</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>204</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>CONCENTRATION</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleConcentration</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>224</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>PULSE</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom18</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>188</X>
+                <Y>258</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Social:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FRIENDS</Label>
+            <Width>125</Width>
+            <OnClickEvent>Friends</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>296</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MINI FRIENDS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMiniFriends</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>316</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>SOCIAL WINDOW</Label>
+            <Width>125</Width>
+            <OnClickEvent>Community</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>188</X>
+                <Y>350</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Gadgets:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>368</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>CLOCK</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleClock</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>388</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>COMPASS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCompassWindow</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>408</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>PET WINDOW</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMiniPet</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>428</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>QUIVER</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleQuiver</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>448</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MOUNT WINDOW</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMount</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>358</X>
+                <Y>34</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Maps &amp; Journals:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>52</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MAP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMap</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>72</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>WARMAP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ShowWarmap</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>92</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>QUEST JOURNAL</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleJournal</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>112</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MASTER LEVELS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMasterLevel</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>358</X>
+                <Y>146</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Realm Info:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>164</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>RELIC STATUS</Label>
+            <Width>125</Width>
+            <OnClickEvent>Relic</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>184</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>KEEP STATUS</Label>
+            <Width>125</Width>
+            <OnClickEvent>Realm</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>204</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>REALM BONUSES</Label>
+            <Width>125</Width>
+            <OnClickEvent>WarmapUpdateBonuses</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>358</X>
+                <Y>238</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Guides:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>256</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>RR CHART</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom3</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>276</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>ARMOR RESISTS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom13</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>296</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>CRAFTING JOURNAL</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom14</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>358</X>
+                <Y>330</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>System:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>348</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MENU BAR</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleMenuBar</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>368</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>MINI TOOLBAR</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom8</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>388</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>COMMANDS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCommandWindow</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>408</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>PERFORMANCE</Label>
+            <Width>125</Width>
+            <OnClickEvent>TogglePerformanceMeter</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>428</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>KEY CONFIG</Label>
+            <Width>125</Width>
+            <OnClickEvent>ShowKeyboardConfig</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>448</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>OPTIONS</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleOptions</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>18</X>
+                <Y>482</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>144</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Free Slots:</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>500</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FREE</Label>
+            <Width>112</Width>
             <OnClickEvent>ToggleCustom0</OnClickEvent>
         </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>145</X>
+                <Y>500</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FREE</Label>
+            <Width>112</Width>
+            <OnClickEvent>ToggleCustom9</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>263</X>
+                <Y>500</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FREE</Label>
+            <Width>112</Width>
+            <OnClickEvent>ToggleCustom11</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>381</X>
+                <Y>500</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>FREE</Label>
+            <Width>112</Width>
+            <OnClickEvent>ToggleCustom19</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>0</X>
+                <Y>528</Y>
+            </Position>
+            <Alignment>
+                <CenterHorizontally>true</CenterHorizontally>
+            </Alignment>
+            <Color>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmallBold</FontName>
+            <Width>520</Width>
+            <Height>10</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>based on GhostUI and BysanUI by Tokajer &amp; Zerker (2025)</Data>
+        </LabelDef>
 
 
     </WindowTemplate>

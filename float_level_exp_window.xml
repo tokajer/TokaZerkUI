@@ -130,18 +130,6 @@
         </LabelDef>
 
 
-        <InvisibleButtonDef>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Label></Label>
-            <OnClickEvent>ToggleCustom19</OnClickEvent>
-            <Width>148</Width>
-            <Height>22</Height>
-        </InvisibleButtonDef>
-
-
     </WindowTemplate>
 
 

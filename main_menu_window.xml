@@ -18,7 +18,7 @@
         <TitleWidth>225</TitleWidth>
         <TitleHeight>16</TitleHeight>
         <Width>225</Width>
-        <Height>198</Height>
+        <Height>172</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -36,7 +36,7 @@
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>225</Width>
-            <Height>198</Height>
+            <Height>172</Height>
         </FullResizeImageDef>
 
 
@@ -129,19 +129,6 @@
             <Position>
                 <X>32</X>
                 <Y>142</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>TOKA UI MANAGER</Label>
-            <Width>160</Width>
-            <OnClickEvent>ToggleCustom0</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <ControlId>20</ControlId>
-            <Position>
-                <X>32</X>
-                <Y>168</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>QUIT</Label>

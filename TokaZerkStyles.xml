@@ -274,14 +274,14 @@
 
 
     <StatusIconTemplate>
-        <Name>g_grouphelper_status</Name>
-        <TextureName>g_extra</TextureName>
+        <Name>tokazerk_group_warning</Name>
+        <TextureName>tokazerk_grouphelper</TextureName>
         <TextureStart>
-            <X>240</X>
+            <X>0</X>
             <Y>0</Y>
         </TextureStart>
-        <Width>118</Width>
-        <Height>36</Height>
+        <Width>106</Width>
+        <Height>45</Height>
         <MaxLevels>11</MaxLevels>
         <Horizontal>false</Horizontal>
     </StatusIconTemplate>
@@ -618,30 +618,6 @@
             </Disabled>
         </Texture>
     </ButtonTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>g_vline</Name>
-        <Width>1</Width>
-        <TopHeight>4</TopHeight>
-        <RepeatHeight>14</RepeatHeight>
-        <BottomHeight>4</BottomHeight>
-        <Texture>
-            <TextureName>g_uielements</TextureName>
-            <Top>
-                <X>0</X>
-                <Y>100</Y>
-            </Top>
-            <Repeat>
-                <X>0</X>
-                <Y>102</Y>
-            </Repeat>
-            <Bottom>
-                <X>0</X>
-                <Y>114</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
 
 
     <!--drag bar (part of scroll bar)-->
@@ -1064,10 +1040,10 @@
 
 
     <ButtonTemplate>
-        <Name>g_highlight_background_groupsingle</Name>
+        <Name>tokazerk_group_hover</Name>
         <Size>
-            <X>110</X>
-            <Y>46</Y>
+            <X>106</X>
+            <Y>45</Y>
         </Size>
         <Font>
             <Name>TokaSmall</Name>
@@ -1097,26 +1073,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>g_uielements2</TextureName>
+            <TextureName>tokazerk_grouphelper</TextureName>
             <Normal>
-                <X>0</X>
-                <Y>96</Y>
+                <X>110</X>
+                <Y>50</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
-                <Y>96</Y>
+                <X>110</X>
+                <Y>50</Y>
             </Pressed>
             <NormalHighlit>
-                <X>0</X>
-                <Y>50</Y>
+                <X>110</X>
+                <Y>0</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>50</Y>
+                <X>110</X>
+                <Y>0</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>96</Y>
+                <X>110</X>
+                <Y>50</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1266,70 +1242,10 @@
     <!-- thick bar BACKGROUND (empty)-->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>sidegroup_thick_outline_background</Name>
-        <Height>20</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>102</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>g_statusbars</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>39</Y>
-            </Left>
-            <Repeat>
-                <X>0</X>
-                <Y>39</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>39</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <!-- thick bar FOREGROUND (full)-->
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>sidegroup_thick_outline_foreground</Name>
-        <Height>20</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>102</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>g_statusbars</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>180</Y>
-            </Left>
-            <Repeat>
-                <X>0</X>
-                <Y>180</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>180</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <!-- thick status bar outline -->
-
-
-    <StatusBarTemplate>
-        <Name>sidegroup_thick_outline</Name>
-        <ForegroundHResizeTemplate>sidegroup_thick_outline_foreground</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>sidegroup_thick_outline_background</BackgroundHResizeTemplate>
-        <Height>20</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
 
 
     <!-- thin bar BACKGROUND (empty)-->
@@ -5136,6 +5052,12 @@
         <TabXOffset>-4</TabXOffset>
         <TabYOffset>-3</TabYOffset>
     </TabsTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_grouphelper</Name>
+        <File>custom/assets/tokazerk/tokazerk_grouphelper.tga</File>
+    </Texture>
 
 
 </Root_Element>

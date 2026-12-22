@@ -551,21 +551,6 @@
         </ButtonDef>
 
 
-        <ButtonDef>
-            <Position>
-                <X>138</X>
-                <Y>15</Y>
-            </Position>
-            <Alignment>
-                <OffsetBottom>true</OffsetBottom>
-                <OffsetRight>true</OffsetRight>
-            </Alignment>
-            <TemplateName>tokazerk_button_82x18</TemplateName>
-            <Label>Eden Info</Label>
-            <OnClickEvent>Togglecustom19</OnClickEvent>
-        </ButtonDef>
-
-
         <!-- Info -->
 
 

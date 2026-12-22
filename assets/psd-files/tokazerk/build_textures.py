@@ -354,11 +354,18 @@ def compass():
         # DAoC-Logo in der Mitte: ruhig silber, im Kampf rot
         stamp(K,'Logo',logo,33-logo.width//2,y+34-logo.height//2,c)
     return K
+# Gruppenhelfer (custom7): Warnrahmen um alle drei Balken, Stufe 0-2 rot, 3-5 gelb, 6-8 blau, 9 grau, 10 leer; rechts Hover-Flaeche
+GH=Atlas('tokazerk_grouphelper',(256,512))
+for n in('Rahmen','Hover'):GH.L(n)
+for i in range(11):
+    GH.cell(f'warn_{i}',0,i*45,106,45)
+    if i<10:rr(GH,'Rahmen',0,i*45,106,45,6,(C('FF0000'),C('FFFF00'),C('8080FF'),C('808080',128))[i//3],2)
+GH.cell('hover',110,0,106,45);rr(GH,'Hover',110,0,106,45,6,C('FFFFFF',28));rr(GH,'Hover',110,0,106,45,6,SILVER,1);GH.cell('normal',110,50,106,45)
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),SEL,MG,PF,realms(),compass(),*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),SEL,MG,PF,realms(),compass(),GH,*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
