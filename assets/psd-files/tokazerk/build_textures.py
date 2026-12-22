@@ -77,6 +77,10 @@ def poly(a,layer,x,y,s,pts,c,wd):
     for u,v in p:q=wd*k/2;d.ellipse((u-q,v-q,u+q,v+q),fill=255)
     stamp(a,layer,m.resize((s,s),Image.Resampling.BOX),x,y,c)
 
+def part(a,layer,x,y,w,h,r,c,ox,cw,ch,width=0):
+    # Ausschnitt (ab ox, cw x ch) eines gerundeten Rechtecks w x h, fuer Felder aus mehreren Teilen
+    t=Atlas('t',(w,h));rr(t,'m',0,0,w,h,r,W+(255,),width);a.L(layer)
+    stamp(a,layer,dict(t.layers)['m'].getchannel('A').crop((ox,0,ox+cw,ch)),x,y,c)
 F=Atlas('tokazerk_frames',(256,128))
 for n in('Surface','Hairline','Accent'):F.L(n)
 def frame(n,x,y,w,h,r,fill,line):
@@ -91,6 +95,10 @@ frame('outline',0,64,62,62,4,None,W+(140,))
 frame('selection',64,64,62,20,4,W+(20,),None)
 F.cell('divider',64,86,62,1);rect(F.L('Hairline'),64,86,62,1,W+(36,))
 F.cell('divider3',128,86,62,3);rect(F.L('Hairline'),128,87,62,1,W+(48,))
+# Basar-Fenster: Eingabefeld und Titelleiste (nur oben gerundet, Linie unten)
+FIELD=C('0A0A0A',213);FLINE=W+(48,)
+frame('field',192,64,62,62,4,FIELD,FLINE)
+F.cell('titlebar',128,92,62,26);part(F,'Surface',128,92,62,36,5,C('000000',150),0,62,26);rect(F.L('Hairline'),128,117,62,1,W+(48,))
 F.cell('tab_active',64,90,62,18);rect(F.L('Accent'),64,106,62,2,TEAL)
 
 B=Atlas('tokazerk_buttons',(512,256))
@@ -119,6 +127,21 @@ for r,(sz,ks) in enumerate(((16,list(IC)),(11,list(IC)),(14,['close']),(9,['left
             x=100+(i*4+c)*17;y=62+r*18;B.cell(f'{k}{sz}_{st}',x,y,sz,sz)
             if st in OV and sz>9:rr(B,'State layer',x,y,sz,sz,sz/2,OV[st])
             for p in IC[k]:poly(B,'Icons',x,y,sz,p,W+({'normal':190,'hover':255,'pressed':255,'disabled':80}[st],),1.5 if sz>12 else 1.25)
+
+# Auswahlfeld 170x24 aus zwei Buttons: Beschriftung (146) und Pfeil (24); dazu Menuezeile und Button 62x24
+for c,st in enumerate(ST[:3]):
+    for n,x,y,ox,cw in(('combo_label',c*148,140,0,146),('combo_arrow',c*26,166,146,24)):
+        B.cell(f'{n}_{st}',x,y,cw,24);part(B,'Container',x,y,170,24,4,FIELD,ox,cw,24);part(B,'Outline',x,y,170,24,4,FLINE,ox,cw,24,1)
+        if st in OV:part(B,'State layer',x,y,170,24,4,OV[st],ox,cw,24)
+    for p in IC['down']:poly(B,'Icons',c*26+3,170,16,p,W+(190 if st=='normal' else 255,),1.5)
+for c,st in enumerate(('normal','hover')):
+    x=110+c*156;B.cell(f'menu_row_{st}',x,166,154,18);rect(B.L('Container'),x,166,154,18,C('0C0C0C',245))
+    if c:rect(B.L('State layer'),x,166,154,18,W+(30,))
+for c,st in enumerate(ST):btn('button62x24',c*64,192,62,24,st)
+
+# Silberne aktive Checkbox (Farben des Ladebalkens) fuer das Basar-Fenster
+for c,(st,col) in enumerate((('normal','CCCDD2'),('hover','DFDFE4'))):
+    x=260+c*20;B.cell(f'check16_silver_{st}',x,192,16,16);rr(B,'Accent',x+2,194,12,12,2,C(col));poly(B,'Icons',x,192,16,((.27,.52),(.43,.68),(.74,.33)),C('121212'),1.6)
 
 HS=(9,11,13,17,19,21,23)
 def ys():

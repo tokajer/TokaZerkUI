@@ -50,9 +50,9 @@
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>390</TitleWidth>
-        <TitleHeight>24</TitleHeight>
+        <TitleHeight>26</TitleHeight>
         <Width>390</Width>
-        <Height>420</Height>
+        <Height>444</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -72,18 +72,25 @@
             </Position>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>390</Width>
-            <Height>400</Height>
+            <Height>444</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>390</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>0</X>
+                <X>14</X>
                 <Y>6</Y>
             </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -91,17 +98,17 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>390</Width>
+            <Width>300</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
-            <Data>Player Market Search</Data>
+            <Data>MARKET EXPLORER</Data>
         </LabelDef>
 
 
         <HorizontalResizeImageDef>
             <Position>
                 <X>20</X>
-                <Y>239</Y>
+                <Y>272</Y>
             </Position>
             <TemplateName>tokazerk_divider</TemplateName>
             <Width>350</Width>
@@ -117,12 +124,12 @@
         <HorizontalResizeButtonDef>
             <ControlId>1028</ControlId>
             <Position>
-                <X>30</X>
-                <Y>366</Y>
+                <X>20</X>
+                <Y>408</Y>
             </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
+            <TemplateName>tokazerk_hr_button_24</TemplateName>
             <Label>ACCEPT</Label>
-            <Width>100</Width>
+            <Width>110</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -133,12 +140,12 @@
         <HorizontalResizeButtonDef>
             <ControlId>1027</ControlId>
             <Position>
-                <X>145</X>
-                <Y>366</Y>
+                <X>140</X>
+                <Y>408</Y>
             </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
+            <TemplateName>tokazerk_hr_button_24</TemplateName>
             <Label>RESET</Label>
-            <Width>100</Width>
+            <Width>110</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -150,11 +157,11 @@
             <ControlId>1029</ControlId>
             <Position>
                 <X>260</X>
-                <Y>366</Y>
+                <Y>408</Y>
             </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
+            <TemplateName>tokazerk_hr_button_24</TemplateName>
             <Label>CANCEL</Label>
-            <Width>100</Width>
+            <Width>110</Width>
             <OnClickEvent></OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -165,7 +172,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>43</Y>
+                <Y>34</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -177,19 +184,19 @@
             <Width>165</Width>
             <Height>13</Height>
             <MaxCharacters>32</MaxCharacters>
-            <Data>Keyword</Data>
+            <Data>Search by name</Data>
         </LabelDef>
 
 
         <ClickableEditBoxDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>95</X>
-                <Y>40</Y>
+                <X>20</X>
+                <Y>54</Y>
             </Position>
-            <TemplateName>generic_editbox</TemplateName>
-            <Width>275</Width>
-            <Height>24</Height>
+            <TemplateName>tokazerk_editbox</TemplateName>
+            <Width>350</Width>
+            <Height>26</Height>
             <MaxCharacters>32</MaxCharacters>
         </ClickableEditBoxDef>
 
@@ -200,7 +207,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>250</Y>
+                <Y>288</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -220,7 +227,7 @@
             <ControlId>1012</ControlId>
             <Position>
                 <X>105</X>
-                <Y>250</Y>
+                <Y>288</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -232,7 +239,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>90</Width>
+            <Width>85</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>1c</Data>
@@ -245,7 +252,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>270</Y>
+                <Y>310</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -265,7 +272,7 @@
             <ControlId>1013</ControlId>
             <Position>
                 <X>105</X>
-                <Y>270</Y>
+                <Y>310</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -277,7 +284,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>90</Width>
+            <Width>85</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Don't Care</Data>
@@ -290,7 +297,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>290</Y>
+                <Y>332</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -310,7 +317,7 @@
             <ControlId>1022</ControlId>
             <Position>
                 <X>105</X>
-                <Y>290</Y>
+                <Y>332</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -322,7 +329,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>90</Width>
+            <Width>85</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>0</Data>
@@ -332,8 +339,8 @@
         <ButtonDef>
             <ControlId>1020</ControlId>
             <Position>
-                <X>105</X>
-                <Y>294</Y>
+                <X>100</X>
+                <Y>336</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -342,8 +349,8 @@
         <ButtonDef>
             <ControlId>1021</ControlId>
             <Position>
-                <X>186</X>
-                <Y>294</Y>
+                <X>181</X>
+                <Y>336</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -355,7 +362,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>310</Y>
+                <Y>354</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -375,7 +382,7 @@
             <ControlId>1025</ControlId>
             <Position>
                 <X>105</X>
-                <Y>310</Y>
+                <Y>354</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -387,7 +394,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>90</Width>
+            <Width>85</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>52+</Data>
@@ -397,8 +404,8 @@
         <ButtonDef>
             <ControlId>1023</ControlId>
             <Position>
-                <X>105</X>
-                <Y>314</Y>
+                <X>100</X>
+                <Y>358</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -407,8 +414,8 @@
         <ButtonDef>
             <ControlId>1024</ControlId>
             <Position>
-                <X>186</X>
-                <Y>314</Y>
+                <X>181</X>
+                <Y>358</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -420,7 +427,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>330</Y>
+                <Y>376</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -440,7 +447,7 @@
             <ControlId>1016</ControlId>
             <Position>
                 <X>105</X>
-                <Y>330</Y>
+                <Y>376</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -452,7 +459,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
-            <Width>90</Width>
+            <Width>85</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>None</Data>
@@ -462,8 +469,8 @@
         <ButtonDef>
             <ControlId>1014</ControlId>
             <Position>
-                <X>105</X>
-                <Y>334</Y>
+                <X>100</X>
+                <Y>380</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -472,8 +479,8 @@
         <ButtonDef>
             <ControlId>1015</ControlId>
             <Position>
-                <X>186</X>
-                <Y>334</Y>
+                <X>181</X>
+                <Y>380</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -485,10 +492,10 @@
         <CheckBoxDef>
             <ControlId>1040</ControlId>
             <Position>
-                <X>236</X>
-                <Y>251</Y>
+                <X>200</X>
+                <Y>289</Y>
             </Position>
-            <TemplateName>generic_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Player-crafted Only</Data>
@@ -503,10 +510,10 @@
         <CheckBoxDef>
             <ControlId>1041</ControlId>
             <Position>
-                <X>236</X>
-                <Y>271</Y>
+                <X>200</X>
+                <Y>311</Y>
             </Position>
-            <TemplateName>generic_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Visual Effects</Data>
@@ -521,7 +528,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>190</Y>
+                <Y>220</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -541,9 +548,9 @@
             <ControlId>1006</ControlId>
             <Position>
                 <X>20</X>
-                <Y>205</Y>
+                <Y>238</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -553,7 +560,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>152</Y>
+                <Y>176</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -573,9 +580,9 @@
             <ControlId>1005</ControlId>
             <Position>
                 <X>20</X>
-                <Y>167</Y>
+                <Y>194</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -585,7 +592,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>114</Y>
+                <Y>132</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -605,9 +612,9 @@
             <ControlId>1007</ControlId>
             <Position>
                 <X>20</X>
-                <Y>129</Y>
+                <Y>150</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -617,7 +624,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>76</Y>
+                <Y>88</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -637,9 +644,9 @@
             <ControlId>1003</ControlId>
             <Position>
                 <X>20</X>
-                <Y>91</Y>
+                <Y>106</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -649,10 +656,10 @@
         <ComboBoxDef>
             <ControlId>1034</ControlId>
             <Position>
-                <X>236</X>
-                <Y>206</Y>
+                <X>200</X>
+                <Y>238</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -662,10 +669,10 @@
         <ComboBoxDef>
             <ControlId>1035</ControlId>
             <Position>
-                <X>236</X>
-                <Y>187</Y>
+                <X>200</X>
+                <Y>212</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -675,10 +682,10 @@
         <ComboBoxDef>
             <ControlId>1032</ControlId>
             <Position>
-                <X>236</X>
-                <Y>158</Y>
+                <X>200</X>
+                <Y>185</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -688,10 +695,10 @@
         <ComboBoxDef>
             <ControlId>1033</ControlId>
             <Position>
-                <X>236</X>
-                <Y>139</Y>
+                <X>200</X>
+                <Y>159</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -701,10 +708,10 @@
         <ComboBoxDef>
             <ControlId>1030</ControlId>
             <Position>
-                <X>236</X>
-                <Y>110</Y>
+                <X>200</X>
+                <Y>132</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
@@ -713,8 +720,8 @@
 
         <LabelDef>
             <Position>
-                <X>236</X>
-                <Y>76</Y>
+                <X>200</X>
+                <Y>88</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -726,17 +733,17 @@
             <Width>165</Width>
             <Height>11</Height>
             <MaxCharacters>32</MaxCharacters>
-            <Data>Bonuses</Data>
+            <Data>Bonus Filters</Data>
         </LabelDef>
 
 
         <ComboBoxDef>
             <ControlId>1031</ControlId>
             <Position>
-                <X>236</X>
-                <Y>91</Y>
+                <X>200</X>
+                <Y>106</Y>
             </Position>
-            <TemplateName>generic_combobox_scroll</TemplateName>
+            <TemplateName>tokazerk_combobox</TemplateName>
         </ComboBoxDef>
 
 
