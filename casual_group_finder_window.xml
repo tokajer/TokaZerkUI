@@ -16,9 +16,9 @@
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>200</TitleWidth>
-        <TitleHeight>18</TitleHeight>
+        <TitleHeight>26</TitleHeight>
         <Width>200</Width>
-        <Height>200</Height>
+        <Height>234</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -41,14 +41,53 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>200</Width>
-            <Height>200</Height>
+            <Height>234</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>200</Width>
+        </HorizontalResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>14</X>
+                <Y>6</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaLargeBold</FontName>
+            <Width>165</Width>
+            <Height>16</Height>
+            <MaxCharacters>64</MaxCharacters>
+            <Data>GROUP FINDER</Data>
+        </LabelDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>20</X>
+                <Y>78</Y>
+            </Position>
+            <TemplateName>tokazerk_divider</TemplateName>
+            <Width>160</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>15</Y>
+                <Y>36</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -70,13 +109,13 @@
         <CheckBoxDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>50</X>
-                <Y>35</Y>
+                <X>18</X>
+                <Y>54</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Queue for PvE Group</Data>
@@ -88,7 +127,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>60</Y>
+                <Y>88</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -99,7 +138,7 @@
                 <B>229</B>
                 <A>229</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
+            <FontName>TokaMediumBold</FontName>
             <Width>150</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
@@ -110,13 +149,13 @@
         <CheckBoxDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>50</X>
-                <Y>80</Y>
+                <X>18</X>
+                <Y>106</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Healer</Data>
@@ -128,13 +167,13 @@
         <CheckBoxDef>
             <ControlId>1005</ControlId>
             <Position>
-                <X>50</X>
-                <Y>100</Y>
+                <X>18</X>
+                <Y>126</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Crowd Control</Data>
@@ -146,13 +185,13 @@
         <CheckBoxDef>
             <ControlId>1006</ControlId>
             <Position>
-                <X>50</X>
-                <Y>120</Y>
+                <X>18</X>
+                <Y>146</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Utility</Data>
@@ -164,13 +203,13 @@
         <CheckBoxDef>
             <ControlId>1007</ControlId>
             <Position>
-                <X>50</X>
-                <Y>140</Y>
+                <X>18</X>
+                <Y>166</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>simple_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>DPS</Data>
@@ -182,13 +221,13 @@
         <ButtonDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>30</X>
-                <Y>170</Y>
+                <X>20</X>
+                <Y>196</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_76x24</TemplateName>
             <Label>SET</Label>
         </ButtonDef>
 
@@ -196,13 +235,13 @@
         <ButtonDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>110</X>
-                <Y>170</Y>
+                <X>104</X>
+                <Y>196</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_button_62x18</TemplateName>
+            <TemplateName>tokazerk_button_76x24</TemplateName>
             <Label>CANCEL</Label>
         </ButtonDef>
 

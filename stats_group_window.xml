@@ -2882,7 +2882,7 @@
 
 
         <ButtonDef>
-            <ControlId>1005</ControlId>
+            <ControlId>1006</ControlId>
             <Position>
                 <X>126</X>
                 <Y>41</Y>

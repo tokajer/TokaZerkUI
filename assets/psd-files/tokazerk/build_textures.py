@@ -138,6 +138,7 @@ for c,st in enumerate(('normal','hover')):
     x=110+c*156;B.cell(f'menu_row_{st}',x,166,154,18);rect(B.L('Container'),x,166,154,18,C('0C0C0C',245))
     if c:rect(B.L('State layer'),x,166,154,18,W+(30,))
 for c,st in enumerate(ST):btn('button62x24',c*64,192,62,24,st)
+for c,st in enumerate(ST):btn('button76x24',c*78,218,76,24,st)
 
 # Silberne aktive Checkbox (Farben des Ladebalkens) fuer das Basar-Fenster
 for c,(st,col) in enumerate((('normal','CCCDD2'),('hover','DFDFE4'))):

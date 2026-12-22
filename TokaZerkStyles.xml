@@ -173,9 +173,9 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>212</R>
-                <G>175</G>
-                <B>55</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
@@ -480,9 +480,9 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>212</R>
-                <G>175</G>
-                <B>55</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
@@ -1797,9 +1797,9 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>255</R>
-                <G>192</G>
-                <B>0</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
@@ -1892,9 +1892,9 @@
                 <A>229</A>
             </ColorNormal>
             <ColorPressed>
-                <R>212</R>
-                <G>175</G>
-                <B>55</B>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
@@ -3682,5 +3682,63 @@
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
+
+    <ButtonTemplate>
+        <Name>tokazerk_button_76x24</Name>
+        <Size>
+            <X>76</X>
+            <Y>24</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Normal>
+                <X>0</X>
+                <Y>218</Y>
+            </Normal>
+            <Pressed>
+                <X>156</X>
+                <Y>218</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>78</X>
+                <Y>218</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>156</X>
+                <Y>218</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>234</X>
+                <Y>218</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
 
 </Root_Element>

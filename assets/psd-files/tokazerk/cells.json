@@ -644,6 +644,30 @@
    62,
    24
   ],
+  "button76x24_normal": [
+   0,
+   218,
+   76,
+   24
+  ],
+  "button76x24_hover": [
+   78,
+   218,
+   76,
+   24
+  ],
+  "button76x24_pressed": [
+   156,
+   218,
+   76,
+   24
+  ],
+  "button76x24_disabled": [
+   234,
+   218,
+   76,
+   24
+  ],
   "check16_silver_normal": [
    260,
    192,
