@@ -4686,4 +4686,38 @@
     </ButtonTemplate>
 
 
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_silver_9_fill</Name>
+        <Height>9</Height>
+        <LeftWidth>4</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>4</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>172</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>172</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>172</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+    <StatusBarTemplate>
+        <Name>tokazerk_silver_9</Name>
+        <ForegroundHResizeTemplate>tokazerk_silver_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_9</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
 </Root_Element>
