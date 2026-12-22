@@ -3824,4 +3824,98 @@
         <Disabled>tokazerk_menu_normal</Disabled>
 </HorizontalResizeButtonTemplate>
 
+    <FullResizeImageTemplate>
+        <Name>tokazerk_blank</Name>
+        <TopHeight>4</TopHeight>
+        <MiddleHeight>4</MiddleHeight>
+        <BottomHeight>4</BottomHeight>
+        <LeftWidth>4</LeftWidth>
+        <MiddleWidth>40</MiddleWidth>
+        <RightWidth>4</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_frames</TextureName>
+            <TopLeft>
+                <X>66</X>
+                <Y>112</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>66</X>
+                <Y>112</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>66</X>
+                <Y>112</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>66</X>
+                <Y>112</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>66</X>
+                <Y>112</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>66</X>
+                <Y>112</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>66</X>
+                <Y>112</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>66</X>
+                <Y>112</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>66</X>
+                <Y>112</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
+    <TabsTemplate>
+        <Name>tokazerk_tabs</Name>
+        <ControlAreaFullResizeImageTemplate>tokazerk_blank</ControlAreaFullResizeImageTemplate>
+        <TabButtonTemplate>tokazerk_button_82x18</TabButtonTemplate>
+        <TabXOffset>1</TabXOffset>
+        <TabYOffset>0</TabYOffset>
+    </TabsTemplate>
+
+
+    <TextAreaTemplate>
+        <Name>tokazerk_textarea</Name>
+        <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
+        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
+        <LinePadding>0</LinePadding>
+        <TextOffset>
+            <X>10</X>
+            <Y>5</Y>
+        </TextOffset>
+        <ScrollbarOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ScrollbarOffset>
+        <ScrollbarSizeOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ScrollbarSizeOffset>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </ColorNormal>
+            <ColorActive>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </ColorActive>
+        </Font>
+    </TextAreaTemplate>
+
+
 </Root_Element>

@@ -121,14 +121,14 @@
         <RepeatWidth>20</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>page1</TextureName>
+            <TextureName>tokazerk_frames</TextureName>
             <Left>
                 <X>0</X>
                 <Y>0</Y>
             </Left>
             <Repeat>
-                <X>165</X>
-                <Y>82</Y>
+                <X>138</X>
+                <Y>66</Y>
             </Repeat>
             <Right>
                 <X>0</X>
@@ -145,14 +145,14 @@
         <RepeatWidth>20</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>page2</TextureName>
+            <TextureName>tokazerk_frames</TextureName>
             <Left>
                 <X>0</X>
                 <Y>0</Y>
             </Left>
             <Repeat>
-                <X>112</X>
-                <Y>79</Y>
+                <X>74</X>
+                <Y>66</Y>
             </Repeat>
             <Right>
                 <X>0</X>
@@ -165,22 +165,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_name</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>16</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>100</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>100</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>100</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -216,22 +216,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_level</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>24</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>120</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>120</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>120</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -267,22 +267,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_rank</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>24</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>72</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>72</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>72</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -318,22 +318,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_class</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>24</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>48</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>48</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>48</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -369,22 +369,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_group</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>24</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>144</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>144</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>144</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -420,22 +420,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_zone</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>20</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>25</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>25</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>25</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -471,22 +471,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_banner</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>18</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>2</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>2</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>2</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -522,22 +522,22 @@
     <ListBoxHeaderTemplate>
         <Name>listboxheader_note</Name>
         <Texture>
-            <Name>page4</Name>
+            <Name>tokazerk_frames</Name>
             <Size>
                 <X>20</X>
-                <Y>24</Y>
+                <Y>1</Y>
             </Size>
             <Normal>
-                <X>169</X>
-                <Y>0</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>169</X>
-                <Y>24</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Pressed>
             <Highlit>
-                <X>169</X>
-                <Y>48</Y>
+                <X>66</X>
+                <Y>112</Y>
             </Highlit>
         </Texture>
         <TextFont>
@@ -581,14 +581,14 @@
         <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
         <ScrollbarRightOffset>-3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
         <HeaderHorizResizeTemplate>tokazerk_hr_button</HeaderHorizResizeTemplate>
         <HeaderLeftOffset>3</HeaderLeftOffset>
         <HeaderRightOffset>3</HeaderRightOffset>
         <HeaderTopOffset>2</HeaderTopOffset>
-        <HeaderHeight>39</HeaderHeight>
-        <HeaderBackgroundTemplate>tokazerk_window</HeaderBackgroundTemplate>
+        <HeaderHeight>22</HeaderHeight>
+        <HeaderBackgroundTemplate>tokazerk_field</HeaderBackgroundTemplate>
         <HeaderControl>
             <Column>1</Column>
             <TemplateName>listboxheader_name</TemplateName>
@@ -617,7 +617,7 @@
             <Column>7</Column>
             <TemplateName>listboxheader_note</TemplateName>
         </HeaderControl>
-        <AlternateRowName>listbox_selected_bg</AlternateRowName>
+        <AlternateRowName>listbox_row_bg</AlternateRowName>
         <DisplayAlternateRow>true</DisplayAlternateRow>
         <AlternateRowOffset>-2</AlternateRowOffset>
         <SelectedRowName>listbox_selected_bg</SelectedRowName>
@@ -666,14 +666,14 @@
         <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
         <ScrollbarRightOffset>-3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
         <HeaderHorizResizeTemplate>tokazerk_hr_button</HeaderHorizResizeTemplate>
         <HeaderLeftOffset>3</HeaderLeftOffset>
         <HeaderRightOffset>3</HeaderRightOffset>
         <HeaderTopOffset>2</HeaderTopOffset>
-        <HeaderHeight>39</HeaderHeight>
-        <HeaderBackgroundTemplate>tokazerk_window</HeaderBackgroundTemplate>
+        <HeaderHeight>22</HeaderHeight>
+        <HeaderBackgroundTemplate>tokazerk_field</HeaderBackgroundTemplate>
         <HeaderControl>
             <Column>1</Column>
             <TemplateName>listboxheader_name</TemplateName>
@@ -698,7 +698,7 @@
             <Column>6</Column>
             <TemplateName>listboxheader_banner</TemplateName>
         </HeaderControl>
-        <AlternateRowName>listbox_selected_bg</AlternateRowName>
+        <AlternateRowName>listbox_row_bg</AlternateRowName>
         <DisplayAlternateRow>true</DisplayAlternateRow>
         <AlternateRowOffset>-2</AlternateRowOffset>
         <SelectedRowName>listbox_selected_bg</SelectedRowName>
@@ -741,20 +741,20 @@
         <LinePadding>4</LinePadding>
         <CellPadding>5</CellPadding>
         <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
+        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
         <DrawScroll>true</DrawScroll>
         <ScrollbarTopOffset>2</ScrollbarTopOffset>
         <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
         <ScrollbarRightOffset>-3</ScrollbarRightOffset>
         <Sorting>false</Sorting>
-        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_field</BackgroundTemplate>
         <IconTemplate>plain_icon_small</IconTemplate>
         <HeaderHorizResizeTemplate>tokazerk_hr_button</HeaderHorizResizeTemplate>
         <HeaderLeftOffset>3</HeaderLeftOffset>
         <HeaderRightOffset>3</HeaderRightOffset>
         <HeaderTopOffset>2</HeaderTopOffset>
-        <HeaderHeight>39</HeaderHeight>
-        <HeaderBackgroundTemplate>tokazerk_window</HeaderBackgroundTemplate>
+        <HeaderHeight>22</HeaderHeight>
+        <HeaderBackgroundTemplate>tokazerk_field</HeaderBackgroundTemplate>
         <HeaderControl>
             <Column>1</Column>
             <TemplateName>listboxheader_name</TemplateName>
@@ -779,7 +779,7 @@
             <Column>6</Column>
             <TemplateName>listboxheader_banner</TemplateName>
         </HeaderControl>
-        <AlternateRowName>listbox_selected_bg</AlternateRowName>
+        <AlternateRowName>listbox_row_bg</AlternateRowName>
         <DisplayAlternateRow>true</DisplayAlternateRow>
         <AlternateRowOffset>-2</AlternateRowOffset>
         <SelectedRowName>listbox_selected_bg</SelectedRowName>
@@ -828,9 +828,9 @@
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>605</TitleWidth>
-        <TitleHeight>18</TitleHeight>
+        <TitleHeight>26</TitleHeight>
         <Width>605</Width>
-        <Height>410</Height>
+        <Height>450</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -852,18 +852,25 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>605</Width>
-            <Height>410</Height>
+            <Height>450</Height>
         </FullResizeImageDef>
+
+
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>605</Width>
+        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <Position>
-                <X>0</X>
-                <Y>3</Y>
+                <X>14</X>
+                <Y>6</Y>
             </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
@@ -874,7 +881,7 @@
             <Width>605</Width>
             <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
-            <Data>Social</Data>
+            <Data>SOCIAL</Data>
         </LabelDef>
 
 
@@ -882,14 +889,14 @@
 
 
         <TabsDef>
-            <TemplateName>generic_tabs</TemplateName>
+            <TemplateName>tokazerk_tabs</TemplateName>
             <ControlId>1002</ControlId>
             <Position>
-                <X>4</X>
-                <Y>15</Y>
+                <X>7</X>
+                <Y>17</Y>
             </Position>
-            <Width>590</Width>
-            <Height>368</Height>
+            <Width>577</Width>
+            <Height>400</Height>
         <Tab>
             <Id>1</Id>
             <Name>News</Name>
@@ -912,10 +919,6 @@
         </Tab>
             <TabControl>
                 <TabId>1</TabId>
-                <ControlId>1100</ControlId>
-            </TabControl>
-            <TabControl>
-                <TabId>1</TabId>
                 <ControlId>1101</ControlId>
             </TabControl>
             <TabControl>
@@ -924,19 +927,11 @@
             </TabControl>
             <TabControl>
                 <TabId>1</TabId>
-                <ControlId>1103</ControlId>
-            </TabControl>
-            <TabControl>
-                <TabId>1</TabId>
                 <ControlId>1104</ControlId>
             </TabControl>
             <TabControl>
                 <TabId>1</TabId>
                 <ControlId>1105</ControlId>
-            </TabControl>
-            <TabControl>
-                <TabId>1</TabId>
-                <ControlId>1106</ControlId>
             </TabControl>
             <TabControl>
                 <TabId>1</TabId>
@@ -1216,34 +1211,23 @@
         <!-- Newspaper -->
 
 
-        <HorizontalResizeImageDef>
-            <ControlId>1100</ControlId>
-            <Position>
-                <X>20</X>
-                <Y>50</Y>
-            </Position>
-            <TemplateName>dialog_inset</TemplateName>
-            <Width>140</Width>
-        </HorizontalResizeImageDef>
-
-
         <LabelDef>
             <ControlId>1101</ControlId>
             <Position>
-                <X>27</X>
-                <Y>50</Y>
+                <X>20</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>200</A>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
             </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>135</Width>
+            <FontName>TokaSmallBold</FontName>
+            <Width>200</Width>
             <Height>17</Height>
             <MaxCharacters>30</MaxCharacters>
             <Data>Realm vs Realm Global</Data>
@@ -1253,50 +1237,39 @@
         <TextAreaDef>
             <ControlId>1102</ControlId>
             <Position>
-                <X>12</X>
-                <Y>63</Y>
+                <X>15</X>
+                <Y>79</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>news_rvr_global_text</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>583</Width>
-            <Height>95</Height>
+            <Width>575</Width>
+            <Height>104</Height>
         </TextAreaDef>
-
-
-        <HorizontalResizeImageDef>
-            <ControlId>1103</ControlId>
-            <Position>
-                <X>20</X>
-                <Y>163</Y>
-            </Position>
-            <TemplateName>dialog_inset</TemplateName>
-            <Width>140</Width>
-        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <ControlId>1104</ControlId>
             <Position>
-                <X>27</X>
-                <Y>163</Y>
+                <X>20</X>
+                <Y>188</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>200</A>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
             </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>135</Width>
+            <FontName>TokaSmallBold</FontName>
+            <Width>200</Width>
             <Height>17</Height>
             <MaxCharacters>30</MaxCharacters>
             <Data>Realm vs Realm Local</Data>
@@ -1306,50 +1279,39 @@
         <TextAreaDef>
             <ControlId>1105</ControlId>
             <Position>
-                <X>12</X>
-                <Y>176</Y>
+                <X>15</X>
+                <Y>205</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>news_rvr_local_text</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>583</Width>
-            <Height>98</Height>
+            <Width>575</Width>
+            <Height>104</Height>
         </TextAreaDef>
-
-
-        <HorizontalResizeImageDef>
-            <ControlId>1106</ControlId>
-            <Position>
-                <X>20</X>
-                <Y>281</Y>
-            </Position>
-            <TemplateName>dialog_inset</TemplateName>
-            <Width>140</Width>
-        </HorizontalResizeImageDef>
 
 
         <LabelDef>
             <ControlId>1107</ControlId>
             <Position>
-                <X>27</X>
-                <Y>281</Y>
+                <X>20</X>
+                <Y>314</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>200</A>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
             </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>135</Width>
+            <FontName>TokaSmallBold</FontName>
+            <Width>200</Width>
             <Height>17</Height>
             <MaxCharacters>20</MaxCharacters>
             <Data>Player vs Enemy</Data>
@@ -1359,27 +1321,27 @@
         <TextAreaDef>
             <ControlId>1108</ControlId>
             <Position>
-                <X>12</X>
-                <Y>294</Y>
+                <X>15</X>
+                <Y>331</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>news_pve_text</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
-            <Width>583</Width>
-            <Height>101</Height>
+            <Width>575</Width>
+            <Height>104</Height>
         </TextAreaDef>
 
 
         <HorizontalResizeButtonDef>
             <ControlId>1112</ControlId>
             <Position>
-                <X>517</X>
-                <Y>25</Y>
+                <X>520</X>
+                <Y>34</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
@@ -1394,8 +1356,8 @@
         <LabelDef>
             <ControlId>1200</ControlId>
             <Position>
-                <X>17</X>
-                <Y>48</Y>
+                <X>20</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1404,7 +1366,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>50</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Name:</Data>
@@ -1414,8 +1376,8 @@
         <LabelDef>
             <ControlId>1201</ControlId>
             <Position>
-                <X>50</X>
-                <Y>48</Y>
+                <X>98</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -1424,7 +1386,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>150</Width>
+            <Width>130</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Adapter>guild_name</Adapter>
@@ -1434,8 +1396,8 @@
         <LabelDef>
             <ControlId>1202</ControlId>
             <Position>
-                <X>215</X>
-                <Y>46</Y>
+                <X>20</X>
+                <Y>77</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1443,8 +1405,8 @@
                 <B>229</B>
                 <A>229</A>
             </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>50</Width>
+            <FontName>TokaSmallBold</FontName>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Members:</Data>
@@ -1454,8 +1416,8 @@
         <ScalarLabelDef>
             <ControlId>1203</ControlId>
             <Position>
-                <X>265</X>
-                <Y>48</Y>
+                <X>98</X>
+                <Y>77</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>100</Width>
@@ -1474,8 +1436,8 @@
         <LabelDef>
             <ControlId>1204</ControlId>
             <Position>
-                <X>302</X>
-                <Y>48</Y>
+                <X>230</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1484,7 +1446,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>50</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Level:</Data>
@@ -1494,8 +1456,8 @@
         <ScalarLabelDef>
             <ControlId>1205</ControlId>
             <Position>
-                <X>333</X>
-                <Y>48</Y>
+                <X>310</X>
+                <Y>62</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>150</Width>
@@ -1514,8 +1476,8 @@
         <LabelDef>
             <ControlId>1206</ControlId>
             <Position>
-                <X>366</X>
-                <Y>48</Y>
+                <X>385</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1524,7 +1486,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>50</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Money:</Data>
@@ -1534,8 +1496,8 @@
         <ButtonDef>
             <ControlId>1207</ControlId>
             <Position>
-                <X>405</X>
-                <Y>50</Y>
+                <X>460</X>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1552,8 +1514,8 @@
         <LabelDef>
             <ControlId>1208</ControlId>
             <Position>
-                <X>510</X>
-                <Y>46</Y>
+                <X>385</X>
+                <Y>77</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1562,7 +1524,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>50</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Dues:</Data>
@@ -1572,8 +1534,8 @@
         <LabelDef>
             <ControlId>1209</ControlId>
             <Position>
-                <X>540</X>
-                <Y>46</Y>
+                <X>460</X>
+                <Y>77</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -1592,8 +1554,8 @@
         <LabelDef>
             <ControlId>1210</ControlId>
             <Position>
-                <X>17</X>
-                <Y>62</Y>
+                <X>230</X>
+                <Y>77</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1602,7 +1564,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>100</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>House Lot:</Data>
@@ -1612,8 +1574,8 @@
         <ScalarLabelDef>
             <ControlId>1211</ControlId>
             <Position>
-                <X>72</X>
-                <Y>62</Y>
+                <X>310</X>
+                <Y>77</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>100</Width>
@@ -1632,8 +1594,8 @@
         <LabelDef>
             <ControlId>1212</ControlId>
             <Position>
-                <X>109</X>
-                <Y>62</Y>
+                <X>20</X>
+                <Y>92</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1642,7 +1604,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>75</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Bounty Points:</Data>
@@ -1652,8 +1614,8 @@
         <ScalarLabelDef>
             <ControlId>1213</ControlId>
             <Position>
-                <X>182</X>
-                <Y>62</Y>
+                <X>98</X>
+                <Y>92</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>150</Width>
@@ -1672,8 +1634,8 @@
         <LabelDef>
             <ControlId>1214</ControlId>
             <Position>
-                <X>240</X>
-                <Y>62</Y>
+                <X>230</X>
+                <Y>92</Y>
             </Position>
             <ToolTipID>135</ToolTipID>
             <Color>
@@ -1683,7 +1645,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>75</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Realm Points:</Data>
@@ -1693,8 +1655,8 @@
         <ScalarLabelDef>
             <ControlId>1215</ControlId>
             <Position>
-                <X>311</X>
-                <Y>62</Y>
+                <X>310</X>
+                <Y>92</Y>
             </Position>
             <ToolTipID>135</ToolTipID>
             <FontName>TokaSmall</FontName>
@@ -1714,8 +1676,8 @@
         <LabelDef>
             <ControlId>1216</ControlId>
             <Position>
-                <X>366</X>
-                <Y>62</Y>
+                <X>385</X>
+                <Y>92</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1724,7 +1686,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>75</Width>
+            <Width>78</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Merit Points:</Data>
@@ -1734,8 +1696,8 @@
         <ScalarLabelDef>
             <ControlId>1217</ControlId>
             <Position>
-                <X>434</X>
-                <Y>62</Y>
+                <X>460</X>
+                <Y>92</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>50</Width>
@@ -1754,8 +1716,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1218</ControlId>
             <Position>
-                <X>499</X>
-                <Y>60</Y>
+                <X>500</X>
+                <Y>34</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1771,14 +1733,14 @@
             <ControlId>1219</ControlId>
             <Position>
                 <X>15</X>
-                <Y>79</Y>
+                <Y>114</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <Width>575</Width>
-            <Height>202</Height>
+            <Height>200</Height>
             <TemplateName>listbox_guild</TemplateName>
             <AdapterName>guild_members</AdapterName>
             <Sorting>false</Sorting>
@@ -1794,10 +1756,10 @@
         <CheckBoxDef>
             <ControlId>1220</ControlId>
             <Position>
-                <X>18</X>
-                <Y>284</Y>
+                <X>15</X>
+                <Y>321</Y>
             </Position>
-            <TemplateName>generic_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Show Offline</Data>
@@ -1810,7 +1772,7 @@
             <ControlId>1221</ControlId>
             <Position>
                 <X>130</X>
-                <Y>282</Y>
+                <Y>320</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1825,8 +1787,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1222</ControlId>
             <Position>
-                <X>220</X>
-                <Y>282</Y>
+                <X>206</X>
+                <Y>320</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1841,8 +1803,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1223</ControlId>
             <Position>
-                <X>310</X>
-                <Y>282</Y>
+                <X>282</X>
+                <Y>320</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1857,8 +1819,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1224</ControlId>
             <Position>
-                <X>400</X>
-                <Y>282</Y>
+                <X>358</X>
+                <Y>320</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1873,8 +1835,8 @@
         <ButtonDef>
             <ControlId>1225</ControlId>
             <Position>
-                <X>495</X>
-                <Y>284</Y>
+                <X>494</X>
+                <Y>324</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1887,8 +1849,8 @@
         <ScalarLabelDef>
             <ControlId>1226</ControlId>
             <Position>
-                <X>513</X>
-                <Y>282</Y>
+                <X>507</X>
+                <Y>320</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>25</Width>
@@ -1908,8 +1870,8 @@
         <LabelDef>
             <ControlId>1227</ControlId>
             <Position>
-                <X>538</X>
-                <Y>282</Y>
+                <X>533</X>
+                <Y>320</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1928,8 +1890,8 @@
         <ScalarLabelDef>
             <ControlId>1228</ControlId>
             <Position>
-                <X>548</X>
-                <Y>282</Y>
+                <X>547</X>
+                <Y>320</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>25</Width>
@@ -1949,8 +1911,8 @@
         <ButtonDef>
             <ControlId>1229</ControlId>
             <Position>
-                <X>574</X>
-                <Y>284</Y>
+                <X>577</X>
+                <Y>324</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1963,8 +1925,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1230</ControlId>
             <Position>
-                <X>17</X>
-                <Y>301</Y>
+                <X>15</X>
+                <Y>343</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>DEPLOY</Label>
@@ -1977,7 +1939,7 @@
             <ControlId>1231</ControlId>
             <Position>
                 <X>99</X>
-                <Y>302</Y>
+                <Y>344</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1996,8 +1958,8 @@
         <LabelDef>
             <ControlId>1232</ControlId>
             <Position>
-                <X>174</X>
-                <Y>302</Y>
+                <X>178</X>
+                <Y>344</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -2006,7 +1968,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>400</Width>
+            <Width>330</Width>
             <Height>18</Height>
             <MaxCharacters>100</MaxCharacters>
             <Adapter>guild_banner_status</Adapter>
@@ -2016,8 +1978,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1233</ControlId>
             <Position>
-                <X>518</X>
-                <Y>301</Y>
+                <X>520</X>
+                <Y>343</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
@@ -2030,14 +1992,14 @@
             <ControlId>1234</ControlId>
             <Position>
                 <X>15</X>
-                <Y>320</Y>
+                <Y>368</Y>
             </Position>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>guild_motd</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
             <Width>575</Width>
-            <Height>75</Height>
+            <Height>68</Height>
         </TextAreaDef>
 
 
@@ -2047,8 +2009,8 @@
         <LabelDef>
             <ControlId>1300</ControlId>
             <Position>
-                <X>17</X>
-                <Y>54</Y>
+                <X>20</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -2067,8 +2029,8 @@
         <LabelDef>
             <ControlId>1301</ControlId>
             <Position>
-                <X>50</X>
-                <Y>54</Y>
+                <X>58</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -2087,8 +2049,8 @@
         <LabelDef>
             <ControlId>1304</ControlId>
             <Position>
-                <X>238</X>
-                <Y>54</Y>
+                <X>300</X>
+                <Y>62</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -2097,7 +2059,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmallBold</FontName>
-            <Width>50</Width>
+            <Width>60</Width>
             <Height>18</Height>
             <MaxCharacters>32</MaxCharacters>
             <Data>Members:</Data>
@@ -2107,8 +2069,8 @@
         <ScalarLabelDef>
             <ControlId>1305</ControlId>
             <Position>
-                <X>290</X>
-                <Y>54</Y>
+                <X>360</X>
+                <Y>62</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>100</Width>
@@ -2128,14 +2090,14 @@
             <ControlId>1308</ControlId>
             <Position>
                 <X>15</X>
-                <Y>78</Y>
+                <Y>84</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <Width>575</Width>
-            <Height>202</Height>
+            <Height>230</Height>
             <TemplateName>listbox_alliance</TemplateName>
             <AdapterName>alliance_members</AdapterName>
             <Sorting>false</Sorting>
@@ -2151,8 +2113,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1309</ControlId>
             <Position>
-                <X>16</X>
-                <Y>281</Y>
+                <X>282</X>
+                <Y>320</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
@@ -2164,10 +2126,10 @@
         <CheckBoxDef>
             <ControlId>1310</ControlId>
             <Position>
-                <X>290</X>
-                <Y>282</Y>
+                <X>15</X>
+                <Y>321</Y>
             </Position>
-            <TemplateName>generic_check</TemplateName>
+            <TemplateName>tokazerk_check_silver</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data>Show Offline</Data>
@@ -2179,8 +2141,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1311</ControlId>
             <Position>
-                <X>400</X>
-                <Y>281</Y>
+                <X>358</X>
+                <Y>320</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2195,8 +2157,8 @@
         <ButtonDef>
             <ControlId>1312</ControlId>
             <Position>
-                <X>495</X>
-                <Y>284</Y>
+                <X>494</X>
+                <Y>324</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2209,11 +2171,11 @@
         <ScalarLabelDef>
             <ControlId>1313</ControlId>
             <Position>
-                <X>514</X>
-                <Y>282</Y>
+                <X>507</X>
+                <Y>320</Y>
             </Position>
             <FontName>TokaSmall</FontName>
-            <Width>20</Width>
+            <Width>25</Width>
             <Height>18</Height>
             <MaxCharacters>5</MaxCharacters>
             <Color>
@@ -2230,8 +2192,8 @@
         <LabelDef>
             <ControlId>1314</ControlId>
             <Position>
-                <X>536</X>
-                <Y>282</Y>
+                <X>533</X>
+                <Y>320</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -2240,7 +2202,7 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>25</Width>
+            <Width>20</Width>
             <Height>18</Height>
             <MaxCharacters>5</MaxCharacters>
             <Data>of</Data>
@@ -2250,8 +2212,8 @@
         <ScalarLabelDef>
             <ControlId>1315</ControlId>
             <Position>
-                <X>548</X>
-                <Y>282</Y>
+                <X>547</X>
+                <Y>320</Y>
             </Position>
             <FontName>TokaSmall</FontName>
             <Width>25</Width>
@@ -2271,8 +2233,8 @@
         <ButtonDef>
             <ControlId>1316</ControlId>
             <Position>
-                <X>574</X>
-                <Y>284</Y>
+                <X>577</X>
+                <Y>324</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2286,14 +2248,14 @@
             <ControlId>1317</ControlId>
             <Position>
                 <X>15</X>
-                <Y>299</Y>
+                <Y>345</Y>
             </Position>
-            <TemplateName>generic_textarea</TemplateName>
+            <TemplateName>tokazerk_textarea</TemplateName>
             <AdapterName>alliance_motd</AdapterName>
             <HasHotspots>false</HasHotspots>
             <MaxCharacters>32768</MaxCharacters>
             <Width>575</Width>
-            <Height>95</Height>
+            <Height>91</Height>
         </TextAreaDef>
 
 
@@ -2304,14 +2266,14 @@
             <ControlId>1400</ControlId>
             <Position>
                 <X>15</X>
-                <Y>51</Y>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <Width>575</Width>
-            <Height>323</Height>
+            <Height>348</Height>
             <TemplateName>listbox_friends_lfguild</TemplateName>
             <AdapterName>friends_members</AdapterName>
             <Sorting>false</Sorting>
@@ -2327,8 +2289,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1401</ControlId>
             <Position>
-                <X>17</X>
-                <Y>377</Y>
+                <X>15</X>
+                <Y>418</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
@@ -2340,8 +2302,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1402</ControlId>
             <Position>
-                <X>518</X>
-                <Y>377</Y>
+                <X>520</X>
+                <Y>418</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2360,14 +2322,14 @@
             <ControlId>1500</ControlId>
             <Position>
                 <X>15</X>
-                <Y>51</Y>
+                <Y>62</Y>
             </Position>
             <Alignment>
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
             <Width>575</Width>
-            <Height>323</Height>
+            <Height>348</Height>
             <TemplateName>listbox_friends_lfguild</TemplateName>
             <AdapterName>lfguild_members</AdapterName>
             <Sorting>false</Sorting>
@@ -2383,8 +2345,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1501</ControlId>
             <Position>
-                <X>17</X>
-                <Y>377</Y>
+                <X>15</X>
+                <Y>418</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REFRESH</Label>
@@ -2396,8 +2358,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1502</ControlId>
             <Position>
-                <X>423</X>
-                <Y>377</Y>
+                <X>444</X>
+                <Y>418</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2412,8 +2374,8 @@
         <HorizontalResizeButtonDef>
             <ControlId>1503</ControlId>
             <Position>
-                <X>518</X>
-                <Y>377</Y>
+                <X>520</X>
+                <Y>418</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>

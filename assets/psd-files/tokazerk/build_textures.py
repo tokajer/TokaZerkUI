@@ -93,6 +93,7 @@ frame('panel_raised',128,0,62,62,4,C('1C1C1C',235),None)
 frame('tooltip',192,0,62,62,4,C('0C0C0C',245),W+(44,))
 frame('outline',0,64,62,62,4,None,W+(140,))
 frame('selection',64,64,62,20,4,W+(20,),None)
+F.cell('row_selected',128,64,62,20);rect(F.L('Surface'),128,64,62,20,W+(30,))  # markierte Listenzeile
 F.cell('divider',64,86,62,1);rect(F.L('Hairline'),64,86,62,1,W+(36,))
 F.cell('divider3',128,86,62,3);rect(F.L('Hairline'),128,87,62,1,W+(48,))
 # Basar-Fenster: Eingabefeld und Titelleiste (nur oben gerundet, Linie unten)
