@@ -151,65 +151,6 @@
     </VerticalStatusBarTemplate>
 
 
-    <ButtonTemplate>
-        <Name>g_highlight_smallgroup</Name>
-        <Size>
-            <X>244</X>
-            <Y>114</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>g_bghighlight</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>1024</Y>
-            </Normal>
-            <Pressed>
-                <X>0</X>
-                <Y>1024</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>0</X>
-                <Y>0</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>0</X>
-                <Y>0</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>1024</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
     <WindowTemplate>
         <Name>mini_group</Name>
         <WindowId>MiniGroup</WindowId>

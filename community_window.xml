@@ -599,11 +599,11 @@
         </HeaderControl>
         <HeaderControl>
             <Column>3</Column>
-            <TemplateName>listboxheader_rank</TemplateName>
+            <TemplateName>listboxheader_class</TemplateName>
         </HeaderControl>
         <HeaderControl>
             <Column>4</Column>
-            <TemplateName>listboxheader_class</TemplateName>
+            <TemplateName>listboxheader_rank</TemplateName>
         </HeaderControl>
         <HeaderControl>
             <Column>5</Column>

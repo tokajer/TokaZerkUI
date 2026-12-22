@@ -6,12 +6,6 @@
 
 
     <Texture>
-        <Name>health_status_icon</Name>
-        <File>custom/assets/ghost/ghost_hh_statusicon_original.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>g_page2</Name>
         <File>custom/assets/ghost/ghost_page2.tga</File>
     </Texture>
@@ -82,20 +76,6 @@
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>hsi</Name>
-        <TextureName>health_status_icon</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>64</Width>
-        <Height>64</Height>
-        <MaxLevels>16</MaxLevels>
-        <Horizontal>true</Horizontal>
-    </StatusIconTemplate>
 
 
     <WindowTemplate>

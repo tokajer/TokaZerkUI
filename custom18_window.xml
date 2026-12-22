@@ -87,12 +87,12 @@
         <Texture>
             <TextureName>g_bghighlight</TextureName>
             <Normal>
-                <X>0</X>
-                <Y>1024</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
-                <Y>1024</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Pressed>
             <NormalHighlit>
                 <X>0</X>
@@ -103,8 +103,8 @@
                 <Y>0</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>1024</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>

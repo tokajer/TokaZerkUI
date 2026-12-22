@@ -35,6 +35,8 @@ jobs:
             --exclude=".git" \
             --exclude=".github" \
             --exclude="staging" \
+            --exclude="/assets/psd-files" \
+            --exclude="/assets/.psd" \
             . staging/custom/
           VERSION="${GITHUB_REF_NAME#v}"
           BUILT="$(date -u +%Y-%m-%d)"

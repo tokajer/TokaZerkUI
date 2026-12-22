@@ -1,0 +1,23 @@
+# Local tooling
+.claude/
+graphify-out/
+
+# Release build output (see .github/workflows/release.yml)
+/staging/
+/TokaZerkUI-*.zip
+
+# Backups and editor leftovers
+*.bak
+*.tmp
+*.swp
+*~
+*.MD
+*.md
+.vscode/
+.idea/
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+.directory
