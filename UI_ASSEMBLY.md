@@ -40,7 +40,7 @@ Label / template ── font name ──> TTFFont ── File ──> .ttf
   are in no include. **Do not treat them as dead files.** The game patch overwrites `uimain.xml`, so this copy
   is only a snapshot, and those windows are still maintained and shipped.
 - **Editor only:** the parser ignores the include chain when loading. It reads every XML file in the root folder.
-- `NF/`, `OF/` and `Options/` hold variants. The parser does not load XML from subfolders; a variant only
+- `Options/` holds variants (warmaps in `Options/RealmWar/NF` and `/OF`). The parser does not load XML from subfolders; a variant only
   takes effect when its file replaces the one in the root.
 - A file that is not well-formed XML is skipped completely by the parser, with all its windows and templates.
 - 96 of the 105 root XML files contain UTF-8 text, usually under an `ISO-8859-1` declaration. The parser ignores the declaration: it tries

@@ -578,10 +578,10 @@
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>128</TitleWidth>
+        <TitleWidth>150</TitleWidth>
         <TitleHeight>18</TitleHeight>
-        <Width>140</Width>
-        <Height>250</Height>
+        <Width>150</Width>
+        <Height>281</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -600,16 +600,37 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>dlg_lg_title_noresize</TemplateName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>150</Width>
+            <Height>281</Height>
         </FullResizeImageDef>
+        <HorizontalResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>tokazerk_titlebar</TemplateName>
+            <Width>150</Width>
+        </HorizontalResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>30</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>140</Width>
+            <Height>245</Height>
+        </FullResizeImageDef>
+
+
 
 
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>4</Y>
+                <Y>5</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -621,8 +642,8 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>150</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Map Key</Data>
         </LabelDef>
@@ -630,8 +651,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>22</Y>
+                <X>10</X>
+                <Y>34</Y>
             </Position>
             <TemplateName>bridge_symbol</TemplateName>
         </ImageAreaDef>
@@ -639,8 +660,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>24</Y>
+                <X>31</X>
+                <Y>35</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -649,8 +670,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Bridge</Data>
         </LabelDef>
@@ -658,8 +679,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>36</Y>
+                <X>10</X>
+                <Y>51</Y>
             </Position>
             <TemplateName>keep_symbol</TemplateName>
         </ImageAreaDef>
@@ -667,8 +688,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>40</Y>
+                <X>31</X>
+                <Y>52</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -677,8 +698,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Keep</Data>
         </LabelDef>
@@ -686,8 +707,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>52</Y>
+                <X>10</X>
+                <Y>68</Y>
             </Position>
             <TemplateName>tower_symbol</TemplateName>
         </ImageAreaDef>
@@ -695,8 +716,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>56</Y>
+                <X>31</X>
+                <Y>69</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -705,8 +726,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Tower</Data>
         </LabelDef>
@@ -714,8 +735,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>68</Y>
+                <X>10</X>
+                <Y>85</Y>
             </Position>
             <TemplateName>relic_symbol</TemplateName>
         </ImageAreaDef>
@@ -723,8 +744,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>72</Y>
+                <X>31</X>
+                <Y>86</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -733,8 +754,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Relic Keep</Data>
         </LabelDef>
@@ -742,8 +763,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>84</Y>
+                <X>10</X>
+                <Y>102</Y>
             </Position>
             <TemplateName>dungeon_symbol</TemplateName>
         </ImageAreaDef>
@@ -751,8 +772,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>88</Y>
+                <X>31</X>
+                <Y>103</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -761,8 +782,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Dungeon</Data>
         </LabelDef>
@@ -770,8 +791,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>100</Y>
+                <X>10</X>
+                <Y>119</Y>
             </Position>
             <TemplateName>mgopen_symbol</TemplateName>
         </ImageAreaDef>
@@ -779,35 +800,7 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>104</Y>
-            </Position>
-            <Color>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
-            <MaxCharacters>128</MaxCharacters>
-            <Data>Open Mile Gate</Data>
-        </LabelDef>
-
-
-        <ImageAreaDef>
-            <Position>
-                <X>5</X>
-                <Y>116</Y>
-            </Position>
-            <TemplateName>mgclosed_symbol</TemplateName>
-        </ImageAreaDef>
-
-
-        <LabelDef>
-            <Position>
-                <X>24</X>
+                <X>31</X>
                 <Y>120</Y>
             </Position>
             <Color>
@@ -817,8 +810,36 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Open Mile Gate</Data>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>10</X>
+                <Y>136</Y>
+            </Position>
+            <TemplateName>mgclosed_symbol</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>31</X>
+                <Y>137</Y>
+            </Position>
+            <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Closed Mile Gate</Data>
         </LabelDef>
@@ -826,8 +847,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>134</Y>
+                <X>10</X>
+                <Y>153</Y>
             </Position>
             <TemplateName>battle_symbol</TemplateName>
         </ImageAreaDef>
@@ -835,8 +856,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>136</Y>
+                <X>31</X>
+                <Y>154</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -845,8 +866,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Active Battle</Data>
         </LabelDef>
@@ -854,8 +875,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>150</Y>
+                <X>10</X>
+                <Y>170</Y>
             </Position>
             <TemplateName>impasse_symbol</TemplateName>
         </ImageAreaDef>
@@ -863,8 +884,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>152</Y>
+                <X>31</X>
+                <Y>171</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -873,8 +894,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Impasse</Data>
         </LabelDef>
@@ -882,8 +903,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>164</Y>
+                <X>10</X>
+                <Y>187</Y>
             </Position>
             <TemplateName>siege_symbol</TemplateName>
         </ImageAreaDef>
@@ -891,8 +912,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>168</Y>
+                <X>31</X>
+                <Y>188</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -901,8 +922,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Under Siege</Data>
         </LabelDef>
@@ -910,8 +931,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>182</Y>
+                <X>10</X>
+                <Y>204</Y>
             </Position>
             <TemplateName>destination_symbol</TemplateName>
         </ImageAreaDef>
@@ -919,8 +940,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>184</Y>
+                <X>31</X>
+                <Y>205</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -929,8 +950,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Teleport Destination</Data>
         </LabelDef>
@@ -938,8 +959,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>198</Y>
+                <X>10</X>
+                <Y>221</Y>
             </Position>
             <TemplateName>selection_symbol</TemplateName>
         </ImageAreaDef>
@@ -947,8 +968,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>200</Y>
+                <X>31</X>
+                <Y>222</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -957,8 +978,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Current Selection</Data>
         </LabelDef>
@@ -966,8 +987,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>5</X>
-                <Y>214</Y>
+                <X>10</X>
+                <Y>238</Y>
             </Position>
             <TemplateName>dock_symbol</TemplateName>
         </ImageAreaDef>
@@ -975,8 +996,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>216</Y>
+                <X>31</X>
+                <Y>239</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -985,8 +1006,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Dock</Data>
         </LabelDef>
@@ -994,8 +1015,8 @@
 
         <ImageAreaDef>
             <Position>
-                <X>7</X>
-                <Y>232</Y>
+                <X>13</X>
+                <Y>257</Y>
             </Position>
             <TemplateName>player_location2</TemplateName>
         </ImageAreaDef>
@@ -1003,8 +1024,8 @@
 
         <LabelDef>
             <Position>
-                <X>24</X>
-                <Y>232</Y>
+                <X>31</X>
+                <Y>256</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -1013,8 +1034,8 @@
                 <A>229</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>140</Width>
-            <Height>250</Height>
+            <Width>112</Width>
+            <Height>16</Height>
             <MaxCharacters>128</MaxCharacters>
             <Data>Current Position</Data>
         </LabelDef>

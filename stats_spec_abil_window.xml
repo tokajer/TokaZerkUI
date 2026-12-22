@@ -3,6 +3,8 @@
 
 <!-- @@ Editiert mit dem DAoC User Interface Editor v1.80 -->
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
+
+
     <WindowTemplate>
         <Name>stats_spec_abil</Name>
         <WindowId>Stats_Spec_Abil</WindowId>

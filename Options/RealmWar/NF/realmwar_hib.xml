@@ -2,18 +2,60 @@
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Editiert mit dem DAoC User Interface Editor v1.80 -->
-<!-- @@ Kostenloser Download erh�ltlich auf http://www.bradtownsend.com/daoced -->
+<!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
     <Texture>
-        <Name>warmap_alb</Name>
-        <File>custom/warmap/alb/albmap.tga</File>
+        <Name>warmap_hib</Name>
+        <File>isles/hibmap2.tga</File>
     </Texture>
 
 
     <ImageAreaTemplate>
-        <Name>warmap_pennine</Name>
-        <TextureName>war_pennine</TextureName>
+        <Name>warmap_cruachon</Name>
+        <TextureName>warmap_hib</TextureName>
+        <Size>
+            <X>128</X>
+            <Y>128</Y>
+        </Size>
+        <TopLeft>
+            <X>0</X>
+            <Y>128</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
+    <ImageAreaTemplate>
+        <Name>warmap_emain</Name>
+        <TextureName>warmap_hib</TextureName>
+        <Size>
+            <X>128</X>
+            <Y>128</Y>
+        </Size>
+        <TopLeft>
+            <X>128</X>
+            <Y>0</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
+    <ImageAreaTemplate>
+        <Name>warmap_breifine</Name>
+        <TextureName>warmap_hib</TextureName>
+        <Size>
+            <X>128</X>
+            <Y>128</Y>
+        </Size>
+        <TopLeft>
+            <X>128</X>
+            <Y>128</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
+    <ImageAreaTemplate>
+        <Name>warmap_collory</Name>
+        <TextureName>warmap_hib</TextureName>
         <Size>
             <X>128</X>
             <Y>128</Y>
@@ -26,49 +68,7 @@
 
 
     <ImageAreaTemplate>
-        <Name>warmap_snowdonia</Name>
-        <TextureName>war_snow</TextureName>
-        <Size>
-            <X>128</X>
-            <Y>128</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>warmap_sauvage</Name>
-        <TextureName>war_forest_sauvage</TextureName>
-        <Size>
-            <X>128</X>
-            <Y>128</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>warmap_hadrians</Name>
-        <TextureName>war_hadarian</TextureName>
-        <Size>
-            <X>128</X>
-            <Y>128</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>alb_symbol</Name>
+        <Name>hib_symbol</Name>
         <TextureName>realm_symbols</TextureName>
         <Size>
             <X>64</X>
@@ -76,19 +76,19 @@
         </Size>
         <TopLeft>
             <X>0</X>
-            <Y>64</Y>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ButtonTemplate>
-        <Name>g_rwsymbol_alb</Name>
+        <Name>g_rwsymbol_hib</Name>
         <Size>
             <X>64</X>
             <Y>64</Y>
         </Size>
         <Font>
-            <Name>TokaSmall</Name>
+            <Name>arial9</Name>
             <ColorNormal>
                 <R>255</R>
                 <G>255</G>
@@ -115,33 +115,33 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>realm_symbols</TextureName>
+            <TextureName>tokazerk_realms</TextureName>
             <Normal>
-                <X>1</X>
-                <Y>65</Y>
+                <X>0</X>
+                <Y>128</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
-                <Y>64</Y>
+                <X>128</X>
+                <Y>128</Y>
             </Pressed>
             <NormalHighlit>
-                <X>1</X>
-                <Y>65</Y>
+                <X>64</X>
+                <Y>128</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>64</Y>
+                <X>128</X>
+                <Y>128</Y>
             </PressedHighlit>
             <Disabled>
-                <X>1</X>
-                <Y>65</Y>
+                <X>0</X>
+                <Y>128</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
 
 
     <WindowTemplate>
-        <Name>realmwar_alb</Name>
+        <Name>realmwar_hib</Name>
         <WindowId></WindowId>
         <CloseButton>false</CloseButton>
         <MoveButton>false</MoveButton>
@@ -152,7 +152,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>324</Width>
+        <Width>294</Width>
         <Height>384</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -169,67 +169,78 @@
         <!--Control ID's are used for placing active map elements-->
 
 
+        <FullResizeImageDef>
+            <Position>
+                <X>38</X>
+                <Y>258</Y>
+            </Position>
+            <TemplateName>none</TemplateName>
+            <Width>126</Width>
+            <Height>126</Height>
+        </FullResizeImageDef>
+
+
         <ImageAreaDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>129</X>
+                <X>38</X>
                 <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_pennine</TemplateName>
+            <TemplateName>warmap_cruachon</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>193</X>
+                <X>166</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_hadrians</TemplateName>
+            <TemplateName>warmap_emain</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>1002</ControlId>
             <Position>
-                <X>129</X>
-                <Y>256</Y>
+                <X>166</X>
+                <Y>128</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_sauvage</TemplateName>
+            <TemplateName>warmap_breifine</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>1</X>
-                <Y>32</Y>
+                <X>166</X>
+                <Y>256</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_snowdonia</TemplateName>
+            <TemplateName>warmap_collory</TemplateName>
         </ImageAreaDef>
 
 
         <ButtonDef>
             <Position>
-                <X>31</X>
-                <Y>169</Y>
+                <X>70</X>
+                <Y>25</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_alb</TemplateName>
+            <TemplateName>g_rwsymbol_hib</TemplateName>
             <OnClickEvent>WarmapUpdateBattles</OnClickEvent>
         </ButtonDef>
 
@@ -239,8 +250,8 @@
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>279</Y>
+                <X>48</X>
+                <Y>286</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -251,20 +262,20 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
+            <FontName>TokaSmallBold</FontName>
             <Width>128</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Keep Name</Data>
-            <ColorAdapter>realmwar_info_alb</ColorAdapter>
-            <Adapter>realmwar_info_alb0</Adapter>
+            <ColorAdapter>realmwar_info_hib</ColorAdapter>
+            <Adapter>realmwar_info_hib0</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>295</Y>
+                <X>48</X>
+                <Y>302</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -276,19 +287,19 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>128</Width>
+            <Width>110</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Realm</Data>
-            <ColorAdapter>realmwar_info_alb</ColorAdapter>
-            <Adapter>realmwar_info_alb1</Adapter>
+            <ColorAdapter>realmwar_info_hib</ColorAdapter>
+            <Adapter>realmwar_info_hib1</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>311</Y>
+                <X>48</X>
+                <Y>318</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -296,20 +307,20 @@
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>128</Width>
+            <FontName>TokaSmallBold</FontName>
+            <Width>110</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Claimed by:</Data>
-            <ColorAdapter>realmwar_info_alb</ColorAdapter>
-            <Adapter>realmwar_info_alb2</Adapter>
+            <ColorAdapter>realmwar_info_hib</ColorAdapter>
+            <Adapter>realmwar_info_hib2</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>327</Y>
+                <X>48</X>
+                <Y>334</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -321,19 +332,19 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>128</Width>
+            <Width>110</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Claiming Guild</Data>
-            <ColorAdapter>realmwar_info_alb</ColorAdapter>
-            <Adapter>realmwar_info_alb3</Adapter>
+            <ColorAdapter>realmwar_info_hib</ColorAdapter>
+            <Adapter>realmwar_info_hib3</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>343</Y>
+                <X>48</X>
+                <Y>350</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -345,19 +356,19 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>128</Width>
+            <Width>110</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Under Siege</Data>
-            <ColorAdapter>realmwar_info_alb</ColorAdapter>
-            <Adapter>realmwar_info_alb4</Adapter>
+            <ColorAdapter>realmwar_info_hib</ColorAdapter>
+            <Adapter>realmwar_info_hib4</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>3</X>
-                <Y>359</Y>
+                <X>48</X>
+                <Y>366</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -369,12 +380,12 @@
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>128</Width>
+            <Width>110</Width>
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>More Stuff Here</Data>
-            <ColorAdapter>realmwar_info_alb</ColorAdapter>
-            <Adapter>realmwar_info_alb5</Adapter>
+            <ColorAdapter>realmwar_info_hib</ColorAdapter>
+            <Adapter>realmwar_info_hib5</Adapter>
         </LabelDef>
 
 
@@ -387,13 +398,13 @@
         <CheckBoxDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>270</X>
+                <X>0</X>
                 <Y>134</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_small_bg</TemplateName>
+            <TemplateName>realm_symbol_check</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -405,13 +416,13 @@
         <CheckBoxDef>
             <ControlId>2001</ControlId>
             <Position>
-                <X>270</X>
+                <X>0</X>
                 <Y>172</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_small_bg</TemplateName>
+            <TemplateName>realm_symbol_check</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -423,13 +434,31 @@
         <CheckBoxDef>
             <ControlId>2002</ControlId>
             <Position>
-                <X>270</X>
+                <X>0</X>
                 <Y>210</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_small_bg</TemplateName>
+            <TemplateName>realm_symbol_check</TemplateName>
+            <AdapterName></AdapterName>
+            <TextAdapterName></TextAdapterName>
+            <Data></Data>
+            <LabelWidth>0</LabelWidth>
+            <OnClickEvent></OnClickEvent>
+        </CheckBoxDef>
+
+
+        <CheckBoxDef>
+            <ControlId>2003</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>96</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realm_symbol_check</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -441,39 +470,48 @@
         <ImageAreaDef>
             <ControlId>small_hib_icon</ControlId>
             <Position>
-                <X>270</X>
-                <Y>134</Y>
+                <X>4</X>
+                <Y>139</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_hib_symbol_small</TemplateName>
+            <TemplateName>realm_symbol_hib</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>small_mid_icon</ControlId>
             <Position>
-                <X>270</X>
-                <Y>172</Y>
+                <X>5</X>
+                <Y>177</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_mid_symbol_small</TemplateName>
+            <TemplateName>realm_symbol_mid</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>small_alb_icon</ControlId>
             <Position>
-                <X>270</X>
-                <Y>210</Y>
+                <X>5</X>
+                <Y>215</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_alb_symbol_small</TemplateName>
+            <TemplateName>realm_symbol_alb</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>6</X>
+                <Y>101</Y>
+            </Position>
+            <TemplateName>realm_symbol_ev</TemplateName>
         </ImageAreaDef>
 
 
@@ -483,8 +521,8 @@
         <ButtonDef>
             <ControlId>2011</ControlId>
             <Position>
-                <X>2</X>
-                <Y>251</Y>
+                <X>102</X>
+                <Y>107</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -498,8 +536,8 @@
         <ButtonDef>
             <ControlId>2012</ControlId>
             <Position>
-                <X>33</X>
-                <Y>231</Y>
+                <X>100</X>
+                <Y>262</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -512,8 +550,8 @@
 
         <ButtonDef>
             <Position>
-                <X>67</X>
-                <Y>251</Y>
+                <X>38</X>
+                <Y>107</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -649,6 +687,32 @@
 
         <ImageAreaDef>
             <ControlId>1110</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_destination</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <ControlId>1111</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_destination</TemplateName>
+        </ImageAreaDef>
+
+
+        <ImageAreaDef>
+            <ControlId>1112</ControlId>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
@@ -2002,6 +2066,401 @@
         </StatusIconDef>
 
 
+        <!--Towers-->
+
+
+        <StatusIconDef>
+            <ControlId>1300</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_ruined_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1301</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1302</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1303</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_ruined_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1304</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1305</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1306</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1307</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1308</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1309</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1310</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1311</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1312</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1313</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1314</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1315</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1316</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1317</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1318</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1319</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1320</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1321</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1322</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1323</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1324</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1325</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1326</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1327</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_tower</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
         <!--Keeps-->
 
 
@@ -2014,7 +2473,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>realmwar_keep</TemplateName>
+            <TemplateName>realmwar_ruined_keep</TemplateName>
             <AdapterName></AdapterName>
         </StatusIconDef>
 
@@ -2153,6 +2612,65 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>realmwar_keep</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <!--Milegates-->
+
+
+        <StatusIconDef>
+            <ControlId>1500</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_milegate</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1501</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_milegate</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1502</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_milegate</TemplateName>
+            <AdapterName></AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>1503</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>realmwar_milegate</TemplateName>
             <AdapterName></AdapterName>
         </StatusIconDef>
 
@@ -2798,6 +3316,38 @@
             </Alignment>
             <Label></Label>
             <OnClickEvent>WarmapStrengthBorderSelect</OnClickEvent>
+            <Width>16</Width>
+            <Height>16</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <ControlId>3411</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Label></Label>
+            <OnClickEvent>WarmapPowerRelicTownSelect</OnClickEvent>
+            <Width>16</Width>
+            <Height>16</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <ControlId>3412</ControlId>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Label></Label>
+            <OnClickEvent>WarmapStrengthRelicTownSelect</OnClickEvent>
             <Width>16</Width>
             <Height>16</Height>
         </InvisibleButtonDef>

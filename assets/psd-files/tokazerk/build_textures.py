@@ -302,11 +302,33 @@ for i,c in enumerate(PFC):
     for j,h in enumerate((4,7,10)):
         x,y=18+j*4,i*16+13-h
         rr(PF,'Schatten',x-1,y-1,5,h+2,1,PFS);rr(PF,'Status',x,y,3,h,1,c if j<=i else W+(70,))
+# Reichssymbole der Warmaps (Knopf "Update"): Zeilen Albion, Midgard, Hibernia; Spalten normal, hover, gedrueckt
+RW=Atlas('tokazerk_realms',(256,256))
+for n in('Flaeche','Ring','Symbol','Text'):RW.L(n)
+def realm(n):
+    k=8;m=Image.new('L',(64*k,64*k),0);d=ImageDraw.Draw(m)
+    P=lambda *p:d.polygon([(x*k,y*k) for x,y in p],fill=255);E=lambda x,y,a,b:d.ellipse((x*k,y*k,a*k,b*k),fill=255)
+    if n=='alb':   # Kelch
+        d.pieslice((19*k,-6*k,45*k,28*k),0,180,fill=255);P((30.5,27),(33.5,27),(34,35),(38.5,38),(38.5,40),(25.5,40),(25.5,38),(30,35))
+    elif n=='mid': # Hammer
+        d.rounded_rectangle((18*k,11*k,46*k,23*k),2*k,fill=255);d.rounded_rectangle((29.5*k,20*k,34.5*k,41*k),1.5*k,fill=255)
+    else:          # Baum
+        for q in((17,16,31,28),(33,16,47,28),(21,10,36,24),(29,10,43,24),(24,15,40,29)):E(*q)
+        P((30,26),(34,26),(34.5,35),(39,41),(25,41),(29.5,35))
+    return m.resize((64,64),Image.Resampling.BOX)
+def realms():
+    for r,(n,c) in enumerate((('alb','C22F2F'),('mid','3F6FD8'),('hib','3C9A46'))):
+        for i,(st,l) in enumerate((('normal',SILVER),('hover',GOLD),('pressed',GOLD))):
+            x,y=i*64,r*64;RW.cell(f'{n}_{st}',x,y,64,64)
+            rr(RW,'Flaeche',x+2,y+2,60,60,30,C('0A0A0A',235 if st!='pressed' else 255));rr(RW,'Ring',x+2,y+2,60,60,30,l,1.5)
+            stamp(RW,'Symbol',realm(n),x,y,C(c))
+            RW.L('Text').text((x+32,y+48),'Update',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',11),fill=l,anchor='mm')
+    return RW
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),SEL,MG,PF,*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),SEL,MG,PF,realms(),*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 

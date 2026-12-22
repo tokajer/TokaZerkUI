@@ -2,18 +2,18 @@
 <Root_Element ID="DAOCUi">
 
 <!-- @@ Editiert mit dem DAoC User Interface Editor v1.80 -->
-<!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
+<!-- @@ Kostenloser Download erh�ltlich auf http://www.bradtownsend.com/daoced -->
 
 
     <Texture>
-        <Name>warmap_hib</Name>
-        <File>custom/warmap/hib/hibmap2.tga</File>
+        <Name>warmap_mid</Name>
+        <File>custom/warmap/mid/midmap.tga</File>
     </Texture>
 
 
     <ImageAreaTemplate>
-        <Name>warmap_cruachon</Name>
-        <TextureName>war_cruachan</TextureName>
+        <Name>warmap_odins</Name>
+        <TextureName>war_odins</TextureName>
         <Size>
             <X>128</X>
             <Y>128</Y>
@@ -26,8 +26,8 @@
 
 
     <ImageAreaTemplate>
-        <Name>warmap_emain</Name>
-        <TextureName>war_emain</TextureName>
+        <Name>warmap_uppland</Name>
+        <TextureName>war_uppland</TextureName>
         <Size>
             <X>128</X>
             <Y>128</Y>
@@ -40,8 +40,8 @@
 
 
     <ImageAreaTemplate>
-        <Name>warmap_breifine</Name>
-        <TextureName>war_breifine</TextureName>
+        <Name>warmap_jamtland</Name>
+        <TextureName>war_jamland</TextureName>
         <Size>
             <X>128</X>
             <Y>128</Y>
@@ -54,8 +54,8 @@
 
 
     <ImageAreaTemplate>
-        <Name>warmap_collory</Name>
-        <TextureName>war_mount</TextureName>
+        <Name>warmap_yggdra</Name>
+        <TextureName>war_yggdra</TextureName>
         <Size>
             <X>128</X>
             <Y>128</Y>
@@ -68,21 +68,21 @@
 
 
     <ImageAreaTemplate>
-        <Name>hib_symbol</Name>
+        <Name>mid_symbol</Name>
         <TextureName>realm_symbols</TextureName>
         <Size>
             <X>64</X>
             <Y>64</Y>
         </Size>
         <TopLeft>
-            <X>0</X>
+            <X>64</X>
             <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ButtonTemplate>
-        <Name>g_rwsymbol_hib</Name>
+        <Name>g_rwsymbol_mid</Name>
         <Size>
             <X>64</X>
             <Y>64</Y>
@@ -115,33 +115,33 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>realm_symbols</TextureName>
+            <TextureName>tokazerk_realms</TextureName>
             <Normal>
-                <X>1</X>
-                <Y>1</Y>
+                <X>0</X>
+                <Y>64</Y>
             </Normal>
             <Pressed>
-                <X>0</X>
-                <Y>0</Y>
+                <X>128</X>
+                <Y>64</Y>
             </Pressed>
             <NormalHighlit>
-                <X>1</X>
-                <Y>1</Y>
+                <X>64</X>
+                <Y>64</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>0</X>
-                <Y>0</Y>
+                <X>128</X>
+                <Y>64</Y>
             </PressedHighlit>
             <Disabled>
-                <X>1</X>
-                <Y>1</Y>
+                <X>0</X>
+                <Y>64</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
 
 
     <WindowTemplate>
-        <Name>realmwar_hib</Name>
+        <Name>realmwar_mid</Name>
         <WindowId></WindowId>
         <CloseButton>false</CloseButton>
         <MoveButton>false</MoveButton>
@@ -152,8 +152,8 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>358</Width>
-        <Height>384</Height>
+        <Width>422</Width>
+        <Height>336</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -173,25 +173,25 @@
             <ControlId>1000</ControlId>
             <Position>
                 <X>38</X>
-                <Y>128</Y>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_cruachon</TemplateName>
+            <TemplateName>warmap_odins</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>1001</ControlId>
             <Position>
-                <X>230</X>
-                <Y>0</Y>
+                <X>295</X>
+                <Y>81</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_emain</TemplateName>
+            <TemplateName>warmap_uppland</TemplateName>
         </ImageAreaDef>
 
 
@@ -199,37 +199,37 @@
             <ControlId>1002</ControlId>
             <Position>
                 <X>166</X>
-                <Y>128</Y>
+                <Y>80</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_breifine</TemplateName>
+            <TemplateName>warmap_jamtland</TemplateName>
         </ImageAreaDef>
 
 
         <ImageAreaDef>
             <ControlId>1003</ControlId>
             <Position>
-                <X>166</X>
-                <Y>256</Y>
+                <X>168</X>
+                <Y>208</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>warmap_collory</TemplateName>
+            <TemplateName>warmap_yggdra</TemplateName>
         </ImageAreaDef>
 
 
         <ButtonDef>
             <Position>
-                <X>102</X>
-                <Y>17</Y>
+                <X>65</X>
+                <Y>135</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_hib</TemplateName>
+            <TemplateName>g_rwsymbol_mid</TemplateName>
             <OnClickEvent>WarmapUpdateBattles</OnClickEvent>
         </ButtonDef>
 
@@ -239,8 +239,8 @@
 
         <LabelDef>
             <Position>
-                <X>40</X>
-                <Y>279</Y>
+                <X>306</X>
+                <Y>217</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -256,15 +256,15 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Keep Name</Data>
-            <ColorAdapter>realmwar_info_hib</ColorAdapter>
-            <Adapter>realmwar_info_hib0</Adapter>
+            <ColorAdapter>realmwar_info_mid</ColorAdapter>
+            <Adapter>realmwar_info_mid0</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>40</X>
-                <Y>295</Y>
+                <X>306</X>
+                <Y>233</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -280,15 +280,15 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Realm</Data>
-            <ColorAdapter>realmwar_info_hib</ColorAdapter>
-            <Adapter>realmwar_info_hib1</Adapter>
+            <ColorAdapter>realmwar_info_mid</ColorAdapter>
+            <Adapter>realmwar_info_mid1</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>40</X>
-                <Y>311</Y>
+                <X>306</X>
+                <Y>249</Y>
             </Position>
             <Color>
                 <R>255</R>
@@ -301,15 +301,15 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Claimed by:</Data>
-            <ColorAdapter>realmwar_info_hib</ColorAdapter>
-            <Adapter>realmwar_info_hib2</Adapter>
+            <ColorAdapter>realmwar_info_mid</ColorAdapter>
+            <Adapter>realmwar_info_mid2</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>40</X>
-                <Y>327</Y>
+                <X>306</X>
+                <Y>265</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -325,15 +325,15 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Claiming Guild</Data>
-            <ColorAdapter>realmwar_info_hib</ColorAdapter>
-            <Adapter>realmwar_info_hib3</Adapter>
+            <ColorAdapter>realmwar_info_mid</ColorAdapter>
+            <Adapter>realmwar_info_mid3</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>40</X>
-                <Y>343</Y>
+                <X>306</X>
+                <Y>281</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -349,15 +349,15 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Under Siege</Data>
-            <ColorAdapter>realmwar_info_hib</ColorAdapter>
-            <Adapter>realmwar_info_hib4</Adapter>
+            <ColorAdapter>realmwar_info_mid</ColorAdapter>
+            <Adapter>realmwar_info_mid4</Adapter>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>40</X>
-                <Y>359</Y>
+                <X>306</X>
+                <Y>297</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -373,8 +373,8 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>More Stuff Here</Data>
-            <ColorAdapter>realmwar_info_hib</ColorAdapter>
-            <Adapter>realmwar_info_hib5</Adapter>
+            <ColorAdapter>realmwar_info_mid</ColorAdapter>
+            <Adapter>realmwar_info_mid5</Adapter>
         </LabelDef>
 
 
@@ -387,8 +387,8 @@
         <CheckBoxDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>0</X>
-                <Y>134</Y>
+                <X>1</X>
+                <Y>86</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -405,8 +405,8 @@
         <CheckBoxDef>
             <ControlId>2001</ControlId>
             <Position>
-                <X>0</X>
-                <Y>172</Y>
+                <X>1</X>
+                <Y>124</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -423,8 +423,8 @@
         <CheckBoxDef>
             <ControlId>2002</ControlId>
             <Position>
-                <X>0</X>
-                <Y>210</Y>
+                <X>1</X>
+                <Y>162</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -442,7 +442,7 @@
             <ControlId>small_hib_icon</ControlId>
             <Position>
                 <X>0</X>
-                <Y>134</Y>
+                <Y>86</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -455,7 +455,7 @@
             <ControlId>small_mid_icon</ControlId>
             <Position>
                 <X>0</X>
-                <Y>172</Y>
+                <Y>124</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -468,7 +468,7 @@
             <ControlId>small_alb_icon</ControlId>
             <Position>
                 <X>0</X>
-                <Y>210</Y>
+                <Y>162</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -483,8 +483,8 @@
         <ButtonDef>
             <ControlId>2011</ControlId>
             <Position>
-                <X>135</X>
-                <Y>101</Y>
+                <X>96</X>
+                <Y>225</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -498,8 +498,8 @@
         <ButtonDef>
             <ControlId>2012</ControlId>
             <Position>
-                <X>103</X>
-                <Y>80</Y>
+                <X>66</X>
+                <Y>203</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -512,8 +512,8 @@
 
         <ButtonDef>
             <Position>
-                <X>66</X>
-                <Y>101</Y>
+                <X>31</X>
+                <Y>225</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2106,8 +2106,8 @@
         <ImageAreaDef>
             <ControlId>1407</ControlId>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>201</X>
+                <Y>272</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2119,8 +2119,8 @@
         <ImageAreaDef>
             <ControlId>1408</ControlId>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>387</X>
+                <Y>111</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -2171,457 +2171,6 @@
             </Alignment>
             <TemplateName>player_location</TemplateName>
         </ImageAreaDef>
-
-
-        <!--Tower Hotspots-->
-
-
-        <InvisibleButtonDef>
-            <ControlId>3300</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect0</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3301</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect1</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3302</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect2</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3303</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect3</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3304</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect4</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3305</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect5</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3306</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect6</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3307</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect7</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3308</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect8</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3309</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect9</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3310</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect10</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3311</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect11</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3312</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect12</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3313</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect13</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3314</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect14</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3315</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect15</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3316</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect16</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3317</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect17</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3318</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect18</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3319</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect19</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3320</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect20</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3321</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect21</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3322</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect22</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3323</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect23</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3324</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect24</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3325</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect25</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3326</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect26</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
-
-
-        <InvisibleButtonDef>
-            <ControlId>3327</ControlId>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Label></Label>
-            <OnClickEvent>WarmapTowerSelect27</OnClickEvent>
-            <Width>16</Width>
-            <Height>16</Height>
-        </InvisibleButtonDef>
 
 
         <!--Keep Hotspots-->

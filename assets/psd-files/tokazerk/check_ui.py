@@ -5,7 +5,7 @@ Aufruf: python3 assets/psd-files/tokazerk/check_ui.py
 import os
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
 import glob,re,collections,os,xml.etree.ElementTree as E
-FS=glob.glob('*.xml')+glob.glob('Options/**/*.xml',recursive=True)+glob.glob('NF/*.xml')+glob.glob('OF/*.xml')
+FS=glob.glob('*.xml')+glob.glob('Options/**/*.xml',recursive=True)
 N=collections.Counter();T=set();R=[]
 for p in FS:
     for d in E.parse(p).getroot():

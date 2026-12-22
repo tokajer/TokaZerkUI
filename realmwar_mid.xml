@@ -115,26 +115,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>realm_symbols</TextureName>
+            <TextureName>tokazerk_realms</TextureName>
             <Normal>
-                <X>65</X>
-                <Y>1</Y>
+                <X>0</X>
+                <Y>64</Y>
             </Normal>
             <Pressed>
-                <X>64</X>
-                <Y>0</Y>
+                <X>128</X>
+                <Y>64</Y>
             </Pressed>
             <NormalHighlit>
-                <X>65</X>
-                <Y>1</Y>
+                <X>64</X>
+                <Y>64</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>64</X>
-                <Y>0</Y>
+                <X>128</X>
+                <Y>64</Y>
             </PressedHighlit>
             <Disabled>
-                <X>65</X>
-                <Y>1</Y>
+                <X>0</X>
+                <Y>64</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>

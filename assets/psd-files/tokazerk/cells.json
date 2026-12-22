@@ -1515,6 +1515,62 @@
    48
   ]
  },
+ "tokazerk_realms": {
+  "alb_normal": [
+   0,
+   0,
+   64,
+   64
+  ],
+  "alb_hover": [
+   64,
+   0,
+   64,
+   64
+  ],
+  "alb_pressed": [
+   128,
+   0,
+   64,
+   64
+  ],
+  "mid_normal": [
+   0,
+   64,
+   64,
+   64
+  ],
+  "mid_hover": [
+   64,
+   64,
+   64,
+   64
+  ],
+  "mid_pressed": [
+   128,
+   64,
+   64,
+   64
+  ],
+  "hib_normal": [
+   0,
+   128,
+   64,
+   64
+  ],
+  "hib_hover": [
+   64,
+   128,
+   64,
+   64
+  ],
+  "hib_pressed": [
+   128,
+   128,
+   64,
+   64
+  ]
+ },
  "tokazerk_hud_health": {
   "level0": [
    0,
