@@ -1600,6 +1600,11 @@
     </Texture>
 
     <Texture>
+        <Name>tokazerk_minigroup</Name>
+        <File>custom/assets/tokazerk/tokazerk_minigroup.tga</File>
+    </Texture>
+
+    <Texture>
         <Name>tokazerk_bars</Name>
         <File>custom/assets/tokazerk/tokazerk_bars.tga</File>
     </Texture>

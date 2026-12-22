@@ -5,11 +5,12 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
+    <!-- Reversed health bar: shows the missing health, fully transparent at 100% -->
     <StatusIconTemplate>
-        <Name>g_reverse_red_bar</Name>
-        <TextureName>g_hh_reverse</TextureName>
+        <Name>minigroup_health</Name>
+        <TextureName>tokazerk_minigroup</TextureName>
         <TextureStart>
-            <X>156</X>
+            <X>0</X>
             <Y>0</Y>
         </TextureStart>
         <Width>100</Width>
@@ -20,47 +21,47 @@
 
 
     <VerticalResizeImageTemplate>
-        <Name>g_vstatus_bg</Name>
+        <Name>minigroup_blank</Name>
         <Width>7</Width>
         <TopHeight>0</TopHeight>
         <RepeatHeight>26</RepeatHeight>
         <BottomHeight>0</BottomHeight>
         <Texture>
-            <TextureName>g_hh_reverse</TextureName>
+            <TextureName>tokazerk_minigroup</TextureName>
             <Top>
-                <X>0</X>
-                <Y>0</Y>
+                <X>104</X>
+                <Y>40</Y>
             </Top>
             <Repeat>
-                <X>0</X>
-                <Y>0</Y>
+                <X>104</X>
+                <Y>40</Y>
             </Repeat>
             <Bottom>
-                <X>0</X>
-                <Y>0</Y>
+                <X>104</X>
+                <Y>40</Y>
             </Bottom>
         </Texture>
     </VerticalResizeImageTemplate>
 
 
     <VerticalResizeImageTemplate>
-        <Name>g_vstatus_bg_greentop</Name>
+        <Name>minigroup_endurance_fill</Name>
         <Width>7</Width>
         <TopHeight>0</TopHeight>
         <RepeatHeight>26</RepeatHeight>
         <BottomHeight>0</BottomHeight>
         <Texture>
-            <TextureName>g_hh_reverse</TextureName>
+            <TextureName>tokazerk_minigroup</TextureName>
             <Top>
-                <X>0</X>
+                <X>104</X>
                 <Y>0</Y>
             </Top>
             <Repeat>
-                <X>24</X>
+                <X>104</X>
                 <Y>0</Y>
             </Repeat>
             <Bottom>
-                <X>0</X>
+                <X>104</X>
                 <Y>0</Y>
             </Bottom>
         </Texture>
@@ -68,47 +69,23 @@
 
 
     <VerticalResizeImageTemplate>
-        <Name>g_vstatus_fg_green</Name>
+        <Name>minigroup_power_fill</Name>
         <Width>7</Width>
         <TopHeight>0</TopHeight>
-        <RepeatHeight>21</RepeatHeight>
+        <RepeatHeight>26</RepeatHeight>
         <BottomHeight>0</BottomHeight>
         <Texture>
-            <TextureName>floating_targetbar</TextureName>
+            <TextureName>tokazerk_minigroup</TextureName>
             <Top>
-                <X>0</X>
+                <X>114</X>
                 <Y>0</Y>
             </Top>
             <Repeat>
-                <X>14</X>
-                <Y>5</Y>
+                <X>114</X>
+                <Y>0</Y>
             </Repeat>
             <Bottom>
-                <X>0</X>
-                <Y>0</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>g_vstatus_fg_yellow</Name>
-        <Width>7</Width>
-        <TopHeight>0</TopHeight>
-        <RepeatHeight>21</RepeatHeight>
-        <BottomHeight>0</BottomHeight>
-        <Texture>
-            <TextureName>floating_powerbar</TextureName>
-            <Top>
-                <X>0</X>
-                <Y>0</Y>
-            </Top>
-            <Repeat>
-                <X>16</X>
-                <Y>6</Y>
-            </Repeat>
-            <Bottom>
-                <X>0</X>
+                <X>114</X>
                 <Y>0</Y>
             </Bottom>
         </Texture>
@@ -116,9 +93,9 @@
 
 
     <VerticalStatusBarTemplate>
-        <Name>g_vstatus_greentop</Name>
-        <ForegroundImage>g_vstatus_bg</ForegroundImage>
-        <BackgroundImage>g_vstatus_bg_greentop</BackgroundImage>
+        <Name>minigroup_endurance</Name>
+        <ForegroundImage>minigroup_endurance_fill</ForegroundImage>
+        <BackgroundImage>minigroup_blank</BackgroundImage>
         <Width>7</Width>
         <ForegroundOffset>
             <X>0</X>
@@ -128,21 +105,9 @@
 
 
     <VerticalStatusBarTemplate>
-        <Name>g_vstatus_green</Name>
-        <ForegroundImage>g_vstatus_fg_green</ForegroundImage>
-        <BackgroundImage>g_vstatus_bg</BackgroundImage>
-        <Width>7</Width>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </VerticalStatusBarTemplate>
-
-
-    <VerticalStatusBarTemplate>
-        <Name>g_vstatus_yellow</Name>
-        <ForegroundImage>g_vstatus_fg_yellow</ForegroundImage>
-        <BackgroundImage>g_vstatus_bg</BackgroundImage>
+        <Name>minigroup_power</Name>
+        <ForegroundImage>minigroup_power_fill</ForegroundImage>
+        <BackgroundImage>minigroup_blank</BackgroundImage>
         <Width>7</Width>
         <ForegroundOffset>
             <X>0</X>
@@ -198,7 +163,7 @@
                 <X>18</X>
                 <Y>2</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health0</AdapterName>
         </StatusIconDef>
 
@@ -212,7 +177,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power0</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -228,7 +193,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_greentop</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance0</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -244,7 +209,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance0</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -346,7 +311,7 @@
                 <X>18</X>
                 <Y>30</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health1</AdapterName>
         </StatusIconDef>
 
@@ -360,7 +325,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power1</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -376,7 +341,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance1</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -392,7 +357,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance1</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -494,7 +459,7 @@
                 <X>18</X>
                 <Y>58</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health2</AdapterName>
         </StatusIconDef>
 
@@ -508,7 +473,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power2</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -524,7 +489,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance2</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -540,7 +505,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance2</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -642,7 +607,7 @@
                 <X>18</X>
                 <Y>86</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health3</AdapterName>
         </StatusIconDef>
 
@@ -656,7 +621,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power3</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -672,7 +637,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance3</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -688,7 +653,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance3</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -790,7 +755,7 @@
                 <X>142</X>
                 <Y>2</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health4</AdapterName>
         </StatusIconDef>
 
@@ -804,7 +769,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power4</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -820,7 +785,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance4</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -836,7 +801,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance4</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -938,7 +903,7 @@
                 <X>142</X>
                 <Y>30</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health5</AdapterName>
         </StatusIconDef>
 
@@ -952,7 +917,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power5</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -968,7 +933,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance5</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -984,7 +949,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance5</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -1086,7 +1051,7 @@
                 <X>142</X>
                 <Y>58</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health6</AdapterName>
         </StatusIconDef>
 
@@ -1100,7 +1065,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power6</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -1116,7 +1081,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance6</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -1132,7 +1097,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance6</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -1234,7 +1199,7 @@
                 <X>142</X>
                 <Y>86</Y>
             </Position>
-            <TemplateName>g_reverse_red_bar</TemplateName>
+            <TemplateName>minigroup_health</TemplateName>
             <AdapterName>group_health7</AdapterName>
         </StatusIconDef>
 
@@ -1248,7 +1213,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_yellow</TemplateName>
+            <TemplateName>minigroup_power</TemplateName>
             <AdapterName>group_power7</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>
@@ -1264,7 +1229,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance7</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>true</DontDrawWhenZero>
@@ -1280,7 +1245,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_vstatus_green</TemplateName>
+            <TemplateName>minigroup_endurance</TemplateName>
             <AdapterName>group_endurance7</AdapterName>
             <Height>26</Height>
             <DontDrawWhenZero>false</DontDrawWhenZero>

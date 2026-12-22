@@ -262,11 +262,20 @@ def icons():
     return I
 # Auswahlrahmen um 32x32-Symbole (Unterklassenfenster). Den Namen selected_icon verlangt game.dll, er steht in keiner Fenster-XML
 SEL=Atlas('tokazerk_selected',(64,64));SEL.cell('frame',14,14,36,36);rr(SEL,'Frame',14,14,36,36,3,GOLD,2)
+# Mini-Gruppe: 34 Stufen fehlende Lebenspunkte (Stufe 0 = tot, 33 = voll und unsichtbar), waechst von rechts
+MG=Atlas('tokazerk_minigroup',(128,1024))
+for n in('Health','Bars'):MG.L(n)
+rr(MG,'Health',0,0,100,26,4,C('2A0808'))
+for i in range(1,34):
+    y=i*26;rr(MG,'Health',0,y,100,26,4,C('721010'));MG.L('Health')._image.paste((0,0,0,0),(0,y,i*3,y+26))
+MG.cell('health_levels',0,0,100,34*26)
+for i,(n,c) in enumerate((('endurance','1C7507'),('power','F1D032'))):MG.cell(n,104+i*10,0,7,26);rr(MG,'Bars',104+i*10,0,7,26,3,C(c))
+MG.cell('blank',104,40,7,26)
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
-    for a in(F,B,R,A,icons(),SEL,*map(hud,HUD)):
+    for a in(F,B,R,A,icons(),SEL,MG,*map(hud,HUD)):
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith('tokazerk_hud'));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 

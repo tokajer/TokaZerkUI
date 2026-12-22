@@ -1391,6 +1391,32 @@
    36
   ]
  },
+ "tokazerk_minigroup": {
+  "health_levels": [
+   0,
+   0,
+   100,
+   884
+  ],
+  "endurance": [
+   104,
+   0,
+   7,
+   26
+  ],
+  "power": [
+   114,
+   0,
+   7,
+   26
+  ],
+  "blank": [
+   104,
+   40,
+   7,
+   26
+  ]
+ },
  "tokazerk_hud_health": {
   "level0": [
    0,
