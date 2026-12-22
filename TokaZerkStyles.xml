@@ -4720,4 +4720,50 @@
         </ForegroundOffset>
     </StatusBarTemplate>
 
+    <VerticalResizeImageTemplate>
+        <Name>tokazerk_vslider_track</Name>
+        <Width>16</Width>
+        <TopHeight>10</TopHeight>
+        <RepeatHeight>7</RepeatHeight>
+        <BottomHeight>10</BottomHeight>
+        <Texture>
+            <TextureName>tokazerk_icons</TextureName>
+            <Top>
+                <X>176</X>
+                <Y>60</Y>
+            </Top>
+            <Repeat>
+                <X>196</X>
+                <Y>60</Y>
+            </Repeat>
+            <Bottom>
+                <X>216</X>
+                <Y>60</Y>
+            </Bottom>
+        </Texture>
+    </VerticalResizeImageTemplate>
+
+
+    <ImageAreaTemplate>
+        <Name>tokazerk_vslider_knob</Name>
+        <TextureName>tokazerk_icons</TextureName>
+        <Size>
+            <X>16</X>
+            <Y>13</Y>
+        </Size>
+        <TopLeft>
+            <X>236</X>
+            <Y>60</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
+    <VerticalSliderTemplate>
+        <Name>tokazerk_vslider</Name>
+        <ImageAreaTemplate>tokazerk_vslider_knob</ImageAreaTemplate>
+        <BackgroundVResizeTemplate>tokazerk_vslider_track</BackgroundVResizeTemplate>
+        <Width>16</Width>
+    </VerticalSliderTemplate>
+
+
 </Root_Element>

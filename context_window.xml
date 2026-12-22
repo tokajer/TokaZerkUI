@@ -1176,7 +1176,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>25</Width>
+        <Width>36</Width>
         <Height>160</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -1193,7 +1193,7 @@
                 <Y>0</Y>
             </Position>
             <TemplateName>tool_tip_background</TemplateName>
-            <Width>25</Width>
+            <Width>36</Width>
             <Height>160</Height>
         </FullResizeImageDef>
 
@@ -1213,7 +1213,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>25</Width>
+            <Width>36</Width>
             <Height>16</Height>
             <MaxCharacters>1024</MaxCharacters>
             <Adapter>window_alpha_value</Adapter>
@@ -1223,14 +1223,14 @@
         <VerticalSliderDef>
             <ControlId>2000</ControlId>
             <Position>
-                <X>6</X>
-                <Y>20</Y>
+                <X>10</X>
+                <Y>21</Y>
             </Position>
             <Adaptername></Adaptername>
             <Height>135</Height>
             <Numticks>100</Numticks>
             <OnClickEvent>ContextSetWindowAlpha</OnClickEvent>
-            <Templatename>generic_vertical_slider</Templatename>
+            <Templatename>tokazerk_vslider</Templatename>
         </VerticalSliderDef>
 
 
@@ -1252,7 +1252,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>25</Width>
+        <Width>36</Width>
         <Height>160</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -1269,7 +1269,7 @@
                 <Y>0</Y>
             </Position>
             <TemplateName>tool_tip_background</TemplateName>
-            <Width>25</Width>
+            <Width>36</Width>
             <Height>160</Height>
         </FullResizeImageDef>
 
@@ -1289,7 +1289,7 @@
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
-            <Width>25</Width>
+            <Width>36</Width>
             <Height>16</Height>
             <MaxCharacters>1024</MaxCharacters>
             <Adapter>font_alpha_value</Adapter>
@@ -1299,14 +1299,14 @@
         <VerticalSliderDef>
             <ControlId>2001</ControlId>
             <Position>
-                <X>6</X>
-                <Y>20</Y>
+                <X>10</X>
+                <Y>21</Y>
             </Position>
             <Adaptername></Adaptername>
             <Height>135</Height>
             <Numticks>100</Numticks>
             <OnClickEvent>ContextSetFontAlpha</OnClickEvent>
-            <Templatename>generic_vertical_slider</Templatename>
+            <Templatename>tokazerk_vslider</Templatename>
         </VerticalSliderDef>
 
 

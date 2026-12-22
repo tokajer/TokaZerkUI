@@ -236,6 +236,14 @@ def icons():
         u,v=i%9*28,112+i//9*56
         put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER,None)
         put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD,(168,0))
+    # Senkrechter Schieberegler: Pfeil oben, Spur, Pfeil unten, Griff
+    line=W+(70,)
+    for n,x,h in(('top',176,10),('track',196,7),('bottom',216,10)):I.cell('slider_'+n,x,60,16,h)
+    I.cell('slider_knob',236,60,16,13)
+    poly(I,'Icon',180,57,8,((.12,.75),(.5,.4),(.88,.75)),SILVER,1.4);rect(I.L('Icon'),182,67,4,3,line)
+    rect(I.L('Icon'),202,60,4,7,line)
+    rect(I.L('Icon'),222,60,4,3,line);poly(I,'Icon',220,64,8,((.12,.25),(.5,.6),(.88,.25)),SILVER,1.4)
+    rr(I,'Icon',238,62,12,9,3,SILVER)
     # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten (daoc_logo.png = Ebene aus Daoc_logo.xcf)
     L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
     h=round(16*L.height/L.width);L=L.resize((16,h),Image.Resampling.LANCZOS)
