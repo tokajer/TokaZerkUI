@@ -17,8 +17,8 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>606</Width>
-        <Height>27</Height>
+        <Width>278</Width>
+        <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -28,196 +28,130 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <FullResizeImageDef>
-            <ControlId>ImageBackground</ControlId>
+        <ButtonDef>
+            <ControlId>rw</ControlId>
             <Position>
-                <X>0</X>
+                <X>13</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>606</Width>
-            <Height>27</Height>
-        </FullResizeImageDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>498</X>
-                <Y>5</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Menu</Label>
-            <Width>40</Width>
-            <OnClickEvent>ToggleMainMenu</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>15</X>
-                <Y>5</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Warmap</Label>
-            <Width>55</Width>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_daoc</TemplateName>
             <OnClickEvent>ShowWarMap</OnClickEvent>
-        </HorizontalResizeButtonDef>
+        </ButtonDef>
 
 
-        <HorizontalResizeButtonDef>
+        <ButtonDef>
+            <ControlId>map</ControlId>
             <Position>
-                <X>72</X>
-                <Y>5</Y>
+                <X>69</X>
+                <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Journal</Label>
-            <Width>55</Width>
-            <OnClickEvent>ToggleJournal</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>128</X>
-                <Y>5</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Map</Label>
-            <Width>35</Width>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_map</TemplateName>
             <OnClickEvent>ToggleMap</OnClickEvent>
-        </HorizontalResizeButtonDef>
+        </ButtonDef>
 
 
-        <HorizontalResizeButtonDef>
+        <ButtonDef>
+            <ControlId>bonuses</ControlId>
             <Position>
-                <X>165</X>
-                <Y>5</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Social</Label>
-            <Width>60</Width>
-            <OnClickEvent>Community</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>227</X>
-                <Y>5</Y>
-            </Position>
-            <ToolTipID>23</ToolTipID>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Group</Label>
-            <Width>45</Width>
-            <OnClickEvent>ToggleStatsGroup</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>274</X>
-                <Y>5</Y>
-            </Position>
-            <ToolTipID>18</ToolTipID>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Attrib.</Label>
-            <Width>50</Width>
-            <OnClickEvent>ToggleStatsAttributes</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>326</X>
-                <Y>5</Y>
-            </Position>
-            <ToolTipID>20</ToolTipID>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Skills</Label>
-            <Width>42</Width>
-            <OnClickEvent>ToggleStatsSkills</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>370</X>
-                <Y>5</Y>
-            </Position>
-            <ToolTipID>21</ToolTipID>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Styles</Label>
-            <Width>45</Width>
-            <OnClickEvent>ToggleStatsStyles</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>417</X>
-                <Y>5</Y>
-            </Position>
-            <ToolTipID>22</ToolTipID>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Spells</Label>
-            <Width>45</Width>
-            <OnClickEvent>ToggleStatsSpells</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>464</X>
-                <Y>5</Y>
-            </Position>
-            <ToolTipID>19</ToolTipID>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>Inv.</Label>
-            <Width>32</Width>
-            <OnClickEvent>ToggleStatsInventory</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <StatusIconDef>
-            <ControlId>2000</ControlId>
-            <Position>
-                <X>543</X>
-                <Y>5</Y>
+                <X>97</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>performance_icon_small</TemplateName>
-            <AdapterName>performance_meter</AdapterName>
-        </StatusIconDef>
+            <TemplateName>tokazerk_icon_bonuses</TemplateName>
+            <OnClickEvent>ToggleBonuses</OnClickEvent>
+        </ButtonDef>
 
 
-        <StatusIconDef>
-            <ControlId>2001</ControlId>
+        <ButtonDef>
+            <ControlId>journal</ControlId>
             <Position>
-                <X>560</X>
-                <Y>5</Y>
+                <X>125</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>performance_icon_small</TemplateName>
-            <AdapterName>lag_meter</AdapterName>
-        </StatusIconDef>
+            <TemplateName>tokazerk_icon_journal</TemplateName>
+            <OnClickEvent>Journal</OnClickEvent>
+        </ButtonDef>
 
 
-        <StatusIconDef>
-            <ControlId>2002</ControlId>
+        <ButtonDef>
+            <ControlId>mljournal</ControlId>
             <Position>
-                <X>577</X>
-                <Y>5</Y>
+                <X>153</X>
+                <Y>0</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>performance_icon_small</TemplateName>
-            <AdapterName>framerate_meter</AdapterName>
-        </StatusIconDef>
+            <TemplateName>tokazerk_icon_mljournal</TemplateName>
+            <OnClickEvent>ToggleCustom14</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>clock</ControlId>
+            <Position>
+                <X>181</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_clock</TemplateName>
+            <OnClickEvent>ToggleClock</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>PhioenixInfo</ControlId>
+            <Position>
+                <X>209</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_friends</TemplateName>
+            <OnClickEvent>ToggleCustom19</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>command</ControlId>
+            <Position>
+                <X>237</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_command</TemplateName>
+            <OnClickEvent>ToggleCommandWindow</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>warmap</ControlId>
+            <Position>
+                <X>41</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_realmwar</TemplateName>
+            <OnClickEvent>Realm</OnClickEvent>
+        </ButtonDef>
 
 
     </WindowTemplate>
