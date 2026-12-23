@@ -48,6 +48,14 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 |---|---|
 | ![Performance](images/windows/performance.jpg) | ![Chat](images/windows/chat.jpg) |
 
+| Health (Float) | Endurance (Float) | Power (Float) |
+|---|---|---|
+| ![Health (Float)](images/windows/health-float.jpg) | ![Endurance (Float)](images/windows/endurance-float.jpg) | ![Power (Float)](images/windows/power-float.jpg) |
+
+| Champion XP | Mini Toolbar | Pulse (empty) |
+|---|---|---|
+| ![Champion XP](images/windows/champion-xp.jpg) | ![Mini Toolbar](images/windows/mini-toolbar.jpg) | ![Pulse (empty)](images/windows/pulse.jpg) |
+
 ## Group
 
 | Group Helper* | Group Helper V2* |
@@ -75,6 +83,10 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 | Messages and Channels | Chat Menu | Channels* | Emoticons |
 |---|---|---|---|
 | ![Messages and Channels](images/windows/messages.jpg) | ![Chat Menu](images/windows/chat-menu.jpg) | ![Channels](images/windows/channels.jpg) | ![Emoticons](images/windows/emoticons.jpg) |
+
+| Window and Font Alpha | Font Size | Default Channel | Menu of Other Chat Windows |
+|---|---|---|---|
+| ![Window and Font Alpha](images/windows/chat-alpha.jpg) | ![Font Size](images/windows/chat-font-size.jpg) | ![Default Channel](images/windows/chat-channel.jpg) | ![Menu of Other Chat Windows](images/windows/chat-window-menu.jpg) |
 
 ## Maps and Realm War
 
@@ -145,3 +157,19 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 | Target Resists |
 |---|
 | ![Target Resists](images/windows/target-resists.jpg) |
+
+## Windows Drawn by the Game
+
+The game draws these windows itself and adds the text and buttons. The pictures show only the empty frames from the `oldstyle` folder.
+
+| Trade | Consignment Merchant |
+|---|---|
+| ![Trade](images/windows/trade.jpg) | ![Consignment Merchant](images/windows/consignment.jpg) |
+
+| Housing Garden | Housing Options |
+|---|---|
+| ![Housing Garden](images/windows/housing-garden.jpg) | ![Housing Options](images/windows/housing-options.jpg) |
+
+| Rename Chat Window |
+|---|
+| ![Rename Chat Window](images/windows/chat-rename.jpg) |

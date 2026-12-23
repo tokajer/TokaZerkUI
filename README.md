@@ -74,7 +74,7 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 ![Armor Resists for all three realms](docs/images/armor-resists.png)
 
-More than 80 pictures of the other windows are in the [window gallery](docs/SCREENSHOTS.md).
+More than 90 pictures of the other windows are in the [window gallery](docs/SCREENSHOTS.md).
 
 ---
 
@@ -128,7 +128,7 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/floatTargetWindow` | Floating target (the default version) |
 | `Options/TargetWindow` | Target health, in blue (default) or purple |
 | `Options/Performance` | Performance meter with signal bars |
-| `Options/RealmWar` | Warmap for New Frontiers (`NF`) or Old Frontiers (`OF`) |
+| `Options/RealmWar` | Warmap for New Frontiers (`NF`, e.g. Eden, active by default) or Old Frontiers (`OF`, e.g. Blackthorn) |
 
 ### Free Window Slots
 

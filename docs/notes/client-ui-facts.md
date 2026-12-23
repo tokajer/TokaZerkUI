@@ -21,3 +21,12 @@ Verified in game with the OpenDAoC client on 2026-12-22:
 Test setup: see [Test client](test-client.md).
 - Vertical sliders: with `Numticks=100` keep the slider height at 135. At 132 the travel (height - 2x10 ends - 13 knob) is under 100 px and the knob vanishes at value 100. Styled template: `tokazerk_vslider` (context alpha menus); `training_window.xml` still uses the old `generic_vertical_slider`.
 - Texture name `selected_icon` (registered in `assets.xml`) is used only by game.dll: selection frame in the subclass window, 64x64 with the 32x32 icon in the middle. It was once deleted as "unused" (136b735). Before deleting any texture/template, also check `strings game.dll`. The client places the subclass icons itself: rows at y 30 + 59*n, five rows, last ends at 298.
+
+## Warmap on Blackthorn (Old Frontiers)
+
+Checked on 2026-12-23 with the Blackthorn client against a local test server.
+
+- The keep positions are not in the XML. The plain 1.127 client places them for New Frontiers, so `Options/RealmWar/OF` looks wrong on such a client. The Blackthorn launcher patches the client at start, then they sit on the Old Frontiers maps.
+- Blackthorn uses the tower controls `1300` to `1327` (7 keeps with 4 slots each) for its supply camps and scouting outposts. Without them in the XML they are not shown.
+- Blackthorn compares the position of the four map tiles (`1000` to `1003`) with its own layout. If they are too far off, it moves the tiles and our buttons. Midgard was 16 px off and got rearranged, Albion with 2 px is accepted. Expected offsets from the top left corner of the map: Albion 128,128 / 192,0 / 128,256 / 0,34; Hibernia 0,128 / 192,0 / 128,128 / 128,256; Midgard 0,0 / 256,64 / 128,64 / 128,192.
+- `btui-stats-panel.log` in the game folder shows the result. Good: `28 tower slots`, `already Old Frontiers, controls kept`, `0 controls moved`.

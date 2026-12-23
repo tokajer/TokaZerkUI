@@ -15,6 +15,7 @@ These windows were only tested with sample values, not with a real group.
 - [ ] **Status Window** (`custom4`): does the right tile light up for mez, disease, nearsight and poison?
 - [ ] **Status colours**: do mez light blue, disease orange, poison green and nearsight purple match the colours in the game? If not, take a screenshot and adjust them.
 - [ ] **Map**: group numbers 1 to 8
+- [ ] **Blackthorn warmap** (`Options/RealmWar/OF`): are supply camps and scouting outposts shown? The slots are there, the test server has none.
 - [ ] **Blue target variant** (`Options/TargetWindow/blue(TokaZerk)`)
 - [ ] **Fourth quickbar**: is there a switch for it in the options on Eden? Only three could be found in the client and the test client.
 
