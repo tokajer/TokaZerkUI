@@ -6,65 +6,6 @@
 
 
     <ButtonTemplate>
-        <Name>chat_scale</Name>
-        <Size>
-            <X>14</X>
-            <Y>14</Y>
-        </Size>
-        <Font>
-            <Name>none</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Normal>
-                <X>173</X>
-                <Y>115</Y>
-            </Normal>
-            <Pressed>
-                <X>14</X>
-                <Y>43</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>0</X>
-                <Y>43</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>28</X>
-                <Y>43</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>43</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
         <Name>window_minimize</Name>
         <Size>
             <X>11</X>
@@ -157,26 +98,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>78</X>
-                <Y>157</Y>
+                <X>20</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>97</X>
-                <Y>157</Y>
+                <X>20</X>
+                <Y>159</Y>
             </Pressed>
             <NormalHighlit>
-                <X>97</X>
-                <Y>157</Y>
+                <X>20</X>
+                <Y>159</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>78</X>
-                <Y>157</Y>
+                <X>20</X>
+                <Y>159</Y>
             </PressedHighlit>
             <Disabled>
-                <X>98</X>
-                <Y>118</Y>
+                <X>20</X>
+                <Y>172</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -216,26 +157,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>121</X>
-                <Y>157</Y>
+                <X>33</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>140</X>
-                <Y>157</Y>
+                <X>33</X>
+                <Y>159</Y>
             </Pressed>
             <NormalHighlit>
-                <X>140</X>
-                <Y>157</Y>
+                <X>33</X>
+                <Y>159</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>121</X>
-                <Y>157</Y>
+                <X>33</X>
+                <Y>159</Y>
             </PressedHighlit>
             <Disabled>
-                <X>102</X>
-                <Y>118</Y>
+                <X>33</X>
+                <Y>172</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -275,26 +216,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>173</X>
-                <Y>119</Y>
+                <X>46</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>154</X>
-                <Y>119</Y>
+                <X>46</X>
+                <Y>159</Y>
             </Pressed>
             <NormalHighlit>
-                <X>154</X>
-                <Y>119</Y>
+                <X>46</X>
+                <Y>159</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>173</X>
-                <Y>119</Y>
+                <X>46</X>
+                <Y>159</Y>
             </PressedHighlit>
             <Disabled>
-                <X>98</X>
-                <Y>119</Y>
+                <X>46</X>
+                <Y>172</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -393,26 +334,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Pressed>
             <NormalHighlit>
-                <X>97</X>
-                <Y>115</Y>
+                <X>0</X>
+                <Y>146</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -570,26 +511,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Pressed>
             <NormalHighlit>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </PressedHighlit>
             <Disabled>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -649,124 +590,6 @@
             <Disabled>
                 <X>176</X>
                 <Y>168</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
-        <Name>button_small</Name>
-        <Size>
-            <X>60</X>
-            <Y>18</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>208</R>
-                <G>228</G>
-                <B>229</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>23</Y>
-            </Normal>
-            <Pressed>
-                <X>134</X>
-                <Y>23</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>66</X>
-                <Y>23</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>134</X>
-                <Y>23</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>23</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
-        <Name>button_checkbox</Name>
-        <Size>
-            <X>16</X>
-            <Y>16</Y>
-        </Size>
-        <Font>
-            <Name></Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>128</R>
-                <G>128</G>
-                <B>128</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Normal>
-                <X>154</X>
-                <Y>152</Y>
-            </Normal>
-            <Pressed>
-                <X>173</X>
-                <Y>152</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>173</X>
-                <Y>152</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>154</X>
-                <Y>152</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>97</X>
-                <Y>114</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1101,26 +924,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>frames_win</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>76</X>
-                <Y>142</Y>
+                <X>62</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>76</X>
-                <Y>142</Y>
+                <X>62</X>
+                <Y>146</Y>
             </Pressed>
             <NormalHighlit>
-                <X>76</X>
-                <Y>142</Y>
+                <X>62</X>
+                <Y>146</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>76</X>
-                <Y>142</Y>
+                <X>62</X>
+                <Y>146</Y>
             </PressedHighlit>
             <Disabled>
-                <X>76</X>
-                <Y>142</Y>
+                <X>62</X>
+                <Y>146</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1160,26 +983,26 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>frames_win</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>110</X>
-                <Y>142</Y>
+                <X>80</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>110</X>
-                <Y>142</Y>
+                <X>80</X>
+                <Y>146</Y>
             </Pressed>
             <NormalHighlit>
-                <X>92</X>
-                <Y>142</Y>
+                <X>100</X>
+                <Y>146</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>92</X>
-                <Y>142</Y>
+                <X>100</X>
+                <Y>146</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>0</Y>
+                <X>80</X>
+                <Y>146</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -1258,401 +1081,77 @@
 
 
     <VerticalResizeImageTemplate>
-        <Name>scroll_gutter</Name>
-        <Width>16</Width>
-        <TopHeight>16</TopHeight>
-        <RepeatHeight>16</RepeatHeight>
-        <BottomHeight>16</BottomHeight>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Top>
-                <X>97</X>
-                <Y>114</Y>
-            </Top>
-            <Repeat>
-                <X>97</X>
-                <Y>114</Y>
-            </Repeat>
-            <Bottom>
-                <X>97</X>
-                <Y>114</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>chat_vscroll_gutter</Name>
-        <Width>16</Width>
-        <TopHeight>16</TopHeight>
-        <RepeatHeight>16</RepeatHeight>
-        <BottomHeight>16</BottomHeight>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Top>
-                <X>97</X>
-                <Y>114</Y>
-            </Top>
-            <Repeat>
-                <X>97</X>
-                <Y>114</Y>
-            </Repeat>
-            <Bottom>
-                <X>97</X>
-                <Y>114</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <VerticalResizeImageTemplate>
         <Name>scroll_gutter_no_gutter</Name>
         <Width>16</Width>
         <TopHeight>1</TopHeight>
         <RepeatHeight>16</RepeatHeight>
         <BottomHeight>1</BottomHeight>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Top>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Top>
             <Repeat>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Repeat>
             <Bottom>
-                <X>97</X>
-                <Y>114</Y>
+                <X>0</X>
+                <Y>146</Y>
             </Bottom>
         </Texture>
     </VerticalResizeImageTemplate>
 
 
     <FullResizeImageTemplate>
-        <Name>menu_background_noresize</Name>
-        <TopHeight>32</TopHeight>
-        <MiddleHeight>10</MiddleHeight>
-        <BottomHeight>32</BottomHeight>
-        <LeftWidth>32</LeftWidth>
-        <MiddleWidth>10</MiddleWidth>
-        <RightWidth>32</RightWidth>
-        <Texture>
-            <TextureName>frames_win</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>89</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>33</X>
-                <Y>89</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>44</X>
-                <Y>89</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>122</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>33</X>
-                <Y>122</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>44</X>
-                <Y>122</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>133</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>33</X>
-                <Y>133</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>44</X>
-                <Y>133</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>chat_int</Name>
-        <TopHeight>5</TopHeight>
-        <MiddleHeight>5</MiddleHeight>
-        <BottomHeight>5</BottomHeight>
-        <LeftWidth>5</LeftWidth>
-        <MiddleWidth>5</MiddleWidth>
-        <RightWidth>5</RightWidth>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <TopLeft>
-                <X>1</X>
-                <Y>1</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>25</X>
-                <Y>1</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>52</X>
-                <Y>1</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>1</X>
-                <Y>22</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>25</X>
-                <Y>20</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>52</X>
-                <Y>21</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>1</X>
-                <Y>105</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>27</X>
-                <Y>105</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>52</X>
-                <Y>105</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
         <Name>chat_entry</Name>
-        <TopHeight>3</TopHeight>
-        <MiddleHeight>3</MiddleHeight>
-        <BottomHeight>3</BottomHeight>
-        <LeftWidth>3</LeftWidth>
-        <MiddleWidth>3</MiddleWidth>
-        <RightWidth>3</RightWidth>
+        <TopHeight>6</TopHeight>
+        <MiddleHeight>50</MiddleHeight>
+        <BottomHeight>6</BottomHeight>
+        <LeftWidth>6</LeftWidth>
+        <MiddleWidth>50</MiddleWidth>
+        <RightWidth>6</RightWidth>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_frames</TextureName>
             <TopLeft>
-                <X>237</X>
-                <Y>10</Y>
+                <X>192</X>
+                <Y>64</Y>
             </TopLeft>
             <TopMiddle>
-                <X>240</X>
-                <Y>10</Y>
+                <X>198</X>
+                <Y>64</Y>
             </TopMiddle>
             <TopRight>
-                <X>244</X>
-                <Y>10</Y>
+                <X>248</X>
+                <Y>64</Y>
             </TopRight>
             <MiddleLeft>
-                <X>237</X>
-                <Y>14</Y>
+                <X>192</X>
+                <Y>70</Y>
             </MiddleLeft>
             <MiddleMiddle>
-                <X>241</X>
-                <Y>14</Y>
+                <X>198</X>
+                <Y>70</Y>
             </MiddleMiddle>
             <MiddleRight>
-                <X>244</X>
-                <Y>14</Y>
+                <X>248</X>
+                <Y>70</Y>
             </MiddleRight>
             <BottomLeft>
-                <X>237</X>
-                <Y>17</Y>
+                <X>192</X>
+                <Y>120</Y>
             </BottomLeft>
             <BottomMiddle>
-                <X>241</X>
-                <Y>17</Y>
+                <X>198</X>
+                <Y>120</Y>
             </BottomMiddle>
             <BottomRight>
-                <X>244</X>
-                <Y>17</Y>
+                <X>248</X>
+                <Y>120</Y>
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>inner_frame</Name>
-        <TopHeight>8</TopHeight>
-        <MiddleHeight>4</MiddleHeight>
-        <BottomHeight>8</BottomHeight>
-        <LeftWidth>16</LeftWidth>
-        <MiddleWidth>4</MiddleWidth>
-        <RightWidth>16</RightWidth>
-        <Texture>
-            <TextureName>frames_win</TextureName>
-            <TopLeft>
-                <X>76</X>
-                <Y>89</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>93</X>
-                <Y>89</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>98</X>
-                <Y>89</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>76</X>
-                <Y>98</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>93</X>
-                <Y>98</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>98</X>
-                <Y>98</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>76</X>
-                <Y>103</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>93</X>
-                <Y>103</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>98</X>
-                <Y>103</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>selection_box</Name>
-        <TopHeight>5</TopHeight>
-        <MiddleHeight>5</MiddleHeight>
-        <BottomHeight>5</BottomHeight>
-        <LeftWidth>5</LeftWidth>
-        <MiddleWidth>5</MiddleWidth>
-        <RightWidth>5</RightWidth>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <TopLeft>
-                <X>1</X>
-                <Y>56</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>25</X>
-                <Y>56</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>52</X>
-                <Y>56</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>1</X>
-                <Y>80</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>25</X>
-                <Y>80</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>52</X>
-                <Y>80</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>1</X>
-                <Y>105</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>20</X>
-                <Y>105</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>52</X>
-                <Y>105</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>normal_bg</Name>
-        <TopHeight>40</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>20</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>0</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>41</X>
-                <Y>0</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>82</X>
-                <Y>0</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>41</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>82</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>143</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>41</X>
-                <Y>143</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>82</X>
-                <Y>143</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <VerticalScrollbarTemplate>
-        <Name>generic_vscroll</Name>
-        <UpButtonTemplate>scroll_up</UpButtonTemplate>
-        <DownButtonTemplate>scroll_down</DownButtonTemplate>
-        <ThumbVResizeTemplate>scroll_thumb</ThumbVResizeTemplate>
-        <GutterVResizeTemplate>scroll_gutter</GutterVResizeTemplate>
-        <Width>16</Width>
-        <UpButtonOffset>
-            <X>0</X>
-            <Y>6</Y>
-        </UpButtonOffset>
-        <DownButtonOffset>
-            <X>0</X>
-            <Y>6</Y>
-        </DownButtonOffset>
-        <ThumbOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ThumbOffset>
-        <ActiveZoneOffset>
-            <X>50</X>
-            <Y>50</Y>
-        </ActiveZoneOffset>
-    </VerticalScrollbarTemplate>
 
 
     <VerticalScrollbarTemplate>
@@ -1679,104 +1178,6 @@
             <Y>50</Y>
         </ActiveZoneOffset>
     </VerticalScrollbarTemplate>
-
-
-    <VerticalScrollbarTemplate>
-        <Name>chat_vscroll</Name>
-        <UpButtonTemplate>chat_vscroll_up</UpButtonTemplate>
-        <DownButtonTemplate>chat_vscroll_down</DownButtonTemplate>
-        <ThumbVResizeTemplate>chat_vscroll_thumb</ThumbVResizeTemplate>
-        <GutterVResizeTemplate>chat_vscroll_gutter</GutterVResizeTemplate>
-        <Width>16</Width>
-        <UpButtonOffset>
-            <X>0</X>
-            <Y>6</Y>
-        </UpButtonOffset>
-        <DownButtonOffset>
-            <X>0</X>
-            <Y>6</Y>
-        </DownButtonOffset>
-        <ThumbOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ThumbOffset>
-        <ActiveZoneOffset>
-            <X>50</X>
-            <Y>50</Y>
-        </ActiveZoneOffset>
-    </VerticalScrollbarTemplate>
-
-
-    <MenuTemplate>
-        <Name>generic_menu</Name>
-        <Width>72</Width>
-        <Height>16</Height>
-        <LabelLength>128</LabelLength>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-        </Font>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Normal>
-                <X>3</X>
-                <Y>46</Y>
-            </Normal>
-            <Highlit>
-                <X>79</X>
-                <Y>46</Y>
-            </Highlit>
-        </Texture>
-        <ScrollbarTemplate>chat_vscroll</ScrollbarTemplate>
-        <MaxVisibleItems>15</MaxVisibleItems>
-    </MenuTemplate>
-
-
-    <MenuTemplate>
-        <Name>generic_menu_scroll</Name>
-        <Width>120</Width>
-        <Height>20</Height>
-        <LabelLength>128</LabelLength>
-        <Font>
-            <Name>TokaSmallBold</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-        </Font>
-        <Texture>
-            <TextureName>page3</TextureName>
-            <Normal>
-                <X>39</X>
-                <Y>108</Y>
-            </Normal>
-            <Highlit>
-                <X>39</X>
-                <Y>87</Y>
-            </Highlit>
-        </Texture>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <MaxVisibleItems>15</MaxVisibleItems>
-    </MenuTemplate>
 
 
     <ComboBoxTemplate>
@@ -2033,236 +1434,6 @@
     </ListBoxTemplate>
 
 
-    <ListBoxTemplate>
-        <Name>listbox_bg_nw_white_font</Name>
-        <LinePadding>4</LinePadding>
-        <CellPadding>2</CellPadding>
-        <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
-        <Sorting>false</Sorting>
-        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
-        <IconTemplate>plain_icon_small</IconTemplate>
-        <TextFont>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
-                <A>255</A>
-            </ColorGreyed>
-            <TextTopOffset>0</TextTopOffset>
-            <TextBottomOffset>0</TextBottomOffset>
-            <TextLeftOffset>5</TextLeftOffset>
-            <TextRightOffset>0</TextRightOffset>
-            <LineOffset>0</LineOffset>
-        </TextFont>
-            <IconSize>
-                <X>16</X>
-                <Y>16</Y>
-            </IconSize>
-    </ListBoxTemplate>
-
-
-    <ListBoxTemplate>
-        <Name>listbox_bg_nw_font</Name>
-        <LinePadding>4</LinePadding>
-        <CellPadding>2</CellPadding>
-        <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
-        <Sorting>false</Sorting>
-        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
-        <IconTemplate>plain_icon_small</IconTemplate>
-        <TextFont>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
-                <A>255</A>
-            </ColorGreyed>
-            <TextTopOffset>0</TextTopOffset>
-            <TextBottomOffset>0</TextBottomOffset>
-            <TextLeftOffset>5</TextLeftOffset>
-            <TextRightOffset>0</TextRightOffset>
-            <LineOffset>0</LineOffset>
-        </TextFont>
-            <IconSize>
-                <X>16</X>
-                <Y>16</Y>
-            </IconSize>
-    </ListBoxTemplate>
-
-
-    <ListBoxTemplate>
-        <Name>listbox_bg_sm_bright</Name>
-        <LinePadding>6</LinePadding>
-        <CellPadding>3</CellPadding>
-        <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
-        <Sorting>false</Sorting>
-        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
-        <IconTemplate>plain_icon_small</IconTemplate>
-        <TextFont>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
-                <A>255</A>
-            </ColorGreyed>
-            <TextTopOffset>0</TextTopOffset>
-            <TextBottomOffset>0</TextBottomOffset>
-            <TextLeftOffset>4</TextLeftOffset>
-            <TextRightOffset>0</TextRightOffset>
-            <LineOffset>2</LineOffset>
-        </TextFont>
-            <IconSize>
-                <X>16</X>
-                <Y>16</Y>
-            </IconSize>
-    </ListBoxTemplate>
-
-
-    <ListBoxTemplate>
-        <Name>listbox_bg_sm_font</Name>
-        <LinePadding>4</LinePadding>
-        <CellPadding>10</CellPadding>
-        <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
-        <Sorting>false</Sorting>
-        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
-        <IconTemplate>plain_icon_small</IconTemplate>
-        <TextFont>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
-                <A>255</A>
-            </ColorGreyed>
-            <TextTopOffset>0</TextTopOffset>
-            <TextBottomOffset>0</TextBottomOffset>
-            <TextLeftOffset>0</TextLeftOffset>
-            <TextRightOffset>0</TextRightOffset>
-            <LineOffset>0</LineOffset>
-        </TextFont>
-            <IconSize>
-                <X>16</X>
-                <Y>16</Y>
-            </IconSize>
-    </ListBoxTemplate>
-
-
-    <ListBoxTemplate>
-        <Name>listbox_bg_icons</Name>
-        <LinePadding>4</LinePadding>
-        <CellPadding>2</CellPadding>
-        <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>2</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>2</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>-3</ScrollbarRightOffset>
-        <Sorting>false</Sorting>
-        <BackgroundTemplate>dlg_interior_large</BackgroundTemplate>
-        <IconTemplate>plain_icon_small</IconTemplate>
-        <TextFont>
-            <Name>TokaLarge</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
-                <A>255</A>
-            </ColorGreyed>
-            <TextTopOffset>0</TextTopOffset>
-            <TextBottomOffset>0</TextBottomOffset>
-            <TextLeftOffset>5</TextLeftOffset>
-            <TextRightOffset>0</TextRightOffset>
-            <LineOffset>0</LineOffset>
-        </TextFont>
-            <IconSize>
-                <X>16</X>
-                <Y>16</Y>
-            </IconSize>
-    </ListBoxTemplate>
-
-
     <TextAreaTemplate>
         <Name>generic_textarea</Name>
         <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
@@ -2287,41 +1458,6 @@
                 <G>229</G>
                 <B>229</B>
                 <A>229</A>
-            </ColorNormal>
-            <ColorActive>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorActive>
-        </Font>
-    </TextAreaTemplate>
-
-
-    <TextAreaTemplate>
-        <Name>generic_textarea_nobg</Name>
-        <BackgroundTemplate>none</BackgroundTemplate>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <LinePadding>0</LinePadding>
-        <TextOffset>
-            <X>10</X>
-            <Y>5</Y>
-        </TextOffset>
-        <ScrollbarOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ScrollbarOffset>
-        <ScrollbarSizeOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ScrollbarSizeOffset>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>208</R>
-                <G>228</G>
-                <B>229</B>
-                <A>255</A>
             </ColorNormal>
             <ColorActive>
                 <R>226</R>
@@ -2436,20 +1572,6 @@
             <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>mini_group_power</Name>
-        <TextureName>page3</TextureName>
-        <TextureStart>
-            <X>199</X>
-            <Y>97</Y>
-        </TextureStart>
-        <Width>8</Width>
-        <Height>8</Height>
-        <MaxLevels>5</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
 
 
     <IconTemplate>
@@ -2844,30 +1966,6 @@
     </TabsTemplate>
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>listbox_header</Name>
-        <Height>16</Height>
-        <LeftWidth>3</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>3</RightWidth>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Left>
-                <X>211</X>
-                <Y>152</Y>
-            </Left>
-            <Repeat>
-                <X>213</X>
-                <Y>152</Y>
-            </Repeat>
-            <Right>
-                <X>224</X>
-                <Y>152</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <HorizontalResizeButtonTemplate>
         <Name>listbox_hrbutton</Name>
         <Height>16</Height>
@@ -2904,102 +2002,6 @@
         <PressedHighlit>listbox_header</PressedHighlit>
         <Disabled>listbox_header</Disabled>
 </HorizontalResizeButtonTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>generic_hr_image_normal</Name>
-        <Height>17</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>10</RepeatWidth>
-        <RightWidth>9</RightWidth>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>10</X>
-                <Y>0</Y>
-            </Repeat>
-            <Right>
-                <X>53</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>generic_hr_image_pressed</Name>
-        <Height>17</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>10</RepeatWidth>
-        <RightWidth>9</RightWidth>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Left>
-                <X>134</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>143</X>
-                <Y>0</Y>
-            </Repeat>
-            <Right>
-                <X>187</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>generic_hr_image_normalhighlight</Name>
-        <Height>17</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>10</RepeatWidth>
-        <RightWidth>9</RightWidth>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Left>
-                <X>66</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>76</X>
-                <Y>0</Y>
-            </Repeat>
-            <Right>
-                <X>119</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>generic_hr_image_disabled</Name>
-        <Height>17</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>10</RepeatWidth>
-        <RightWidth>9</RightWidth>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>10</X>
-                <Y>0</Y>
-            </Repeat>
-            <Right>
-                <X>53</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <HorizontalResizeButtonTemplate>
@@ -3140,176 +2142,12 @@
 </HorizontalResizeButtonTemplate>
 
 
-    <ButtonTemplate>
-        <Name>button_nobg</Name>
-        <Size>
-            <X>32</X>
-            <Y>32</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>128</R>
-                <G>128</G>
-                <B>128</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Normal>
-                <X>72</X>
-                <Y>208</Y>
-            </Normal>
-            <Pressed>
-                <X>72</X>
-                <Y>208</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>107</X>
-                <Y>208</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>107</X>
-                <Y>208</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>72</X>
-                <Y>208</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
-    <ButtonTemplate>
-        <Name>button_tab</Name>
-        <Size>
-            <X>62</X>
-            <Y>18</Y>
-        </Size>
-        <Font>
-            <Name>TokaLarge</Name>
-            <ColorNormal>
-                <R>208</R>
-                <G>228</G>
-                <B>229</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>0</Y>
-            </Normal>
-            <Pressed>
-                <X>134</X>
-                <Y>0</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>66</X>
-                <Y>0</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>134</X>
-                <Y>0</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>0</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
     <HorizontalSliderTemplate>
         <Name>generic_horizontal_slider</Name>
-        <ImageAreaTemplate>hslider_indicator</ImageAreaTemplate>
-        <BackgroundHResizeTemplate>hslider</BackgroundHResizeTemplate>
-        <Height>16</Height>
+        <ImageAreaTemplate>tokazerk_hslider_knob</ImageAreaTemplate>
+        <BackgroundHResizeTemplate>tokazerk_hslider_track</BackgroundHResizeTemplate>
+        <Height>13</Height>
     </HorizontalSliderTemplate>
-
-
-    <VerticalSliderTemplate>
-        <Name>generic_vertical_slider</Name>
-        <ImageAreaTemplate>vslider_indicator</ImageAreaTemplate>
-        <BackgroundVResizeTemplate>vslider</BackgroundVResizeTemplate>
-        <Width>16</Width>
-    </VerticalSliderTemplate>
-
-
-    <VerticalResizeImageTemplate>
-        <Name>Vslider</Name>
-        <Width>16</Width>
-        <TopHeight>10</TopHeight>
-        <RepeatHeight>7</RepeatHeight>
-        <BottomHeight>10</BottomHeight>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Top>
-                <X>40</X>
-                <Y>117</Y>
-            </Top>
-            <Repeat>
-                <X>97</X>
-                <Y>118</Y>
-            </Repeat>
-            <Bottom>
-                <X>59</X>
-                <Y>117</Y>
-            </Bottom>
-        </Texture>
-    </VerticalResizeImageTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>Vslider_indicator</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>16</X>
-            <Y>13</Y>
-        </Size>
-        <TopLeft>
-            <X>78</X>
-            <Y>116</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
 
 
     <HorizontalResizeButtonTemplate>
@@ -3394,70 +2232,6 @@
                 <Y>16</Y>
             </IconSize>
     </ListBoxTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>red_back_thick</Name>
-        <Height>13</Height>
-        <LeftWidth>1</LeftWidth>
-        <RepeatWidth>12</RepeatWidth>
-        <RightWidth>1</RightWidth>
-        <Texture>
-            <TextureName>page4</TextureName>
-            <Left>
-                <X>2</X>
-                <Y>169</Y>
-            </Left>
-            <Repeat>
-                <X>64</X>
-                <Y>169</Y>
-            </Repeat>
-            <Right>
-                <X>78</X>
-                <Y>169</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>red_status_thick</Name>
-        <ForegroundHResizeTemplate>red_full_thick</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>red_back_thick</BackgroundHResizeTemplate>
-        <Height>13</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>endcap_thick_right</Name>
-        <TextureName>page4</TextureName>
-        <Size>
-            <X>4</X>
-            <Y>12</Y>
-        </Size>
-        <TopLeft>
-            <X>86</X>
-            <Y>134</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>endcap_thick_left</Name>
-        <TextureName>page4</TextureName>
-        <Size>
-            <X>4</X>
-            <Y>12</Y>
-        </Size>
-        <TopLeft>
-            <X>81</X>
-            <Y>134</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
@@ -3581,163 +2355,45 @@
         <MiddleWidth>1</MiddleWidth>
         <RightWidth>1</RightWidth>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <TopLeft>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </TopLeft>
             <TopMiddle>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </TopMiddle>
             <TopRight>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </TopRight>
             <MiddleLeft>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </MiddleLeft>
             <MiddleMiddle>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </MiddleMiddle>
             <MiddleRight>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </MiddleRight>
             <BottomLeft>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </BottomLeft>
             <BottomMiddle>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </BottomMiddle>
             <BottomRight>
-                <X>200</X>
-                <Y>80</Y>
+                <X>4</X>
+                <Y>150</Y>
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>dialog_inset</Name>
-        <Height>16</Height>
-        <LeftWidth>3</LeftWidth>
-        <RepeatWidth>3</RepeatWidth>
-        <RightWidth>3</RightWidth>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Left>
-                <X>211</X>
-                <Y>152</Y>
-            </Left>
-            <Repeat>
-                <X>218</X>
-                <Y>152</Y>
-            </Repeat>
-            <Right>
-                <X>224</X>
-                <Y>152</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>stats_attributes</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>28</X>
-            <Y>28</Y>
-        </Size>
-        <TopLeft>
-            <X>39</X>
-            <Y>175</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>stats_combat</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>28</X>
-            <Y>28</Y>
-        </Size>
-        <TopLeft>
-            <X>144</X>
-            <Y>175</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>stats_group</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>28</X>
-            <Y>28</Y>
-        </Size>
-        <TopLeft>
-            <X>214</X>
-            <Y>175</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>stats_spells</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>28</X>
-            <Y>28</Y>
-        </Size>
-        <TopLeft>
-            <X>179</X>
-            <Y>175</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>hslider_indicator</Name>
-        <TextureName>uielements</TextureName>
-        <Size>
-            <X>16</X>
-            <Y>16</Y>
-        </Size>
-        <TopLeft>
-            <X>230</X>
-            <Y>114</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>hslider</Name>
-        <Height>16</Height>
-        <LeftWidth>16</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>16</RightWidth>
-        <Texture>
-            <TextureName>uielements</TextureName>
-            <Left>
-                <X>2</X>
-                <Y>114</Y>
-            </Left>
-            <Repeat>
-                <X>97</X>
-                <Y>114</Y>
-            </Repeat>
-            <Right>
-                <X>21</X>
-                <Y>114</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <IconSetTemplate>
@@ -3748,142 +2404,58 @@
     </IconSetTemplate>
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_target_bigbluefg</Name>
-        <Height>17</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>183</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>194</X>
-                <Y>71</Y>
-            </Left>
-            <Repeat>
-                <X>3</X>
-                <Y>3</Y>
-            </Repeat>
-            <Right>
-                <X>194</X>
-                <Y>71</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_xp_line_greybg</Name>
-        <Height>4</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>379</X>
-                <Y>1</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_xp_line_bluefg</Name>
-        <Height>4</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>383</X>
-                <Y>5</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>b_xp_line_blue</Name>
-        <ForegroundHResizeTemplate>b_xp_line_bluefg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>b_xp_line_greybg</BackgroundHResizeTemplate>
-        <Height>4</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <ImageAreaTemplate>
         <Name>realm_symbol_alb</Name>
-        <TextureName>realm_symbols</TextureName>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>28</X>
             <Y>28</Y>
         </Size>
         <TopLeft>
-            <X>172</X>
-            <Y>5</Y>
+            <X>5</X>
+            <Y>199</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>realm_symbol_hib</Name>
-        <TextureName>realm_symbols</TextureName>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>28</X>
             <Y>28</Y>
         </Size>
         <TopLeft>
-            <X>133</X>
-            <Y>5</Y>
+            <X>84</X>
+            <Y>199</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>realm_symbol_mid</Name>
-        <TextureName>realm_symbols</TextureName>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>28</X>
             <Y>28</Y>
         </Size>
         <TopLeft>
-            <X>210</X>
-            <Y>5</Y>
+            <X>45</X>
+            <Y>199</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
         <Name>realm_symbol_ev</Name>
-        <TextureName>realm_symbols</TextureName>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>29</X>
             <Y>28</Y>
         </Size>
         <TopLeft>
-            <X>9</X>
-            <Y>129</Y>
+            <X>200</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
@@ -3931,26 +2503,26 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>realm_symbols</TextureName>
+            <TextureName>tokazerk_realms</TextureName>
             <Normal>
-                <X>167</X>
-                <Y>38</Y>
+                <X>120</X>
+                <Y>194</Y>
             </Normal>
             <Pressed>
-                <X>129</X>
-                <Y>38</Y>
+                <X>200</X>
+                <Y>194</Y>
             </Pressed>
             <NormalHighlit>
-                <X>129</X>
-                <Y>38</Y>
+                <X>160</X>
+                <Y>194</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>129</X>
-                <Y>38</Y>
+                <X>200</X>
+                <Y>194</Y>
             </PressedHighlit>
             <Disabled>
-                <X>167</X>
-                <Y>38</Y>
+                <X>120</X>
+                <Y>194</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
@@ -3998,133 +2570,6 @@
     </StatusIconTemplate>
 
 
-    <CheckBoxTemplate>
-        <Name>chat_tab</Name>
-        <Size>
-            <X>72</X>
-            <Y>16</Y>
-        </Size>
-        <Font>
-            <Name>mini7</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>192</R>
-                <G>192</G>
-                <B>192</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-            <TextOffset>
-                <X>2</X>
-                <Y>2</Y>
-            </TextOffset>
-            <TextAlignment>
-                <TopLeft>true</TopLeft>
-            </TextAlignment>
-            <ChangeFontColor>false</ChangeFontColor>
-        </Font>
-        <Texture>
-            <TextureName>knapp</TextureName>
-            <Normal>
-                <X>3</X>
-                <Y>46</Y>
-            </Normal>
-            <Pressed>
-                <X>155</X>
-                <Y>46</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>155</X>
-                <Y>46</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>79</X>
-                <Y>46</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>3</X>
-                <Y>46</Y>
-            </Disabled>
-        </Texture>
-    </CheckBoxTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_target_smallbluebg</Name>
-        <Height>13</Height>
-        <LeftWidth>3</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>3</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>189</X>
-                <Y>109</Y>
-            </Left>
-            <Repeat>
-                <X>304</X>
-                <Y>109</Y>
-            </Repeat>
-            <Right>
-                <X>377</X>
-                <Y>109</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_target_smallbluefg</Name>
-        <Height>9</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>194</X>
-                <Y>71</Y>
-            </Left>
-            <Repeat>
-                <X>297</X>
-                <Y>95</Y>
-            </Repeat>
-            <Right>
-                <X>194</X>
-                <Y>71</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>b_bar_target_smallblue</Name>
-        <ForegroundHResizeTemplate>b_bar_target_smallbluefg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>b_bar_target_smallbluebg</BackgroundHResizeTemplate>
-        <Height>13</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
     <FullResizeImageTemplate>
         <Name>dlg_background_vaultdrop</Name>
         <TopHeight>0</TopHeight>
@@ -4134,261 +2579,45 @@
         <MiddleWidth>1</MiddleWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>uielements</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <TopLeft>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </TopLeft>
             <TopMiddle>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </TopMiddle>
             <TopRight>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </TopRight>
             <MiddleLeft>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </MiddleLeft>
             <MiddleMiddle>
-                <X>175</X>
-                <Y>207</Y>
+                <X>120</X>
+                <Y>146</Y>
             </MiddleMiddle>
             <MiddleRight>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </MiddleRight>
             <BottomLeft>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </BottomLeft>
             <BottomMiddle>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </BottomMiddle>
             <BottomRight>
-                <X>0</X>
-                <Y>0</Y>
+                <X>4</X>
+                <Y>150</Y>
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_target_bigblue2bg</Name>
-        <Height>21</Height>
-        <LeftWidth>3</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>3</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>1</X>
-                <Y>23</Y>
-            </Left>
-            <Repeat>
-                <X>50</X>
-                <Y>23</Y>
-            </Repeat>
-            <Right>
-                <X>185</X>
-                <Y>23</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>b_bar_target_bigblue2</Name>
-        <ForegroundHResizeTemplate>b_bar_target_bigbluefg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>b_bar_target_bigblue2bg</BackgroundHResizeTemplate>
-        <Height>21</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_xp3_greyfg</Name>
-        <Height>7</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>437</X>
-                <Y>43</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_xp3_greybg</Name>
-        <Height>11</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>429</X>
-                <Y>41</Y>
-            </Left>
-            <Repeat>
-                <X>431</X>
-                <Y>41</Y>
-            </Repeat>
-            <Right>
-                <X>432</X>
-                <Y>41</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>b_bar_xp3_grey</Name>
-        <ForegroundHResizeTemplate>b_bar_xp3_greyfg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>b_bar_xp3_greybg</BackgroundHResizeTemplate>
-        <Height>11</Height>
-        <ForegroundOffset>
-            <X>2</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_xp2_bluebg</Name>
-        <Height>7</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>11</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>469</X>
-                <Y>93</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_xp2_bluefg</Name>
-        <Height>7</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>11</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>485</X>
-                <Y>93</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>b_bar_xp2_blue</Name>
-        <ForegroundHResizeTemplate>b_bar_xp2_bluefg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>b_bar_xp2_bluebg</BackgroundHResizeTemplate>
-        <Height>7</Height>
-        <ForegroundOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_xp4_greybg</Name>
-        <Height>7</Height>
-        <LeftWidth>2</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>2</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>429</X>
-                <Y>32</Y>
-            </Left>
-            <Repeat>
-                <X>431</X>
-                <Y>32</Y>
-            </Repeat>
-            <Right>
-                <X>432</X>
-                <Y>32</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>b_bar_xp4_greyfg</Name>
-        <Height>3</Height>
-        <LeftWidth>0</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>floatingimages</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>0</Y>
-            </Left>
-            <Repeat>
-                <X>437</X>
-                <Y>34</Y>
-            </Repeat>
-            <Right>
-                <X>0</X>
-                <Y>0</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <StatusBarTemplate>
-        <Name>b_bar_xp4_grey</Name>
-        <ForegroundHResizeTemplate>b_bar_xp4_greyfg</ForegroundHResizeTemplate>
-        <BackgroundHResizeTemplate>b_bar_xp4_greybg</BackgroundHResizeTemplate>
-        <Height>7</Height>
-        <ForegroundOffset>
-            <X>2</X>
-            <Y>2</Y>
-        </ForegroundOffset>
-    </StatusBarTemplate>
 
 
     <MenuTemplate>
@@ -4557,52 +2786,6 @@
     </ButtonTemplate>
 
 
-    <HorizontalSliderTemplate>
-        <Name>toka_hslider_normal</Name>
-        <ImageAreaTemplate>toka_hslider_gutter</ImageAreaTemplate>
-        <BackgroundHResizeTemplate>toka_hslider_buttons</BackgroundHResizeTemplate>
-        <Height>13</Height>
-    </HorizontalSliderTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>toka_hslider_buttons</Name>
-        <Height>15</Height>
-        <LeftWidth>15</LeftWidth>
-        <RepeatWidth>1</RepeatWidth>
-        <RightWidth>15</RightWidth>
-        <Texture>
-            <TextureName>toka_texture</TextureName>
-            <Left>
-                <X>837</X>
-                <Y>894</Y>
-            </Left>
-            <Repeat>
-                <X>773</X>
-                <Y>966</Y>
-            </Repeat>
-            <Right>
-                <X>881</X>
-                <Y>894</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>toka_hslider_gutter</Name>
-        <TextureName>toka_texture</TextureName>
-        <Size>
-            <X>18</X>
-            <Y>15</Y>
-        </Size>
-        <TopLeft>
-            <X>920</X>
-            <Y>936</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
     <ButtonTemplate>
         <Name>color_highlight_button</Name>
         <Size>
@@ -4637,650 +2820,76 @@
             </ColorDisabled>
         </Font>
         <Texture>
-            <TextureName>frames_win</TextureName>
+            <TextureName>tokazerk_parts</TextureName>
             <Normal>
-                <X>110</X>
-                <Y>142</Y>
+                <X>80</X>
+                <Y>146</Y>
             </Normal>
             <Pressed>
-                <X>110</X>
-                <Y>142</Y>
+                <X>80</X>
+                <Y>146</Y>
             </Pressed>
             <NormalHighlit>
-                <X>92</X>
-                <Y>142</Y>
+                <X>100</X>
+                <Y>146</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>92</X>
-                <Y>142</Y>
+                <X>100</X>
+                <Y>146</Y>
             </PressedHighlit>
             <Disabled>
-                <X>0</X>
-                <Y>0</Y>
+                <X>80</X>
+                <Y>146</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>dialog_inset</Name>
-        <Height>15</Height>
-        <LeftWidth>10</LeftWidth>
-        <RepeatWidth>20</RepeatWidth>
-        <RightWidth>10</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <Left>
-                <X>117</X>
-                <Y>240</Y>
-            </Left>
-            <Repeat>
-                <X>128</X>
-                <Y>240</Y>
-            </Repeat>
-            <Right>
-                <X>149</X>
-                <Y>240</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_background_resize</Name>
-        <TopHeight>40</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>40</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>124</X>
-                <Y>0</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>165</X>
-                <Y>0</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>206</X>
-                <Y>0</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>124</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>165</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>206</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>124</X>
-                <Y>164</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>165</X>
-                <Y>164</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>206</X>
-                <Y>164</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_background_noresize</Name>
-        <TopHeight>40</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>40</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>124</X>
-                <Y>0</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>165</X>
-                <Y>0</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>206</X>
-                <Y>0</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>124</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>165</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>206</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>124</X>
-                <Y>123</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>165</X>
-                <Y>123</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>206</X>
-                <Y>123</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>menu_background_noresize</Name>
-        <TopHeight>32</TopHeight>
-        <MiddleHeight>10</MiddleHeight>
-        <BottomHeight>32</BottomHeight>
-        <LeftWidth>32</LeftWidth>
-        <MiddleWidth>10</MiddleWidth>
-        <RightWidth>32</RightWidth>
-        <Texture>
-            <TextureName>frames_win</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>89</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>33</X>
-                <Y>89</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>44</X>
-                <Y>89</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>122</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>33</X>
-                <Y>122</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>44</X>
-                <Y>122</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>133</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>33</X>
-                <Y>133</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>44</X>
-                <Y>133</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
     <FullResizeImageTemplate>
         <Name>dlg_lg_title_noresize</Name>
-        <TopHeight>40</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>40</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
+        <TopHeight>6</TopHeight>
+        <MiddleHeight>50</MiddleHeight>
+        <BottomHeight>6</BottomHeight>
+        <LeftWidth>6</LeftWidth>
+        <MiddleWidth>50</MiddleWidth>
+        <RightWidth>6</RightWidth>
         <Texture>
-            <TextureName>page1</TextureName>
+            <TextureName>tokazerk_frames</TextureName>
             <TopLeft>
                 <X>0</X>
                 <Y>0</Y>
             </TopLeft>
             <TopMiddle>
-                <X>41</X>
+                <X>6</X>
                 <Y>0</Y>
             </TopMiddle>
             <TopRight>
-                <X>82</X>
+                <X>56</X>
                 <Y>0</Y>
             </TopRight>
             <MiddleLeft>
                 <X>0</X>
-                <Y>82</Y>
+                <Y>6</Y>
             </MiddleLeft>
             <MiddleMiddle>
-                <X>41</X>
-                <Y>82</Y>
+                <X>6</X>
+                <Y>6</Y>
             </MiddleMiddle>
             <MiddleRight>
-                <X>82</X>
-                <Y>82</Y>
+                <X>56</X>
+                <Y>6</Y>
             </MiddleRight>
             <BottomLeft>
                 <X>0</X>
-                <Y>123</Y>
+                <Y>56</Y>
             </BottomLeft>
             <BottomMiddle>
-                <X>41</X>
-                <Y>123</Y>
+                <X>6</X>
+                <Y>56</Y>
             </BottomMiddle>
             <BottomRight>
-                <X>82</X>
-                <Y>123</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_lg_notitle_noresize</Name>
-        <TopHeight>40</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>40</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>41</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>41</X>
-                <Y>41</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>82</X>
-                <Y>41</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>41</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>82</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>123</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>41</X>
-                <Y>123</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>82</X>
-                <Y>123</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_sm_title</Name>
-        <TopHeight>20</TopHeight>
-        <MiddleHeight>10</MiddleHeight>
-        <BottomHeight>20</BottomHeight>
-        <LeftWidth>20</LeftWidth>
-        <MiddleWidth>10</MiddleWidth>
-        <RightWidth>20</RightWidth>
-        <Texture>
-            <TextureName>page3</TextureName>
-            <TopLeft>
-                <X>1</X>
-                <Y>193</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>22</X>
-                <Y>193</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>33</X>
-                <Y>193</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>1</X>
-                <Y>214</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>22</X>
-                <Y>214</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>33</X>
-                <Y>214</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>1</X>
-                <Y>236</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>22</X>
-                <Y>236</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>33</X>
-                <Y>236</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_sm_title_noresize</Name>
-        <TopHeight>20</TopHeight>
-        <MiddleHeight>10</MiddleHeight>
-        <BottomHeight>10</BottomHeight>
-        <LeftWidth>20</LeftWidth>
-        <MiddleWidth>10</MiddleWidth>
-        <RightWidth>20</RightWidth>
-        <Texture>
-            <TextureName>page3</TextureName>
-            <TopLeft>
-                <X>1</X>
-                <Y>193</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>22</X>
-                <Y>193</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>33</X>
-                <Y>193</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>1</X>
-                <Y>214</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>22</X>
-                <Y>214</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>33</X>
-                <Y>214</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>1</X>
-                <Y>225</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>22</X>
-                <Y>225</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>33</X>
-                <Y>225</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_interior_large</Name>
-        <TopHeight>40</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>40</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>41</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>41</X>
-                <Y>41</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>82</X>
-                <Y>41</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>41</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>82</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>123</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>41</X>
-                <Y>123</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>82</X>
-                <Y>123</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_interior_small</Name>
-        <TopHeight>24</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>24</BottomHeight>
-        <LeftWidth>40</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>40</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>41</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>41</X>
-                <Y>41</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>82</X>
-                <Y>41</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>41</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>82</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>139</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>41</X>
-                <Y>139</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>82</X>
-                <Y>139</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>inner_frame</Name>
-        <TopHeight>8</TopHeight>
-        <MiddleHeight>4</MiddleHeight>
-        <BottomHeight>8</BottomHeight>
-        <LeftWidth>16</LeftWidth>
-        <MiddleWidth>4</MiddleWidth>
-        <RightWidth>16</RightWidth>
-        <Texture>
-            <TextureName>frames_win</TextureName>
-            <TopLeft>
-                <X>76</X>
-                <Y>89</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>93</X>
-                <Y>89</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>98</X>
-                <Y>89</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>76</X>
-                <Y>98</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>93</X>
-                <Y>98</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>98</X>
-                <Y>98</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>76</X>
-                <Y>103</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>93</X>
-                <Y>103</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>98</X>
-                <Y>103</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>selection_box</Name>
-        <TopHeight>8</TopHeight>
-        <MiddleHeight>20</MiddleHeight>
-        <BottomHeight>8</BottomHeight>
-        <LeftWidth>8</LeftWidth>
-        <MiddleWidth>20</MiddleWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>page3</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>89</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>9</X>
-                <Y>89</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>30</X>
-                <Y>89</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>98</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>9</X>
-                <Y>98</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>30</X>
-                <Y>98</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>119</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>9</X>
-                <Y>119</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>30</X>
-                <Y>119</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>dlg_sm_notitle</Name>
-        <TopHeight>5</TopHeight>
-        <MiddleHeight>6</MiddleHeight>
-        <BottomHeight>5</BottomHeight>
-        <LeftWidth>35</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>35</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>5</X>
-                <Y>164</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>41</X>
-                <Y>164</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>82</X>
-                <Y>164</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>5</X>
-                <Y>170</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>41</X>
-                <Y>170</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>82</X>
-                <Y>170</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>5</X>
-                <Y>177</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>41</X>
-                <Y>177</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>82</X>
-                <Y>177</Y>
+                <X>56</X>
+                <Y>56</Y>
             </BottomRight>
         </Texture>
     </FullResizeImageTemplate>
@@ -5310,41 +2919,6 @@
             <Y>50</Y>
         </ActiveZoneOffset>
     </VerticalScrollbarTemplate>
-
-
-    <TextAreaTemplate>
-        <Name>generic_textarea_sm</Name>
-        <BackgroundTemplate>dlg_interior_small</BackgroundTemplate>
-        <ScrollbarTemplate>generic_vscroll</ScrollbarTemplate>
-        <LinePadding>0</LinePadding>
-        <TextOffset>
-            <X>10</X>
-            <Y>4</Y>
-        </TextOffset>
-        <ScrollbarOffset>
-            <X>3</X>
-            <Y>2</Y>
-        </ScrollbarOffset>
-        <ScrollbarSizeOffset>
-            <X>0</X>
-            <Y>-4</Y>
-        </ScrollbarSizeOffset>
-        <Font>
-            <Name>TokaSmallBold</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorActive>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorActive>
-        </Font>
-    </TextAreaTemplate>
 
 
     <ImageAreaTemplate>
@@ -5403,20 +2977,6 @@
     </ImageAreaTemplate>
 
 
-    <StatusIconTemplate>
-        <Name>mini_group_power</Name>
-        <TextureName>page3</TextureName>
-        <TextureStart>
-            <X>199</X>
-            <Y>97</Y>
-        </TextureStart>
-        <Width>8</Width>
-        <Height>8</Height>
-        <MaxLevels>5</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
-
-
     <IconTemplate>
         <Name>plain_icon_large</Name>
         <Size>
@@ -5449,78 +3009,6 @@
         </FontColor>
         <IconSize>0</IconSize>
     </IconTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>hr_image_normal</Name>
-        <Height>20</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>6</RepeatWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <Left>
-                <X>25</X>
-                <Y>184</Y>
-            </Left>
-            <Repeat>
-                <X>35</X>
-                <Y>184</Y>
-            </Repeat>
-            <Right>
-                <X>42</X>
-                <Y>184</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>hr_image_pressed</Name>
-        <Height>20</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>6</RepeatWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <Left>
-                <X>50</X>
-                <Y>184</Y>
-            </Left>
-            <Repeat>
-                <X>60</X>
-                <Y>184</Y>
-            </Repeat>
-            <Right>
-                <X>67</X>
-                <Y>184</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>hr_image_highlit</Name>
-        <Height>20</Height>
-        <LeftWidth>9</LeftWidth>
-        <RepeatWidth>6</RepeatWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <Left>
-                <X>0</X>
-                <Y>184</Y>
-            </Left>
-            <Repeat>
-                <X>10</X>
-                <Y>184</Y>
-            </Repeat>
-            <Right>
-                <X>17</X>
-                <Y>184</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <HorizontalResizeButtonTemplate>
@@ -5559,30 +3047,6 @@
         <PressedHighlit>hr_image_pressed</PressedHighlit>
         <Disabled>hr_image_normal</Disabled>
 </HorizontalResizeButtonTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>context_hr_image_highlit</Name>
-        <Height>16</Height>
-        <LeftWidth>8</LeftWidth>
-        <RepeatWidth>8</RepeatWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
-            <Left>
-                <X>79</X>
-                <Y>36</Y>
-            </Left>
-            <Repeat>
-                <X>75</X>
-                <Y>36</Y>
-            </Repeat>
-            <Right>
-                <X>84</X>
-                <Y>36</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
 
 
     <HorizontalResizeButtonTemplate>
@@ -5661,54 +3125,6 @@
 </HorizontalResizeButtonTemplate>
 
 
-    <HorizontalResizeImageTemplate>
-        <Name>context_hr_image_divider</Name>
-        <Height>1</Height>
-        <LeftWidth>8</LeftWidth>
-        <RepeatWidth>8</RepeatWidth>
-        <RightWidth>8</RightWidth>
-        <Texture>
-            <TextureName>ui_tokajer_parts</TextureName>
-            <Left>
-                <X>101</X>
-                <Y>61</Y>
-            </Left>
-            <Repeat>
-                <X>101</X>
-                <Y>61</Y>
-            </Repeat>
-            <Right>
-                <X>101</X>
-                <Y>61</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>Hslider</Name>
-        <Height>13</Height>
-        <LeftWidth>11</LeftWidth>
-        <RepeatWidth>7</RepeatWidth>
-        <RightWidth>11</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <Left>
-                <X>165</X>
-                <Y>220</Y>
-            </Left>
-            <Repeat>
-                <X>172</X>
-                <Y>206</Y>
-            </Repeat>
-            <Right>
-                <X>165</X>
-                <Y>234</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
     <HorizontalResizeButtonTemplate>
         <Name>generic_hr_button_title</Name>
         <Height>23</Height>
@@ -5745,82 +3161,6 @@
         <PressedHighlit>hr_image_pressed</PressedHighlit>
         <Disabled>generic_hr_image_disabled</Disabled>
 </HorizontalResizeButtonTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>red_full_thick</Name>
-        <Height>12</Height>
-        <LeftWidth>1</LeftWidth>
-        <RepeatWidth>22</RepeatWidth>
-        <RightWidth>1</RightWidth>
-        <Texture>
-            <TextureName>page4</TextureName>
-            <Left>
-                <X>2</X>
-                <Y>182</Y>
-            </Left>
-            <Repeat>
-                <X>28</X>
-                <Y>182</Y>
-            </Repeat>
-            <Right>
-                <X>78</X>
-                <Y>182</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <HorizontalResizeImageTemplate>
-        <Name>red_back_thick</Name>
-        <Height>13</Height>
-        <LeftWidth>1</LeftWidth>
-        <RepeatWidth>12</RepeatWidth>
-        <RightWidth>1</RightWidth>
-        <Texture>
-            <TextureName>page4</TextureName>
-            <Left>
-                <X>2</X>
-                <Y>169</Y>
-            </Left>
-            <Repeat>
-                <X>64</X>
-                <Y>169</Y>
-            </Repeat>
-            <Right>
-                <X>78</X>
-                <Y>169</Y>
-            </Right>
-        </Texture>
-    </HorizontalResizeImageTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>endcap_thick_right</Name>
-        <TextureName>page4</TextureName>
-        <Size>
-            <X>4</X>
-            <Y>12</Y>
-        </Size>
-        <TopLeft>
-            <X>86</X>
-            <Y>134</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>endcap_thick_left</Name>
-        <TextureName>page4</TextureName>
-        <Size>
-            <X>4</X>
-            <Y>12</Y>
-        </Size>
-        <TopLeft>
-            <X>81</X>
-            <Y>134</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
@@ -6058,15 +3398,6 @@
 </HorizontalResizeButtonTemplate>
 
 
-    <TabsTemplate>
-        <Name>tokajer_tab_xlarge</Name>
-        <ControlAreaFullResizeImageTemplate>g_window_background_blackflat</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>tokazerk_button_117x18</TabButtonTemplate>
-        <TabXOffset>5</TabXOffset>
-        <TabYOffset>2</TabYOffset>
-    </TabsTemplate>
-
-
     <ButtonTemplate>
         <Name>tokazerk_button_117x18</Name>
         <Size>
@@ -6124,56 +3455,6 @@
             </Disabled>
         </Texture>
     </ButtonTemplate>
-
-
-    <FullResizeImageTemplate>
-        <Name>g_window_background_blackflat</Name>
-        <TopHeight>0</TopHeight>
-        <MiddleHeight>8</MiddleHeight>
-        <BottomHeight>0</BottomHeight>
-        <LeftWidth>0</LeftWidth>
-        <MiddleWidth>112</MiddleWidth>
-        <RightWidth>0</RightWidth>
-        <Texture>
-            <TextureName>page3</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>0</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>0</X>
-                <Y>0</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>0</X>
-                <Y>0</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>0</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>43</X>
-                <Y>115</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>0</X>
-                <Y>0</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>0</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>0</X>
-                <Y>0</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>0</X>
-                <Y>0</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
 
 
     <ImageAreaTemplate>

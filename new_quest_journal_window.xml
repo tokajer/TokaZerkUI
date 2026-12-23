@@ -5,48 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <ImageAreaTemplate>
-        <Name>quest_title_right</Name>
-        <TextureName>page3</TextureName>
-        <Size>
-            <X>128</X>
-            <Y>16</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>36</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>quest_title_left</Name>
-        <TextureName>page3</TextureName>
-        <Size>
-            <X>128</X>
-            <Y>16</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>20</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
-        <Name>quest_title</Name>
-        <TextureName>page3</TextureName>
-        <Size>
-            <X>128</X>
-            <Y>20</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
     <TreeControlTemplate>
         <Name>quest_tree_control</Name>
         <BackgroundTemplate>none</BackgroundTemplate>

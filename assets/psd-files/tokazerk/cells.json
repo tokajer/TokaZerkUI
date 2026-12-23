@@ -1593,6 +1593,90 @@
    130,
    97,
    11
+  ],
+  "clear": [
+   0,
+   146,
+   18,
+   18
+  ],
+  "resize_bottom_left_normal": [
+   20,
+   146,
+   11,
+   11
+  ],
+  "resize_bottom_right_normal": [
+   33,
+   146,
+   11,
+   11
+  ],
+  "resize_top_right_normal": [
+   46,
+   146,
+   11,
+   11
+  ],
+  "resize_bottom_left_hover": [
+   20,
+   159,
+   11,
+   11
+  ],
+  "resize_bottom_right_hover": [
+   33,
+   159,
+   11,
+   11
+  ],
+  "resize_top_right_hover": [
+   46,
+   159,
+   11,
+   11
+  ],
+  "resize_bottom_left_disabled": [
+   20,
+   172,
+   11,
+   11
+  ],
+  "resize_bottom_right_disabled": [
+   33,
+   172,
+   11,
+   11
+  ],
+  "resize_top_right_disabled": [
+   46,
+   172,
+   11,
+   11
+  ],
+  "swatch": [
+   62,
+   146,
+   16,
+   16
+  ],
+  "swatch_ring": [
+   80,
+   146,
+   18,
+   18
+  ],
+  "swatch_ring_hover": [
+   100,
+   146,
+   18,
+   18
+  ],
+  "vault_drop": [
+   120,
+   146,
+   4,
+   36
   ]
  },
  "tokazerk_selected": {
@@ -1697,6 +1781,48 @@
    128,
    64,
    64
+  ],
+  "alb_small": [
+   0,
+   194,
+   38,
+   38
+  ],
+  "mid_small": [
+   40,
+   194,
+   38,
+   38
+  ],
+  "hib_small": [
+   80,
+   194,
+   38,
+   38
+  ],
+  "small_bg_normal": [
+   120,
+   194,
+   38,
+   38
+  ],
+  "small_bg_hover": [
+   160,
+   194,
+   38,
+   38
+  ],
+  "small_bg_selected": [
+   200,
+   194,
+   38,
+   38
+  ],
+  "ev": [
+   200,
+   0,
+   29,
+   28
   ]
  },
  "tokazerk_compass": {

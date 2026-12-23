@@ -23,6 +23,7 @@ What you need to know to keep working on the TokaZerk UI, for Claude and for peo
 - Work directly in `ui/custom`. Do not create a second copy.
 - Reply to the maintainer in German, short and plain. Files in the repo are written in English.
 - Ask before deleting. First search all XML files (including `Options/`) **and** `strings game.dll`, because some names are only known to the game.
+- Check every window before and after deleting templates or images.
 - DAoCED can write old versions back when it saves. If it is open, reload the files there after changes and check that earlier changes are still in place.
 - Set spacing to the pixel and measure it in a picture from the game, not only from the numbers in the XML.
 

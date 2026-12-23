@@ -830,49 +830,49 @@
 
 
     <ImageAreaTemplate>
-        <Name>g_hib_symbol_small</Name>
-        <TextureName>realm_symbols</TextureName>
+        <Name>tokazerk_realm_small_hib</Name>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>38</X>
             <Y>38</Y>
         </Size>
         <TopLeft>
-            <X>129</X>
-            <Y>0</Y>
+            <X>80</X>
+            <Y>194</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
-        <Name>g_alb_symbol_small</Name>
-        <TextureName>realm_symbols</TextureName>
+        <Name>tokazerk_realm_small_alb</Name>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>38</X>
             <Y>38</Y>
         </Size>
         <TopLeft>
-            <X>167</X>
-            <Y>0</Y>
+            <X>0</X>
+            <Y>194</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <ImageAreaTemplate>
-        <Name>g_mid_symbol_small</Name>
-        <TextureName>realm_symbols</TextureName>
+        <Name>tokazerk_realm_small_mid</Name>
+        <TextureName>tokazerk_realms</TextureName>
         <Size>
             <X>38</X>
             <Y>38</Y>
         </Size>
         <TopLeft>
-            <X>205</X>
-            <Y>0</Y>
+            <X>40</X>
+            <Y>194</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
 
     <CheckBoxTemplate>
-        <Name>g_rwsymbol_small_bg</Name>
+        <Name>tokazerk_realm_small_bg</Name>
         <Size>
             <X>38</X>
             <Y>38</Y>
@@ -913,33 +913,33 @@
             <ChangeFontColor>true</ChangeFontColor>
         </Font>
         <Texture>
-            <TextureName>realm_symbols</TextureName>
+            <TextureName>tokazerk_realms</TextureName>
             <Normal>
-                <X>167</X>
-                <Y>38</Y>
+                <X>120</X>
+                <Y>194</Y>
             </Normal>
             <Pressed>
-                <X>129</X>
-                <Y>38</Y>
+                <X>200</X>
+                <Y>194</Y>
             </Pressed>
             <NormalHighlit>
-                <X>129</X>
-                <Y>38</Y>
+                <X>160</X>
+                <Y>194</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>129</X>
-                <Y>38</Y>
+                <X>200</X>
+                <Y>194</Y>
             </PressedHighlit>
             <Disabled>
-                <X>167</X>
-                <Y>38</Y>
+                <X>120</X>
+                <Y>194</Y>
             </Disabled>
         </Texture>
     </CheckBoxTemplate>
 
 
     <ImageAreaTemplate>
-        <Name>g_icon_socket_large</Name>
+        <Name>tokazerk_icon_socket_large</Name>
         <TextureName>tokazerk_icons</TextureName>
         <Size>
             <X>34</X>
@@ -953,7 +953,7 @@
 
 
     <ImageAreaTemplate>
-        <Name>g_icon_socket_small</Name>
+        <Name>tokazerk_icon_socket_small</Name>
         <TextureName>tokazerk_icons</TextureName>
         <Size>
             <X>18</X>
@@ -967,7 +967,7 @@
 
 
     <ButtonTemplate>
-        <Name>g_button_bag</Name>
+        <Name>tokazerk_button_bag</Name>
         <Size>
             <X>15</X>
             <Y>14</Y>
@@ -4933,6 +4933,183 @@
         <MaxLevels>106</MaxLevels>
         <Horizontal>true</Horizontal>
     </StatusIconTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_realm_alb</Name>
+        <Size>
+            <X>64</X>
+            <Y>64</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_realms</TextureName>
+            <Normal>
+                <X>0</X>
+                <Y>0</Y>
+            </Normal>
+            <Pressed>
+                <X>128</X>
+                <Y>0</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>64</X>
+                <Y>0</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>128</X>
+                <Y>0</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>0</X>
+                <Y>0</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_realm_hib</Name>
+        <Size>
+            <X>64</X>
+            <Y>64</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_realms</TextureName>
+            <Normal>
+                <X>0</X>
+                <Y>128</Y>
+            </Normal>
+            <Pressed>
+                <X>128</X>
+                <Y>128</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>64</X>
+                <Y>128</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>128</X>
+                <Y>128</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>0</X>
+                <Y>128</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_realm_mid</Name>
+        <Size>
+            <X>64</X>
+            <Y>64</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_realms</TextureName>
+            <Normal>
+                <X>0</X>
+                <Y>64</Y>
+            </Normal>
+            <Pressed>
+                <X>128</X>
+                <Y>64</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>64</X>
+                <Y>64</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>128</X>
+                <Y>64</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>0</X>
+                <Y>64</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
 
 
 </Root_Element>

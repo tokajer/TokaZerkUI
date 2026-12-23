@@ -67,79 +67,6 @@
     </ImageAreaTemplate>
 
 
-    <ImageAreaTemplate>
-        <Name>hib_symbol</Name>
-        <TextureName>realm_symbols</TextureName>
-        <Size>
-            <X>64</X>
-            <Y>64</Y>
-        </Size>
-        <TopLeft>
-            <X>0</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ButtonTemplate>
-        <Name>g_rwsymbol_hib</Name>
-        <Size>
-            <X>64</X>
-            <Y>64</Y>
-        </Size>
-        <Font>
-            <Name>arial9</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>tokazerk_realms</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>128</Y>
-            </Normal>
-            <Pressed>
-                <X>128</X>
-                <Y>128</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>64</X>
-                <Y>128</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>128</X>
-                <Y>128</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>128</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
     <WindowTemplate>
         <Name>realmwar_hib</Name>
         <WindowId></WindowId>
@@ -240,7 +167,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_hib</TemplateName>
+            <TemplateName>tokazerk_realm_hib</TemplateName>
             <OnClickEvent>WarmapUpdateBattles</OnClickEvent>
         </ButtonDef>
 

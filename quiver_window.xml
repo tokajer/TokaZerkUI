@@ -127,7 +127,7 @@
                 <X>8</X>
                 <Y>32</Y>
             </Position>
-            <TemplateName>g_icon_socket_small</TemplateName>
+            <TemplateName>tokazerk_icon_socket_small</TemplateName>
         </ImageAreaDef>
 
 
@@ -136,7 +136,7 @@
                 <X>8</X>
                 <Y>52</Y>
             </Position>
-            <TemplateName>g_icon_socket_small</TemplateName>
+            <TemplateName>tokazerk_icon_socket_small</TemplateName>
         </ImageAreaDef>
 
 
@@ -145,7 +145,7 @@
                 <X>8</X>
                 <Y>72</Y>
             </Position>
-            <TemplateName>g_icon_socket_small</TemplateName>
+            <TemplateName>tokazerk_icon_socket_small</TemplateName>
         </ImageAreaDef>
 
 
@@ -154,7 +154,7 @@
                 <X>8</X>
                 <Y>92</Y>
             </Position>
-            <TemplateName>g_icon_socket_small</TemplateName>
+            <TemplateName>tokazerk_icon_socket_small</TemplateName>
         </ImageAreaDef>
 
 

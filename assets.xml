@@ -177,12 +177,6 @@
 
 
     <Texture>
-        <Name>ui_tokajer_parts</Name>
-        <File>custom/assets/textures/tokajer_ui_parts.dds</File>
-    </Texture>
-
-
-    <Texture>
         <Name>war_emain</Name>
         <File>custom/warmap/hib/emain.dds</File>
     </Texture>
@@ -261,104 +255,8 @@
 
 
     <Texture>
-        <Name>knapp</Name>
-        <File>custom/assets/textures/knapp.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>uielements</Name>
-        <File>custom/assets/textures/b_uielements.tga</File>
-    </Texture>
-
-
-    <Texture>
         <Name>performance</Name>
         <File>custom/assets/textures/performance.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>realm_symbols</Name>
-        <File>custom/assets/textures/realm_symb.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>page1</Name>
-        <File>custom/assets/textures/atlantis_01.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>page2</Name>
-        <File>custom/assets/textures/atlantis_02.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>page3</Name>
-        <File>custom/assets/textures/atlantis_03.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>page4</Name>
-        <File>custom/assets/textures/atlantis_04.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>frames_win</Name>
-        <File>custom/assets/textures/frames_win.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>FloatingImages2</Name>
-        <File>custom/assets/textures/FloatingBars2.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>Floating_HealthBar</Name>
-        <File>custom/assets/textures/Bars/HealthBar.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>Floating_TargetBar</Name>
-        <File>custom/assets/textures/Bars/TargetBar.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>Floating_EndoBar</Name>
-        <File>custom/assets/textures/Bars/EndoBar.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>Floating_PowerBar</Name>
-        <File>custom/assets/textures/Bars/PowerBar.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>page4b</Name>
-        <File>custom/assets/textures/atlantis_04b.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>toka_texture</Name>
-        <File>custom/assets/textures/whatisthis.tga</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>FloatingImages</Name>
-        <File>custom/assets/textures/FloatingBars.tga</File>
     </Texture>
 
 

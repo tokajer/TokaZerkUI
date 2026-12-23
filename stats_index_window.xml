@@ -181,7 +181,7 @@
 
 
         <ButtonDef>
-            <ControlId>ghost group toolbar</ControlId>
+            <ControlId>group toolbar</ControlId>
             <Position>
                 <X>8</X>
                 <Y>0</Y>

@@ -64,56 +64,6 @@
     </ButtonTemplate>
 
 
-    <FullResizeImageTemplate>
-        <Name>listbox_header_background</Name>
-        <TopHeight>10</TopHeight>
-        <MiddleHeight>40</MiddleHeight>
-        <BottomHeight>10</BottomHeight>
-        <LeftWidth>10</LeftWidth>
-        <MiddleWidth>40</MiddleWidth>
-        <RightWidth>10</RightWidth>
-        <Texture>
-            <TextureName>page1</TextureName>
-            <TopLeft>
-                <X>0</X>
-                <Y>41</Y>
-            </TopLeft>
-            <TopMiddle>
-                <X>41</X>
-                <Y>41</Y>
-            </TopMiddle>
-            <TopRight>
-                <X>112</X>
-                <Y>41</Y>
-            </TopRight>
-            <MiddleLeft>
-                <X>0</X>
-                <Y>82</Y>
-            </MiddleLeft>
-            <MiddleMiddle>
-                <X>41</X>
-                <Y>82</Y>
-            </MiddleMiddle>
-            <MiddleRight>
-                <X>112</X>
-                <Y>82</Y>
-            </MiddleRight>
-            <BottomLeft>
-                <X>0</X>
-                <Y>153</Y>
-            </BottomLeft>
-            <BottomMiddle>
-                <X>41</X>
-                <Y>153</Y>
-            </BottomMiddle>
-            <BottomRight>
-                <X>112</X>
-                <Y>153</Y>
-            </BottomRight>
-        </Texture>
-    </FullResizeImageTemplate>
-
-
     <HorizontalResizeImageTemplate>
         <Name>listbox_selected_bg</Name>
         <Height>16</Height>

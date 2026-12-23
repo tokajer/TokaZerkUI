@@ -67,79 +67,6 @@
     </ImageAreaTemplate>
 
 
-    <ImageAreaTemplate>
-        <Name>mid_symbol</Name>
-        <TextureName>realm_symbols</TextureName>
-        <Size>
-            <X>64</X>
-            <Y>64</Y>
-        </Size>
-        <TopLeft>
-            <X>64</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ButtonTemplate>
-        <Name>g_rwsymbol_mid</Name>
-        <Size>
-            <X>64</X>
-            <Y>64</Y>
-        </Size>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorPressed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorPressed>
-            <ColorHighlit>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorDisabled>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorDisabled>
-        </Font>
-        <Texture>
-            <TextureName>tokazerk_realms</TextureName>
-            <Normal>
-                <X>0</X>
-                <Y>64</Y>
-            </Normal>
-            <Pressed>
-                <X>128</X>
-                <Y>64</Y>
-            </Pressed>
-            <NormalHighlit>
-                <X>64</X>
-                <Y>64</Y>
-            </NormalHighlit>
-            <PressedHighlit>
-                <X>128</X>
-                <Y>64</Y>
-            </PressedHighlit>
-            <Disabled>
-                <X>0</X>
-                <Y>64</Y>
-            </Disabled>
-        </Texture>
-    </ButtonTemplate>
-
-
     <WindowTemplate>
         <Name>realmwar_mid</Name>
         <WindowId></WindowId>
@@ -229,7 +156,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_mid</TemplateName>
+            <TemplateName>tokazerk_realm_mid</TemplateName>
             <OnClickEvent>WarmapUpdateBattles</OnClickEvent>
         </ButtonDef>
 
@@ -393,7 +320,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_small_bg</TemplateName>
+            <TemplateName>tokazerk_realm_small_bg</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -411,7 +338,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_small_bg</TemplateName>
+            <TemplateName>tokazerk_realm_small_bg</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -429,7 +356,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_rwsymbol_small_bg</TemplateName>
+            <TemplateName>tokazerk_realm_small_bg</TemplateName>
             <AdapterName></AdapterName>
             <TextAdapterName></TextAdapterName>
             <Data></Data>
@@ -447,7 +374,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_hib_symbol_small</TemplateName>
+            <TemplateName>tokazerk_realm_small_hib</TemplateName>
         </ImageAreaDef>
 
 
@@ -460,7 +387,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_mid_symbol_small</TemplateName>
+            <TemplateName>tokazerk_realm_small_mid</TemplateName>
         </ImageAreaDef>
 
 
@@ -473,7 +400,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_alb_symbol_small</TemplateName>
+            <TemplateName>tokazerk_realm_small_alb</TemplateName>
         </ImageAreaDef>
 
 

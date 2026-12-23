@@ -330,6 +330,12 @@ def realms():
             rr(RW,'Flaeche',x+2,y+2,60,60,30,C('0A0A0A',235 if st!='pressed' else 255));rr(RW,'Ring',x+2,y+2,60,60,30,l,1.5)
             stamp(RW,'Symbol',realm(n),x,y,C(c))
             RW.L('Text').text((x+32,y+48),'Update',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',11),fill=l,anchor='mm')
+    # kleine Reichssymbole fuer Warmap und Karte 38x38 aus realm_symbols.png (alte Zeichnungen, so gewuenscht); Auswahlkreis und EV
+    src=Image.open('assets/psd-files/tokazerk/realm_symbols.png')
+    for i,n in enumerate(('alb','mid','hib')):RW.cell(f'{n}_small',i*40,194,38,38);RW.L('Symbol')._image.paste(src.crop((i*38,0,i*38+38,38)),(i*40,194))
+    RW.cell('small_bg_normal',120,194,38,38)
+    for x,st,l in((160,'hover',GOLD),(200,'selected',SILVER)):RW.cell('small_bg_'+st,x,194,38,38);rr(RW,'Flaeche',x+1,195,36,36,18,C('0A0A0A',235));rr(RW,'Ring',x+1,195,36,36,18,l,1.5)
+    RW.cell('ev',200,0,29,28);RW.L('Text').text((214,14),'EV',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',18),fill=SILVER,anchor='mm')
     return RW
 # Kompass: 32 Blickrichtungen je 64x64 (0=N, 8=E, 16=S, 24=W), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
 def compass():
@@ -443,6 +449,14 @@ def parts():
                 if 3<=a-u<=9:g.point((92+i*12+u,a-u),fill=c)
     T.cell('corners',0,60,62,62);rr(T,'Form',0,60,62,62,3,SILVER,1);im=T.L('Form')._image;im.paste((0,0,0,0),(9,60,53,122));im.paste((0,0,0,0),(0,69,62,113))
     T.cell('blank',0,130,97,11)
+    # Feld ohne Inhalt, Groessen-Pfeile der Fenster, Farbfelder (Chat-Einstellungen), Ablageflaeche im Tresor
+    T.cell('clear',0,146,18,18)
+    for r,(st,c) in enumerate((('normal',SILVER[:3]+(170,)),('hover',GOLD),('disabled',SILVER[:3]+(60,)))):
+        for i,(n,pts) in enumerate((('bottom_left',((.2,.2),(.2,.8),(.8,.8))),('bottom_right',((.8,.2),(.8,.8),(.2,.8))),('top_right',((.2,.2),(.8,.2),(.8,.8))))):
+            x=20+i*13;y=146+r*13;T.cell(f'resize_{n}_{st}',x,y,11,11);poly(T,'Form',x,y,11,pts,c,1.6)
+    T.cell('swatch',62,146,16,16);rr(T,'Form',62,146,16,16,3,W+(255,))
+    T.cell('swatch_ring',80,146,18,18);T.cell('swatch_ring_hover',100,146,18,18);rr(T,'Form',100,146,18,18,4,SILVER,1)
+    T.cell('vault_drop',120,146,4,36);rect(T.L('Grund'),120,146,4,36,C('0A0A0A',70))
     return T
 BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
 if __name__=='__main__':

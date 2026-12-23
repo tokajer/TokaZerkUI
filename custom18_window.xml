@@ -6,7 +6,7 @@
 
 
     <ListBoxTemplate>
-        <Name>g_pulse_listbox</Name>
+        <Name>tokazerk_pulse_listbox</Name>
         <LinePadding>-12</LinePadding>
         <CellPadding>1</CellPadding>
         <LabelLength>0</LabelLength>
@@ -52,7 +52,7 @@
 
 
     <ButtonTemplate>
-        <Name>g_highlight_pulse</Name>
+        <Name>tokazerk_pulse_highlight</Name>
         <Size>
             <X>34</X>
             <Y>34</Y>
@@ -141,7 +141,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>g_highlight_pulse</TemplateName>
+            <TemplateName>tokazerk_pulse_highlight</TemplateName>
         </ButtonDef>
 
 
@@ -153,7 +153,7 @@
             </Position>
             <Width>40</Width>
             <Height>32</Height>
-            <TemplateName>g_pulse_listbox</TemplateName>
+            <TemplateName>tokazerk_pulse_listbox</TemplateName>
             <AdapterName>conc_list</AdapterName>
             <Sorting>false</Sorting>
             <Columns>2</Columns>

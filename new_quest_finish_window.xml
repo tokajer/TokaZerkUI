@@ -125,7 +125,7 @@
                 <X>10</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -134,7 +134,7 @@
                 <X>45</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -143,7 +143,7 @@
                 <X>80</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -152,7 +152,7 @@
                 <X>115</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -161,7 +161,7 @@
                 <X>150</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -170,7 +170,7 @@
                 <X>185</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -179,7 +179,7 @@
                 <X>220</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -188,7 +188,7 @@
                 <X>255</X>
                 <Y>241</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -628,7 +628,7 @@
                 <X>10</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -637,7 +637,7 @@
                 <X>45</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -646,7 +646,7 @@
                 <X>80</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -655,7 +655,7 @@
                 <X>115</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -664,7 +664,7 @@
                 <X>150</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -673,7 +673,7 @@
                 <X>185</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -682,7 +682,7 @@
                 <X>220</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 
@@ -691,7 +691,7 @@
                 <X>255</X>
                 <Y>359</Y>
             </Position>
-            <TemplateName>g_icon_socket_large</TemplateName>
+            <TemplateName>tokazerk_icon_socket_large</TemplateName>
         </ImageAreaDef>
 
 

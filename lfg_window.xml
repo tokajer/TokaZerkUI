@@ -5,53 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <MenuTemplate>
-        <Name>menu_thin</Name>
-        <Width>120</Width>
-        <Height>16</Height>
-        <LabelLength>128</LabelLength>
-        <Font>
-            <Name>TokaLargeBold</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-        </Font>
-        <Texture>
-            <TextureName>page3</TextureName>
-            <Normal>
-                <X>39</X>
-                <Y>108</Y>
-            </Normal>
-            <Highlit>
-                <X>39</X>
-                <Y>87</Y>
-            </Highlit>
-        </Texture>
-        <MaxVisibleItems>15</MaxVisibleItems>
-    </MenuTemplate>
-
-
-    <ComboBoxTemplate>
-        <Name>combobox_thin</Name>
-        <Menuoffset>
-            <X>5</X>
-            <Y>0</Y>
-        </Menuoffset>
-        <DownButtonTemplate>button_down</DownButtonTemplate>
-        <LabelButtonTemplate>combo_label</LabelButtonTemplate>
-        <MenuTemplate>menu_thin</MenuTemplate>
-    </ComboBoxTemplate>
-
-
     <WindowTemplate>
         <Name>looking_for_group</Name>
         <WindowId>c_windowInvalid</WindowId>
