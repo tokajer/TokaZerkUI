@@ -35,7 +35,7 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 | `ToggleMap` | Map window |
 | `ToggleOptions` | Options window |
 | `ToggleBonuses` | Realm bonuses window |
-| `ToggleCustom0` – `ToggleCustom19` | Custom windows 0–19 |
+| `ToggleCustom0` – `ToggleCustom19` | Custom windows 0–19, see [CUSTOM_WINDOWS.md](CUSTOM_WINDOWS.md) |
 | `ToggleAttackMode` | Toggle attack/combat mode |
 | `ToggleSitting` | Toggle sitting |
 

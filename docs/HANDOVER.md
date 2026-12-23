@@ -49,13 +49,13 @@ Fixed requests:
 - **Stay unchanged:** the warmaps and the purple target variant.
 - **Group tiles:** one single colour per fill, text with a black outline, every number on its own dark field.
 - **Status symbols:** the spell icons from `SPL_0.bmp` and `SPL_400.bmp`, no self-drawn ones. Number = row × 10 + column: mez 49, disease 94, poison 86, nearsight 20 in `SPL_400`.
-- **Free slots** (custom0, 9, 11, 19) are linked in Interface Elements only.
+- **Free slots** (custom0, 9, 11, 19) are linked in Interface Elements only, see [CUSTOM_WINDOWS.md](CUSTOM_WINDOWS.md).
 - **Scrollbars** keep 4 px distance to the frame.
 - **Tables** (crafting): one per profession, not per realm. Names have a space on both sides of the slash: `A / B`.
 
 ## Structure
 
-- [UI_ASSEMBLY.md](UI_ASSEMBLY.md): how the client assembles the UI. [ENGINE_EVENTS.md](ENGINE_EVENTS.md): events for buttons.
+- [UI_ASSEMBLY.md](UI_ASSEMBLY.md): how the client assembles the UI. [ENGINE_EVENTS.md](ENGINE_EVENTS.md): events for buttons. [CUSTOM_WINDOWS.md](CUSTOM_WINDOWS.md): which custom windows are free or in use.
 - [notes/](notes/): detailed working notes on the [client](notes/client-ui-facts.md), [style](notes/style.md), [textures and single windows](notes/texture-workflow.md), [DAoCED](notes/daoced.md) and the [test client](notes/test-client.md).
 - `TokaZerkStyles.xml`: our shared templates, new ones go at the end. `styles.xml` and `assets.xml`: older templates and textures.
 - `Options/`: interchangeable variants. When a window changes, check its variant too.
