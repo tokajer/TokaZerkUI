@@ -463,13 +463,14 @@ def groupstatus():
     for r,(n,f,i,_,_) in enumerate(STATUS):
         x=(r+1)*18;y=r*18;a.cell(n,x,y,18,18);rr(a,'Field',x,y,18,18,4,C('0A0A0A',235));a.L('Symbol')._image.alpha_composite(status_symbol(f,i,16),(x+1,y+1))
     return a
-# Statusfenster (custom4): Kacheln 54x28 mit Symbol und Kuerzel, Rahmen und Schrift in der Spielfarbe des Zustands; ab x 300 dieselben im Ruhezustand
+# Statusfenster (custom4): Kacheln 54x28 mit Symbol und Kuerzel, Rahmen und Schrift in der Spielfarbe des Zustands; ab y 128 dieselben im Ruhezustand.
+# Rechts der vier Zustaende muss alles leer bleiben: im RvR meldet der Client auch hoehere Stufen und liest dann weiter rechts
 def statustile():
-    a=Atlas('tokazerk_status',(512,128));ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',10*8)
+    a=Atlas('tokazerk_status',(1024,256));ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',10*8)
     for n in('Field','Outline','Symbol','Text'):a.L(n)
     for r,(n,f,i,s,c) in enumerate(STATUS):
-        for on,x in((True,(r+1)*54),(False,300)):
-            y=r*30;a.cell(n+('_on' if on else '_off'),x,y,54,28);rr(a,'Field',x,y,54,28,5,C('0A0A0A',235 if on else 150));rr(a,'Outline',x,y,54,28,5,C(c) if on else W+(36,),1)
+        for on,x,y in((True,(r+1)*54,r*30),(False,r*60,128)):
+            a.cell(n+('_on' if on else '_off'),x,y,54,28);rr(a,'Field',x,y,54,28,5,C('0A0A0A',235 if on else 150));rr(a,'Outline',x,y,54,28,5,C(c) if on else W+(36,),1)
             im=status_symbol(f,i,22)
             if not on:c3=im.split();g=ImageChops.lighter(ImageChops.lighter(c3[0],c3[1]),c3[2]);k=im.getchannel('A');im=Image.merge('RGBA',[g.point(lambda v,q=q:v*q//255) for q in SILVER[:3]]+[k.point(lambda v:v*80//255)])
             a.L('Symbol')._image.alpha_composite(im,(x+3,y+3))
