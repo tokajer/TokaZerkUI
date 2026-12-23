@@ -468,6 +468,6 @@ if __name__=='__main__':
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
     for k,h in BARS.items():
-        a=fill('tokazerk_'+k,C(h));tga(f'assets/textures/Bars/tokazerk_{k}.tga',a.flat())
+        a=fill('tokazerk_'+k,C(h));tga(f'assets/tokazerk/tokazerk_{k}.tga',a.flat())
         psd(f'assets/psd-files/tokazerk/tokazerk_{k}.psd',a);m['tokazerk_'+k]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)

@@ -1095,25 +1095,25 @@
 
     <Texture>
         <Name>tokazerk_health</Name>
-        <File>custom/assets/textures/Bars/tokazerk_health.tga</File>
+        <File>custom/assets/tokazerk/tokazerk_health.tga</File>
     </Texture>
 
 
     <Texture>
         <Name>tokazerk_endurance</Name>
-        <File>custom/assets/textures/Bars/tokazerk_endurance.tga</File>
+        <File>custom/assets/tokazerk/tokazerk_endurance.tga</File>
     </Texture>
 
 
     <Texture>
         <Name>tokazerk_power</Name>
-        <File>custom/assets/textures/Bars/tokazerk_power.tga</File>
+        <File>custom/assets/tokazerk/tokazerk_power.tga</File>
     </Texture>
 
 
     <Texture>
         <Name>tokazerk_target</Name>
-        <File>custom/assets/textures/Bars/tokazerk_target.tga</File>
+        <File>custom/assets/tokazerk/tokazerk_target.tga</File>
     </Texture>
 
 

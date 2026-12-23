@@ -4,7 +4,7 @@ As of 2026-12-23, branch `Refactor`
 
 ## To decide
 
-- [ ] **Warmap symbols** (keeps, towers, swords, flames in `assets/textures/map_icons.tga`): redraw or keep as they are?
+- [ ] **Warmap symbols** (keeps, towers, swords, flames in `assets/tokazerk/map_icons.tga`): redraw or keep as they are?
 - [ ] **Realm colours**: Armor Resists (`custom13`), Target Resists (`custom12`), Realm Bonuses and the large warmap symbols use different tones. Suggestion: use the warmap tones everywhere, Albion `#C22F2F`, Midgard `#3F6FD8`, Hibernia `#3C9A46`. Current values are in [COLOURS.md](COLOURS.md). In Armor Resists, "vulnerable" and "neutral" share the Albion and Midgard tones, so decide on those too.
 
 ## To check in the real game

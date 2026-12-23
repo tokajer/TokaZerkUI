@@ -250,14 +250,10 @@
 
     <Texture>
         <Name>map_icons_custom</Name>
-        <File>custom/assets/textures/map_icons.tga</File>
+        <File>custom/assets/tokazerk/map_icons.tga</File>
     </Texture>
 
 
-    <Texture>
-        <Name>performance</Name>
-        <File>custom/assets/textures/performance.tga</File>
-    </Texture>
 
 
 </Root_Element>
