@@ -1,0 +1,104 @@
+# Continue on another PC
+
+What you need to know to keep working on the TokaZerk UI, for Claude and for people. Open points are in [ToDo.MD](ToDo.MD).
+
+## Setup
+
+1. Clone the repo as `custom` into the `ui` folder of the game installation. Rename an existing `custom` folder first.
+   ```
+   git clone -b Refactor https://github.com/tokajer/TokaZerkUI.git custom
+   ```
+2. Install Python 3 with Pillow (`pip install Pillow`) and `xmllint` (package `libxml2`).
+3. Check that everything works:
+   ```
+   xmllint --noout *.xml Options/*/*.xml Options/*/*/*.xml
+   python3 -B assets/psd-files/tokazerk/check_ui.py
+   ```
+   The only expected finding is `no_map` in `map_window.xml`.
+4. Start Claude in this folder and write: **"Read docs/HANDOVER.md, docs/ToDo.MD and docs/notes and continue from there."**
+
+## Working rules
+
+- **Claude never commits** and never stages anything. Claude only provides the commit message.
+- Work directly in `ui/custom`. Do not create a second copy.
+- Reply to the maintainer in German, short and plain. Files in the repo are written in English.
+- Ask before deleting. First search all XML files (including `Options/`) **and** `strings game.dll`, because some names are only known to the game.
+- DAoCED can write old versions back when it saves. If it is open, reload the files there after changes and check that earlier changes are still in place.
+- Set spacing to the pixel and measure it in a picture from the game, not only from the numbers in the XML.
+
+## Style
+
+Flat, dark, rounded corners. Colours stay as they are in Git unless a change is requested.
+
+| Purpose | Colour |
+|---|---|
+| Gold (the only gold tone) | `#E2B862` |
+| Silver: symbols, ticks, hover frames | `#CCCDD2` |
+| Headings, active tabs | `#38A59D` |
+| Health | `#721010` |
+| Endurance | `#1C7507` |
+| Power | `#F1D032` |
+| Target | `#0B6132` |
+| Window background | `#151515`, alpha 212 |
+| Mez / disease / poison / nearsight | `#00FFFF` / `#FD8F4D` / `#9BFF85` / `#D19DFB` |
+
+Fixed requests:
+
+- **Stay transparent:** map, mini group, pulse (`custom18`), performance.
+- **Stay unchanged:** the warmaps and the purple target variant.
+- **Group tiles:** one single colour per fill, text with a black outline, every number on its own dark field.
+- **Status symbols:** the spell icons from `SPL_0.bmp` and `SPL_400.bmp`, no self-drawn ones. Number = row × 10 + column: mez 49, disease 94, poison 86, nearsight 20 in `SPL_400`.
+- **Free slots** (custom0, 9, 11, 19) are linked in Interface Elements only.
+- **Scrollbars** keep 4 px distance to the frame.
+- **Tables** (crafting): one per profession, not per realm. Names have a space on both sides of the slash: `A / B`.
+
+## Structure
+
+- [UI_ASSEMBLY.md](UI_ASSEMBLY.md): how the client assembles the UI. [ENGINE_EVENTS.md](ENGINE_EVENTS.md): events for buttons.
+- [notes/](notes/): detailed working notes on the [client](notes/client-ui-facts.md), [style](notes/style.md), [textures and single windows](notes/texture-workflow.md), [DAoCED](notes/daoced.md) and the [test client](notes/test-client.md).
+- `TokaZerkStyles.xml`: our shared templates, new ones go at the end. `styles.xml` and `assets.xml`: older templates and textures.
+- `Options/`: interchangeable variants. When a window changes, check its variant too.
+- `assets/psd-files/tokazerk/`:
+  - `build_textures.py` redraws all `tokazerk_*` textures as TGA and PSD and writes the coordinates to `cells.json`. It overwrites hand-edited files of the same name.
+  - `build_oldstyle.py` draws the images in `oldstyle/`.
+  - `check_ui.py` finds missing files, textures and templates, and duplicate names.
+
+Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.
+
+## Client quirks
+
+**Files**
+
+- XML is ISO-8859-1. Keep the line endings as they are. In `<Data>`, `<` must be written as `&lt;`.
+- Texture sides must be powers of two, otherwise the image turns cyan.
+- TGA files need the TGA 2.0 footer, otherwise DAoCED reports "Invalid file format".
+- File names are case-sensitive. Write events exactly as they appear in `game.dll`, for example `ShowWarmap`.
+- The game loads the images in `oldstyle/` directly, even though no XML file mentions them. Do not delete them.
+
+**Drawing**
+
+- The order in the XML is the drawing order, later elements are on top.
+- Until the first click, the client draws all tab pages on top of each other. The start page must therefore come last and have an opaque background.
+- The position of a `TabsDef` is applied twice: 7,17 appears at 14,34.
+- Text is centred about 7 px below the Y value of its label.
+- In edit boxes 26 px high, the text offset Y must not exceed 6, otherwise the text is invisible.
+- For a `StatusIconDef`, the column in the image is the reported level. Group status: 1 mez, 2 disease (`diz`), 3 poison, 4 nearsight.
+- Frames and images cannot take a colour from the server, only text can, through `ColorAdapter`.
+- Windows without a title bar are moved with Shift + left click.
+- Some buttons are controlled by their `ControlId`, not by `OnClickEvent`. When in doubt, compare with `ui/atlantis`.
+
+## Testing
+
+The test client is not in the repo and has to be rebuilt on a new PC. The real game is enough to continue: make a change, run the checks, restart the game, send a screenshot.
+
+This is how the test client was set up on Linux:
+
+- a private game server in two Podman containers: `docker.io/library/mariadb:10.6` and `ghcr.io/opendaoc/opendaoc-core:latest`
+- a copy of the game files with its own Wine prefix, started in `gamescope --backend headless`
+- `ui/custom` mounted read-only, controlled with `xdotool`, pictures taken with ImageMagick
+
+Tips:
+
+- There are no group values without a group. For a preview, copy the UI to a temporary folder and put sample values there, never in the repo.
+- Take every picture twice, the first one can be stale. The first click after logging in is often lost.
+- Always close the client with `/quit`, otherwise the character stays locked for about a minute.

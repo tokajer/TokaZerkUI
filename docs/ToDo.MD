@@ -1,31 +1,31 @@
 # ToDo
 
-Stand: 23.12.2026, Branch `Refactor`
+As of 2026-12-23, branch `Refactor`
 
-## Entscheiden
+## To decide
 
-- [ ] **Warmap-Symbole** (Keeps, Türme, Schwerter, Flammen in `assets/textures/map_icons.tga`): neu zeichnen oder so lassen?
+- [ ] **Warmap symbols** (keeps, towers, swords, flames in `assets/textures/map_icons.tga`): redraw or keep as they are?
 
-## Im echten Spiel prüfen
+## To check in the real game
 
-Diese Fenster wurden nur mit Beispielwerten getestet, nicht mit einer echten Gruppe.
+These windows were only tested with sample values, not with a real group.
 
-- [ ] **Healers Helper** (`custom10`), **Group Helper** (`custom7`), **Group Helper V2** (`custom1`): leere Plätze, tote Mitglieder, lange Namen
-- [ ] **Status Window** (`custom4`): leuchtet die richtige Kachel bei Mez, Krankheit, Nearsight und Gift?
-- [ ] **Statusfarben**: Passen Mez hellblau, Krankheit orange, Gift grün und Nearsight violett zu den Farben im Spiel? Sonst Screenshot machen und angleichen.
-- [ ] **Karte**: Gruppennummern 1 bis 8
-- [ ] **Blaue Target-Variante** (`Options/TargetWindow/blue(TokaZerk)`)
-- [ ] **Vierte Quickbar**: Gibt es dafür auf Eden einen Schalter in den Optionen? Im Client und im Testclient waren nur drei zu finden.
+- [ ] **Healers Helper** (`custom10`), **Group Helper** (`custom7`), **Group Helper V2** (`custom1`): empty slots, dead members, long names
+- [ ] **Status Window** (`custom4`): does the right tile light up for mez, disease, nearsight and poison?
+- [ ] **Status colours**: do mez light blue, disease orange, poison green and nearsight purple match the colours in the game? If not, take a screenshot and adjust them.
+- [ ] **Map**: group numbers 1 to 8
+- [ ] **Blue target variant** (`Options/TargetWindow/blue(TokaZerk)`)
+- [ ] **Fourth quickbar**: is there a switch for it in the options on Eden? Only three could be found in the client and the test client.
 
-## Danach
+## Afterwards
 
-- [ ] `Refactor` nach `main` übernehmen
-- [ ] Neue Version als Release veröffentlichen (Tag `vX.Y.Z`)
+- [ ] Merge `Refactor` into `main`
+- [ ] Publish a new release (tag `vX.Y.Z`)
 
-## Erledigt
+## Done
 
-- [x] Alle Fenster im neuen Stil, auch custom0 bis custom19 (0, 9, 11 und 19 sind freie Plätze)
-- [x] Varianten in `Options`: HUD, Floating Target, Target, Performance, RealmWar
-- [x] Interface Elements vollständig verlinkt, Warmap-Knopf in der Menüleiste repariert
-- [x] Unbenutzte Bilder, XML-Einträge und `Maps/maps.7z` gelöscht
-- [x] Karten-Anleitung in der README
+- [x] All windows in the new style, including custom0 to custom19 (0, 9, 11 and 19 are free slots)
+- [x] Variants in `Options`: HUD, floating target, target, performance, RealmWar
+- [x] Interface Elements links every window, warmap button in the menu bar fixed
+- [x] Unused images, XML entries and `Maps/maps.7z` removed
+- [x] Map instructions in the README

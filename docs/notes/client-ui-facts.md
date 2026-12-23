@@ -1,0 +1,23 @@
+# Client UI facts
+
+> Working notes, anonymised. Dates show when a note was written; older ones can be outdated. Current rules: [HANDOVER.md](../HANDOVER.md).
+
+Verified in game with the OpenDAoC client on 2026-12-22:
+
+- Texture sides must be powers of two; otherwise the client shows solid cyan.
+- `oldstyle/*.bmp` is loaded by the client by name although no XML mentions it (verified 2026-12-22 by marker bitmaps in game and by game.dll). The 20 files left are all used, do not delete any:
+  hbar_horz/hbar_vert/hbar_min = quickbar shapes; pperdoll/sacks/hldbrite = inventory; interact = crafting recipe list (click a trade skill in the quickbar); scrlbtns = scroll buttons there; dialog_sm = Accept/Decline; leftbot = small dialog with Alpha value and housing rotate; rename/edit_box = rename; buttons = all built-in dialogs; minipet = Money Selector; trade = trade window; options/garden/consignment/buttons2/buttons3 = housing (these, minipet and trade: proven from code only).
+  `npctalk` was removed: it is only drawn for server dialogs of type >= 2, and DOL knows only 0 and 1. Fallback for missing files is `data/`.
+  All 20 match the material style since 2026-12-22, drawn by `build_oldstyle.py` (safe to rerun). The client blits each 40x38 tile of `hldbrite` over the inventory including transparent pixels, so the tile must contain the matching part of `pperdoll`. Pure green in `pperdoll` and (0,44,43) in `scrlbtns` are the see-through colours.
+  In general: `edit_box`, `pperdoll`, `scrlbtns` must stay 24 bit (key colour), the rest 32 bit.
+- Some template/texture names are looked up from the dll: tab_button, window_close, stats_*, group_location, mino_relic_*, performance, emotes, *_icons.xml names, small_arrows, font `title`.
+- Until the first click on a tab all tab pages are drawn stacked, so page backgrounds must be opaque.
+- On Linux a second lowercase `maps/` next to `Maps/` makes the client pick wrong maps.
+- Texture `map_icons` is the GAME picture `isles/map_icons.tga` (256x256, has ruins at y128/y144) in the root and `Options/RealmWar/NF`; only `Options/RealmWar/OF` uses the UI picture `assets/textures/map_icons.tga` (256x128, `map_icons_custom`). Capturable docks do not exist in the game picture; fixed 2026-12-22 with four docks at 176,48 in the UI picture. Guild list class/rank icons fixed the same day.
+- Button ControlIds decide the action, not `OnClickEvent`: in `stats_group_window.xml` 1005 = group buffs, 1006 = casual group finder. Compare IDs with `../atlantis` when a button does the wrong thing.
+- "Rename Window" and the Money Selector are built into the client and drawn from `oldstyle/*.bmp` (`rename`, `buttons*`, `edit_box`). `ChatRename.xml` is never shown (the name is not in the dll), so it was removed on 2026-12-22 at the maintainer's request; do not add it again. `build_oldstyle.py` redraws the bitmaps.
+- Rows in chat context menus show no hover in the test client, although the same button template does in `chat_config_window.xml`.
+
+Test setup: see [Test client](test-client.md).
+- Vertical sliders: with `Numticks=100` keep the slider height at 135. At 132 the travel (height - 2x10 ends - 13 knob) is under 100 px and the knob vanishes at value 100. Styled template: `tokazerk_vslider` (context alpha menus); `training_window.xml` still uses the old `generic_vertical_slider`.
+- Texture name `selected_icon` (registered in `assets.xml`) is used only by game.dll: selection frame in the subclass window, 64x64 with the 32x32 icon in the middle. It was once deleted as "unused" (136b735). Before deleting any texture/template, also check `strings game.dll`. The client places the subclass icons itself: rows at y 30 + 59*n, five rows, last ends at 298.
