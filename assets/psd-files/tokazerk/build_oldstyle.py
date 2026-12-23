@@ -89,7 +89,7 @@ def paperdoll():
     # 24 Bit: reines Gruen ist durchsichtig und muss unveraendert bleiben
     b=Bmp('pperdoll');w,h=b.im.size;key=b.im.copy();a=Atlas('p',(w,h));E=C('484848')
     rect(a.L('s'),0,0,w,h,C('151515'));a.L('o').rectangle((0,34,w-1,h-1),outline=C('343434'))
-    for y,k in((277,137),(418,25)):rr(a,'s',5,y,182,k,4,C('0F0F0F'));rr(a,'o',5,y,182,k,4,E,1)
+    for y,k in((277,137),(416,30)):rr(a,'s',5,y,182,k,4,C('0F0F0F'));rr(a,'o',5,y,182,k,4,E,1)
     def slot(x,y,s):rr(a,'f',x-1,y-1,s+2,s+2,3,C('0A0A0A'));rr(a,'fo',x-1,y-1,s+2,s+2,3,C('5A5A5A'),1)
     big=((8,38,'BODY'),(156,38,'HEAD'),(8,77,'ARMS'),(156,77,'HANDS'),(8,197,'LEGS'),(156,197,'FEET'),(16,237,'R HAND'),(60,237,'L HAND'),(104,237,'2 HANDED'),(148,237,'RANGED'))
     small=((42,38,'NECK'),(72,38,''),(138,38,'CLOAK'),(8,118,'JEWEL'),(172,118,'WAIST'),(8,145,'L RING'),(172,145,'R RING'),(8,171,'L WRIST'),(172,171,'R WRIST'))
