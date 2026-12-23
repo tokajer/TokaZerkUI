@@ -377,9 +377,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance0</Adapter>
@@ -402,9 +402,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power0</Adapter>
@@ -822,9 +822,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance1</Adapter>
@@ -847,9 +847,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power1</Adapter>
@@ -1267,9 +1267,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance2</Adapter>
@@ -1292,9 +1292,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power2</Adapter>
@@ -1712,9 +1712,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance3</Adapter>
@@ -1737,9 +1737,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power3</Adapter>
@@ -2157,9 +2157,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance4</Adapter>
@@ -2182,9 +2182,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power4</Adapter>
@@ -2602,9 +2602,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance5</Adapter>
@@ -2627,9 +2627,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power5</Adapter>
@@ -3047,9 +3047,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance6</Adapter>
@@ -3072,9 +3072,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power6</Adapter>
@@ -3492,9 +3492,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>65</R>
-                <G>204</G>
-                <B>61</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <Adapter>group_endurance7</Adapter>
@@ -3517,9 +3517,9 @@
             <Height>14</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>255</R>
-                <G>252</G>
-                <B>32</B>
+                <R>241</R>
+                <G>208</G>
+                <B>50</B>
                 <A>255</A>
             </Color>
             <Adapter>group_power7</Adapter>

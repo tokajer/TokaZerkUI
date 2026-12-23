@@ -28,11 +28,11 @@ Coloured text:
 
 | Used for | Colour |
 |---|---|
-| Endurance number in the Healers Helper and Group Helper V2 | `#41CC3D` |
-| Power number in the Healers Helper and Group Helper V2 | `#FFFC20` |
+| Endurance number in the Healers Helper and Group Helper V2 | `#3C9A46` |
+| Power number in the Healers Helper and Group Helper V2 | `#F1D032` |
 | Hp, Af and Ws in Mini Stats; body, energy and spirit in Mini Resists | `#9999FF` |
-| Target name, until the server sends its own colour | `#FFFF00` |
-| Armor Resists: resistant / neutral / vulnerable | `#D6D3D6` / `#808080` / `#FD8F4D` |
+| Target name, until the server sends its own colour | `#F1D032` |
+| Armor Resists: resistant / neutral / vulnerable | `#CCCDD2` / `#808080` / `#FD8F4D` |
 
 ## Windows
 
@@ -61,8 +61,7 @@ The same tones everywhere: warmap symbols, Armor Resists, Target Resists and Rea
 
 | Bar | Colour |
 |---|---|
-| Health | `#741616` |
-| Health in HUD arcs and group windows | `#721010` |
+| Health | `#721010` |
 | Endurance | `#1C7507` |
 | Power | `#F1D032` |
 | Target | `#0B6132` |
@@ -101,9 +100,9 @@ One flat colour per tile, depending on the value.
 
 | Purpose | Colour |
 |---|---|
-| Attack mode frame | `#FF0000` |
-| Compass in combat | `#FF3030` |
-| Group Helper warning frame, four levels | `#FF0000`, `#FFFF00`, `#8080FF`, `#808080` |
+| Attack mode frame | `#C22F2F` |
+| Compass in combat | `#C22F2F` |
+| Group Helper warning frame, four levels | `#C22F2F`, `#F1D032`, `#3F6FD8`, `#808080` |
 | Performance: bad / medium / good | `#C22F2F` / `#F1D032` / `#3C9A46` |
 
 ## Coins

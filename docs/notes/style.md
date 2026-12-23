@@ -8,7 +8,7 @@ Approved on 2026-12-22: flat dark material style, rounded corners, black/white, 
 
 | Bar | Colour |
 |---|---|
-| health | `#741616` |
+| health | `#721010` |
 | endurance | `#1C7507` |
 | power | `#F1D032` |
 | target (`tokazerk_target_*`), also endurance in `summary.xml` | `#0B6132` |

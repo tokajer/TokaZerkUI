@@ -190,7 +190,7 @@ R.cell('light_back21',0,150,62,21);rr(R,'Track',0,150,62,21,4,XP_TRACK)
 R.cell('notches',0,248,200,6);R.L('Notches')
 for i in range(1,10):h=5 if i==5 else 3;rr(R,'Notches',i*20-1,254-h,1,h,0,C('FFFFFF',150))
 # Roter Rahmen im Angriffsmodus (custom2): Stufe 0 leer, Stufe 1 Umriss 3 px um den 200x21-Balken
-A=Atlas('tokazerk_attackmode',(256,64));A.cell('off',0,0,206,27);A.cell('on',0,27,206,27);rr(A,'Outline',0,27,206,27,7,C('FF0000'),2)
+A=Atlas('tokazerk_attackmode',(256,64));A.cell('off',0,0,206,27);A.cell('on',0,27,206,27);rr(A,'Outline',0,27,206,27,7,C('C22F2F'),2)
 def fill(name,col):
     a=Atlas(name,(64,128));a.L('Fill')
     for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
@@ -358,7 +358,7 @@ def compass():
         for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):
             u,v=at(j,19.5);top=i%8==0 and j*4==i
             stamp(K,'Buchstaben',mask(64,lambda d:d.text((u*k,v*k),t,font=ft,fill=255,anchor='mm')),x,0,GOLD if top else SILVER)
-    for i,c in enumerate((SILVER,C('FF3030'))):
+    for i,c in enumerate((SILVER,C('C22F2F'))):
         y=64+i*66;K.cell(('idle','combat')[i],0,y,66,66)
         rr(K,'Ring',1,y+1,64,64,32,SILVER,1.5)
         # DAoC-Logo in der Mitte: ruhig silber, im Kampf rot
@@ -369,7 +369,7 @@ GH=Atlas('tokazerk_grouphelper',(256,512))
 for n in('Rahmen','Hover'):GH.L(n)
 for i in range(11):
     GH.cell(f'warn_{i}',0,i*45,106,45)
-    if i<10:rr(GH,'Rahmen',0,i*45,106,45,6,(C('FF0000'),C('FFFF00'),C('8080FF'),C('808080',128))[i//3],2)
+    if i<10:rr(GH,'Rahmen',0,i*45,106,45,6,(C('C22F2F'),C('F1D032'),C('3F6FD8'),C('808080',128))[i//3],2)
 GH.cell('hover',110,0,106,45);rr(GH,'Hover',110,0,106,45,6,C('FFFFFF',28));rr(GH,'Hover',110,0,106,45,6,SILVER,1);GH.cell('normal',110,50,106,45)
 # Heilerhilfe (custom10): Hover-Rahmen, darunter das leere Feld
 GH.cell('healer_hover',110,100,64,64);rr(GH,'Hover',110,100,64,64,5,C('FFFFFF',28));rr(GH,'Hover',110,100,64,64,5,SILVER,1);GH.cell('healer_normal',110,172,64,64)
@@ -459,7 +459,7 @@ def parts():
     T.cell('vault_drop',120,146,4,36);rect(T.L('Grund'),120,146,4,36,C('0A0A0A',70))
     return T
 # aktive Balken und ihre Farben
-BARS={'health':'741616','endurance':'1C7507','power':'F1D032','target':'0B6132'}
+BARS={'health':'721010','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
