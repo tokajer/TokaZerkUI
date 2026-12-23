@@ -17,7 +17,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>250</Width>
+        <Width>278</Width>
         <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -113,9 +113,23 @@
 
 
         <ButtonDef>
-            <ControlId>command</ControlId>
+            <ControlId>social</ControlId>
             <Position>
                 <X>209</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_social</TemplateName>
+            <OnClickEvent>Community</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>command</ControlId>
+            <Position>
+                <X>237</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
