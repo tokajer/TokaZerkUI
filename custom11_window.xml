@@ -11,20 +11,20 @@
         <CloseButton>true</CloseButton>
         <MoveButton>true</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
-        <BottomRightResizeButton>false</BottomRightResizeButton>
-        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <BottomRightResizeButton>true</BottomRightResizeButton>
+        <BottomLeftResizeButton>true</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>240</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>240</Width>
-        <Height>90</Height>
-        <ResizeableWidth>0</ResizeableWidth>
-        <ResizeableHeight>0</ResizeableHeight>
+        <Height>480</Height>
+        <ResizeableWidth>5</ResizeableWidth>
+        <ResizeableHeight>5</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
         <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
-        <MinWidth>0</MinWidth>
-        <MinHeight>0</MinHeight>
+        <MinWidth>240</MinWidth>
+        <MinHeight>150</MinHeight>
         <ContextTemplateName></ContextTemplateName>
 
 
@@ -34,9 +34,13 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>240</Width>
-            <Height>90</Height>
+            <Height>480</Height>
         </FullResizeImageDef>
 
 
@@ -45,6 +49,9 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
             <TemplateName>tokazerk_titlebar</TemplateName>
             <Width>240</Width>
         </HorizontalResizeImageDef>
@@ -53,11 +60,14 @@
         <FullResizeImageDef>
             <Position>
                 <X>8</X>
-                <Y>34</Y>
+                <Y>24</Y>
             </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+            </Alignment>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>224</Width>
-            <Height>48</Height>
+            <Height>56</Height>
         </FullResizeImageDef>
 
 
@@ -79,30 +89,161 @@
             <Width>240</Width>
             <Height>16</Height>
             <MaxCharacters>50</MaxCharacters>
-            <Data>FREE</Data>
+            <Data>WALLET</Data>
         </LabelDef>
 
 
         <LabelDef>
             <Position>
-                <X>0</X>
-                <Y>51</Y>
+                <X>14</X>
+                <Y>28</Y>
             </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
             <Color>
                 <R>204</R>
                 <G>205</G>
                 <B>210</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>240</Width>
+            <FontName>TokaMedium</FontName>
+            <Width>130</Width>
             <Height>14</Height>
-            <MaxCharacters>50</MaxCharacters>
-            <Data>Placeholder: custom11_window.xml</Data>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>Bounty points</Data>
         </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>150</X>
+                <Y>28</Y>
+            </Position>
+            <FontName>TokaMediumBold</FontName>
+            <Width>76</Width>
+            <Height>14</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>bounty_points</Adapter>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>14</X>
+                <Y>44</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>130</Width>
+            <Height>14</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>Realm skill points</Data>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>150</X>
+                <Y>44</Y>
+            </Position>
+            <FontName>TokaMediumBold</FontName>
+            <Width>76</Width>
+            <Height>14</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>realm_skillpoints</Adapter>
+        </ScalarLabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>14</X>
+                <Y>60</Y>
+            </Position>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMedium</FontName>
+            <Width>130</Width>
+            <Height>14</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Data>House lot</Data>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>150</X>
+                <Y>60</Y>
+            </Position>
+            <FontName>TokaMediumBold</FontName>
+            <Width>76</Width>
+            <Height>14</Height>
+            <MaxCharacters>32</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>house_lot</Adapter>
+        </ScalarLabelDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>8</X>
+                <Y>84</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>224</Width>
+            <Height>388</Height>
+        </FullResizeImageDef>
+
+
+        <ListBoxDef>
+            <ControlId>1100</ControlId>
+            <Position>
+                <X>14</X>
+                <Y>88</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <Width>214</Width>
+            <Height>380</Height>
+            <TemplateName>listbox_wallet</TemplateName>
+            <AdapterName>stats_additional_info</AdapterName>
+            <Sorting>false</Sorting>
+            <Columns>2</Columns>
+            <IconTemplate></IconTemplate>
+            <ShowIndicator>false</ShowIndicator>
+            <ShowDefaultToolTips>false</ShowDefaultToolTips>
+            <OnHeaderClickEvent></OnHeaderClickEvent>
+            <OnClickEvent></OnClickEvent>
+        </ListBoxDef>
 
 
     </WindowTemplate>

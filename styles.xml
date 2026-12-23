@@ -778,6 +778,52 @@
 
 
     <ListBoxTemplate>
+        <Name>listbox_wallet</Name>
+        <LinePadding>4</LinePadding>
+        <CellPadding>2</CellPadding>
+        <LabelLength>400</LabelLength>
+        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
+        <DrawScroll>true</DrawScroll>
+        <ScrollbarTopOffset>1</ScrollbarTopOffset>
+        <ScrollbarBottomOffset>0</ScrollbarBottomOffset>
+        <ScrollbarRightOffset>0</ScrollbarRightOffset>
+        <Sorting>false</Sorting>
+        <BackgroundTemplate>none</BackgroundTemplate>
+        <IconTemplate>plain_icon_small</IconTemplate>
+        <TextFont>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </ColorNormal>
+            <ColorHighlit>
+                <R>56</R>
+                <G>165</G>
+                <B>157</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorGreyed>
+                <R>102</R>
+                <G>102</G>
+                <B>102</B>
+                <A>255</A>
+            </ColorGreyed>
+            <TextTopOffset>0</TextTopOffset>
+            <TextBottomOffset>0</TextBottomOffset>
+            <TextLeftOffset>0</TextLeftOffset>
+            <TextRightOffset>0</TextRightOffset>
+            <LineOffset>0</LineOffset>
+        </TextFont>
+            <IconSize>
+                <X>16</X>
+                <Y>16</Y>
+            </IconSize>
+    </ListBoxTemplate>
+
+
+    <ListBoxTemplate>
         <Name>listbox_bg</Name>
         <LinePadding>4</LinePadding>
         <CellPadding>10</CellPadding>
