@@ -99,7 +99,7 @@
 
 
         <ButtonDef>
-            <ControlId>bar_attributes</ControlId>
+            <ControlId>bar_social</ControlId>
             <Position>
                 <X>181</X>
                 <Y>0</Y>
@@ -107,8 +107,8 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_icon_attributes</TemplateName>
-            <OnClickEvent>ToggleStatsAttributes</OnClickEvent>
+            <TemplateName>tokazerk_icon_social</TemplateName>
+            <OnClickEvent>Community</OnClickEvent>
         </ButtonDef>
 
 

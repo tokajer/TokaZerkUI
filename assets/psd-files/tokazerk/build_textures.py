@@ -385,7 +385,7 @@ def realms():
     for x,st,l in((160,'hover',TEAL),(200,'selected',SILVER)):RW.cell('small_bg_'+st,x,194,38,38);rr(RW,'Flaeche',x+1,195,36,36,18,C('0A0A0A',235));rr(RW,'Ring',x+1,195,36,36,18,l,1.5)
     RW.cell('ev',200,0,29,28);RW.L('Text').text((214,14),'EV',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',18),fill=SILVER,anchor='mm')
     return RW
-# Kompass: 32 Blickrichtungen je 64x64 (0=N, 8=E, 16=S, 24=W), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
+# Kompass: 32 Blickrichtungen je 64x64 (Spiel-Stufe 0 = Blick nach S, 8 = W, 16 = N, 24 = E), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
 def compass():
     from math import sin,cos,pi
     K=Atlas('tokazerk_compass',(2048,256));k=8;ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',12*k)
@@ -396,7 +396,7 @@ def compass():
         m=Image.new('L',(s*k,s*k),0);fn(ImageDraw.Draw(m));return m.resize((s,s),Image.Resampling.BOX)
     def dot(d,x,y,r,v=255):d.ellipse(((x-r)*k,(y-r)*k,(x+r)*k,(y+r)*k),fill=v)
     for i in range(32):
-        x=i*64;K.cell(f'dir_{i}',x,0,64,64);at=lambda j,r:(32+r*sin((j*4-i)*pi/16),32-r*cos((j*4-i)*pi/16))
+        x=i*64;K.cell(f'dir_{i}',x,0,64,64);at=lambda j,r:(32+r*sin((j*4-i+16)*pi/16),32-r*cos((j*4-i+16)*pi/16))
         col=GOLD if i%8==0 else SILVER
         stamp(K,'Flaeche',mask(64,lambda d:dot(d,32,32,30.5)),x,0,C('0A0A0A',150))
         stamp(K,'Kreis',mask(64,lambda d:dot(d,32,12.5,10)),x,0,C('0A0A0A',235))
@@ -404,7 +404,7 @@ def compass():
         stamp(K,'Kreis',mask(64,ring),x,0,col)
         stamp(K,'Punkte',mask(64,lambda d:[dot(d,*at(j,21),1.4) for j in(1,3,5,7)]),x,0,C('CCCDD2',170))
         for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):
-            u,v=at(j,19.5);top=i%8==0 and j*4==i
+            u,v=at(j,19.5);top=i%8==0 and (j*4+16)%32==i
             stamp(K,'Buchstaben',mask(64,lambda d:d.text((u*k,v*k),t,font=ft,fill=255,anchor='mm')),x,0,GOLD if top else SILVER)
     for i,c in enumerate((SILVER,C('C22F2F'))):
         y=64+i*66;K.cell(('idle','combat')[i],0,y,66,66)

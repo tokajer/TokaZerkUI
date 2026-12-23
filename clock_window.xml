@@ -28,17 +28,6 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <FullResizeImageDef>
-            <Position>
-                <X>0</X>
-                <Y>0</Y>
-            </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>200</Width>
-            <Height>20</Height>
-        </FullResizeImageDef>
-
-
         <LabelDef>
             <Position>
                 <X>4</X>

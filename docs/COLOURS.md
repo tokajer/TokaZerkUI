@@ -1,6 +1,6 @@
 # Colours
 
-All colours of the TokaZerk UI, and at the end those of the overlay. In the UI, gold and silver each have exactly one tone, do not add a second one.
+All colours of the TokaZerk UI, and at the end those of the launcher overlays. In the UI, gold and silver each have exactly one tone, do not add a second one.
 
 ## Text and accents
 
@@ -127,26 +127,23 @@ One flat colour per tile, depending on the value.
 
 ## Overlay
 
-These colours are for the overlay, not for the UI files. It has its own gold.
+The Eden launcher overlays (`~/.config/eden-launcher/overlay/`, design "Eden - Dark") use the UI colours above. Only the floating combat text keeps its own colours. How to set them up, and the values for each module, is in [OVERLAY.md](OVERLAY.md).
 
 | Purpose | Colour |
 |---|---|
-| Background | `#181717`, opacity 0.92 |
-| Eden teal | `#38A59D` |
-| Mint turquoise | `#63C6C9` |
-| Grey | `#C0C0C0` |
-| Light grey | `#E5E5E5` |
-| Very light grey | `#E8E8E8` |
-| Health red | `#721010` |
-| Light red | `#8E2222` |
-| Lighter red | `#B42F2F` |
-| Endurance green | `#1C7507` |
-| Power yellow | `#F1D032` |
-| Blue | `#1F4169` |
-| Light blue | `#3779C2` |
-| Gold | `#6D5E41` |
-| Orange brown | `#93541C` |
-| Orange | `#B64D0A` |
+| Panel background | `#151515`, opacity 0.83 (like the window background) |
+| Tooltip background | `#0C0C0C`, opacity 0.96 |
+| Frames, labels, secondary text | `#CCCDD2` (silver) |
+| Body text | `#E5E5E5` |
+| Titles, spell names | `#FFFFFF` |
+| Faint text, guild names | `#808080` |
+| Headings, values, active state | `#38A59D` (Eden teal) |
+| Quest titles, rewards, column titles, accents | `#E2B862` (gold) |
+| Warnings, debuffs, failed styles, pool full | `#C22F2F` |
+| Bars | Health `#721010`, endurance `#1C7507`, power `#F1D032`, cast and pool `#1F4169`, pet and charges `#93541C` |
+| Realm rows in the fight window | `#C22F2F` / `#3F6FD8` / `#3C9A46`, opacity 0.15 (0.25 hovered) |
+| Mez / disease / nearsight in Group Pets | `#00FFFF` / `#FD8F4D` / `#D19DFB` |
+| Compass (round dial) | Disc `#0A0A0A` alpha 150, rim, letters and logo `#CCCDD2`, ring at 12 o'clock `#E2B862`, facing marker `#38A59D`, like the UI compass |
 
 ### Floating combat text
 
