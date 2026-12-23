@@ -45,7 +45,7 @@
         <ButtonDef>
             <ControlId>map</ControlId>
             <Position>
-                <X>69</X>
+                <X>41</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
@@ -143,7 +143,7 @@
         <ButtonDef>
             <ControlId>warmap</ControlId>
             <Position>
-                <X>41</X>
+                <X>69</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
