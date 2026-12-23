@@ -18,7 +18,7 @@
         <TitleWidth>520</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>520</Width>
-        <Height>550</Height>
+        <Height>570</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -39,7 +39,7 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>520</Width>
-            <Height>550</Height>
+            <Height>570</Height>
         </FullResizeImageDef>
 
 
@@ -60,14 +60,14 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>166</Height>
+            <Height>186</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>202</Y>
+                <Y>222</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -78,7 +78,7 @@
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>294</Y>
+                <Y>314</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -89,7 +89,7 @@
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>386</Y>
+                <Y>406</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -104,14 +104,14 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>126</Height>
+            <Height>146</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>180</X>
-                <Y>162</Y>
+                <Y>182</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -122,7 +122,7 @@
         <FullResizeImageDef>
             <Position>
                 <X>180</X>
-                <Y>254</Y>
+                <Y>274</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -133,7 +133,7 @@
         <FullResizeImageDef>
             <Position>
                 <X>180</X>
-                <Y>346</Y>
+                <Y>366</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
@@ -181,14 +181,14 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>146</Height>
+            <Height>166</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>478</Y>
+                <Y>498</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>500</Width>
@@ -324,10 +324,22 @@
         </HorizontalResizeButtonDef>
 
 
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>27</X>
+                <Y>192</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>ATTRIBUTES</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleStatsAttributes</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
         <LabelDef>
             <Position>
                 <X>18</X>
-                <Y>206</Y>
+                <Y>226</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -349,7 +361,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>224</Y>
+                <Y>244</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HEALTH (FLOAT)</Label>
@@ -361,7 +373,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>244</Y>
+                <Y>264</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>ENDURANCE (FLOAT)</Label>
@@ -373,7 +385,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>264</Y>
+                <Y>284</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>POWER (FLOAT)</Label>
@@ -385,7 +397,7 @@
         <LabelDef>
             <Position>
                 <X>18</X>
-                <Y>298</Y>
+                <Y>318</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -407,7 +419,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>316</Y>
+                <Y>336</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>LEVEL XP</Label>
@@ -419,7 +431,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>336</Y>
+                <Y>356</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CHAMPION XP</Label>
@@ -431,7 +443,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>356</Y>
+                <Y>376</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>REALM XP</Label>
@@ -443,7 +455,7 @@
         <LabelDef>
             <Position>
                 <X>18</X>
-                <Y>390</Y>
+                <Y>410</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -465,7 +477,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>408</Y>
+                <Y>428</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TARGET HEALTH</Label>
@@ -477,7 +489,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>428</Y>
+                <Y>448</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FLOATING TARGET</Label>
@@ -489,7 +501,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>448</Y>
+                <Y>468</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>TARGET RESISTS</Label>
@@ -580,10 +592,22 @@
         </HorizontalResizeButtonDef>
 
 
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>197</X>
+                <Y>152</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>GROUP FINDER</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCasualGroupFinder</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
         <LabelDef>
             <Position>
                 <X>188</X>
-                <Y>166</Y>
+                <Y>186</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -605,7 +629,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>184</Y>
+                <Y>204</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>GROUP BUFFS</Label>
@@ -617,7 +641,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>204</Y>
+                <Y>224</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CONCENTRATION</Label>
@@ -629,7 +653,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>224</Y>
+                <Y>244</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PULSE</Label>
@@ -641,7 +665,7 @@
         <LabelDef>
             <Position>
                 <X>188</X>
-                <Y>258</Y>
+                <Y>278</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -663,7 +687,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>276</Y>
+                <Y>296</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FRIENDS</Label>
@@ -675,7 +699,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>296</Y>
+                <Y>316</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MINI FRIENDS</Label>
@@ -687,7 +711,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>316</Y>
+                <Y>336</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>SOCIAL WINDOW</Label>
@@ -699,7 +723,7 @@
         <LabelDef>
             <Position>
                 <X>188</X>
-                <Y>350</Y>
+                <Y>370</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -721,7 +745,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>368</Y>
+                <Y>388</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>CLOCK</Label>
@@ -733,7 +757,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>388</Y>
+                <Y>408</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>COMPASS</Label>
@@ -745,7 +769,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>408</Y>
+                <Y>428</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PET WINDOW</Label>
@@ -757,7 +781,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>428</Y>
+                <Y>448</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>QUIVER</Label>
@@ -769,7 +793,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>197</X>
-                <Y>448</Y>
+                <Y>468</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MOUNT WINDOW</Label>
@@ -1058,10 +1082,22 @@
         </HorizontalResizeButtonDef>
 
 
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>468</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>HELP</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleHelp</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
         <LabelDef>
             <Position>
                 <X>18</X>
-                <Y>482</Y>
+                <Y>502</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1083,7 +1119,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>500</Y>
+                <Y>520</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FREE</Label>
@@ -1095,7 +1131,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>145</X>
-                <Y>500</Y>
+                <Y>520</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FREE</Label>
@@ -1107,7 +1143,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>263</X>
-                <Y>500</Y>
+                <Y>520</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FREE</Label>
@@ -1119,7 +1155,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>381</X>
-                <Y>500</Y>
+                <Y>520</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FREE</Label>
@@ -1131,7 +1167,7 @@
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>528</Y>
+                <Y>548</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>

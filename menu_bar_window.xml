@@ -38,7 +38,7 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_icon_daoc</TemplateName>
-            <OnClickEvent>ShowWarMap</OnClickEvent>
+            <OnClickEvent>ShowWarmap</OnClickEvent>
         </ButtonDef>
 
 
