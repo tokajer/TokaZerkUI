@@ -85,6 +85,8 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - In edit boxes 26 px high, the text offset Y must not exceed 6, otherwise the text is invisible.
 - For a `StatusIconDef`, the column in the image is the reported level. Group status: 1 mez, 2 disease (`diz`), 3 poison, 4 nearsight. In RvR the client also reports higher levels, so everything to the right of these columns must stay empty.
 - The client draws the end caps of a bar fill even at 0 %. Fills therefore have `LeftWidth` and `RightWidth` 0 and square ends, only the background is rounded.
+- Many Eden features come from `eden_crash_handler.dll`, not from XML: the fourth quickbar and its switches in the options window, item popups, emoji and chat links. The test client does not load this DLL, so they can only be checked in the real game.
+- **Options window:** Eden adds the fourth quickbar only to layouts it knows. Ours must stay 390 x 600 with the checkboxes 1017 to 1019 at y 485, x 170 / 215 / 290, with their labels, widths and `generic_check`. Nothing else may start at y 485 to 496, and below that only labels, buttons and checkboxes are allowed. Eden then moves everything below down by 52 px, so the background is split into a fixed top and a bottom part with `OffsetBottom`. `check_ui.py` checks this.
 - Frames and images cannot take a colour from the server, only text can, through `ColorAdapter`.
 - Windows without a title bar are moved with Shift + left click.
 - Some buttons are controlled by their `ControlId`, not by `OnClickEvent`. When in doubt, compare with `ui/atlantis`.

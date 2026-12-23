@@ -24,3 +24,12 @@ for p in glob.glob('assets/**/tokazerk*.tga',recursive=True):
     b=open(p,'rb').read();w,h=b[12]|b[13]<<8,b[14]|b[15]<<8
     if b[-18:-2]!=b'TRUEVISION-XFILE':print('TGA-KENNUNG FEHLT',p)
     if w&(w-1) or h&(h-1):print('KEINE ZWEIERPOTENZ',p,w,h)
+# Eden baut die vierte Quickbar nur in dieses genaue Layout ein (siehe docs/HANDOVER.md)
+w=next(d for d in E.parse('options_window.xml').getroot() if d.tag=='WindowTemplate')
+opt=[w.findtext('Width'),w.findtext('Height')]
+for c in w.iter('CheckBoxDef'):
+    if c.findtext('ControlId') in('1017','1018','1019'):opt+=[c.findtext(k) for k in('Position/X','Position/Y','TemplateName','Data','LabelWidth')]
+if opt!=['390','600','170','485','generic_check','One','35','215','485','generic_check','Two (Alt)','70','290','485','generic_check','Three (Ctrl)','70']:print('OPTIONEN: Layout passt nicht zu Eden, vierte Quickbar fehlt',opt)
+for c in w:
+    y=int(c.findtext('Position/Y') or 0)
+    if y>=485 and c.findtext('ControlId') not in('1017','1018','1019') and (y<497 or c.tag not in('LabelDef','ButtonDef','CheckBoxDef')):print('OPTIONEN: Element stoert die vierte Quickbar',c.tag,y)

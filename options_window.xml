@@ -53,6 +53,106 @@
     </ComboBoxTemplate>
 
 
+    <FullResizeImageTemplate>
+        <Name>options_window_top</Name>
+        <TopHeight>6</TopHeight>
+        <MiddleHeight>50</MiddleHeight>
+        <BottomHeight>0</BottomHeight>
+        <LeftWidth>6</LeftWidth>
+        <MiddleWidth>50</MiddleWidth>
+        <RightWidth>6</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_frames</TextureName>
+            <TopLeft>
+                <X>0</X>
+                <Y>0</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>6</X>
+                <Y>0</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>56</X>
+                <Y>0</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>0</X>
+                <Y>6</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>6</X>
+                <Y>6</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>56</X>
+                <Y>6</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>0</X>
+                <Y>56</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>6</X>
+                <Y>56</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>56</X>
+                <Y>56</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
+    <FullResizeImageTemplate>
+        <Name>options_window_bottom</Name>
+        <TopHeight>0</TopHeight>
+        <MiddleHeight>50</MiddleHeight>
+        <BottomHeight>6</BottomHeight>
+        <LeftWidth>6</LeftWidth>
+        <MiddleWidth>50</MiddleWidth>
+        <RightWidth>6</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_frames</TextureName>
+            <TopLeft>
+                <X>0</X>
+                <Y>0</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>6</X>
+                <Y>0</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>56</X>
+                <Y>0</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>0</X>
+                <Y>6</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>6</X>
+                <Y>6</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>56</X>
+                <Y>6</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>0</X>
+                <Y>56</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>6</X>
+                <Y>56</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>56</X>
+                <Y>56</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
     <WindowTemplate>
         <Name>options_window</Name>
         <WindowId>Options</WindowId>
@@ -66,7 +166,7 @@
         <TitleWidth>390</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>390</Width>
-        <Height>626</Height>
+        <Height>600</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -81,9 +181,23 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>options_window_top</TemplateName>
             <Width>390</Width>
-            <Height>626</Height>
+            <Height>500</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <OffsetBottom>true</OffsetBottom>
+            </Alignment>
+            <TemplateName>options_window_bottom</TemplateName>
+            <Width>390</Width>
+            <Height>152</Height>
         </FullResizeImageDef>
 
 
@@ -111,52 +225,55 @@
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>78</Y>
+                <Y>77</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>370</Width>
-            <Height>97</Height>
+            <Height>91</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>198</Y>
+                <Y>189</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>370</Width>
-            <Height>143</Height>
+            <Height>133</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>364</Y>
+                <Y>343</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>370</Width>
-            <Height>76</Height>
+            <Height>73</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>463</Y>
+                <Y>437</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>370</Width>
-            <Height>74</Height>
+            <Height>123</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>10</X>
-                <Y>560</Y>
+                <Y>40</Y>
             </Position>
+            <Alignment>
+                <OffsetBottom>true</OffsetBottom>
+            </Alignment>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>370</Width>
             <Height>28</Height>
@@ -189,7 +306,7 @@
             <ControlId>1016</ControlId>
             <Position>
                 <X>154</X>
-                <Y>598</Y>
+                <Y>572</Y>
             </Position>
             <TemplateName>tokazerk_button_82x18</TemplateName>
             <Label>OK</Label>
@@ -199,7 +316,7 @@
         <LabelDef>
             <Position>
                 <X>14</X>
-                <Y>62</Y>
+                <Y>61</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -218,7 +335,7 @@
         <LabelDef>
             <Position>
                 <X>14</X>
-                <Y>182</Y>
+                <Y>173</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -237,7 +354,7 @@
         <LabelDef>
             <Position>
                 <X>14</X>
-                <Y>447</Y>
+                <Y>421</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -257,7 +374,7 @@
             <ControlId>1017</ControlId>
             <Position>
                 <X>170</X>
-                <Y>514</Y>
+                <Y>485</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -272,7 +389,7 @@
             <ControlId>1018</ControlId>
             <Position>
                 <X>215</X>
-                <Y>514</Y>
+                <Y>485</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -287,7 +404,7 @@
             <ControlId>1019</ControlId>
             <Position>
                 <X>290</X>
-                <Y>514</Y>
+                <Y>485</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -301,7 +418,7 @@
         <LabelDef>
             <Position>
                 <X>14</X>
-                <Y>348</Y>
+                <Y>327</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -321,7 +438,7 @@
             <ControlId>1009</ControlId>
             <Position>
                 <X>18</X>
-                <Y>369</Y>
+                <Y>348</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -336,7 +453,7 @@
             <ControlId>1010</ControlId>
             <Position>
                 <X>18</X>
-                <Y>386</Y>
+                <Y>364</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -351,7 +468,7 @@
             <ControlId>1011</ControlId>
             <Position>
                 <X>18</X>
-                <Y>403</Y>
+                <Y>380</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -366,7 +483,7 @@
             <ControlId>1012</ControlId>
             <Position>
                 <X>18</X>
-                <Y>420</Y>
+                <Y>396</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -381,7 +498,7 @@
             <ControlId>1013</ControlId>
             <Position>
                 <X>228</X>
-                <Y>369</Y>
+                <Y>348</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -396,7 +513,7 @@
             <ControlId>1014</ControlId>
             <Position>
                 <X>228</X>
-                <Y>386</Y>
+                <Y>364</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -411,7 +528,7 @@
             <ControlId>1015</ControlId>
             <Position>
                 <X>228</X>
-                <Y>403</Y>
+                <Y>380</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -425,7 +542,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>319</Y>
+                <Y>300</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -445,7 +562,7 @@
             <ControlId>1022</ControlId>
             <Position>
                 <X>230</X>
-                <Y>318</Y>
+                <Y>299</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -454,7 +571,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>296</Y>
+                <Y>279</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -474,7 +591,7 @@
             <ControlId>1021</ControlId>
             <Position>
                 <X>230</X>
-                <Y>295</Y>
+                <Y>278</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -483,7 +600,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>273</Y>
+                <Y>258</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -503,7 +620,7 @@
             <ControlId>1008</ControlId>
             <Position>
                 <X>230</X>
-                <Y>272</Y>
+                <Y>257</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -512,7 +629,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>469</Y>
+                <Y>443</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -531,7 +648,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>492</Y>
+                <Y>464</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -550,7 +667,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>514</Y>
+                <Y>484</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -569,7 +686,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>250</Y>
+                <Y>237</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -589,7 +706,7 @@
             <ControlId>1020</ControlId>
             <Position>
                 <X>230</X>
-                <Y>249</Y>
+                <Y>236</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -598,7 +715,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>227</Y>
+                <Y>216</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -618,7 +735,7 @@
             <ControlId>1006</ControlId>
             <Position>
                 <X>230</X>
-                <Y>226</Y>
+                <Y>215</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -627,7 +744,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>204</Y>
+                <Y>195</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -647,7 +764,7 @@
             <ControlId>1005</ControlId>
             <Position>
                 <X>230</X>
-                <Y>203</Y>
+                <Y>194</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -656,7 +773,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>153</Y>
+                <Y>146</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -676,7 +793,7 @@
             <ControlId>1004</ControlId>
             <Position>
                 <X>230</X>
-                <Y>152</Y>
+                <Y>145</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -685,7 +802,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>130</Y>
+                <Y>125</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -705,7 +822,7 @@
             <ControlId>1003</ControlId>
             <Position>
                 <X>230</X>
-                <Y>129</Y>
+                <Y>124</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -714,7 +831,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>107</Y>
+                <Y>104</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -734,7 +851,7 @@
             <ControlId>1002</ControlId>
             <Position>
                 <X>230</X>
-                <Y>106</Y>
+                <Y>103</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -743,7 +860,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>84</Y>
+                <Y>83</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -763,7 +880,7 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>230</X>
-                <Y>83</Y>
+                <Y>82</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -804,7 +921,7 @@
         <LabelDef>
             <Position>
                 <X>14</X>
-                <Y>544</Y>
+                <Y>514</Y>
             </Position>
             <Color>
                 <R>56</R>
@@ -826,7 +943,7 @@
         <LabelDef>
             <Position>
                 <X>20</X>
-                <Y>567</Y>
+                <Y>537</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -846,7 +963,7 @@
             <ControlId>1025</ControlId>
             <Position>
                 <X>91</X>
-                <Y>567</Y>
+                <Y>537</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -869,7 +986,7 @@
             <ControlId>1023</ControlId>
             <Position>
                 <X>86</X>
-                <Y>571</Y>
+                <Y>541</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -879,7 +996,7 @@
             <ControlId>1024</ControlId>
             <Position>
                 <X>128</X>
-                <Y>571</Y>
+                <Y>541</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -891,7 +1008,7 @@
         <LabelDef>
             <Position>
                 <X>165</X>
-                <Y>567</Y>
+                <Y>537</Y>
             </Position>
             <Color>
                 <R>229</R>
@@ -911,7 +1028,7 @@
             <ControlId>1028</ControlId>
             <Position>
                 <X>216</X>
-                <Y>567</Y>
+                <Y>537</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
@@ -934,7 +1051,7 @@
             <ControlId>1026</ControlId>
             <Position>
                 <X>211</X>
-                <Y>571</Y>
+                <Y>541</Y>
             </Position>
             <TemplateName>tokazerk_arrow_left</TemplateName>
         </ButtonDef>
@@ -944,7 +1061,7 @@
             <ControlId>1027</ControlId>
             <Position>
                 <X>253</X>
-                <Y>571</Y>
+                <Y>541</Y>
             </Position>
             <TemplateName>tokazerk_arrow_right</TemplateName>
         </ButtonDef>
@@ -957,7 +1074,7 @@
             <ControlId>1029</ControlId>
             <Position>
                 <X>290</X>
-                <Y>567</Y>
+                <Y>537</Y>
             </Position>
             <TemplateName>generic_check</TemplateName>
             <AdapterName></AdapterName>
@@ -972,7 +1089,7 @@
             <ControlId>1031</ControlId>
             <Position>
                 <X>230</X>
-                <Y>491</Y>
+                <Y>463</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>
@@ -982,7 +1099,7 @@
             <ControlId>1030</ControlId>
             <Position>
                 <X>230</X>
-                <Y>468</Y>
+                <Y>442</Y>
             </Position>
             <TemplateName>options_combobox</TemplateName>
         </ComboBoxDef>

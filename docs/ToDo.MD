@@ -16,7 +16,9 @@ These windows were only tested with sample values, not with a real group.
 - [ ] **Map**: group numbers 1 to 8
 - [ ] **Blackthorn warmap** (`Options/RealmWar/OF`): are supply camps and scouting outposts shown? The slots are there, the test server has none.
 - [ ] **Bars at 0 %**: nothing left over after login (target) and out of range (Group Helper)?
-- [ ] **Fourth quickbar**: is there a switch for it in the options on Eden? Only three could be found in the client and the test client.
+- [x] **Fourth quickbar**: switch is back in the options window on Eden, seen in the real game
+- [ ] **Mini group on Eden**: do clicks go through the empty window? Our vertical health bars may prevent it.
+- [ ] **Item and ability popups on Eden**: Eden draws its own, do they look fine next to our windows?
 
 ## Afterwards
 
