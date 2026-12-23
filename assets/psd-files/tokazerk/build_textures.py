@@ -249,6 +249,19 @@ def _gear(d,k):   # Interface Elements: Zahnrad mit acht Zaehnen
     for i in range(8):
         t=math.pi/4*i;q=lambda r,a:((14+r*math.cos(t+a))*k,(14+r*math.sin(t+a))*k);d.polygon([q(6,-.34),q(9.3,-.2),q(9.3,.2),q(6,.34)],fill=255)
     d.ellipse((7.2*k,7.2*k,20.8*k,20.8*k),fill=255);d.ellipse((10.9*k,10.9*k,17.1*k,17.1*k),fill=0)
+def _map(d,k):    # Karte: Faltkarte mit Ortsnadel
+    P=lambda *a:[(x*k,y*k) for x,y in a]
+    for a in(((4.5,12),(10,10),(10,20.5),(4.5,22.5)),((11,10),(17,12),(17,22.5),(11,20.5)),((18,12),(23.5,10),(23.5,20.5),(18,22.5))):d.polygon(P(*a),fill=255)
+    for g,c in((1.2,0),(0,255)):   # dunkler Rand um die Nadel, dann die Nadel
+        q=4+g;d.ellipse(((14-q)*k,(8-q)*k,(14+q)*k,(8+q)*k),fill=c);d.polygon(P((10.28-g,9.6),(17.72+g,9.6),(14,17.4+g*1.5)),fill=c)
+    d.ellipse((12.4*k,6.4*k,15.6*k,9.6*k),fill=0)
+def _bonus(d,k):  # Bonuses: Schild mit Plus
+    d.polygon([(x*k,y*k) for x,y in((6.5,7),(14,5),(21.5,7),(21,14.5),(18.5,19),(14,22.8),(9.5,19),(7,14.5))],fill=255)
+    d.rectangle((12.7*k,9*k,15.3*k,17.6*k),fill=0);d.rectangle((9.8*k,12*k,18.2*k,14.6*k),fill=0)
+def _anvil(d,k):  # Crafting Journal: Amboss mit Hammer
+    P=lambda *a:[(x*k,y*k) for x,y in a]
+    d.polygon(P((4.5,12.6),(9,12.6),(9,11.6),(22.5,11.6),(22.5,14),(18.5,15.6),(17,18),(19.6,20.4),(19.6,22.2),(9.4,22.2),(9.4,20.4),(12,18),(11,15.8),(7,15)),fill=255)
+    d.line(P((10,9.6),(18,6.4)),fill=255,width=int(1.8*k));d.polygon(P((16.2,4.2),(19.4,3.2),(21.4,8.4),(18.2,9.6)),fill=255)
 def relief(draw):
     """Neues Symbol 28x28: Licht von links oben und Schatten wie bei den alten Formen."""
     k=8;m=Image.new('L',(28*k,28*k),0);d=ImageDraw.Draw(m);move=lambda im,q:ImageChops.offset(im,q,q)
@@ -272,10 +285,11 @@ def icons():
     for i,(n,x) in enumerate((('t',78),('g',93))):
         put(f'index_{n}_normal',176+i*16,0,14,cut(x,95,14),SILVER,None)
         put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),TEAL,(108,95))
+    new={'map':_map,'bonuses':_bonus,'mljournal':_anvil}  # neu gezeichnet statt der alten Formen aus symbol_shapes.png
     for i,(n,x,y) in enumerate(BAR):
-        u,v=i%9*28,112+i//9*56
-        put(f'bar_{n}_normal',u,v,28,cut(x,y,28),*((SILVER,None) if n.startswith('group_') else (SILVER_HI,(168,0))))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
-        put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD if n.startswith('group_') else TEAL,(168,0))
+        u,v=i%9*28,112+i//9*56;im=relief(new[n]) if n in new else cut(x,y,28)
+        put(f'bar_{n}_normal',u,v,28,im,*((SILVER,None) if n.startswith('group_') else (SILVER_HI,(168,0))))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
+        put(f'bar_{n}_hover',u,v+28,28,im,GOLD if n.startswith('group_') else TEAL,(168,0))
     # Commands und Interface Elements: eigene Symbole; der alte Schluessel (bar_command) bleibt als Reserve in der Textur
     for i,(n,f) in enumerate((('slash',_slash),('gear',_gear))):
         for j,(st,c) in enumerate((('normal',SILVER_HI),('hover',TEAL))):put(f'bar_{n}_{st}',i*56+j*28,224,28,relief(f),c,(168,0))

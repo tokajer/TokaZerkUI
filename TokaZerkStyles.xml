@@ -5236,24 +5236,24 @@
         <Texture>
             <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>168</X>
-                <Y>112</Y>
+                <X>140</X>
+                <Y>28</Y>
             </Normal>
             <Pressed>
-                <X>168</X>
-                <Y>140</Y>
+                <X>140</X>
+                <Y>56</Y>
             </Pressed>
             <NormalHighlit>
-                <X>168</X>
-                <Y>140</Y>
+                <X>140</X>
+                <Y>56</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>168</X>
-                <Y>140</Y>
+                <X>140</X>
+                <Y>56</Y>
             </PressedHighlit>
             <Disabled>
-                <X>168</X>
-                <Y>112</Y>
+                <X>140</X>
+                <Y>28</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -5313,6 +5313,124 @@
             <Disabled>
                 <X>56</X>
                 <Y>224</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_icon_attributes</Name>
+        <Size>
+            <X>28</X>
+            <Y>28</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_icons</TextureName>
+            <Normal>
+                <X>0</X>
+                <Y>28</Y>
+            </Normal>
+            <Pressed>
+                <X>0</X>
+                <Y>56</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>0</X>
+                <Y>56</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>0</X>
+                <Y>56</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>0</X>
+                <Y>28</Y>
+            </Disabled>
+        </Texture>
+    </ButtonTemplate>
+
+
+    <ButtonTemplate>
+        <Name>tokazerk_icon_combat</Name>
+        <Size>
+            <X>28</X>
+            <Y>28</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Texture>
+            <TextureName>tokazerk_icons</TextureName>
+            <Normal>
+                <X>84</X>
+                <Y>28</Y>
+            </Normal>
+            <Pressed>
+                <X>84</X>
+                <Y>56</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>84</X>
+                <Y>56</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>84</X>
+                <Y>56</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>84</X>
+                <Y>28</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>

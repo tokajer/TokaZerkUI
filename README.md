@@ -103,7 +103,7 @@ Close the game, back up your own changes and delete the old `custom` folder befo
 
 Press **Esc** to open the main menu and choose **Interface Elements**. If you have a target selected, the first press only clears the target.
 
-The **Menu Bar** has icons for the warmap, map, bonuses, journal, crafting, clock, commands and realm. The **T** at the top of the character window shows or hides it, the **G** does the same for the Mini Toolbar.
+The **Menu Bar** has icons for the warmap, map, realm status, bonuses, journal, crafting journal, attributes, combat, social, commands and settings. The **T** at the top of the character window shows or hides it, the **G** does the same for the Mini Toolbar.
 
 Windows without a title bar are moved with **Shift + left click**.
 

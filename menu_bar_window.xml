@@ -17,7 +17,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>306</Width>
+        <Width>334</Width>
         <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -99,7 +99,7 @@
 
 
         <ButtonDef>
-            <ControlId>clock</ControlId>
+            <ControlId>bar_attributes</ControlId>
             <Position>
                 <X>181</X>
                 <Y>0</Y>
@@ -107,15 +107,29 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_icon_clock</TemplateName>
-            <OnClickEvent>ToggleClock</OnClickEvent>
+            <TemplateName>tokazerk_icon_attributes</TemplateName>
+            <OnClickEvent>ToggleStatsAttributes</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>bar_combat</ControlId>
+            <Position>
+                <X>209</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_combat</TemplateName>
+            <OnClickEvent>ToggleStatsStyles</OnClickEvent>
         </ButtonDef>
 
 
         <ButtonDef>
             <ControlId>social</ControlId>
             <Position>
-                <X>209</X>
+                <X>237</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
@@ -129,7 +143,7 @@
         <ButtonDef>
             <ControlId>command</ControlId>
             <Position>
-                <X>237</X>
+                <X>265</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
@@ -143,7 +157,7 @@
         <ButtonDef>
             <ControlId>settings</ControlId>
             <Position>
-                <X>265</X>
+                <X>293</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
