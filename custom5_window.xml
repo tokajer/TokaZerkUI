@@ -34,15 +34,14 @@
         <!-- HealthbarHeight -->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_health_21</TemplateName>
+            <TemplateName>tokazerk_round_health</TemplateName>
             <AdapterName>summary_player_hits</AdapterName>
-            <Width>300</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <ScalarLabelDef>

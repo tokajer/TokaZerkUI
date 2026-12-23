@@ -129,6 +129,7 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/HUD` | New Summary window |
 | `Options/floatTargetWindow` | Floating target (the default version) |
 | `Options/TargetWindow` | Target health, in blue (default) or purple |
+| `Options/FloatingBars/square` | Floating health, endurance, power, target and experience bars with square ends instead of round ones |
 | `Options/Performance` | Performance meter with signal bars |
 | `Options/RealmWar` | Warmap for New Frontiers (`NF`, e.g. Eden, active by default) or Old Frontiers (`OF`, e.g. Blackthorn) |
 | `Options/RealmWarSymbols` | Symbols on the warmap. New Frontiers uses the 3D symbols by default, `NF_Classic` brings back the old ones. Old Frontiers uses the old ones by default, `OF_3D` has the 3D symbols. To go back, copy `realmwar_key.xml` from `Options/RealmWar/NF` or `OF` |

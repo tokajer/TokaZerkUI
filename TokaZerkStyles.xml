@@ -5436,4 +5436,164 @@
     </ButtonTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_round_target</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_target.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_target</Name>
+        <TextureName>tokazerk_round_target</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_target_purple</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_target_purple.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_target_purple</Name>
+        <TextureName>tokazerk_round_target_purple</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_health.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_health</Name>
+        <TextureName>tokazerk_round_health</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>300</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_endurance.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_endurance</Name>
+        <TextureName>tokazerk_round_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>19</Height>
+        <MaxLevels>53</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_power.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_power</Name>
+        <TextureName>tokazerk_round_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>19</Height>
+        <MaxLevels>53</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_xp_level</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_xp_level.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_xp_level</Name>
+        <TextureName>tokazerk_round_xp_level</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>148</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_xp_realm</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_xp_realm.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_xp_realm</Name>
+        <TextureName>tokazerk_round_xp_realm</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>148</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_xp_champion</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_xp_champion.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_xp_champion</Name>
+        <TextureName>tokazerk_round_xp_champion</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>148</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>

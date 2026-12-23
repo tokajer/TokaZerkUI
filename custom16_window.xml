@@ -28,7 +28,7 @@
         <ContextTemplateName></ContextTemplateName>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>summary_power</ControlId>
             <Position>
                 <X>11</X>
@@ -37,10 +37,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_target_19</TemplateName>
+            <TemplateName>tokazerk_round_endurance</TemplateName>
             <AdapterName>summary_player_end</AdapterName>
-            <Width>200</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <ScalarLabelDef>
