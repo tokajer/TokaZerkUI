@@ -48,11 +48,25 @@ jobs:
           cd ..
           rm -rf staging
 
+      - name: Create map archives
+        run: |
+          for SIZE in large small; do
+            mkdir -p staging/custom
+            cp -r "Options/Maps_$SIZE" staging/custom/Maps
+            (cd staging && zip -qr "../TokaZerkMaps-$SIZE-$GITHUB_REF_NAME.zip" custom)
+            rm -rf staging
+          done
+
       - name: Verify archive layout
         run: |
           unzip -Z1 "$ASSET_NAME" | grep -vq '^custom/' && { echo "Archive contains entries outside custom/"; exit 1; }
           unzip -Z1 "$ASSET_NAME" | grep -qx 'custom/tokazerk.json' || { echo "Archive missing custom/tokazerk.json"; exit 1; }
           unzip -p "$ASSET_NAME" custom/versioninfo.txt | grep -qF "Eden ${GITHUB_REF_NAME#v}" || { echo "versioninfo.txt missing or without version"; exit 1; }
+          for SIZE in large small; do
+            MAPS="TokaZerkMaps-$SIZE-$GITHUB_REF_NAME.zip"
+            unzip -Z1 "$MAPS" | grep -vqE '^custom/($|Maps/)' && { echo "$MAPS contains entries outside custom/Maps/"; exit 1; }
+            unzip -Z1 "$MAPS" | grep -qx 'custom/Maps/areas.dat' || { echo "$MAPS missing custom/Maps/areas.dat"; exit 1; }
+          done
 
       - name: Publish release
         uses: softprops/action-gh-release@v2
@@ -60,4 +74,8 @@ jobs:
           name: TokaZerk UI ${{ github.ref_name }}
           prerelease: ${{ contains(github.ref_name, '-beta.') }}
           generate_release_notes: true
-          files: ${{ env.ASSET_NAME }}
+          fail_on_unmatched_files: true
+          files: |
+            ${{ env.ASSET_NAME }}
+            TokaZerkMaps-large-${{ github.ref_name }}.zip
+            TokaZerkMaps-small-${{ github.ref_name }}.zip

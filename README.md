@@ -64,6 +64,8 @@ The `Maps` folder holds the active map style. **Large** and **small** maps are b
 - To use **large maps**, copy `Options/Maps_large` to `custom` and rename the copy to `Maps`
 - To use **small maps**, copy `Options/Maps_small` to `custom` and rename the copy to `Maps`
 
+Each release also has both styles as separate downloads, `TokaZerkMaps-large-….zip` and `TokaZerkMaps-small-….zip`. Close the game, unzip the one you want into the `ui` folder and overwrite the existing files.
+
 ---
 
 ## Contributing
