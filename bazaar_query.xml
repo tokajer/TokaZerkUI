@@ -5,40 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <EditBoxTemplate>
-        <Name>generic_editbox</Name>
-        <LinePadding>0</LinePadding>
-        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
-        <TextOffset>
-            <X>10</X>
-            <Y>5</Y>
-        </TextOffset>
-        <Font>
-            <Name>TokaSmall</Name>
-            <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorNormal>
-            <ColorActive>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
-                <A>255</A>
-            </ColorActive>
-        </Font>
-        <ScrollbarOffset>
-            <X>3</X>
-            <Y>2</Y>
-        </ScrollbarOffset>
-        <ScrollbarSizeOffset>
-            <X>0</X>
-            <Y>-4</Y>
-        </ScrollbarSizeOffset>
-    </EditBoxTemplate>
-
-
     <WindowTemplate>
         <Name>bazaar_query</Name>
         <WindowId>BazaarQuery</WindowId>

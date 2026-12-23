@@ -6,7 +6,7 @@ Scripts and sources live in the repo under `assets/psd-files/tokazerk/` (not in 
 - `build_textures.py` draws all TGAs and layered PSDs and writes `cells.json` (cell x, y, w, h for the XML). It overwrites hand-edited PSD/TGA files of the same name, so ask first if the maintainer edited one.
 - `check_ui.py` finds missing files, textures, templates, duplicate names, a missing TGA footer and sizes that are no power of two. Only known finding: `no_map`.
 
-Textures: `assets/tokazerk/tokazerk_{frames,buttons,bars}.tga`; `assets/textures/Bars/tokazerk_{health,endurance,power,target}.tga` plus one per colour folder. To switch a colour, copy that file into `Bars` (the `.bat` files were removed, they do not run on Linux).
+Textures: `assets/tokazerk/tokazerk_{frames,buttons,bars}.tga`; `assets/textures/Bars/tokazerk_{health,endurance,power,target}.tga` (the 15 colour variants per bar were removed on 2026-12-23).
 
 XML rules: new definitions go at the end of `TokaZerkStyles.xml`. Rename only own templates; names that exist in `../atlantis` or in `game.dll` keep their name and only get a new texture block. Apply renames in the root and in `Options`. A texture can be referenced by `<TextureName>` and by a nested `<Name>`. Edit files as latin-1 bytes and keep line endings.
 
@@ -61,6 +61,7 @@ custom14 (Crafting Journal, rebuilt 2026-12-22): 8 tabs of real labels, template
 
 Ghost textures removed (2026-12-23, maintainer request, always with a modern replacement): folder `assets/ghost` is gone; coins, map group numbers, move grip, corner brackets, blank cell are in `tokazerk_parts`; builder sources `symbol_shapes.png`, `bag_shape.png` in psd-files/tokazerk. `map_icons.tga` moved unchanged to `assets/textures/` (warmap symbols, still the old drawings). Purple target option uses `tokazerk_target_purple_light_21`.
 Last BysanUI / GhostUI parts replaced (2026-12-23): the old shared templates (scroll arrows, resize corners, colour fields, vault drop area, generic slider) now use `tokazerk_parts`; all `g_*` templates are renamed to `tokazerk_*`. The small realm symbols (tree, cup, hammer) are the OLD drawings on maintainer request, source `assets/psd-files/tokazerk/realm_symbols.png`, atlas `tokazerk_realms`; do not redraw them. Credits to GhostUI / BysanUI stay in README, `.github/versioninfo.txt` and Interface Elements.
+Orphan check (2026-12-23): `alpha_chooser.xml` removed (not included anywhere, window and events unknown to the game files), 32 unused templates and the bar colour variants removed. Kept on purpose: the icon canvases in `*_icons.xml`, the fonts `chat_small` and `chat_large`, and the copies of `realmwar_ruined_*` and `group_buffs_iconset` in `styles.xml`.
 Map folder: Git once held both `maps/` and `Maps/`. On Linux the client then picked `maps/` and missed most custom maps; only `Maps/` may exist.
 
 custom18 (pulse) done: transparent, silver corner brackets always visible so it can be found, gold frame on hover. custom3 (RR chart) rebuilt as real labels, ranks 1-15 from darkageofcamelot.com/realm-ranks; names with " / " (space before and after).

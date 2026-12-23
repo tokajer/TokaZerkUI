@@ -458,14 +458,8 @@ def parts():
     T.cell('swatch_ring',80,146,18,18);T.cell('swatch_ring_hover',100,146,18,18);rr(T,'Form',100,146,18,18,4,SILVER,1)
     T.cell('vault_drop',120,146,4,36);rect(T.L('Grund'),120,146,4,36,C('0A0A0A',70))
     return T
-BARS={'health':('Health','HealthBar'),'endurance':('Endo','EndoBar'),'power':('Power','PowerBar'),'target':('Target','TargetBar')}
-# Balkenfarben (RGBA): aktiv = Ordner Bars, sonst je Farbordner
-BAR_COLOURS={
-    'health':{'':'741616FF','Arapawa':'0A0A55FF','Biscay':'1F4169FF','Blue':'0A344AFF','Cyan':'0E7061FF','Disco':'72104AFF','Eucalyptus':'0B6132FF','Gold':'F1D032FF','Gray':'979797FF','Green':'1C520BFF','Laurel':'1C7507FF','Magenta':'6D1C6DFF','Matisse':'135F92FF','Orange':'723910FF','Red':'721010FF','Yellow':'A89615FF'},
-    'endurance':{'':'1C7507FF','Arapawa':'0A0A55FF','Biscay':'1F4169FF','Blue':'0A344AFF','Cyan':'0E7061FF','Disco':'72104AFF','Eucalyptus':'0B6132FF','Gold':'F1D032FF','Gray':'979797FF','Green':'1C520BFF','Laurel':'1C7507FF','Magenta':'6D1C6DFF','Matisse':'135F92FF','Orange':'723910FF','Red':'721010FF','Yellow':'A89615FF'},
-    'power':{'':'F1D032FF','Arapawa':'0A0A55FF','Biscay':'1F4169FF','Blue':'0A344AFF','Cyan':'0E7061FF','Disco':'72104AFF','Eucalyptus':'0B6132FF','Gold':'F1D032FF','Gray':'979797FF','Green':'1C520BFF','Laurel':'1C7507FF','Magenta':'6D1C6DFF','Matisse':'135F92FF','Orange':'723910FF','Red':'721010FF','Yellow':'A89615FF'},
-    'target':{'':'0B6132FF','Arapawa':'0A0A55FF','Biscay':'1F4169FF','Blue':'0A344AFF','Cyan':'0E7061FF','Disco':'72104AFF','Eucalyptus':'0B6132FF','Gold':'F1D032FF','Gray':'979797FF','Green':'1C520BFF','Laurel':'1C7507FF','Magenta':'6D1C6DFF','Matisse':'135F92FF','Orange':'723910FF','Red':'721010FF','Yellow':'A89615FF'},
-}
+# aktive Balken und ihre Farben
+BARS={'health':'741616','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     m={}
@@ -473,9 +467,7 @@ if __name__=='__main__':
         tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
 
-    base='assets/textures/Bars/'
-    for k,(d,f) in BARS.items():
-        for n,h in BAR_COLOURS[k].items():
-            a=fill('tokazerk_'+k,tuple(bytes.fromhex(h)));tga(f'{base}{d}/{n}/tokazerk_{k}.tga' if n else f'{base}tokazerk_{k}.tga',a.flat())
-            if not n:psd(f'assets/psd-files/tokazerk/tokazerk_{k}.psd',a);m['tokazerk_'+k]=a.map
+    for k,h in BARS.items():
+        a=fill('tokazerk_'+k,C(h));tga(f'assets/textures/Bars/tokazerk_{k}.tga',a.flat())
+        psd(f'assets/psd-files/tokazerk/tokazerk_{k}.psd',a);m['tokazerk_'+k]=a.map
     json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)

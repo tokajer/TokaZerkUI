@@ -5,41 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <TextAreaTemplate>
-        <Name>map_textarea</Name>
-        <BackgroundTemplate>none</BackgroundTemplate>
-        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
-        <LinePadding>0</LinePadding>
-        <TextOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </TextOffset>
-        <ScrollbarOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ScrollbarOffset>
-        <ScrollbarSizeOffset>
-            <X>0</X>
-            <Y>0</Y>
-        </ScrollbarSizeOffset>
-        <Font>
-            <Name>TokaMedium</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorActive>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorActive>
-        </Font>
-    </TextAreaTemplate>
-
-
     <WindowTemplate>
         <Name>map_window</Name>
         <WindowId></WindowId>

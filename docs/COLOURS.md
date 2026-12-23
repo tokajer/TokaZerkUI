@@ -77,27 +77,7 @@ The realms do not have the same tones everywhere.
 
 The power yellow is a bar colour, not a gold tone.
 
-### Bar colours to choose from
-
-Each colour is a subfolder of `assets/textures/Bars/Health`, `Power`, `Endo` and `Target`. To switch, close the game and copy the `.tga` file from the subfolder into `assets/textures/Bars`. The values are set in `BAR_COLOURS` in `assets/psd-files/tokazerk/build_textures.py`.
-
-| Folder | Colour |
-|---|---|
-| Arapawa | `#0A0A55` |
-| Biscay | `#1F4169` |
-| Blue | `#0A344A` |
-| Cyan | `#0E7061` |
-| Disco | `#72104A` |
-| Eucalyptus | `#0B6132` |
-| Gold | `#F1D032` |
-| Gray | `#979797` |
-| Green | `#1C520B` |
-| Laurel | `#1C7507` |
-| Magenta | `#6D1C6D` |
-| Matisse | `#135F92` |
-| Orange | `#723910` |
-| Red | `#721010` |
-| Yellow | `#A89615` |
+The four standard bars are set in `BARS` in `assets/psd-files/tokazerk/build_textures.py`. To change a colour, change the value there and run the script.
 
 ## Group tiles
 

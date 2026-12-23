@@ -513,20 +513,6 @@
 
 
     <ImageAreaTemplate>
-        <Name>quest_completer</Name>
-        <TextureName>map_icons</TextureName>
-        <Size>
-            <X>16</X>
-            <Y>16</Y>
-        </Size>
-        <TopLeft>
-            <X>144</X>
-            <Y>0</Y>
-        </TopLeft>
-    </ImageAreaTemplate>
-
-
-    <ImageAreaTemplate>
         <Name>mino_relic_1</Name>
         <TextureName>map_icons_custom</TextureName>
         <Size>

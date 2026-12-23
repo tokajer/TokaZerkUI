@@ -96,9 +96,6 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 | Event | Action |
 |---|---|
 | `ShowKeyboardConfig` | Open keyboard config window |
-| `WindowAlphaDecrease` / `WindowAlphaIncrease` | Window transparency |
-| `FontAlphaDecrease` / `FontAlphaIncrease` | Font transparency |
-| `AlphaSettingsAccept` / `AlphaSettingsCancel` | Confirm/cancel alpha changes |
 
 ---
 

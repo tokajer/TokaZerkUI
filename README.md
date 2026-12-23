@@ -64,8 +64,6 @@ The `Maps` folder holds the active map style. **Large** and **small** maps are b
 - To use **large maps**, copy `Options/Maps_large` to `custom` and rename the copy to `Maps`
 - To use **small maps**, copy `Options/Maps_small` to `custom` and rename the copy to `Maps`
 
-The bar colours can be changed too. `assets/textures/Bars` has one folder each for `Health`, `Power`, `Endo` and `Target`, with one subfolder per colour. Close the game and copy the `.tga` file from the colour you want into `assets/textures/Bars`, replacing the existing file.
-
 ---
 
 ## Contributing

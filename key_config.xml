@@ -5,52 +5,6 @@
 <!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
 
 
-    <ListBoxTemplate>
-        <Name>keyconfig_listbox</Name>
-        <LinePadding>4</LinePadding>
-        <CellPadding>4</CellPadding>
-        <LabelLength>128</LabelLength>
-        <ScrollbarTemplate>vscroll_no_gutter</ScrollbarTemplate>
-        <DrawScroll>true</DrawScroll>
-        <ScrollbarTopOffset>0</ScrollbarTopOffset>
-        <ScrollbarBottomOffset>0</ScrollbarBottomOffset>
-        <ScrollbarRightOffset>0</ScrollbarRightOffset>
-        <Sorting>false</Sorting>
-        <BackgroundTemplate>none</BackgroundTemplate>
-        <IconTemplate>plain_icon_small</IconTemplate>
-        <TextFont>
-            <Name>TokaLargeBold</Name>
-            <ColorNormal>
-                <R>229</R>
-                <G>229</G>
-                <B>229</B>
-                <A>229</A>
-            </ColorNormal>
-            <ColorHighlit>
-                <R>226</R>
-                <G>184</G>
-                <B>98</B>
-                <A>255</A>
-            </ColorHighlit>
-            <ColorGreyed>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
-                <A>255</A>
-            </ColorGreyed>
-            <TextTopOffset>0</TextTopOffset>
-            <TextBottomOffset>0</TextBottomOffset>
-            <TextLeftOffset>0</TextLeftOffset>
-            <TextRightOffset>0</TextRightOffset>
-            <LineOffset>0</LineOffset>
-        </TextFont>
-            <IconSize>
-                <X>16</X>
-                <Y>16</Y>
-            </IconSize>
-    </ListBoxTemplate>
-
-
     <WindowTemplate>
         <Name>key_config</Name>
         <WindowId>KeyConfig</WindowId>
