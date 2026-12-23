@@ -49,7 +49,7 @@ Fixed requests:
 - **Stay unchanged:** the warmap layouts, the realm symbols (tree, cup, hammer) and the purple target variant.
 - **Group tiles:** one single colour per fill, text with a black outline, every number on its own dark field.
 - **Status symbols:** the spell icons from `SPL_0.bmp` and `SPL_400.bmp`, no self-drawn ones. Number = row × 10 + column: mez 49, disease 94, poison 86, nearsight 20 in `SPL_400`.
-- **Free slots** (custom0, 9, 11, 19) are linked in Interface Elements only, see [CUSTOM_WINDOWS.md](CUSTOM_WINDOWS.md).
+- **Free slots** (custom0, 9, 19) are linked in Interface Elements only, see [CUSTOM_WINDOWS.md](CUSTOM_WINDOWS.md).
 - **Scrollbars** keep 4 px distance to the frame.
 - **Tables** (crafting): one per profession, not per realm. Names have a space on both sides of the slash: `A / B`.
 

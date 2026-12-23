@@ -1,6 +1,6 @@
 # Custom Windows
 
-The game offers 20 custom windows, `custom0` to `custom19`. Four of them are free and can be used for something new.
+The game offers 20 custom windows, `custom0` to `custom19`. Three of them are free and can be used for something new.
 As of 2026-12-23.
 
 ## Free slots
@@ -9,10 +9,9 @@ As of 2026-12-23.
 |---|---|---|---|
 | `custom0` | [custom0_window.xml](../custom0_window.xml) | `ToggleCustom0` | UI manager, now part of Interface Elements |
 | `custom9` | [custom9_window.xml](../custom9_window.xml) | `ToggleCustom9` | Icon bar, now `menu_bar_window.xml` |
-| `custom11` | [custom11_window.xml](../custom11_window.xml) | `ToggleCustom11` | Second compass |
 | `custom19` | [custom19_window.xml](../custom19_window.xml) | `ToggleCustom19` | Eden info, now in the launcher |
 
-All four are identical placeholders: a small window titled **FREE** that shows its own file name. They are linked only in Interface Elements, under "Free Slots:".
+All three are identical placeholders: a small window titled **FREE** that shows its own file name. They are linked only in Interface Elements, under "Free Slots:".
 
 ### Using a free slot
 
@@ -38,6 +37,7 @@ The name is the button label in Interface Elements.
 | `custom7` | Group Helper |
 | `custom8` | Mini Toolbar |
 | `custom10` | Healers Helper |
+| `custom11` | Wallet |
 | `custom12` | Target Resists |
 | `custom13` | Armor Resists |
 | `custom14` | Crafting Journal |

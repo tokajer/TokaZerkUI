@@ -46,7 +46,7 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 - 🛡️ **Group windows** – Group Helper, Group Helper V2, Healers Helper and Mini Group.
 - 📖 **In-game guides** – Crafting Journal, Realm Rank Chart, Armor Resists and Target Resists.
 - 🗺️ **Switchable maps** – Choose between **large** and **small** map layouts.
-- 🔧 **Variants and free slots** – Swap single windows for another version, or build your own in four free window slots.
+- 🔧 **Variants and free slots** – Swap single windows for another version, or build your own in three free window slots.
 
 ---
 
@@ -136,7 +136,7 @@ The `Options` folder has other versions of some windows. To use one, close the g
 
 ### Free Window Slots
 
-Four custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
+Three custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
 
 ---
 
