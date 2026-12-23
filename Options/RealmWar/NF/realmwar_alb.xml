@@ -7,7 +7,7 @@
 
     <Texture>
         <Name>warmap_alb</Name>
-        <File>isles/albmap.tga</File>
+        <File>custom/warmap/alb/nf_albmap.tga</File>
     </Texture>
 
 

@@ -7,7 +7,7 @@
 
     <Texture>
         <Name>warmap_mid</Name>
-        <File>isles/midmap.tga</File>
+        <File>custom/warmap/mid/nf_midmap.tga</File>
     </Texture>
 
 
