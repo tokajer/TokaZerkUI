@@ -51,9 +51,9 @@
             <Height>16</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>224</R>
-                <G>224</G>
-                <B>224</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </Color>
             <Adapter>summary_target_hits</Adapter>
@@ -86,9 +86,9 @@
             <Height>16</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>224</R>
-                <G>224</G>
-                <B>224</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </Color>
             <Adapter>summary_player_hits</Adapter>
@@ -120,9 +120,9 @@
             <Height>16</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>224</R>
-                <G>224</G>
-                <B>224</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </Color>
             <Adapter>summary_player_end</Adapter>
@@ -154,9 +154,9 @@
             <Height>16</Height>
             <MaxCharacters>4</MaxCharacters>
             <Color>
-                <R>224</R>
-                <G>224</G>
-                <B>224</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </Color>
             <Adapter>summary_player_power</Adapter>

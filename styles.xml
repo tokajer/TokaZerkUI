@@ -806,8 +806,8 @@
             </ColorHighlit>
             <ColorGreyed>
                 <R>204</R>
-                <G>204</G>
-                <B>204</B>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorGreyed>
             <TextTopOffset>0</TextTopOffset>

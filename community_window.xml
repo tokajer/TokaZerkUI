@@ -148,15 +148,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -199,15 +199,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -250,15 +250,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -301,15 +301,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -352,15 +352,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -403,15 +403,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -454,15 +454,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -505,15 +505,15 @@
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>
-                <R>225</R>
-                <G>225</G>
-                <B>225</B>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
         </TextFont>
@@ -587,9 +587,9 @@
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
             <TextTopOffset>0</TextTopOffset>
@@ -668,9 +668,9 @@
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
             <TextTopOffset>0</TextTopOffset>
@@ -749,9 +749,9 @@
                 <A>255</A>
             </ColorHighlit>
             <ColorGreyed>
-                <R>127</R>
-                <G>127</G>
-                <B>127</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </ColorGreyed>
             <TextTopOffset>0</TextTopOffset>

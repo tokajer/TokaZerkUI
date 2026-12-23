@@ -7,8 +7,7 @@ cells.json enthaelt danach Position und Groesse jeder Zelle fuer die XML-Koordin
 import struct,json
 from PIL import Image,ImageChops,ImageDraw,ImageFont
 def C(h,a=255):h=h.lstrip('#');return tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
-TEAL,TEAL_L=C('38A59D'),C('63C6C9')
-DARK=C('181717',235);EDGE=C('3A4242');BLACK=C('0A0A0A')
+TEAL=C('38A59D');BLACK=C('0A0A0A')
 class Atlas:
     def __init__(s,name,size):s.name=name;s.size=size;s.layers=[];s.map={};s.cells=[]
     def L(s,n):
@@ -236,12 +235,18 @@ def tint(im,c):
         k=m/ref
         return tuple(round(q*k) if k<=1 else round(q+(255-q)*min(1,k-1)) for q in c[:3])
     o=Image.new('RGBA',im.size);o.putdata([t(m)+(al,) for m,al in px]);return o
+def ring_colour(im):
+    """Kreis hinter dem Symbol: dunkle Flaeche und silberner Rand statt des Gruenstichs der Vorlage, Deckkraft bleibt."""
+    def t(r,g,b,al):
+        k=1 if al<150 else min(1,max(0,(max(r,g,b)-13)/154))
+        return tuple(round(10+(q-10)*k) for q in SILVER[:3])+(al,)
+    o=Image.new('RGBA',im.size);o.putdata([t(*q) for q in zip(*[iter(im.tobytes())]*4)]);return o
 def icons():
     src=Image.open('assets/psd-files/tokazerk/symbol_shapes.png')
     cut=lambda x,y,w:src.crop((x,y,x+w,y+w))
     def put(n,x,y,w,im,c,ring):
         I.cell(n,x,y,w,w)
-        if ring:I.L('Ring')._image.paste(cut(*ring,w),(x,y))
+        if ring:I.L('Ring')._image.paste(ring_colour(cut(*ring,w)),(x,y))
         I.L('Icon')._image.paste(tint(im,c),(x,y))
     for n in('Ring','Icon'):I.L(n)
     for i,n in enumerate(IDX):

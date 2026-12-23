@@ -18,11 +18,9 @@ Other text greys:
 | Used for | Colour |
 |---|---|
 | Labels in the attributes and group tabs | `#C8C8C8` |
-| Numbers on the HUD arcs | `#E0E0E0` |
 | Class names in the mini group | `#999999` |
 | Battlegroup and quest texts, one highlighted font | `#C0C0C0` |
-| Normal or highlighted text of some shared fonts | `#E1E1E1` |
-| Disabled text of some shared fonts | `#7F7F7F`, `#666666`, `#CCCCCC` |
+| Disabled text of one shared font | `#666666` |
 
 Coloured text:
 
@@ -46,6 +44,17 @@ Coloured text:
 | Button / disabled button | `#000000` / `#101010` |
 | Tick box, hovered | `#DFDFE4` |
 | Tick inside the silver box | `#121212` |
+| Circle behind a hovered or selected symbol | `#0A0A0A`, alpha 179, silver edge |
+
+The inventory picture cannot be see-through, so it uses solid greys for areas and lines. The housing garden uses one of them for its grid.
+
+| Used for | Colour |
+|---|---|
+| Bag list and money field, bag column | `#0F0F0F` |
+| Garden grid | `#303030` |
+| Inventory outline | `#343434` |
+| Frame of the bag list and money field | `#484848` |
+| Frame of the item slots | `#5A5A5A` |
 
 ## Realms
 
