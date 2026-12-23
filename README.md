@@ -5,17 +5,23 @@
 [![GitHub Forks](https://img.shields.io/github/forks/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/network/members)  
 ![GitHub all releases](https://img.shields.io/github/downloads/tokajer/TokaZerkUI/total?cacheSeconds=60)
 
-![UI Preview](https://i.imgur.com/dufN7RN.png)
+![TokaZerk UI with the main menu, Interface Elements and options open](docs/images/overview.jpg)
 
 ---
 
 ## Table of Contents
 
 - [About the Project](#about-the-project)
+- [Features](#features)
+- [Screenshots](#screenshots)
 - [Getting Started](#getting-started)
   - [Installation](#installation)
+  - [Updating](#updating)
 - [Usage](#usage)
-- [Features](#features)
+  - [Opening Windows](#opening-windows)
+  - [Changing the Map Style](#changing-the-map-style)
+  - [Other Variants](#other-variants)
+  - [Free Window Slots](#free-window-slots)
 - [Contributing](#contributing)
 - [License](#license)
 - [Contact](#contact)
@@ -34,10 +40,41 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 ## Features
 
-- 🗺️ **Switchable Map Sizes** – Choose between **large** or **small** map layouts for optimal battlefield visibility.
-- 🔤 **Font-Based Text Rendering** – Unlike most UIs that use sprite-based graphics for text, TokaZerk uses true fonts for clearer, crisper readability.
-- 🎨 Clean, streamlined visuals that stay true to the classic DAoC aesthetic.
-- 🔧 Built with flexibility and customization in mind.
+- 🎨 **One consistent look** – Flat, dark windows with silver icons and a single gold tone, including the windows built into the client, such as the inventory, quickbars and dialogs.
+- 🧭 **Everything in one place** – **Interface Elements** opens almost every window, sorted into groups.
+- 🔤 **Font-based text** – TokaZerk uses true fonts instead of text drawn as images, so text stays crisp and readable.
+- 🛡️ **Group windows** – Group Helper, Group Helper V2, Healers Helper and Mini Group.
+- 📖 **In-game guides** – Crafting Journal, Realm Rank Chart, Armor Resists and Target Resists.
+- 🗺️ **Switchable maps** – Choose between **large** and **small** map layouts.
+- 🔧 **Variants and free slots** – Swap single windows for another version, or build your own in four free window slots.
+
+---
+
+## Screenshots
+
+**In the game**
+
+![HUD with a target selected](docs/images/hud.jpg)
+
+**Group windows** (example data)
+
+| Healers Helper | Group Helper | Group Helper V2 |
+|---|---|---|
+| ![Healers Helper](docs/images/windows/healers-helper.jpg) | ![Group Helper](docs/images/windows/group-helper.jpg) | ![Group Helper V2](docs/images/windows/group-helper-v2.jpg) |
+
+**Crafting Journal**
+
+![Crafting Journal, weapon page](docs/images/crafting-journal.png)
+
+**Realm Rank Chart**
+
+![Realm Rank Chart](docs/images/realm-rank-chart.png)
+
+**Armor Resists**
+
+![Armor Resists for all three realms](docs/images/armor-resists.png)
+
+More than 80 pictures of the other windows are in the [window gallery](docs/SCREENSHOTS.md).
 
 ---
 
@@ -45,33 +82,64 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 ### Installation
 
-1. Download and unzip the UI package.
-2. Copy the entire `custom` folder to your DAoC UI directory. This is typically located at:
-
-
+1. Download `TokaZerkUI-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases) and unzip it.
+2. Copy the entire `custom` folder into the `ui` folder of your game. This is typically located at:
+   ```
+   C:\Program Files (x86)\Electronic Arts\Dark Age of Camelot\ui
+   ```
 3. Launch DAoC and, on the **character selection screen**, go to:  
-`Options > Interface > Custom Skin`  
-Then select the custom UI.
+   `Options > Interface > Custom Skin`  
+   Then select the custom UI.
+
+### Updating
+
+Close the game, back up your own changes and delete the old `custom` folder before you copy the new one. This way no old files are left behind.
 
 ---
 
 ## Usage
 
-Once installed, jump into the game and enjoy the enhanced UI!
+### Opening Windows
 
-The `Maps` folder holds the active map style. **Large** and **small** maps are both stored in the `Options` folder. To switch, close the game, delete the `Maps` folder inside `custom` and copy the style you want in its place:
+Press **Esc** to open the main menu and choose **Interface Elements**. If you have a target selected, the first press only clears the target.
 
-- To use **large maps**, copy `Options/Maps_large` to `custom` and rename the copy to `Maps`
-- To use **small maps**, copy `Options/Maps_small` to `custom` and rename the copy to `Maps`
+The **Menu Bar** has icons for the warmap, map, bonuses, journal, crafting, clock, commands and realm. The **T** at the top of the character window shows or hides it, the **G** does the same for the Mini Toolbar.
 
-Each release also has both styles as separate downloads, `TokaZerkMaps-large-….zip` and `TokaZerkMaps-small-….zip`. Close the game, unzip the one you want into the `ui` folder and overwrite the existing files.
+Windows without a title bar are moved with **Shift + left click**.
+
+### Changing the Map Style
+
+The `Maps` folder inside `custom` holds the active map style. Each release has both styles as separate downloads:
+
+- `TokaZerkMaps-large-….zip` for **large maps**
+- `TokaZerkMaps-small-….zip` for **small maps**
+
+Close the game, unzip the one you want into the `ui` folder and overwrite the existing files.
+
+Both styles are also included in the UI. To use them without another download, close the game, delete the `Maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `Maps`.
+
+### Other Variants
+
+The `Options` folder has other versions of some windows. To use one, close the game and copy its files into the `custom` folder, replacing the existing ones. Keep a copy of the originals if you want to switch back.
+
+| Folder | Changes |
+|---|---|
+| `Options/HUD` | New Summary window |
+| `Options/floatTargetWindow` | Floating target (the default version) |
+| `Options/TargetWindow` | Target health, in blue (default) or purple |
+| `Options/Performance` | Performance meter with signal bars |
+| `Options/RealmWar` | Warmap for New Frontiers (`NF`) or Old Frontiers (`OF`) |
+
+### Free Window Slots
+
+Four custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
 
 ---
 
 ## Contributing
 
 Suggestions and improvements are welcome!  
-Feel free to open issues or pull requests on the [GitHub repository](https://github.com/tokajer/tokazerk-daoc-ui).
+Feel free to open issues or pull requests on the [GitHub repository](https://github.com/tokajer/TokaZerkUI).
 
 ---
 
@@ -93,7 +161,7 @@ For support or questions, open an issue on GitHub.
 
 ## Acknowledgements
 
-- This UI is largely based on GhostUI and countless other UIs before it.
+- This UI is largely based on GhostUI, BysanUI and countless other UIs before it.
 - Thanks to the Eden freeshard team for an incredible server.
 
 ## If you like our work you can
