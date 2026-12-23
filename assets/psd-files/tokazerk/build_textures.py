@@ -5,7 +5,7 @@ ACHTUNG: ueberschreibt von Hand geaenderte PSD- und TGA-Dateien gleichen Namens.
 cells.json enthaelt danach Position und Groesse jeder Zelle fuer die XML-Koordinaten.
 """
 import struct,json
-from PIL import Image,ImageChops,ImageDraw,ImageFont
+from PIL import Image,ImageChops,ImageDraw,ImageFilter,ImageFont
 def C(h,a=255):h=h.lstrip('#');return tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
 TEAL=C('38A59D');BLACK=C('0A0A0A')
 class Atlas:
@@ -243,6 +243,14 @@ def ring_colour(im):
         k=1 if al<150 else min(1,max(0,(max(r,g,b)-13)/154))
         return tuple(round(10+(q-10)*k) for q in SILVER[:3])+(al,)
     o=Image.new('RGBA',im.size);o.putdata([t(*q) for q in zip(*[iter(im.tobytes())]*4)]);return o
+def slash_field():
+    """Symbol fuer Commands: Chatfeld mit Schraegstrich, Licht von links oben und Schatten wie bei den alten Formen."""
+    k=8;m=Image.new('L',(28*k,28*k),0);d=ImageDraw.Draw(m);move=lambda im,q:ImageChops.offset(im,q,q)
+    d.rounded_rectangle((5*k,7*k,23*k,21*k),2.5*k,fill=255);d.polygon([(x*k,y*k) for x,y in((14.6,9),(17,9),(13.4,19),(11,19))],fill=0)
+    soft=m.filter(ImageFilter.GaussianBlur(k*.8));light=ImageChops.subtract(soft,move(soft,k//2+2));dark=ImageChops.subtract(move(soft,k//2+2),soft)
+    v=ImageChops.subtract(ImageChops.add(Image.new('L',m.size,200),light.point(lambda q:q//3)),dark.point(lambda q:q//2))
+    o=Image.new('RGBA',m.size);o.putalpha(move(m,k).filter(ImageFilter.GaussianBlur(k*.7)).point(lambda q:q*170//255))
+    o.alpha_composite(Image.merge('RGBA',(v,v,v,m)));return o.resize((28,28),Image.Resampling.LANCZOS)
 def icons():
     src=Image.open('assets/psd-files/tokazerk/symbol_shapes.png')
     cut=lambda x,y,w:src.crop((x,y,x+w,y+w))
@@ -260,8 +268,10 @@ def icons():
         put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),TEAL,(108,95))
     for i,(n,x,y) in enumerate(BAR):
         u,v=i%9*28,112+i//9*56
-        put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER if n.startswith('group_') else TEAL,None)  # Menueleiste tuerkis, beim Drueberfahren dazu der dunkle Kreis; Gruppenleiste silber, dann gold
+        put(f'bar_{n}_normal',u,v,28,cut(x,y,28),*((SILVER,None) if n.startswith('group_') else (SILVER_HI,(168,0))))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
         put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD if n.startswith('group_') else TEAL,(168,0))
+    # Commands: eigenes Symbol; der alte Schluessel (bar_command) bleibt als Reserve in der Textur
+    for st,x,c in(('normal',0,SILVER_HI),('hover',28,TEAL)):put('bar_slash_'+st,x,224,28,slash_field(),c,(168,0))
     # Senkrechter Schieberegler: Pfeil oben, Spur, Pfeil unten, Griff
     line=W+(70,)
     for n,x,h in(('top',176,10),('track',196,7),('bottom',216,10)):I.cell('slider_'+n,x,60,16,h)

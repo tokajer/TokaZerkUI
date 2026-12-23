@@ -1081,6 +1081,7 @@
         <File>custom/assets/tokazerk/tokazerk_performance.tga</File>
     </Texture>
 
+
     <Texture>
         <Name>tokazerk_realms</Name>
         <File>custom/assets/tokazerk/tokazerk_realms.tga</File>
@@ -3909,24 +3910,24 @@
         <Texture>
             <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>196</X>
-                <Y>112</Y>
+                <X>0</X>
+                <Y>224</Y>
             </Normal>
             <Pressed>
-                <X>196</X>
-                <Y>140</Y>
+                <X>28</X>
+                <Y>224</Y>
             </Pressed>
             <NormalHighlit>
-                <X>196</X>
-                <Y>140</Y>
+                <X>28</X>
+                <Y>224</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>196</X>
-                <Y>140</Y>
+                <X>28</X>
+                <Y>224</Y>
             </PressedHighlit>
             <Disabled>
-                <X>196</X>
-                <Y>112</Y>
+                <X>0</X>
+                <Y>224</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
