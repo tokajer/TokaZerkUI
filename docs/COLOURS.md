@@ -6,9 +6,9 @@ All colours of the TokaZerk UI, and at the end those of the overlay. In the UI, 
 
 | Purpose | Colour | RGB |
 |---|---|---|
-| Gold: column titles, selected and hovered symbols | `#E2B862` | 226, 184, 98 |
+| Gold: column titles, clock, highlighted text, other selected and hovered symbols | `#E2B862` | 226, 184, 98 |
 | Silver: symbols, ticks, hover frames, table text | `#CCCDD2` | 204, 205, 210 |
-| Eden teal: headings, active tabs | `#38A59D` | 56, 165, 157 |
+| Eden teal: headings, active tabs, active symbols in the menu bar, the character tab bar and the warmaps | `#38A59D` | 56, 165, 157 |
 | White: titles, button text | `#FFFFFF` | 255, 255, 255 |
 | Light grey: body text | `#E5E5E5` | 229, 229, 229 |
 | Grey: disabled text | `#808080` | 128, 128, 128 |
@@ -44,6 +44,7 @@ Coloured text:
 | Button / disabled button | `#000000` / `#101010` |
 | Tick box, hovered | `#DFDFE4` |
 | Tick inside the silver box | `#121212` |
+| Active chat tab | `#151515` with `#38A59D` at alpha 90, teal edge, white text |
 | Circle behind a hovered or selected symbol | `#0A0A0A`, alpha 179, silver edge |
 
 The inventory picture cannot be see-through, so it uses solid greys for areas and lines. The housing garden uses one of them for its grid.

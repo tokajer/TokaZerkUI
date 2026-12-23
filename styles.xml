@@ -1326,9 +1326,9 @@
                 <A>255</A>
             </ColorNormal>
             <ColorPressed>
-                <R>56</R>
-                <G>165</G>
-                <B>157</B>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
                 <A>255</A>
             </ColorPressed>
             <ColorHighlit>

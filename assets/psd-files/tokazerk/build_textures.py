@@ -166,10 +166,12 @@ icon('chat_channel',380,21,(6,9),_bubble);icon('chat_emote',402,20,(5,10),_smile
 # Knopf dahinter: der Client setzt ihn 3 px unter die Oberkante der Eingabezeile, deshalb nur 18 px hoch und bis auf die Linie leer
 for r,(st,c) in enumerate((('normal',FIELD),('hover',C('CCCDD2')),('pressed',C('E2B862')))):
     y=140+r*20;B.cell('chat_button_'+st,448,y,62,18);rect(B.L('Accent'),453,y+15,52,2,c)
-# Reiter ueber dem Chat: Farbe und Rahmen wie der Chat-Hintergrund (Fenster), aktiv mit tuerkiser Linie
+# Reiter ueber dem Chat: Farbe und Rahmen wie der Chat-Hintergrund (Fenster), aktiv tuerkis
 for r,st in enumerate(('normal','hover','active')):
     y=201+r*18;B.cell('chat_tab_'+st,448,y,62,17);rr(B,'Container',448,y,62,17,4,C('151515',212));rr(B,'Outline',448,y,62,17,4,W+(140 if st=='hover' else 36,),1)
-    if st=='active':rect(B.L('Accent'),453,y+14,52,2,TEAL)
+    if st=='active':
+        # deckend und tuerkis getoent, damit er sich auch vor grauem Boden abhebt
+        rr(B,'Container',448,y,62,17,4,C('151515'));rr(B,'State layer',448,y,62,17,4,TEAL[:3]+(90,));rr(B,'Outline',448,y,62,17,4,TEAL,1)
 
 HS=(9,11,13,17,19,21,23)
 def ys():
@@ -223,7 +225,7 @@ def hud(name):
         if i or empty:stamp(a,'Track',full,i*40,0,XP_TRACK)
         if i:stamp(a,'Fill',arc_mask(i,right),i*40,0,C(col))
     return a
-# Symbolleisten (stats_index, custom8, custom9): Formen aus symbol_shapes.png, silber = Standard, gold = ausgewaehlt
+# Symbolleisten (stats_index, custom8, custom9): Formen aus symbol_shapes.png, silber = Standard, tuerkis = ausgewaehlt oder Mauszeiger
 I=Atlas('tokazerk_icons',(256,256))
 IDX=('attributes','inventory','abilities','combat','spells','group')
 BAR=(('realmwar',1,29),('map',30,29),('bonuses',59,29),('journal',88,29),('mljournal',117,29),('clock',146,29),('friends',175,29),('command',204,29),('daoc',117,58),('group_invite',1,58),('group_buffs',30,58),('group_conc',59,58))
@@ -250,16 +252,16 @@ def icons():
         I.L('Icon')._image.paste(tint(im,c),(x,y))
     for n in('Ring','Icon'):I.L(n)
     for i,n in enumerate(IDX):
-        for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,(196,0)),('selected',GOLD,(168,0)),('selected_hover',GOLD,(196,0)))):
+        for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,(196,0)),('selected',TEAL,(168,0)),('selected_hover',TEAL,(196,0)))):
             put(f'index_{n}_{st}',i*28,r*28,28,cut(i*28,0,28),c,ring)
     # T = Menueleiste (ToggleMenuBar), G = Gruppenleiste
     for i,(n,x) in enumerate((('t',78),('g',93))):
         put(f'index_{n}_normal',176+i*16,0,14,cut(x,95,14),SILVER,None)
-        put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),GOLD,(108,95))
+        put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),TEAL,(108,95))
     for i,(n,x,y) in enumerate(BAR):
         u,v=i%9*28,112+i//9*56
         put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER,None)
-        put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD,(168,0))
+        put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD if n.startswith('group_') else TEAL,(168,0))
     # Senkrechter Schieberegler: Pfeil oben, Spur, Pfeil unten, Griff
     line=W+(70,)
     for n,x,h in(('top',176,10),('track',196,7),('bottom',216,10)):I.cell('slider_'+n,x,60,16,h)
@@ -340,7 +342,7 @@ def realm(n):
     return m.resize((64,64),Image.Resampling.BOX)
 def realms():
     for r,(n,c) in enumerate((('alb','C22F2F'),('mid','3F6FD8'),('hib','3C9A46'))):
-        for i,(st,l) in enumerate((('normal',SILVER),('hover',GOLD),('pressed',GOLD))):
+        for i,(st,l) in enumerate((('normal',SILVER),('hover',TEAL),('pressed',TEAL))):
             x,y=i*64,r*64;RW.cell(f'{n}_{st}',x,y,64,64)
             rr(RW,'Flaeche',x+2,y+2,60,60,30,C('0A0A0A',235 if st!='pressed' else 255));rr(RW,'Ring',x+2,y+2,60,60,30,l,1.5)
             stamp(RW,'Symbol',realm(n),x,y,C(c))
@@ -349,7 +351,7 @@ def realms():
     src=Image.open('assets/psd-files/tokazerk/realm_symbols.png')
     for i,n in enumerate(('alb','mid','hib')):RW.cell(f'{n}_small',i*40,194,38,38);RW.L('Symbol')._image.paste(src.crop((i*38,0,i*38+38,38)),(i*40,194))
     RW.cell('small_bg_normal',120,194,38,38)
-    for x,st,l in((160,'hover',GOLD),(200,'selected',SILVER)):RW.cell('small_bg_'+st,x,194,38,38);rr(RW,'Flaeche',x+1,195,36,36,18,C('0A0A0A',235));rr(RW,'Ring',x+1,195,36,36,18,l,1.5)
+    for x,st,l in((160,'hover',TEAL),(200,'selected',SILVER)):RW.cell('small_bg_'+st,x,194,38,38);rr(RW,'Flaeche',x+1,195,36,36,18,C('0A0A0A',235));rr(RW,'Ring',x+1,195,36,36,18,l,1.5)
     RW.cell('ev',200,0,29,28);RW.L('Text').text((214,14),'EV',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',18),fill=SILVER,anchor='mm')
     return RW
 # Kompass: 32 Blickrichtungen je 64x64 (0=N, 8=E, 16=S, 24=W), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
