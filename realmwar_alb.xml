@@ -2019,7 +2019,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>realmwar_ruined_tower</TemplateName>
+            <TemplateName>realmwar_tower</TemplateName>
             <AdapterName></AdapterName>
         </StatusIconDef>
 
@@ -2047,7 +2047,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>realmwar_ruined_tower</TemplateName>
+            <TemplateName>realmwar_tower</TemplateName>
             <AdapterName></AdapterName>
         </StatusIconDef>
 
@@ -2400,7 +2400,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>realmwar_ruined_keep</TemplateName>
+            <TemplateName>realmwar_keep</TemplateName>
             <AdapterName></AdapterName>
         </StatusIconDef>
 

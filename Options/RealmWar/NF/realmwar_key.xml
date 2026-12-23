@@ -83,10 +83,10 @@
         <TextureName>map_icons</TextureName>
         <TextureStart>
             <X>0</X>
-            <Y>0</Y>
+            <Y>160</Y>
         </TextureStart>
-        <Width>16</Width>
-        <Height>16</Height>
+        <Width>18</Width>
+        <Height>18</Height>
         <MaxLevels>4</MaxLevels>
         <Horizontal>true</Horizontal>
     </StatusIconTemplate>
@@ -97,10 +97,10 @@
         <TextureName>map_icons</TextureName>
         <TextureStart>
             <X>0</X>
-            <Y>128</Y>
+            <Y>196</Y>
         </TextureStart>
-        <Width>16</Width>
-        <Height>16</Height>
+        <Width>18</Width>
+        <Height>18</Height>
         <MaxLevels>4</MaxLevels>
         <Horizontal>true</Horizontal>
     </StatusIconTemplate>
@@ -111,10 +111,10 @@
         <TextureName>map_icons</TextureName>
         <TextureStart>
             <X>0</X>
-            <Y>16</Y>
+            <Y>178</Y>
         </TextureStart>
-        <Width>16</Width>
-        <Height>16</Height>
+        <Width>18</Width>
+        <Height>18</Height>
         <MaxLevels>4</MaxLevels>
         <Horizontal>true</Horizontal>
     </StatusIconTemplate>
@@ -125,10 +125,10 @@
         <TextureName>map_icons</TextureName>
         <TextureStart>
             <X>0</X>
-            <Y>144</Y>
+            <Y>214</Y>
         </TextureStart>
-        <Width>16</Width>
-        <Height>16</Height>
+        <Width>18</Width>
+        <Height>18</Height>
         <MaxLevels>4</MaxLevels>
         <Horizontal>true</Horizontal>
     </StatusIconTemplate>
@@ -138,11 +138,11 @@
         <Name>realmwar_milegate</Name>
         <TextureName>map_icons</TextureName>
         <TextureStart>
-            <X>80</X>
-            <Y>0</Y>
+            <X>0</X>
+            <Y>232</Y>
         </TextureStart>
-        <Width>16</Width>
-        <Height>16</Height>
+        <Width>18</Width>
+        <Height>18</Height>
         <MaxLevels>2</MaxLevels>
         <Horizontal>true</Horizontal>
     </StatusIconTemplate>
@@ -278,12 +278,12 @@
         <Name>relic_symbol</Name>
         <TextureName>map_icons</TextureName>
         <Size>
-            <X>16</X>
-            <Y>16</Y>
+            <X>18</X>
+            <Y>18</Y>
         </Size>
         <TopLeft>
-            <X>96</X>
-            <Y>16</Y>
+            <X>36</X>
+            <Y>232</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
