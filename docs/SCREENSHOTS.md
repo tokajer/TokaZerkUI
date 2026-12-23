@@ -84,9 +84,9 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 |---|---|---|---|
 | ![Messages and Channels](images/windows/messages.jpg) | ![Chat Menu](images/windows/chat-menu.jpg) | ![Channels](images/windows/channels.jpg) | ![Emoticons](images/windows/emoticons.jpg) |
 
-| Window and Font Alpha | Font Size | Default Channel | Menu of Other Chat Windows |
-|---|---|---|---|
-| ![Window and Font Alpha](images/windows/chat-alpha.jpg) | ![Font Size](images/windows/chat-font-size.jpg) | ![Default Channel](images/windows/chat-channel.jpg) | ![Menu of Other Chat Windows](images/windows/chat-window-menu.jpg) |
+| Window and Font Alpha | Font Size | Default Channel | Menu of Other Chat Windows | Rename Window |
+|---|---|---|---|---|
+| ![Window and Font Alpha](images/windows/chat-alpha.jpg) | ![Font Size](images/windows/chat-font-size.jpg) | ![Default Channel](images/windows/chat-channel.jpg) | ![Menu of Other Chat Windows](images/windows/chat-window-menu.jpg) | ![Rename Window](images/windows/chat-rename.jpg) |
 
 ## Maps and Realm War
 
@@ -169,7 +169,3 @@ The game draws these windows itself and adds the text and buttons. The pictures 
 | Housing Garden | Housing Options |
 |---|---|
 | ![Housing Garden](images/windows/housing-garden.jpg) | ![Housing Options](images/windows/housing-options.jpg) |
-
-| Rename Chat Window |
-|---|
-| ![Rename Chat Window](images/windows/chat-rename.jpg) |
