@@ -6,7 +6,7 @@ All colours of the TokaZerk UI, and at the end those of the overlay. In the UI, 
 
 | Purpose | Colour | RGB |
 |---|---|---|
-| Gold: column titles, clock, highlighted text, other selected and hovered symbols | `#E2B862` | 226, 184, 98 |
+| Gold: column titles, clock, symbols of the menu bar, highlighted text, other selected and hovered symbols | `#E2B862` | 226, 184, 98 |
 | Silver: symbols, ticks, hover frames, table text | `#CCCDD2` | 204, 205, 210 |
 | Eden teal: headings, active tabs, active symbols in the menu bar, the character tab bar and the warmaps | `#38A59D` | 56, 165, 157 |
 | White: titles, button text | `#FFFFFF` | 255, 255, 255 |

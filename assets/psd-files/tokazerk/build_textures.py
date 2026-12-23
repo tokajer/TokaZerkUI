@@ -260,7 +260,7 @@ def icons():
         put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),TEAL,(108,95))
     for i,(n,x,y) in enumerate(BAR):
         u,v=i%9*28,112+i//9*56
-        put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER,None)
+        put(f'bar_{n}_normal',u,v,28,cut(x,y,28),SILVER if n.startswith('group_') else GOLD,None)  # Menueleiste gold, Gruppenleiste silber
         put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD if n.startswith('group_') else TEAL,(168,0))
     # Senkrechter Schieberegler: Pfeil oben, Spur, Pfeil unten, Griff
     line=W+(70,)
