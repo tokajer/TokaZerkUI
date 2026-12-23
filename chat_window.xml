@@ -10,7 +10,7 @@
         <TextureName>tokazerk_buttons</TextureName>
         <Size>
             <X>20</X>
-            <Y>20</Y>
+            <Y>21</Y>
         </Size>
         <TopLeft>
             <X>402</X>
@@ -23,8 +23,8 @@
         <Name>channel_button</Name>
         <TextureName>tokazerk_buttons</TextureName>
         <Size>
-            <X>20</X>
-            <Y>20</Y>
+            <X>21</X>
+            <Y>21</Y>
         </Size>
         <TopLeft>
             <X>380</X>
@@ -171,11 +171,11 @@
             <ControlId>1001</ControlId>
             <Position>
                 <X>0</X>
-                <Y>0</Y>
+                <Y>-3</Y>
             </Position>
             <ToolTipID>156</ToolTipID>
             <ImageAreaTemplateName>emote_button</ImageAreaTemplateName>
-            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
+            <HRButtonTemplateName>tokazerk_chat_button</HRButtonTemplateName>
             <Width>20</Width>
             <ImageOffset>
                 <X>0</X>
@@ -189,13 +189,13 @@
         <HorizontalResizeImageButtonDef>
             <ControlId>1004</ControlId>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>-1</X>
+                <Y>-3</Y>
             </Position>
             <ToolTipID>157</ToolTipID>
             <ImageAreaTemplateName>channel_button</ImageAreaTemplateName>
-            <HRButtonTemplateName>tokazerk_menu_button</HRButtonTemplateName>
-            <Width>20</Width>
+            <HRButtonTemplateName>tokazerk_chat_button</HRButtonTemplateName>
+            <Width>19</Width>
             <ImageOffset>
                 <X>0</X>
                 <Y>0</Y>

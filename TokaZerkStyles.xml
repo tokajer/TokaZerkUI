@@ -5017,4 +5017,114 @@
     </ButtonTemplate>
 
 
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_chat_normal</Name>
+        <Height>18</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>448</X>
+                <Y>140</Y>
+            </Left>
+            <Repeat>
+                <X>453</X>
+                <Y>140</Y>
+            </Repeat>
+            <Right>
+                <X>505</X>
+                <Y>140</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_chat_hover</Name>
+        <Height>18</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>448</X>
+                <Y>160</Y>
+            </Left>
+            <Repeat>
+                <X>453</X>
+                <Y>160</Y>
+            </Repeat>
+            <Right>
+                <X>505</X>
+                <Y>160</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_chat_pressed</Name>
+        <Height>18</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>448</X>
+                <Y>180</Y>
+            </Left>
+            <Repeat>
+                <X>453</X>
+                <Y>180</Y>
+            </Repeat>
+            <Right>
+                <X>505</X>
+                <Y>180</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeButtonTemplate>
+        <Name>tokazerk_chat_button</Name>
+        <Height>18</Height>
+        <Font>
+            <Name>TokaSmall</Name>
+            <ColorNormal>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorNormal>
+            <ColorPressed>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </ColorPressed>
+            <ColorHighlit>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </ColorHighlit>
+            <ColorDisabled>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
+                <A>255</A>
+            </ColorDisabled>
+        </Font>
+        <Normal>tokazerk_chat_normal</Normal>
+        <Pressed>tokazerk_chat_pressed</Pressed>
+        <NormalHighlit>tokazerk_chat_hover</NormalHighlit>
+        <PressedHighlit>tokazerk_chat_pressed</PressedHighlit>
+        <Disabled>tokazerk_chat_normal</Disabled>
+</HorizontalResizeButtonTemplate>
+
+
 </Root_Element>

@@ -737,14 +737,32 @@
   "chat_channel": [
    380,
    218,
-   20,
-   20
+   21,
+   21
   ],
   "chat_emote": [
    402,
    218,
    20,
-   20
+   21
+  ],
+  "chat_button_normal": [
+   448,
+   140,
+   62,
+   18
+  ],
+  "chat_button_hover": [
+   448,
+   160,
+   62,
+   18
+  ],
+  "chat_button_pressed": [
+   448,
+   180,
+   62,
+   18
   ]
  },
  "tokazerk_bars": {

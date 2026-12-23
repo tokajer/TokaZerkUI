@@ -151,8 +151,11 @@ B.cell('menu_hover',312,218,62,16);rr(B,'State layer',312,218,62,16,3,W+(34,))
 B.cell('menu_normal',312,236,62,16)  # bewusst leer: durchsichtiges Normal-Bild der Menuezeile
 B.cell('menu_arrow',424,218,8,16);poly(B,'Icons',420,218,16,IC['right'][0],W+(190,),1.5)
 B.cell('menu_check',434,218,10,14);poly(B,'Icons',434,220,10,((.12,.5),(.4,.78),(.88,.22)),C('CCCDD2'),1.6)
-def icon(n,x,draw):
-    B.cell(n,x,218,20,20);k=8;m=Image.new('L',(20*k,20*k),0);draw(ImageDraw.Draw(m),k);stamp(B,'Icons',m.resize((20,20),Image.Resampling.BOX),x,218,W+(200,))
+def icon(n,x,w,line,draw):
+    # Feld und Symbol in einem Bild (die Position verschiebt nur das Bild); in der Luecke (line = x, Breite) scheint die Hover-Linie des Knopfes durch
+    B.cell(n,x,218,w,21);rr(B,'Container',x,218,w,21,4,FIELD);rr(B,'Outline',x,218,w,21,4,FLINE,1)
+    dict(B.layers)['Container'].paste((0,0,0,0),(x+line[0],236,x+line[0]+line[1],238))
+    k=8;m=Image.new('L',(20*k,20*k),0);draw(ImageDraw.Draw(m),k);stamp(B,'Icons',m.resize((20,20),Image.Resampling.BOX),x,218,C('CCCDD2'))
 def _bubble(d,k):
     d.polygon([(6*k,13*k),(6*k,17.5*k),(11*k,13*k)],fill=255);d.rounded_rectangle((3*k,4*k,17*k,14*k),3*k,fill=255)
     for i in(7,10,13):d.ellipse(((i-1)*k,8*k,(i+1)*k,10*k),fill=0)
@@ -160,7 +163,10 @@ def _smile(d,k):
     d.ellipse((3*k,3*k,17*k,17*k),fill=255);d.ellipse((4.4*k,4.4*k,15.6*k,15.6*k),fill=0)
     for i in(7.6,12.4):d.ellipse(((i-1)*k,7.2*k,(i+1)*k,9.2*k),fill=255)
     d.arc((6.6*k,7*k,13.4*k,13.8*k),20,160,fill=255,width=round(1.4*k))
-icon('chat_channel',380,_bubble);icon('chat_emote',402,_smile)
+icon('chat_channel',380,21,(6,9),_bubble);icon('chat_emote',402,20,(5,10),_smile)
+# Knopf dahinter: der Client setzt ihn 3 px unter die Oberkante der Eingabezeile, deshalb nur 18 px hoch und bis auf die Linie leer
+for r,(st,c) in enumerate((('normal',FIELD),('hover',C('CCCDD2')),('pressed',C('E2B862')))):
+    y=140+r*20;B.cell('chat_button_'+st,448,y,62,18);rect(B.L('Accent'),453,y+15,52,2,c)
 
 HS=(9,11,13,17,19,21,23)
 def ys():
