@@ -66,7 +66,7 @@
         <!--group member 0-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_0_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -75,13 +75,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health0</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_0_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -90,13 +89,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power0</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_0_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -105,10 +103,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance0</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -347,7 +344,7 @@
         <!--group member 1-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_1_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -356,13 +353,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health1</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_1_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -371,13 +367,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power1</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_1_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -386,10 +381,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance1</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -628,7 +622,7 @@
         <!--group member 2-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_2_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -637,13 +631,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health2</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_2_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -652,13 +645,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power2</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_2_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -667,10 +659,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance2</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -909,7 +900,7 @@
         <!--group member 3-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_3_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -918,13 +909,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health3</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_3_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -933,13 +923,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power3</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_3_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -948,10 +937,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance3</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -1190,7 +1178,7 @@
         <!--group member 4-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_4_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -1199,13 +1187,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health4</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_4_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -1214,13 +1201,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power4</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_4_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -1229,10 +1215,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance4</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -1471,7 +1456,7 @@
         <!--group member 5-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_5_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -1480,13 +1465,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health5</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_5_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -1495,13 +1479,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power5</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_5_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -1510,10 +1493,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance5</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -1752,7 +1734,7 @@
         <!--group member 6-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_6_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -1761,13 +1743,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health6</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_6_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -1776,13 +1757,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power6</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_6_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -1791,10 +1771,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance6</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>
@@ -2033,7 +2012,7 @@
         <!--group member 7-->
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_7_health_frame</ControlId>
             <Position>
                 <X>7</X>
@@ -2042,13 +2021,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_health</TemplateName>
             <AdapterName>group_health7</AdapterName>
-            <Width>98</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_7_power_frame</ControlId>
             <Position>
                 <X>107</X>
@@ -2057,13 +2035,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_power</TemplateName>
             <AdapterName>group_power7</AdapterName>
-            <Width>46</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <ControlId>member_7_end_frame</ControlId>
             <Position>
                 <X>155</X>
@@ -2072,10 +2049,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_endurance_13</TemplateName>
+            <TemplateName>tokazerk_round_tab_endurance</TemplateName>
             <AdapterName>group_endurance7</AdapterName>
-            <Width>30</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>

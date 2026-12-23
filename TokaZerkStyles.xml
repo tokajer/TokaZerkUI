@@ -5716,4 +5716,164 @@
     </StatusIconTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_round_tile_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tile_health.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tile_health</Name>
+        <TextureName>tokazerk_round_tile_health</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_tile_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tile_endurance.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tile_endurance</Name>
+        <TextureName>tokazerk_round_tile_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_tile_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tile_power.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tile_power</Name>
+        <TextureName>tokazerk_round_tile_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_health.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_health</Name>
+        <TextureName>tokazerk_round_group_health</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>235</Width>
+        <Height>17</Height>
+        <MaxLevels>60</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_pet_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_pet_health.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_pet_health</Name>
+        <TextureName>tokazerk_round_pet_health</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_tab_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tab_health.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tab_health</Name>
+        <TextureName>tokazerk_round_tab_health</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>98</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_tab_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tab_endurance.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tab_endurance</Name>
+        <TextureName>tokazerk_round_tab_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>30</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_tab_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tab_power.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tab_power</Name>
+        <TextureName>tokazerk_round_tab_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>46</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>

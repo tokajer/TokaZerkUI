@@ -43,7 +43,7 @@
         </FullResizeImageDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>5</Y>
@@ -51,13 +51,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health0</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>23</Y>
@@ -65,13 +64,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health1</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>41</Y>
@@ -79,13 +77,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health2</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>59</Y>
@@ -93,13 +90,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health3</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>77</Y>
@@ -107,13 +103,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health4</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>95</Y>
@@ -121,13 +116,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health5</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>113</Y>
@@ -135,13 +129,12 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health6</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>43</X>
                 <Y>131</Y>
@@ -149,10 +142,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_17</TemplateName>
+            <TemplateName>tokazerk_round_group_health</TemplateName>
             <AdapterName>group_health7</AdapterName>
-            <Width>235</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <LabelDef>

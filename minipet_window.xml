@@ -59,7 +59,7 @@
         </StatusBarDef>
 
 
-        <StatusBarDef>
+        <StatusIconDef>
             <Position>
                 <X>1</X>
                 <Y>1</Y>
@@ -67,10 +67,9 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_health_21</TemplateName>
+            <TemplateName>tokazerk_round_pet_health</TemplateName>
             <AdapterName>mini_pet_life</AdapterName>
-            <Width>200</Width>
-        </StatusBarDef>
+        </StatusIconDef>
 
 
         <ScalarLabelDef>

@@ -21,7 +21,10 @@ BARS={
  'health':(512,300,21,RED,DARK,True),'endurance':(256,200,19,GREEN,DARK,True),'power':(256,200,19,YELLOW,DARK,True),
  'xp_level':(256,148,13,BLUE,LIGHT,True),'xp_realm':(256,148,13,C('9F5627',180),LIGHT,True),'xp_champion':(256,148,13,C('1C7507'),LIGHT,True),
  'health_23':(256,200,23,RED,DARK,True),'endurance_11':(256,200,11,GREEN,DARK,True),'power_11':(256,200,11,YELLOW,DARK,True),
- 'health_9':(128,125,9,RED,DARK,True),'endurance_9':(128,125,9,C('1C7507'),DARK,True),'power_9':(128,125,9,YELLOW,DARK,True)}
+ 'health_9':(128,125,9,RED,DARK,True),'endurance_9':(128,125,9,C('1C7507'),DARK,True),'power_9':(128,125,9,YELLOW,DARK,True),
+ 'tile_health':(128,100,21,RED,DARK,True),'tile_endurance':(128,100,9,C('1C7507'),DARK,True),'tile_power':(128,100,9,YELLOW,DARK,True),
+ 'group_health':(256,235,17,RED,DARK,True),'pet_health':(256,200,21,RED,DARK,True),
+ 'tab_health':(128,98,13,RED,DARK,True),'tab_endurance':(32,30,13,C('1C7507'),DARK,True),'tab_power':(64,46,13,YELLOW,DARK,True)}
 # window written: {template in the square window: round template}
 T='tokazerk_target_blue_light_21'
 WINDOWS={
@@ -29,7 +32,10 @@ WINDOWS={
  'custom5_window':{'tokazerk_health_21':'health'},'custom16_window':{'tokazerk_target_19':'endurance'},'custom17_window':{'tokazerk_power_19':'power'},
  'float_level_exp_window':{'tokazerk_xp_level_13':'xp_level'},'float_realm_exp_window':{'tokazerk_xp_realm_13':'xp_realm'},'float_champ_exp_window':{'tokazerk_xp_champion_13':'xp_champion'},
  'summary':{T:'target','tokazerk_health_23':'health_23','tokazerk_target_11':'endurance_11','tokazerk_power_11':'power_11'},
- 'new_summary_window':{'tokazerk_health_9':'health_9','tokazerk_endurance_9':'endurance_9','tokazerk_power_9':'power_9'}}
+ 'new_summary_window':{'tokazerk_health_9':'health_9','tokazerk_endurance_9':'endurance_9','tokazerk_power_9':'power_9'},
+ 'custom7_window':{'tokazerk_health_21':'tile_health','tokazerk_endurance_9':'tile_endurance','tokazerk_power_9':'tile_power'},
+ 'new_group_window':{'tokazerk_health_17':'group_health'},'minipet_window':{'tokazerk_health_21':'pet_health'},
+ 'stats_group_window':{'tokazerk_health_13':'tab_health','tokazerk_endurance_13':'tab_endurance','tokazerk_power_13':'tab_power'}}
 def bar(w,W,h,c):
     m=Image.new('L',(W*K,h*K))
     if w>0:ImageDraw.Draw(m).rounded_rectangle((0,0,w*K-1,h*K-1),min(4,h//3,w/2)*K,fill=255)
