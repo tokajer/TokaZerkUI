@@ -46,7 +46,7 @@ Flat, dark, rounded corners. Colours stay as they are in Git unless a change is 
 Fixed requests:
 
 - **Stay transparent:** map, mini group, pulse (`custom18`), performance.
-- **Stay unchanged:** the warmaps and the purple target variant.
+- **Stay unchanged:** the warmap layouts, the realm symbols (tree, cup, hammer) and the purple target variant.
 - **Group tiles:** one single colour per fill, text with a black outline, every number on its own dark field.
 - **Status symbols:** the spell icons from `SPL_0.bmp` and `SPL_400.bmp`, no self-drawn ones. Number = row × 10 + column: mez 49, disease 94, poison 86, nearsight 20 in `SPL_400`.
 - **Free slots** (custom0, 9, 11, 19) are linked in Interface Elements only, see [CUSTOM_WINDOWS.md](CUSTOM_WINDOWS.md).
@@ -62,6 +62,7 @@ Fixed requests:
 - `assets/psd-files/tokazerk/`:
   - `build_textures.py` redraws all `tokazerk_*` textures as TGA and PSD and writes the coordinates to `cells.json`. It overwrites hand-edited files of the same name.
   - `build_oldstyle.py` draws the images in `oldstyle/`.
+  - `build_map_icons.py` draws the 3D warmap symbols (default for New Frontiers, `OF_3D` for Old Frontiers). The folders in `Options/RealmWarSymbols` hold only a `realmwar_key.xml` that loads another image. When `realmwar_key.xml` changes in `Options/RealmWar`, change it there too.
   - `check_ui.py` finds missing files, textures and templates, and duplicate names.
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.

@@ -4,7 +4,7 @@ As of 2026-12-23, branch `Refactor`
 
 ## To decide
 
-- [ ] **Warmap symbols** (keeps, towers, swords, flames in `assets/tokazerk/map_icons.tga`): redraw or keep as they are?
+- [x] **Warmap symbols**: the new 3D set is the default for New Frontiers, the old ones are in `Options/RealmWarSymbols/NF_Classic`
 
 ## To check in the real game
 
