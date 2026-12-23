@@ -32,7 +32,7 @@ Coloured text:
 | Power number in the Healers Helper and Group Helper V2 | `#FFFC20` |
 | Hp, Af and Ws in Mini Stats; body, energy and spirit in Mini Resists | `#9999FF` |
 | Target name, until the server sends its own colour | `#FFFF00` |
-| Armor Resists: resistant / neutral / vulnerable | `#D6D3D6` / `#005DD6` / `#731010` |
+| Armor Resists: resistant / neutral / vulnerable | `#D6D3D6` / `#808080` / `#FD8F4D` |
 
 ## Windows
 
@@ -49,14 +49,13 @@ Coloured text:
 
 ## Realms
 
-The realms do not have the same tones everywhere.
+The same tones everywhere: warmap symbols, Armor Resists, Target Resists and Realm Bonuses.
 
-| Where | Albion | Midgard | Hibernia |
-|---|---|---|---|
-| Large realm symbols (warmap) | `#C22F2F` | `#3F6FD8` | `#3C9A46` |
-| Armor Resists | `#731010` | `#005DD6` | `#187508` |
-| Target Resists | `#F70000` | `#0069EF` | `#00FF18` |
-| Realm Bonuses | `#FF0033` | `#6666FF` | `#009933` |
+| Realm | Colour | RGB |
+|---|---|---|
+| Albion | `#C22F2F` | 194, 47, 47 |
+| Midgard | `#3F6FD8` | 63, 111, 216 |
+| Hibernia | `#3C9A46` | 60, 154, 70 |
 
 ## Bars
 

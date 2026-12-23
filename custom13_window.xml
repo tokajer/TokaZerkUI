@@ -328,9 +328,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>194</R>
+                <G>47</G>
+                <B>47</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -416,9 +416,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -438,9 +438,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -460,9 +460,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -482,9 +482,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -548,9 +548,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -570,9 +570,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -636,9 +636,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -680,9 +680,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -702,9 +702,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -724,9 +724,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -768,9 +768,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -790,9 +790,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -812,9 +812,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -878,9 +878,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -922,9 +922,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -944,9 +944,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1010,9 +1010,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1032,9 +1032,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1142,9 +1142,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1164,9 +1164,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1208,9 +1208,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1230,9 +1230,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1252,9 +1252,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1274,9 +1274,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1362,9 +1362,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1384,9 +1384,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1406,9 +1406,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1428,9 +1428,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1472,9 +1472,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1494,9 +1494,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1516,9 +1516,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1574,9 +1574,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>63</R>
+                <G>111</G>
+                <B>216</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -1640,9 +1640,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1662,9 +1662,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1706,9 +1706,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1728,9 +1728,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1772,9 +1772,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1794,9 +1794,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1816,9 +1816,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1904,9 +1904,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1926,9 +1926,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -1948,9 +1948,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2014,9 +2014,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2036,9 +2036,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2146,9 +2146,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2168,9 +2168,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2212,9 +2212,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2234,9 +2234,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2256,9 +2256,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2278,9 +2278,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2366,9 +2366,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2388,9 +2388,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2410,9 +2410,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2432,9 +2432,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2476,9 +2476,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2498,9 +2498,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2520,9 +2520,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2578,9 +2578,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>24</R>
-                <G>117</G>
-                <B>8</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -2644,9 +2644,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2688,9 +2688,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2710,9 +2710,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2732,9 +2732,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2798,9 +2798,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2820,9 +2820,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2886,9 +2886,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2908,9 +2908,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -2952,9 +2952,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3018,9 +3018,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3040,9 +3040,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3128,9 +3128,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3150,9 +3150,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3216,9 +3216,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3238,9 +3238,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>115</R>
-                <G>16</G>
-                <B>16</B>
+                <R>253</R>
+                <G>143</G>
+                <B>77</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3260,9 +3260,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3282,9 +3282,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3370,9 +3370,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3392,9 +3392,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3414,9 +3414,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3436,9 +3436,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3480,9 +3480,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3502,9 +3502,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>
@@ -3524,9 +3524,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>93</G>
-                <B>214</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaMedium</FontName>

@@ -386,9 +386,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>247</R>
-                <G>0</G>
-                <B>0</B>
+                <R>194</R>
+                <G>47</G>
+                <B>47</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -525,9 +525,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>255</G>
-                <B>24</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -644,9 +644,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>247</R>
-                <G>0</G>
-                <B>0</B>
+                <R>194</R>
+                <G>47</G>
+                <B>47</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -783,9 +783,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>105</G>
-                <B>239</B>
+                <R>63</R>
+                <G>111</G>
+                <B>216</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -902,9 +902,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>105</G>
-                <B>239</B>
+                <R>63</R>
+                <G>111</G>
+                <B>216</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
@@ -1018,9 +1018,9 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>0</R>
-                <G>255</G>
-                <B>24</B>
+                <R>60</R>
+                <G>154</G>
+                <B>70</B>
                 <A>255</A>
             </Color>
             <FontName>TokaLargeBold</FontName>
