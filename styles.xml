@@ -5902,15 +5902,6 @@
     </TabsTemplate>
 
 
-    <TabsTemplate>
-        <Name>tokajer_tab_large</Name>
-        <ControlAreaFullResizeImageTemplate>g_window_background_blackflat</ControlAreaFullResizeImageTemplate>
-        <TabButtonTemplate>tokazerk_button_82x18</TabButtonTemplate>
-        <TabXOffset>5</TabXOffset>
-        <TabYOffset>2</TabYOffset>
-    </TabsTemplate>
-
-
     <ButtonTemplate>
         <Name>tokazerk_button_62x18</Name>
         <Size>

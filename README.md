@@ -59,10 +59,10 @@ Then select the custom UI.
 
 Once installed, jump into the game and enjoy the enhanced UI!
 
-You can switch between **large** and **small** map styles by deleting the old `Maps` folder and renaming folders inside the `custom` directory:
+The `Maps` folder holds the active map style. **Large** and **small** maps are both stored in the `Options` folder. To switch, close the game, delete the `Maps` folder inside `custom` and copy the style you want in its place:
 
-- To use **large maps**, rename the folder `Maps_large` to `Maps`
-- To use **small maps**, rename the folder `Maps_small` to `Maps`
+- To use **large maps**, copy `Options/Maps_large` to `custom` and rename the copy to `Maps`
+- To use **small maps**, copy `Options/Maps_small` to `custom` and rename the copy to `Maps`
 
 ---
 

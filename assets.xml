@@ -183,48 +183,6 @@
 
 
     <Texture>
-        <Name>tokajer_command_challenge</Name>
-        <File>custom/assets/command_challenge.dds</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>tokajer_command_general</Name>
-        <File>custom/assets/command_general.dds</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>tokajer_command_gmoveitem</Name>
-        <File>custom/assets/command_moveitem.dds</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>tokajer_command_bg</Name>
-        <File>custom/assets/command_bg.dds</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>resis_alb</Name>
-        <File>custom/assets/resis_alb.dds</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>resis_hib</Name>
-        <File>custom/assets/resis_hib.dds</File>
-    </Texture>
-
-
-    <Texture>
-        <Name>resis_mid</Name>
-        <File>custom/assets/resis_mid.dds</File>
-    </Texture>
-
-
-    <Texture>
         <Name>war_emain</Name>
         <File>custom/warmap/hib/emain.dds</File>
     </Texture>
