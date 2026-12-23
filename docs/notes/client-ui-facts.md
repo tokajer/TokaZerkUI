@@ -17,6 +17,7 @@ Verified in game with the OpenDAoC client on 2026-12-22:
 - Button ControlIds decide the action, not `OnClickEvent`: in `stats_group_window.xml` 1005 = group buffs, 1006 = casual group finder. Compare IDs with `../atlantis` when a button does the wrong thing.
 - "Rename Window" and the Money Selector are built into the client and drawn from `oldstyle/*.bmp` (`rename`, `buttons*`, `edit_box`). `ChatRename.xml` is never shown (the name is not in the dll), so it was removed on 2026-12-22 at the maintainer's request; do not add it again. `build_oldstyle.py` redraws the bitmaps.
 - Chat buttons for channels and emotes (`chat_window.xml`, controls 1004 and 1001): the client places the button itself, 3 px below the top of the input line. `Position` only moves the picture. The frame is therefore part of the picture, and the button behind it only draws the hover line through a gap.
+- Chat tabs use the template `tab_button` in `styles.xml` (name fixed in `game.dll`). Each tab fades with the alpha of its own chat window, saved per character in the ini (`ChatWindowN`). The client sets the width from the text.
 - Rows in chat context menus show no hover in the test client, although the same button template does in `chat_config_window.xml`.
 
 Test setup: see [Test client](test-client.md).

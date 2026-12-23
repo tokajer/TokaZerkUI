@@ -167,6 +167,10 @@ icon('chat_channel',380,21,(6,9),_bubble);icon('chat_emote',402,20,(5,10),_smile
 # Knopf dahinter: der Client setzt ihn 3 px unter die Oberkante der Eingabezeile, deshalb nur 18 px hoch und bis auf die Linie leer
 for r,(st,c) in enumerate((('normal',FIELD),('hover',C('CCCDD2')),('pressed',C('E2B862')))):
     y=140+r*20;B.cell('chat_button_'+st,448,y,62,18);rect(B.L('Accent'),453,y+15,52,2,c)
+# Reiter ueber dem Chat: Farbe und Rahmen wie der Chat-Hintergrund (Fenster), aktiv mit tuerkiser Linie
+for r,st in enumerate(('normal','hover','active')):
+    y=201+r*18;B.cell('chat_tab_'+st,448,y,62,17);rr(B,'Container',448,y,62,17,4,C('151515',212));rr(B,'Outline',448,y,62,17,4,W+(140 if st=='hover' else 36,),1)
+    if st=='active':rect(B.L('Accent'),453,y+14,52,2,TEAL)
 
 HS=(9,11,13,17,19,21,23)
 def ys():

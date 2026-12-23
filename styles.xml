@@ -1320,9 +1320,9 @@
         <Font>
             <Name>TokaSmall</Name>
             <ColorNormal>
-                <R>255</R>
-                <G>255</G>
-                <B>255</B>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
                 <A>255</A>
             </ColorNormal>
             <ColorPressed>
@@ -1344,10 +1344,10 @@
                 <A>255</A>
             </ColorDisabled>
         </Font>
-        <Normal>tokazerk_hr_normal</Normal>
-        <Pressed>tokazerk_hr_pressed</Pressed>
-        <NormalHighlit>tokazerk_hr_hover</NormalHighlit>
-        <PressedHighlit>tokazerk_hr_pressed</PressedHighlit>
+        <Normal>tokazerk_chat_tab_normal</Normal>
+        <Pressed>tokazerk_chat_tab_active</Pressed>
+        <NormalHighlit>tokazerk_chat_tab_hover</NormalHighlit>
+        <PressedHighlit>tokazerk_chat_tab_active</PressedHighlit>
         <Disabled></Disabled>
 </HorizontalResizeButtonTemplate>
 

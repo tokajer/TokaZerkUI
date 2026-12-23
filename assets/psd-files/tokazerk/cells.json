@@ -763,6 +763,24 @@
    180,
    62,
    18
+  ],
+  "chat_tab_normal": [
+   448,
+   201,
+   62,
+   17
+  ],
+  "chat_tab_hover": [
+   448,
+   219,
+   62,
+   17
+  ],
+  "chat_tab_active": [
+   448,
+   237,
+   62,
+   17
   ]
  },
  "tokazerk_bars": {

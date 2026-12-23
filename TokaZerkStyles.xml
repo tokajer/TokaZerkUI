@@ -5127,4 +5127,76 @@
 </HorizontalResizeButtonTemplate>
 
 
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_chat_tab_normal</Name>
+        <Height>17</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>448</X>
+                <Y>201</Y>
+            </Left>
+            <Repeat>
+                <X>453</X>
+                <Y>201</Y>
+            </Repeat>
+            <Right>
+                <X>505</X>
+                <Y>201</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_chat_tab_hover</Name>
+        <Height>17</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>448</X>
+                <Y>219</Y>
+            </Left>
+            <Repeat>
+                <X>453</X>
+                <Y>219</Y>
+            </Repeat>
+            <Right>
+                <X>505</X>
+                <Y>219</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_chat_tab_active</Name>
+        <Height>17</Height>
+        <LeftWidth>5</LeftWidth>
+        <RepeatWidth>52</RepeatWidth>
+        <RightWidth>5</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <Left>
+                <X>448</X>
+                <Y>237</Y>
+            </Left>
+            <Repeat>
+                <X>453</X>
+                <Y>237</Y>
+            </Repeat>
+            <Right>
+                <X>505</X>
+                <Y>237</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
 </Root_Element>
