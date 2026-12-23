@@ -7,7 +7,7 @@
 
     <Texture>
         <Name>warmap_hib</Name>
-        <File>isles/hibmap2.tga</File>
+        <File>custom/warmap/hib/nf_hibmap.tga</File>
     </Texture>
 
 
