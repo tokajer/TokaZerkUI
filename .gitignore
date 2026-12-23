@@ -5,6 +5,7 @@ graphify-out/
 # Release build output (see .github/workflows/release.yml)
 /staging/
 /TokaZerkUI-*.zip
+/versioninfo.txt
 
 # Backups and editor leftovers
 *.bak

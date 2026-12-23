@@ -42,6 +42,7 @@ jobs:
           VERSION="${GITHUB_REF_NAME#v}"
           BUILT="$(date -u +%Y-%m-%d)"
           printf '{\n  "name": "TokaZerkUI",\n  "version": "%s",\n  "built": "%s"\n}\n' "$VERSION" "$BUILT" > staging/custom/tokazerk.json
+          sed "s/@VERSION@/$VERSION/" .github/versioninfo.txt > staging/custom/versioninfo.txt
           cd staging
           zip -r "../$ASSET_NAME" custom
           cd ..
@@ -51,6 +52,7 @@ jobs:
         run: |
           unzip -Z1 "$ASSET_NAME" | grep -vq '^custom/' && { echo "Archive contains entries outside custom/"; exit 1; }
           unzip -Z1 "$ASSET_NAME" | grep -qx 'custom/tokazerk.json' || { echo "Archive missing custom/tokazerk.json"; exit 1; }
+          unzip -p "$ASSET_NAME" custom/versioninfo.txt | grep -qF "Eden ${GITHUB_REF_NAME#v}" || { echo "versioninfo.txt missing or without version"; exit 1; }
 
       - name: Publish release
         uses: softprops/action-gh-release@v2

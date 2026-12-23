@@ -29,7 +29,7 @@ What you need to know to keep working on the TokaZerk UI, for Claude and for peo
 
 ## Style
 
-Flat, dark, rounded corners. Colours stay as they are in Git unless a change is requested.
+Flat, dark, rounded corners. Colours stay as they are in Git unless a change is requested. The most important ones are below, the full list is in [COLOURS.md](COLOURS.md).
 
 | Purpose | Colour |
 |---|---|
