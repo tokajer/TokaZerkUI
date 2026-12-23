@@ -1,174 +1,76 @@
 # Eden launcher overlays in TokaZerk colours
 
-The Eden launcher draws its own overlays over the game: FCT, cast bar, compass, buffs, maps and more. This page explains how to give them the colours of the TokaZerk UI. The colours are taken from [COLOURS.md](COLOURS.md).
+The Eden launcher draws its own overlays over the game: FCT, cast bar, compass, buffs, maps, shop and quest windows and more. The script [build_overlay.py](../assets/overlay/build_overlay.py) gives them the colours and the font of the TokaZerk UI. The colours come from [COLOURS.md](COLOURS.md).
 
-The overlay files are not part of this repo. They are in the launcher's settings folder, so every PC has to be set up once.
+The overlay files are not part of this repo. They are in the launcher's settings folder, so you run the script once on every PC, and again after every launcher update.
 
-## Where the files are
+## Use
 
-| System | Folder |
-|---|---|
-| Linux | `~/.config/eden-launcher/overlay/` |
-| Windows | `%APPDATA%\eden-launcher\overlay\` |
+```
+python3 -B assets/overlay/build_overlay.py --dry-run   # show what it would do
+python3 -B assets/overlay/build_overlay.py             # do it
+```
 
-- `<module>.css` holds the look of one overlay, for example `compass.css` or `tasks.css`. A file in this folder replaces the one that comes with the launcher.
-- `<module>-presets/custom.css` holds a short list of colours. The launcher uses it when the preset is set to "custom" in the overlay settings (in `config.json` under `overlayPresets`). FCT, Action, Perf and Fight work this way.
-- With hot reload on, the launcher picks up a saved file at once. A new preset folder needs a restart of the launcher.
+- On Linux the script reads the launcher from `~/AppImages/eden_launcher.appimage` (`--appimage PATH` for another place). On Windows give the launcher's `resources\app.asar` with `--asar PATH`.
+- It writes to `~/.config/eden-launcher/overlay/`, on Windows `%APPDATA%\eden-launcher\overlay\` (`--overlay PATH` for another folder).
+- Before it writes, it copies the folder to `overlay-backup-<date>` next to it. To undo, copy that folder back.
 
-Make a backup of the folder before you change anything.
+Then, in the launcher's overlay settings:
+
+1. Set **Design** to **Eden - Dark** for every module that offers it.
+2. Set the preset of **FCT, Action, Perf and Fight** to **custom**.
+
+With hot reload on, open overlays update at once. New preset files need a restart of the launcher.
 
 ## How it works
 
-1. In the overlay settings, set **Design** to **Eden - Dark** for every module that offers it. Our colours only go into the dark design.
-2. In each `<module>.css`, change only the values in the **first** `:root { … }` block. The customizer in the launcher reads only that block. Only the variables with `dark` in their name count for Eden - Dark, for example `--c-dark-text` or `--maps-dark-bg`.
-3. For FCT, Action, Perf and Fight, write the colours into `<module>-presets/custom.css` as a `:root { … }` block and set the preset to "custom".
-4. Leave the colours of markers on the maps, realm colours and the status colours of crafting items alone. They have to stand out on the game picture.
+- A `<module>.css` in the settings folder replaces the file the launcher ships. So the script always starts from the files of the **current** launcher (in `resources/app.asar` → `resources/overlay/`), not from what is in the folder.
+- In each module it adds our values at the end of the **first** `:root { … }` block. The customizer in the launcher reads only that block. A later declaration wins, so the launcher's defaults stay above ours and can be compared. For Eden - Dark it sets the `dark` twins (`--c-dark-text`, `--maps-dark-bg`, `--sh-dark-…`, …). In modules without a design switch it sets the base names.
+- `base.css` gets `--font-title` and `--font-body`: `'Toka'`. The launcher ships Toka as IBM Plex Sans, the font of the UI, so every overlay gets our font.
+- `shop.css` holds the `--sh-*` colours that the shop, item and dialog windows paint with: prism, currency, merchant, vault, market, auction, siege, quest dialogs.
+- FCT, Action, Perf and Fight get their colours as `<module>-presets/custom.css`.
+- The compass also gets the rules for the look of the UI compass (see below).
+- Copies of launcher files that the script does not write (old `.css`, `.vars.json`, `.geometry.json`, `crafting.wasm` …) are removed. They only hide the newer files of the launcher. That was why the compass broke in December 2026.
+- If a module no longer has a variable, the script prints `no longer declares …`. Then look up the new name in that module and change it in `THEME`.
 
-**After a launcher update:** A file in the folder keeps replacing the new one from the launcher, even when it is out of date. That happened to `compass.css` in December 2026: its layout no longer fitted the launcher. In that case take the current file from the launcher and change its colours again. The launcher files are in the AppImage under `resources/app.asar` → `resources/overlay/`. Extract them with `eden_launcher.appimage --appimage-extract "resources/*"`.
+**Left alone on purpose:** markers on the maps, quest states, the status colours of crafting items, the class and skill colours of cooldowns. They have to stand out on the game picture. The FCT keeps its own colours.
 
 ## Colours
 
 | Purpose | Colour |
 |---|---|
 | Panel background | `rgba(21, 21, 21, 0.83)` (`#151515`, like the windows) |
-| Tooltip background | `rgba(12, 12, 12, 0.96)` (`#0C0C0C`) |
-| Frames, labels, secondary text | `#CCCDD2` silver |
+| Opaque panel floors | `#151515` |
+| Tooltips and overlays on the map | `rgba(12, 12, 12, 0.96)` (`#0C0C0C`) |
+| Raised panels, cards, tiles | `#1C1C1C` |
+| Inputs, wells, map frame | `#0A0A0A` (`rgba(10, 10, 10, 0.83)` when see-through) |
+| Frames | silver at 0.35, soft lines at 0.15 |
+| Labels, secondary text | `#CCCDD2` silver |
 | Body text | `#E5E5E5` |
-| Titles, spell names | `#FFFFFF` |
+| Titles, names | `#FFFFFF` |
 | Faint text | `#808080` |
-| Headings, values, active state | `#38A59D` Eden teal |
-| Quest titles, rewards, column titles, accents | `#E2B862` gold |
-| Warnings, debuffs, failures | `#C22F2F` |
+| Headings, values, active state, map accents | `#38A59D` Eden teal |
+| Quest names, rewards, column titles | `#E2B862` gold |
+| Warnings, debuffs, failures, losses | `#C22F2F` |
+| Success, wins | `#3C9A46` |
 | Bars | Health `#721010`, endurance `#1C7507`, power `#F1D032`, cast and pool `#1F4169`, pet and charges `#93541C` |
+| Realms | Albion `#C22F2F`, Midgard `#3F6FD8`, Hibernia `#3C9A46` |
+| Mez / disease / nearsight | `#00FFFF` / `#FD8F4D` / `#D19DFB` |
+| Font | `'Toka'` |
 
-The FCT keeps its own colours, see [COLOURS.md](COLOURS.md#floating-combat-text).
-
-## Settings per module
-
-### Presets (`<module>-presets/custom.css`)
-
-| Module | Variable | Value |
-|---|---|---|
-| Action (cast bar) | `--bg-1`, `--bg-2` | `rgba(21, 21, 21, 0.83)` |
-| | `--text` / `--text-mute` | `#FFFFFF` / `#E5E5E5` |
-| | `--cast-fill`, `--ramp-flash` | `#1F4169` |
-| | `--style-fill`, `--glow-quickcast` | `#FFA500` |
-| | `--style-tick` | `#38A59D` |
-| | `--style-fail`, `--style-grace` | `#C22F2F` |
-| | `--pet-fill` | `#22D3EE` |
-| | `--glow-moc` | `#C89BFF` |
-| | `--interrupted-bg` / `--interrupted-stroke` | `#800080` / `#B300B3` |
-| Perf | `--bg-panel` | `rgba(21, 21, 21, 0.83)` |
-| | `--color-label` / `--color-value` | `#CCCDD2` / `#38A59D` |
-| | `--border-panel` | `rgba(204, 205, 210, 0.35)` |
-| | `--font-family-mono` | `'Toka', sans-serif` |
-| Fight | `--bg-window-tint` | `rgba(21, 21, 21, 0.83)` |
-| | `--border-window` / `--border-header` / `--border-th` | silver at 0.35 / 0.20 / 0.12 |
-| | `--bg-realm-alb` / `-mid` / `-hib` | `#C22F2F` / `#3F6FD8` / `#3C9A46` at 0.15, `-hover` 0.25, `-alt` 0.08 |
-| | `--color-text` / `--color-th` | `#E5E5E5` / `#E2B862` |
-| | `--color-class`, `--color-mode`, `--color-close` | `#CCCDD2` |
-| | `--color-guild` | `#808080` |
-| | `--color-duration` | `#38A59D` |
-| | `--color-winner` / `--color-loser` | `#3C9A46` / `#C22F2F` |
-| | `--color-kills` / `--color-deaths` | `#E2B862` / `#C22F2F` |
-| | `--color-dmg-done` / `--color-dmg-taken` | `#FFA500` / `#FF0000` |
-| | `--color-heal-done` / `--color-heal-recv` | `#005DD6` / `#00D6C7` |
-| | `--color-cc` | `#F1D032` |
-
-### Module files (`<module>.css`, first `:root`)
-
-| Module | Variable | Value |
-|---|---|---|
-| Buff window | `--bw-debuff`, `--bw-coexist` | `#C22F2F` |
-| | `--bw-immunity` | `#CCCDD2` |
-| | `--bw-low` | `#F1D032` |
-| | `--bw-pulse` | `#38A59D` |
-| | `--bw-resist` | `#B300B3` |
-| Conc window | `--cw-pool` / `--cw-pool-high` / `--cw-pool-full` | `#1F4169` / `#F1D032` / `#C22F2F` |
-| | `--cw-mine` / `--cw-charge` | `#F1D032` / `#93541C` |
-| Pulse window | `--pw-bar` / `--pw-warn` | `#1F4169` / `#C22F2F` |
-| Storm | `--storm-fill` / `--bg-darker` | `#800080` / panel background |
-| Links | `--link-guard` / `-protect` / `-intercept` / `-engage` | `#1C7507` / `#1F4169` / `#F1D032` / `#721010` |
-| Tasks | `--task-bg` | panel background |
-| | `--task-edge`, `--task-prog` | `#CCCDD2` |
-| | `--task-title`, `--task-reward` | `#E2B862` |
-| | `--task-text` / `--task-dim` | `#E5E5E5` / `#38A59D` |
-| | `--task-done` / `--task-mission` / `--task-campaign` | `#B300B3` / `#1F4169` / `#C89BFF` |
-| Tooltip | `--dark-panel-bg`, `--dark-header-bg` | tooltip background |
-| | `--dark-panel-border`, `--dark-header-border`, `--dark-stat-label-text` | `#CCCDD2` |
-| | `--dark-spell-name-text` | `#FFFFFF` |
-| | `--dark-body-text`, `--dark-description-text` | `#E5E5E5` |
-| | `--dark-stat-value-text`, `--dark-section-heading-text` | `#38A59D` |
-| Group Pets | `--gp-dark-surf` | panel background |
-| | `--gp-dark-border` | `rgba(204, 205, 210, 0.75)` |
-| | `--gp-dark-name`, `--gp-dark-scroll` | `#CCCDD2` |
-| | `--gp-dark-lvl` | `#FFFFFF` |
-| | `--gp-dark-hi`, `--gp-dark-mid`, `--gp-dark-low` | `#721010` |
-| | `--gp-cc-mez` / `-disease` / `-nearsight` | `#00FFFF` / `#FD8F4D` / `#D19DFB` |
-| | `--gp-cc-stun` / `-root` / `-diffregion` | `#1F4169` / `#F1D032` / `#CCCDD2` |
-| Maps | `--maps-dark-bg`, `--maps-dark-surface` | panel background |
-| | `--maps-dark-map-frame`, `--maps-dark-edge`, `--maps-dark-edge-soft`, `--maps-dark-muted` | `#CCCDD2` |
-| | `--maps-dark-title` / `--maps-dark-text` / `--maps-dark-faint` | `#FFFFFF` / `#E5E5E5` / `#808080` |
-| | `--maps-dark-accent`, `--maps-dark-feed` | `#E2B862` |
-| | `--maps-dark-accent-dim` | `#38A59D` |
-| | `--maps-dark-on-accent` | `#151515` |
-| | `--maps-poi-dungeon` | `#C22F2F` |
-| Crafting | `--gold` | `#E2B862`, `--gold-edge` and `--gold-glow` in the same tone |
-| | `--dark-ink` / `--dark-ink-dim` / `--dark-ink-faint` / `--dark-cream` | `#E5E5E5` / `#CCCDD2` / `#808080` / `#E5E5E5` |
+The value of every single variable is in `THEME` and `PRESETS` in [build_overlay.py](../assets/overlay/build_overlay.py). To change a colour, change it there and run the script again.
 
 ## Compass
 
-The compass looks like the UI compass from `compass.xml` (`tokazerk_compass`). It needs the colours and a few more rules.
+The compass looks like the UI compass from `compass.xml` (`tokazerk_compass`), in the **Round dial** style. The other styles only get the colours.
 
-**Colours** (first `:root` of `compass.css`):
+| Part | Colour |
+|---|---|
+| Disc | `#0A0A0A`, alpha 150 |
+| Rim, letters, DAoC logo | `#CCCDD2` |
+| Letters between N, E, S and W | silver at 0.67 |
+| Ring at 12 o'clock (view direction) | `#E2B862` on `#0A0A0A` |
+| Marker for the way the character faces | `#38A59D` |
+| Waypoint / rally point | `#F1D032` / `#FFFFFF` |
 
-| Variable | Value | Used for |
-|---|---|---|
-| `--c-dark-b1`, `--c-dark-b2` | `rgba(10, 10, 10, 0.59)` | Disc, flat (`#0A0A0A` alpha 150) |
-| `--c-dark-surf` | panel background | Strip and minimal styles |
-| `--c-dark-bd` | `#CCCDD2` | Rim |
-| `--c-dark-text`, `--c-dark-n` | `#CCCDD2` | Letters; N is not coloured, as in the UI |
-| `--c-dark-dim` | `rgba(204, 205, 210, 0.67)` | Letters between N, E, S and W |
-| `--c-dark-tick` / `--c-dark-tickmaj` | silver at 0.35 / 0.80 | Ticks |
-| `--c-dark-acc` | `#E2B862` | Ring at 12 o'clock (view direction) |
-| `--c-dark-char` | `#38A59D` | Marker for the way the character faces |
-| `--c-dark-wp` / `--c-dark-rally` | `#F1D032` / `#FFFFFF` | Waypoint / rally point |
-
-**Extra rules** at the end of `compass.css`. They only work in the "Round dial" style; the other styles only get the colours.
-
-```css
-.cm-root.design-dark { --font-title: 'Toka', sans-serif; }
-.cm-root.design-dark .cm-label span,
-.cm-root.design-dark .cm-out { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85); }
-.cm-root.design-dark.style-round .cm-dial {
-  border-width: 1.5px;
-  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45);
-}
-/* Letters above the ring, the marker above both */
-.cm-root.design-dark.style-round .cm-ring { z-index: 2; }
-.cm-root.design-dark.style-round .cm-char { z-index: 3; }
-/* The view pointer becomes the gold ring of the UI compass. It is
-   sized from the cardinal size, so the front letter sits inside it.
-   Centre = radius 64 - 8 * cardscale (label arm 60px, span 4px past it). */
-.cm-root.design-dark.style-round .cm-ptr {
-  z-index: 1; box-sizing: border-box;
-  top: calc(16px + 8px * var(--c-cardscale, 1)); transform: translate(-50%, -50%);
-  width: calc(26px * var(--c-cardscale, 1)); height: calc(26px * var(--c-cardscale, 1));
-  border: 1.5px solid var(--c-acc); border-radius: 50%;
-  background: rgba(10, 10, 10, 0.92); filter: none;
-}
-/* DAoC logo in the middle, silver */
-.cm-root.design-dark.style-round .cm-dial::after {
-  content: ''; position: absolute; left: 50%; top: 50%; z-index: 0;
-  width: 46px; height: 41px; transform: translate(-50%, -50%);
-  background: #cccdd2; pointer-events: none;
-  -webkit-mask: url("data:image/png;base64,…") center / contain no-repeat;
-          mask: url("data:image/png;base64,…") center / contain no-repeat;
-}
-/* The degrees readout would sit on the logo */
-.cm-root.design-dark.style-round:not(.no-deg) .cm-dial::after { visibility: hidden; }
-```
-
-In place of `…`, use the base64 of [daoc_logo.png](../assets/psd-files/tokazerk/daoc_logo.png) (`base64 -w0 daoc_logo.png`). The mask takes the shape of the logo, and `background` sets its colour.
-
-In the UI the logo turns red in combat. The overlay cannot do that, because its CSS does not know whether you are in combat.
+N is not coloured, as in the UI. The script (`COMPASS_RULES`) turns the view pointer into a ring. The ring sits behind the letters and is sized from the cardinal size, so the front letter sits inside it. Its centre is at radius `64 - 8 × cardscale`: the label arm is 60px, and the letter sits 4px past it. The logo is a CSS mask made from [daoc_logo.png](../assets/psd-files/tokazerk/daoc_logo.png) in silver. It is hidden while the degrees readout is on. In the UI the logo turns red in combat. The overlay cannot do that, because it does not know whether you are in combat.

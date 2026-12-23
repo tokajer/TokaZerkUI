@@ -127,23 +127,7 @@ One flat colour per tile, depending on the value.
 
 ## Overlay
 
-The Eden launcher overlays (`~/.config/eden-launcher/overlay/`, design "Eden - Dark") use the UI colours above. Only the floating combat text keeps its own colours. How to set them up, and the values for each module, is in [OVERLAY.md](OVERLAY.md).
-
-| Purpose | Colour |
-|---|---|
-| Panel background | `#151515`, opacity 0.83 (like the window background) |
-| Tooltip background | `#0C0C0C`, opacity 0.96 |
-| Frames, labels, secondary text | `#CCCDD2` (silver) |
-| Body text | `#E5E5E5` |
-| Titles, spell names | `#FFFFFF` |
-| Faint text, guild names | `#808080` |
-| Headings, values, active state | `#38A59D` (Eden teal) |
-| Quest titles, rewards, column titles, accents | `#E2B862` (gold) |
-| Warnings, debuffs, failed styles, pool full | `#C22F2F` |
-| Bars | Health `#721010`, endurance `#1C7507`, power `#F1D032`, cast and pool `#1F4169`, pet and charges `#93541C` |
-| Realm rows in the fight window | `#C22F2F` / `#3F6FD8` / `#3C9A46`, opacity 0.15 (0.25 hovered) |
-| Mez / disease / nearsight in Group Pets | `#00FFFF` / `#FD8F4D` / `#D19DFB` |
-| Compass (round dial) | Disc `#0A0A0A` alpha 150, rim, letters and logo `#CCCDD2`, ring at 12 o'clock `#E2B862`, facing marker `#38A59D`, like the UI compass |
+The Eden launcher overlays use the UI colours above and the UI font. [build_overlay.py](../assets/overlay/build_overlay.py) writes them; [OVERLAY.md](OVERLAY.md) explains how and lists the colours. Only the floating combat text keeps its own colours:
 
 ### Floating combat text
 
