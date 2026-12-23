@@ -6,7 +6,7 @@ Scripts and sources live in the repo under `assets/psd-files/tokazerk/` (not in 
 - `build_textures.py` draws all TGAs and layered PSDs and writes `cells.json` (cell x, y, w, h for the XML). It overwrites hand-edited PSD/TGA files of the same name, so ask first if the maintainer edited one.
 - `check_ui.py` finds missing files, textures, templates, duplicate names, a missing TGA footer and sizes that are no power of two. Only known finding: `no_map`.
 
-Textures: `assets/tokazerk/tokazerk_{frames,buttons,bars}.tga`; `assets/textures/Bars/tokazerk_{health,endurance,power,target}.tga` plus one per colour folder, so the `.bat` colour switch still works.
+Textures: `assets/tokazerk/tokazerk_{frames,buttons,bars}.tga`; `assets/textures/Bars/tokazerk_{health,endurance,power,target}.tga` plus one per colour folder. To switch a colour, copy that file into `Bars` (the `.bat` files were removed, they do not run on Linux).
 
 XML rules: new definitions go at the end of `TokaZerkStyles.xml`. Rename only own templates; names that exist in `../atlantis` or in `game.dll` keep their name and only get a new texture block. Apply renames in the root and in `Options`. A texture can be referenced by `<TextureName>` and by a nested `<Name>`. Edit files as latin-1 bytes and keep line endings.
 
