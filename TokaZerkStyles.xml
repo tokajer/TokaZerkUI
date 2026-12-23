@@ -5596,4 +5596,124 @@
     </StatusIconTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_round_health_23</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_health_23.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_health_23</Name>
+        <TextureName>tokazerk_round_health_23</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>23</Height>
+        <MaxLevels>44</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_endurance_11</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_endurance_11.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_endurance_11</Name>
+        <TextureName>tokazerk_round_endurance_11</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>11</Height>
+        <MaxLevels>93</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_power_11</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_power_11.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_power_11</Name>
+        <TextureName>tokazerk_round_power_11</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>11</Height>
+        <MaxLevels>93</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_health_9</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_health_9.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_health_9</Name>
+        <TextureName>tokazerk_round_health_9</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_endurance_9</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_endurance_9.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_endurance_9</Name>
+        <TextureName>tokazerk_round_endurance_9</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_power_9</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_power_9.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_power_9</Name>
+        <TextureName>tokazerk_round_power_9</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>
