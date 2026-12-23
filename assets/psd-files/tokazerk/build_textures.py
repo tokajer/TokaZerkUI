@@ -496,6 +496,8 @@ def parts():
         for a in(9,12,15):
             for u in range(3,10):
                 if 3<=a-u<=9:g.point((92+i*12+u,a-u),fill=c)
+    # dezenter Punkt in der Mitte des Statusfensters (custom4), damit man es findet, wenn niemand einen Zustand hat
+    T.cell('status_marker',118,0,7,7);oval('Form',119,1,5,5,SILVER[:3]+(150,))
     T.cell('corners',0,60,62,62);rr(T,'Form',0,60,62,62,3,SILVER,1);im=T.L('Form')._image;im.paste((0,0,0,0),(9,60,53,122));im.paste((0,0,0,0),(0,69,62,113))
     T.cell('blank',0,130,97,11)
     # Feld ohne Inhalt, Groessen-Pfeile der Fenster, Farbfelder (Chat-Einstellungen), Ablageflaeche im Tresor

@@ -5876,4 +5876,18 @@
     </StatusIconTemplate>
 
 
+    <ImageAreaTemplate>
+        <Name>tokazerk_status_marker</Name>
+        <TextureName>tokazerk_parts</TextureName>
+        <Size>
+            <X>7</X>
+            <Y>7</Y>
+        </Size>
+        <TopLeft>
+            <X>118</X>
+            <Y>0</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
 </Root_Element>
