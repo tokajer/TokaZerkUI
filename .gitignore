@@ -12,6 +12,7 @@ graphify-out/
 *.swp
 *~
 *.MD
+!/docs/ToDo.MD
 *.mdb
 .vscode/
 .idea/

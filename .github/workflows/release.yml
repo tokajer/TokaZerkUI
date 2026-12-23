@@ -34,6 +34,7 @@ jobs:
             --exclude="*.bak" \
             --exclude=".git" \
             --exclude=".github" \
+            --exclude="/docs" \
             --exclude="staging" \
             --exclude="/assets/psd-files" \
             --exclude="/assets/.psd" \
