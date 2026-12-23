@@ -66,7 +66,7 @@ jobs:
           unzip -p "$ASSET_NAME" custom/versioninfo.txt | grep -qF "Eden ${GITHUB_REF_NAME#v}" || { echo "versioninfo.txt missing or without version"; exit 1; }
           unzip -Z1 "$NOMAPS_NAME" > nomaps.txt
           grep -qE '^custom/(maps/([zr][0-9]|.*\.dat$)|Options/Maps_)' nomaps.txt && { echo "$NOMAPS_NAME contains maps"; exit 1; }
-          for FILE in tokazerk.json maps/no_map.dds maps/Warmap/albmap.tga; do
+          for FILE in tokazerk.json maps/no_map.dds warmap/alb/nf_albmap.tga warmap/hib/nf_hibmap.tga warmap/mid/nf_midmap.tga; do
             grep -qx "custom/$FILE" nomaps.txt || { echo "$NOMAPS_NAME missing custom/$FILE"; exit 1; }
           done
           for SIZE in large small; do
