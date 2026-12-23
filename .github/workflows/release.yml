@@ -52,7 +52,7 @@ jobs:
         run: |
           for SIZE in large small; do
             mkdir -p staging/custom
-            cp -r "Options/Maps_$SIZE" staging/custom/Maps
+            cp -r "Options/Maps_$SIZE" staging/custom/maps
             (cd staging && zip -qr "../TokaZerkMaps-$SIZE-$GITHUB_REF_NAME.zip" custom)
             rm -rf staging
           done
@@ -64,8 +64,8 @@ jobs:
           unzip -p "$ASSET_NAME" custom/versioninfo.txt | grep -qF "Eden ${GITHUB_REF_NAME#v}" || { echo "versioninfo.txt missing or without version"; exit 1; }
           for SIZE in large small; do
             MAPS="TokaZerkMaps-$SIZE-$GITHUB_REF_NAME.zip"
-            unzip -Z1 "$MAPS" | grep -vqE '^custom/($|Maps/)' && { echo "$MAPS contains entries outside custom/Maps/"; exit 1; }
-            unzip -Z1 "$MAPS" | grep -qx 'custom/Maps/areas.dat' || { echo "$MAPS missing custom/Maps/areas.dat"; exit 1; }
+            unzip -Z1 "$MAPS" | grep -vqE '^custom/($|maps/)' && { echo "$MAPS contains entries outside custom/maps/"; exit 1; }
+            unzip -Z1 "$MAPS" | grep -qx 'custom/maps/areas.dat' || { echo "$MAPS missing custom/maps/areas.dat"; exit 1; }
           done
 
       - name: Publish release

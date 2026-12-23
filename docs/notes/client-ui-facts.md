@@ -12,7 +12,7 @@ Verified in game with the OpenDAoC client on 2026-12-22:
   In general: `edit_box`, `pperdoll`, `scrlbtns` must stay 24 bit (key colour), the rest 32 bit.
 - Some template/texture names are looked up from the dll: tab_button, window_close, stats_*, group_location, mino_relic_*, performance, emotes, *_icons.xml names, small_arrows, font `title`.
 - Until the first click on a tab all tab pages are drawn stacked, so page backgrounds must be opaque.
-- On Linux a second lowercase `maps/` next to `Maps/` makes the client pick wrong maps.
+- The map folder is `maps/` in lowercase, as in `game.dll`. On Linux a second folder `Maps/` next to it makes the client pick wrong maps.
 - Texture `map_icons` is the GAME picture `isles/map_icons.tga` (256x256, has ruins at y128/y144) in the root and `Options/RealmWar/NF`; only `Options/RealmWar/OF` uses the UI picture `assets/tokazerk/map_icons.tga` (256x128, `map_icons_custom`). Capturable docks do not exist in the game picture; fixed 2026-12-22 with four docks at 176,48 in the UI picture. Guild list class/rank icons fixed the same day.
 - Button ControlIds decide the action, not `OnClickEvent`: in `stats_group_window.xml` 1005 = group buffs, 1006 = casual group finder. Compare IDs with `../atlantis` when a button does the wrong thing.
 - "Rename Window" and the Money Selector are built into the client and drawn from `oldstyle/*.bmp` (`rename`, `buttons*`, `edit_box`). `ChatRename.xml` is never shown (the name is not in the dll), so it was removed on 2026-12-22 at the maintainer's request; do not add it again. `build_oldstyle.py` redraws the bitmaps.

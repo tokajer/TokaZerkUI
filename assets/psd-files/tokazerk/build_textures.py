@@ -301,7 +301,7 @@ PF=Atlas('tokazerk_performance',(32,64));PF.cell('shape',0,0,16,48);PF.cell('sig
 for n in('Schatten','Status'):PF.L(n)
 def triangle(layer,x,y,w,h,c):
     m=Image.new('L',(w*8,h*8),0);ImageDraw.Draw(m).polygon(((w*4,0),(w*8-1,h*8-1),(0,h*8-1)),fill=255);stamp(PF,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
-PFC=C('D03434'),C('F1D032'),C('50DC5A');PFS=C('000000',150)
+PFC=C('C22F2F'),C('F1D032'),C('3C9A46');PFS=C('000000',150)
 rr(PF,'Schatten',3,3,10,10,2,PFS);rr(PF,'Status',4,4,8,8,1,PFC[0])
 triangle('Schatten',1,17,14,13,PFS);triangle('Status',3,19,10,9,PFC[1])
 rr(PF,'Schatten',3,35,10,10,5,PFS);rr(PF,'Status',4,36,8,8,4,PFC[2])

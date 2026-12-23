@@ -109,14 +109,16 @@ Windows without a title bar are moved with **Shift + left click**.
 
 ### Changing the Map Style
 
-The `Maps` folder inside `custom` holds the active map style. Each release has both styles as separate downloads:
+The `maps` folder inside `custom` holds the active map style. Each release has both styles as separate downloads:
 
 - `TokaZerkMaps-large-….zip` for **large maps**
 - `TokaZerkMaps-small-….zip` for **small maps**
 
 Close the game, unzip the one you want into the `ui` folder and overwrite the existing files.
 
-Both styles are also included in the UI. To use them without another download, close the game, delete the `Maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `Maps`.
+**Linux, when updating from an older version:** delete the old `Maps` folder first. It is now called `maps`, and with both folders the game shows the wrong maps.
+
+Both styles are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
 
 ### Other Variants
 

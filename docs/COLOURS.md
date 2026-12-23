@@ -104,7 +104,7 @@ One flat colour per tile, depending on the value.
 | Attack mode frame | `#FF0000` |
 | Compass in combat | `#FF3030` |
 | Group Helper warning frame, four levels | `#FF0000`, `#FFFF00`, `#8080FF`, `#808080` |
-| Performance: bad / medium / good | `#D03434` / `#F1D032` / `#50DC5A` |
+| Performance: bad / medium / good | `#C22F2F` / `#F1D032` / `#3C9A46` |
 
 ## Coins
 
