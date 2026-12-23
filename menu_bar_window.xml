@@ -17,7 +17,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>334</Width>
+        <Width>278</Width>
         <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -113,37 +113,9 @@
 
 
         <ButtonDef>
-            <ControlId>bar_combat</ControlId>
-            <Position>
-                <X>209</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_combat</TemplateName>
-            <OnClickEvent>ToggleStatsStyles</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
-            <ControlId>social</ControlId>
-            <Position>
-                <X>237</X>
-                <Y>0</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_icon_social</TemplateName>
-            <OnClickEvent>Community</OnClickEvent>
-        </ButtonDef>
-
-
-        <ButtonDef>
             <ControlId>command</ControlId>
             <Position>
-                <X>265</X>
+                <X>209</X>
                 <Y>0</Y>
             </Position>
             <Alignment>
@@ -157,7 +129,7 @@
         <ButtonDef>
             <ControlId>settings</ControlId>
             <Position>
-                <X>293</X>
+                <X>237</X>
                 <Y>0</Y>
             </Position>
             <Alignment>

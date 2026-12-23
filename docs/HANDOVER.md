@@ -84,6 +84,7 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - Text is centred about 7 px below the Y value of its label.
 - In edit boxes 26 px high, the text offset Y must not exceed 6, otherwise the text is invisible.
 - For a `StatusIconDef`, the column in the image is the reported level. Group status: 1 mez, 2 disease (`diz`), 3 poison, 4 nearsight.
+- The client draws the end caps of a bar fill even at 0 %. Fills therefore have `LeftWidth` and `RightWidth` 0 and square ends, only the background is rounded.
 - Frames and images cannot take a colour from the server, only text can, through `ColorAdapter`.
 - Windows without a title bar are moved with Shift + left click.
 - Some buttons are controlled by their `ControlId`, not by `OnClickEvent`. When in doubt, compare with `ui/atlantis`.

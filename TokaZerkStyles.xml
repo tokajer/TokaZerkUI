@@ -1385,9 +1385,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_health_9_fill</Name>
         <Height>9</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_health</TextureName>
             <Left>
@@ -1421,9 +1421,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_health_13_fill</Name>
         <Height>13</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_health</TextureName>
             <Left>
@@ -1457,9 +1457,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_health_17_fill</Name>
         <Height>17</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_health</TextureName>
             <Left>
@@ -1493,9 +1493,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_health_21_fill</Name>
         <Height>21</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_health</TextureName>
             <Left>
@@ -1529,9 +1529,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_health_23_fill</Name>
         <Height>23</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_health</TextureName>
             <Left>
@@ -1565,9 +1565,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_endurance_9_fill</Name>
         <Height>9</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_endurance</TextureName>
             <Left>
@@ -1601,9 +1601,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_endurance_13_fill</Name>
         <Height>13</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_endurance</TextureName>
             <Left>
@@ -1637,9 +1637,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_power_9_fill</Name>
         <Height>9</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_power</TextureName>
             <Left>
@@ -1673,9 +1673,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_power_11_fill</Name>
         <Height>11</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_power</TextureName>
             <Left>
@@ -1709,9 +1709,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_power_13_fill</Name>
         <Height>13</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_power</TextureName>
             <Left>
@@ -1745,9 +1745,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_power_19_fill</Name>
         <Height>19</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_power</TextureName>
             <Left>
@@ -1781,9 +1781,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_target_11_fill</Name>
         <Height>11</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_target</TextureName>
             <Left>
@@ -1817,9 +1817,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_target_19_fill</Name>
         <Height>19</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_target</TextureName>
             <Left>
@@ -1853,9 +1853,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_target_blue_21_fill</Name>
         <Height>21</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_bars</TextureName>
             <Left>
@@ -1937,9 +1937,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_xp_level_13_fill</Name>
         <Height>13</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_bars</TextureName>
             <Left>
@@ -2009,9 +2009,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_xp_realm_13_fill</Name>
         <Height>13</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_bars</TextureName>
             <Left>
@@ -2081,9 +2081,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_xp_champion_13_fill</Name>
         <Height>13</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_bars</TextureName>
             <Left>
@@ -4172,9 +4172,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_silver_9_fill</Name>
         <Height>9</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_bars</TextureName>
             <Left>
@@ -4529,9 +4529,9 @@
     <HorizontalResizeImageTemplate>
         <Name>tokazerk_target_purple_21_fill</Name>
         <Height>21</Height>
-        <LeftWidth>4</LeftWidth>
+        <LeftWidth>0</LeftWidth>
         <RepeatWidth>54</RepeatWidth>
-        <RightWidth>4</RightWidth>
+        <RightWidth>0</RightWidth>
         <Texture>
             <TextureName>tokazerk_bars</TextureName>
             <Left>
