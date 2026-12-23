@@ -4,7 +4,7 @@ Aufruf: python3 assets/psd-files/tokazerk/build_textures.py   (braucht Pillow)
 ACHTUNG: ueberschreibt von Hand geaenderte PSD- und TGA-Dateien gleichen Namens.
 cells.json enthaelt danach Position und Groesse jeder Zelle fuer die XML-Koordinaten.
 """
-import struct,json
+import math,struct,json
 from PIL import Image,ImageChops,ImageDraw,ImageFilter,ImageFont
 def C(h,a=255):h=h.lstrip('#');return tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
 TEAL=C('38A59D');BLACK=C('0A0A0A')
@@ -243,10 +243,16 @@ def ring_colour(im):
         k=1 if al<150 else min(1,max(0,(max(r,g,b)-13)/154))
         return tuple(round(10+(q-10)*k) for q in SILVER[:3])+(al,)
     o=Image.new('RGBA',im.size);o.putdata([t(*q) for q in zip(*[iter(im.tobytes())]*4)]);return o
-def slash_field():
-    """Symbol fuer Commands: Chatfeld mit Schraegstrich, Licht von links oben und Schatten wie bei den alten Formen."""
-    k=8;m=Image.new('L',(28*k,28*k),0);d=ImageDraw.Draw(m);move=lambda im,q:ImageChops.offset(im,q,q)
+def _slash(d,k):  # Commands: Chatfeld mit Schraegstrich
     d.rounded_rectangle((5*k,7*k,23*k,21*k),2.5*k,fill=255);d.polygon([(x*k,y*k) for x,y in((14.6,9),(17,9),(13.4,19),(11,19))],fill=0)
+def _gear(d,k):   # Interface Elements: Zahnrad mit acht Zaehnen
+    for i in range(8):
+        t=math.pi/4*i;q=lambda r,a:((14+r*math.cos(t+a))*k,(14+r*math.sin(t+a))*k);d.polygon([q(6,-.34),q(9.3,-.2),q(9.3,.2),q(6,.34)],fill=255)
+    d.ellipse((7.2*k,7.2*k,20.8*k,20.8*k),fill=255);d.ellipse((10.9*k,10.9*k,17.1*k,17.1*k),fill=0)
+def relief(draw):
+    """Neues Symbol 28x28: Licht von links oben und Schatten wie bei den alten Formen."""
+    k=8;m=Image.new('L',(28*k,28*k),0);d=ImageDraw.Draw(m);move=lambda im,q:ImageChops.offset(im,q,q)
+    draw(d,k)
     soft=m.filter(ImageFilter.GaussianBlur(k*.8));light=ImageChops.subtract(soft,move(soft,k//2+2));dark=ImageChops.subtract(move(soft,k//2+2),soft)
     v=ImageChops.subtract(ImageChops.add(Image.new('L',m.size,200),light.point(lambda q:q//3)),dark.point(lambda q:q//2))
     o=Image.new('RGBA',m.size);o.putalpha(move(m,k).filter(ImageFilter.GaussianBlur(k*.7)).point(lambda q:q*170//255))
@@ -270,8 +276,9 @@ def icons():
         u,v=i%9*28,112+i//9*56
         put(f'bar_{n}_normal',u,v,28,cut(x,y,28),*((SILVER,None) if n.startswith('group_') else (SILVER_HI,(168,0))))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
         put(f'bar_{n}_hover',u,v+28,28,cut(x,y,28),GOLD if n.startswith('group_') else TEAL,(168,0))
-    # Commands: eigenes Symbol; der alte Schluessel (bar_command) bleibt als Reserve in der Textur
-    for st,x,c in(('normal',0,SILVER_HI),('hover',28,TEAL)):put('bar_slash_'+st,x,224,28,slash_field(),c,(168,0))
+    # Commands und Interface Elements: eigene Symbole; der alte Schluessel (bar_command) bleibt als Reserve in der Textur
+    for i,(n,f) in enumerate((('slash',_slash),('gear',_gear))):
+        for j,(st,c) in enumerate((('normal',SILVER_HI),('hover',TEAL))):put(f'bar_{n}_{st}',i*56+j*28,224,28,relief(f),c,(168,0))
     # Senkrechter Schieberegler: Pfeil oben, Spur, Pfeil unten, Griff
     line=W+(70,)
     for n,x,h in(('top',176,10),('track',196,7),('bottom',216,10)):I.cell('slider_'+n,x,60,16,h)

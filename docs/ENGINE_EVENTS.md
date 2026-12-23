@@ -66,7 +66,7 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 | `Bind` | Bind at current location |
 | `Afk` | Toggle AFK |
 | `Quit` | Quit game |
-| `Train` | Open trainer (daoc_subclass_window) |
+| `Train` | Buy button of the subclass window; does not open the training window |
 | `Task` | Open task window |
 
 ---
@@ -148,6 +148,6 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 ## Notes
 
 - All events are **hardcoded in the game engine** — unknown event names are silently ignored
-- There is **no mechanism** to execute slash commands (e.g. `/chatlog`) from a button
+- There is **no mechanism** to execute slash commands (e.g. `/chatlog`) from a button. Checked on 2026-12-23: no event for `/ecraft` (server command) or `/train` (`Train`, `NewTrain` and `TrainInfo` do not open the window)
 - Empty `<OnClickEvent>` tags are valid — the engine manages the button behavior natively (used in chat_config_window, bazaar_query, etc.)
 - `Togglecustom14` appears lowercased in custom14_window.xml — event names appear to be case-insensitive in the engine

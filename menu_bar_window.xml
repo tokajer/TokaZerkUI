@@ -17,7 +17,7 @@
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
         <TitleWidth>0</TitleWidth>
         <TitleHeight>0</TitleHeight>
-        <Width>278</Width>
+        <Width>306</Width>
         <Height>28</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
@@ -137,6 +137,20 @@
             </Alignment>
             <TemplateName>tokazerk_icon_command</TemplateName>
             <OnClickEvent>ToggleCommandWindow</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <ControlId>settings</ControlId>
+            <Position>
+                <X>265</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_icon_settings</TemplateName>
+            <OnClickEvent>ToggleInterfaceElements</OnClickEvent>
         </ButtonDef>
 
 
