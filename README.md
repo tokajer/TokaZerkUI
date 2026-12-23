@@ -32,7 +32,7 @@
 ## About the Project
 
 Welcome, adventurers, to a reimagined experience in the realms of Albion, Midgard, and Hibernia.  
-**TokaZerk UI** is a custom user interface for **Dark Age of Camelot**, based on GhostUI and countless other elements, specifically tailored for the **Eden freeshard** server.
+**TokaZerk UI** is a custom user interface for **Dark Age of Camelot**, specifically tailored for the **Eden freeshard** server.
 
 Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and sleek performance with the classic DAoC vibe. Whether you're a fresh recruit or a long-time realm defender, this UI will enhance your battlefield awareness and provide a cleaner, more immersive experience.
 
@@ -161,7 +161,7 @@ For support or questions, open an issue on GitHub.
 
 ## Acknowledgements
 
-- This UI is largely based on GhostUI, BysanUI and countless other UIs before it.
+- This UI started out from GhostUI, BysanUI and countless other UIs before it. Most of it has been redrawn and rebuilt since. Thanks to their authors.
 - Thanks to the Eden freeshard team for an incredible server.
 
 ## If you like our work you can
