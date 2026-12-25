@@ -159,7 +159,8 @@ PRESETS = {
         '--font-family-numbers': FONT, '--color-message-0': '#6d5e41', '--color-message-1': '#88bbff',
         '--color-message-2': '#c0c0c0', '--color-pet': '#22d3ee', '--color-healing-in': '#00d6c7',
         '--color-healing-out': '#005dd6', '--color-healing-out-crit': '#00a0d6', '--color-evade-in': '#4ade80',
-        '--color-parry-in': '#c084fc', '--color-block-in': '#60a5fa', '--color-damage-out-crit': '#b300b3'},
+        '--color-parry-in': '#c084fc', '--color-block-in': '#60a5fa', '--color-damage-out-crit': '#b300b3',
+        '--color-miss': '#c0c0c0'},
     'action': {
         '--text': WHITE, '--text-mute': LGREY, '--bg-1': BG, '--bg-2': BG,
         '--cast-fill': BLUE, '--ramp-flash': BLUE, '--ramp-tick': '#000000',
@@ -217,6 +218,63 @@ def extra_rules(name):
         logo = base64.b64encode((REPO / 'assets/psd-files/tokazerk/daoc_logo.png').read_bytes()).decode()
         return COMPASS_RULES.replace('LOGO', logo)
     return ''
+
+# ---- fixed colours in the rules ---------------------------------------------
+# Some windows paint with fixed values instead of variables: the launcher's
+# bright teal for active tabs, toggles and "ready" marks, and bluish slate for
+# their surfaces. In these files every such value outside a custom property is
+# rewritten: a teal accent becomes Eden teal, dark or pale teal and slate become
+# the neutral grey of the same brightness, so layers keep their contrast.
+# Not touched: other hues (realms, item quality, compare arrows, warnings) and
+# files whose fixed colours are meaning or art (fct, compass skins, item-compare).
+LITERAL_FILES = {
+    'base.css', 'window-skin.css', 'shop.css', 'maps.css', 'action.css', 'logistics.css',
+    'groupbuilder.css', 'quest-dialog.css', 'siege.css', 'search-shelf.css', 'currency.css',
+    'appearance-picker.css', 'item-preview.css', 'item-panel.css', 'item-card.css',
+    'item-viewport.css', 'twitch.css', 'twitch-poster.css', 'timed-missions.css', 'explorer.css',
+    'item-chat-wheel.css', 'market-results.css', 'market.css', 'merchant.css', 'prism.css',
+    'player-merchant.css', 'auction.css', 'slot-list.css', 'crafting.css', 'tasks.css',
+}
+_TEAL = (0x38, 0xa5, 0x9d)
+_COLOUR = re.compile(r'#[0-9a-fA-F]{3,8}\b|rgba?\(\s*\d+(?:\s*,\s*|\s+)\d+(?:\s*,\s*|\s+)\d+[^)]*\)')
+
+def _neutral(rgb):
+    y = round(0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2])
+    return (y, y, y)
+
+def recolour(rgb):
+    """New (r, g, b) for an Eden teal or slate, or None to keep it."""
+    import colorsys
+    r, g, b = (x / 255 for x in rgb)
+    h, l, s = colorsys.rgb_to_hls(r, g, b); h *= 360
+    if max(rgb) - min(rgb) < 6: return None                        # already neutral
+    if 150 <= h <= 195:                                            # teal / cyan
+        return _TEAL if (0.25 <= l <= 0.8 and s >= 0.4) else _neutral(rgb)
+    if 195 < h <= 230 and l < 0.25: return _neutral(rgb)           # dark slate
+    return None
+
+def _swap(m):
+    t = m.group(0)
+    if t.startswith('#'):
+        h = t[1:]
+        if len(h) in (3, 4): h = ''.join(c * 2 for c in h)
+        if len(h) not in (6, 8): return t
+        new = recolour(tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)))
+        return t if new is None else '#' + ''.join(f'{x:02x}' for x in new) + h[6:]
+    nums = re.match(r'(rgba?\(\s*)(\d+)((?:\s*,\s*|\s+))(\d+)((?:\s*,\s*|\s+))(\d+)(.*)', t, re.S)
+    new = recolour(tuple(int(nums.group(i)) for i in (2, 4, 6)))
+    if new is None: return t
+    return f'{nums.group(1)}{new[0]}{nums.group(3)}{new[1]}{nums.group(5)}{new[2]}{nums.group(7)}'
+
+def _decl(m):
+    prop, sep, val = m.group(1), m.group(2), m.group(3)
+    if prop.startswith('--'): return m.group(0)
+    parts = re.split(r'(url\([^)]*\))', val)
+    return prop + sep + ''.join(p if p.startswith('url(') else _COLOUR.sub(_swap, p) for p in parts)
+
+def fixed_colours(css):
+    """Rewrite the fixed colours in all declarations except custom properties and url()."""
+    return re.sub(r'([\w-]+)(\s*:\s*)([^;{}]+)', _decl, css)
 
 MARK = '/* TokaZerk colours (build_overlay.py, docs/OVERLAY.md in the TokaZerk UI) */'
 
@@ -289,6 +347,11 @@ def main():
             css, unknown = themed(name, get(name), values)
             if unknown: print(f'! {name}: no longer declares {", ".join(unknown)}')
             files[name] = css
+        for name in sorted(LITERAL_FILES):
+            if name not in names: print(f'! {name}: not in this launcher version, skipped'); continue
+            src = files.get(name) or get(name)
+            css = fixed_colours(src)
+            if css != src or name in files: files[name] = css
         # Any other copy of a launcher file (css, vars.json, geometry, wasm, svg)
         # only hides the newer one the launcher ships: remove it.
         stale = [p.name for p in out.iterdir()

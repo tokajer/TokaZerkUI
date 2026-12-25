@@ -28,12 +28,13 @@ With hot reload on, open overlays update at once. New preset files need a restar
 - In each module it adds our values at the end of the **first** `:root { … }` block. The customizer in the launcher reads only that block. A later declaration wins, so the launcher's defaults stay above ours and can be compared. For Eden - Dark it sets the `dark` twins (`--c-dark-text`, `--maps-dark-bg`, `--sh-dark-…`, …). In modules without a design switch it sets the base names.
 - `base.css` gets `--font-title` and `--font-body`: `'Toka'`. The launcher ships Toka as IBM Plex Sans, the font of the UI, so every overlay gets our font.
 - `shop.css` holds the `--sh-*` colours that the shop, item and dialog windows paint with: prism, currency, merchant, vault, market, auction, siege, quest dialogs.
+- Some windows paint with fixed colours in their rules instead of variables: the launcher's bright teal (`#4BEACC`, `#5EEAD4`, `#35DCFF` …) for active tabs, toggles and "ready" marks, and bluish slate for surfaces. In the files in `LITERAL_FILES` the script rewrites these values, but never custom properties or `url()`. A teal accent becomes Eden teal `#38A59D`. Dark or pale teal and slate become the neutral grey of the same brightness, so stacked surfaces keep their contrast. Other hues (realms, item quality, compare arrows, warnings) stay as they are. That covers, among others, the shop, market, merchant, quest and currency windows, the Explorer, the maps, the cast bar and the item windows.
 - FCT, Action, Perf and Fight get their colours as `<module>-presets/custom.css`.
 - The compass also gets the rules for the look of the UI compass (see below).
 - Copies of launcher files that the script does not write (old `.css`, `.vars.json`, `.geometry.json`, `crafting.wasm` …) are removed. They only hide the newer files of the launcher. That was why the compass broke in December 2026.
 - If a module no longer has a variable, the script prints `no longer declares …`. Then look up the new name in that module and change it in `THEME`.
 
-**Left alone on purpose:** markers on the maps, quest states, the status colours of crafting items, the class and skill colours of cooldowns. They have to stand out on the game picture. The FCT keeps its own colours.
+**Left alone on purpose:** markers on the maps, the Sned skins of the compass, item-compare, the status colours of crafting items, the class and skill colours of cooldowns. They have to stand out on the game picture. The FCT keeps its own colours.
 
 ## Colours
 
