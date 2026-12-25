@@ -35,6 +35,7 @@ DEFAULT_PALETTE = {
     'edge_soft': 'rgba(204, 205, 210, 0.15)',
     'silver': '#cccdd2', 'light_grey': '#e5e5e5', 'white': '#ffffff', 'grey': '#808080',
     'teal': '#38a59d', 'gold': '#e2b862',
+    'teal_hi': '#5fc4bc', 'teal_lit': '#87d6cf', 'teal_dark': '#2a7f79',  # hover, highlight, gradient foot
     'red': '#c22f2f',                   # warnings
     'health': '#721010', 'endurance': '#1c7507', 'power': '#f1d032', 'blue': '#1f4169', 'pet': '#93541c',
     'albion': '#c22f2f', 'midgard': '#3f6fd8', 'hibernia': '#3c9a46',
@@ -68,6 +69,7 @@ def make_theme(P):
     WELL, WELL_S, EDGE, EDGE_SOFT = P['well'], P['well_solid'], P['edge'], P['edge_soft']
     SILVER, LGREY, WHITE, GREY = P['silver'], P['light_grey'], P['white'], P['grey']
     TEAL, GOLD, RED = P['teal'], P['gold'], P['red']
+    TEAL_HI, TEAL_LIT, TEAL_DARK = P['teal_hi'], P['teal_lit'], P['teal_dark']
     HP, END, POW, BLUE, PET = P['health'], P['endurance'], P['power'], P['blue'], P['pet']
     ALB, MID, HIB = P['albion'], P['midgard'], P['hibernia']
     MEZ, DISEASE, NEARSIGHT = P['mez'], P['disease'], P['nearsight']
@@ -88,7 +90,8 @@ def make_theme(P):
         '--tone-success': HIB, '--tone-warning': POW, '--tone-danger': RED,
     }
     FRONT = {  # war and logistics
-        '--teal': TEAL, '--gold': GOLD, '--red': RED, '--alb': ALB, '--mid': MID, '--hib': HIB,
+        '--teal': TEAL, '--teal-hi': TEAL_HI, '--gold': GOLD, '--red': RED,
+        '--alb': ALB, '--mid': MID, '--hib': HIB,
         '--dark-bg-1': BG, '--dark-surface-floor': BG_S, '--dark-surface-tint': BG_S,
         '--dark-sheen': WHITE, '--dark-ink': LGREY, '--dark-ink-dim': SILVER,
         '--dark-ink-faint': GREY, '--dark-cream': LGREY,
@@ -136,7 +139,8 @@ def make_theme(P):
             '--maps-dark-card-well': WELL_S, '--maps-dark-ink-on-dim': BG_S, '--maps-dark-feed': GOLD,
             '--maps-dark-sheen': WHITE},
         'crafting.css': {
-            '--teal': TEAL, '--gold': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.16),
+            '--teal': TEAL, '--teal-hi': TEAL_HI, '--gold': GOLD,
+            '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.16), '--badge-bg': RAISED,
             '--serif': FONT, '--sans': FONT,
             '--dark-bg-0': BG_S, '--dark-bg-1': BG, '--dark-well': WELL,
             '--dark-edge': rgba(SILVER, 0.55), '--dark-edge-hi': SILVER,
@@ -155,7 +159,8 @@ def make_theme(P):
             '--sh-dark-surface-tile': RAISED, '--sh-dark-panel-tint': BG_S, '--sh-dark-sheen': WHITE,
             '--sh-dark-edge': EDGE_SOFT, '--sh-dark-edge-hi': EDGE, '--sh-dark-title': WHITE,
             '--sh-dark-text': LGREY, '--sh-dark-muted': SILVER, '--sh-dark-faint': GREY,
-            '--sh-dark-teal': TEAL, '--sh-dark-teal-soft': TEAL, '--sh-dark-gold': GOLD,
+            '--sh-dark-teal': TEAL, '--sh-dark-teal-hi': TEAL_HI, '--sh-dark-teal-soft': TEAL,
+            '--sh-dark-gold': GOLD,
             '--sh-red': RED},
         'item-card.css': {
             '--ic-d-surface': P['menu'], '--ic-d-tile': RAISED, '--ic-d-edge': EDGE, '--ic-d-title': WHITE,
@@ -164,8 +169,8 @@ def make_theme(P):
         # No design switch: the base names.
         'groupbuilder.css': {
             '--bg-0': BG_S, '--bg-1': BG, '--well': WELL, '--edge': EDGE, '--edge-hi': rgba(SILVER, 0.6),
-            '--ink': LGREY, '--ink-dim': SILVER, '--ink-faint': GREY, '--teal': TEAL, '--gold': GOLD,
-            '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18), '--cream': LGREY, '--red': RED},
+            '--ink': LGREY, '--ink-dim': SILVER, '--ink-faint': GREY, '--teal': TEAL, '--teal-hi': TEAL_HI,
+            '--gold': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18), '--cream': LGREY, '--red': RED},
         'conquests.css': {'--cq-bg': BG, '--cq-edge': EDGE, '--cq-title': GOLD, '--cq-text': LGREY,
                           '--cq-dim': GREY, '--cq-act': RED},
         'fightreplay.css': {'--fr-face': FONT, '--fr-ink': WHITE, '--fr-ink-2': LGREY, '--fr-ink-3': SILVER,
@@ -229,6 +234,35 @@ def make_theme(P):
             '--color-heal-recv': F('heal_res'), '--color-cc': POW},
     }
     return THEME, PRESETS
+
+def scoped_vars(P):
+    """Variables that a module declares outside its first :root (on #tasks, on the
+    Explorer's panels ...). The customizer does not see them, so they are rewritten
+    in place, wherever the module declares them."""
+    TEAL, HI, LIT, DARK = P['teal'], P['teal_hi'], P['teal_lit'], P['teal_dark']
+    grad = lambda *stops: 'linear-gradient(180deg, ' + ', '.join(stops) + ')'
+    return {
+        'timed-missions.css': {'--teal-hi': HI},
+        'prism.css': {'--teal-hi': HI},
+        'explorer.css': {
+            '--accent-hover': HI, '--status-online': HI, '--accent-bright': HI, '--accent-lit': LIT,
+            '--btn-solid-bg': grad('var(--accent-bright) 0%', 'var(--accent-deep) 60%', f'{DARK} 100%'),
+            '--btn-solid-bg-hover': grad(f'{LIT} 0%', f'{HI} 60%', f'{TEAL} 100%'),
+            '--btn-solid-bg-active': grad('var(--accent-deep) 0%', f'{DARK} 100%'),
+            '--btn-solid-fill': grad(f'{LIT} 0%', 'var(--accent-bright) 55%', f'{TEAL} 100%')},
+    }
+
+def set_vars(css, values):
+    """Give every declaration of the named custom properties a new value."""
+    found = set()
+    def decl(m):
+        if m.group(2) not in values: return m.group(0)
+        found.add(m.group(2))
+        return m.group(1) + m.group(2) + m.group(3) + values[m.group(2)]
+    parts = re.split(r'(/\*.*?\*/)', css, flags=re.S)  # leave comments alone
+    css = ''.join(p if p.startswith('/*') else
+                  re.sub(r'(^|[;{\s])(--[\w-]+)(\s*:\s*)([^;{}]+)', decl, p) for p in parts)
+    return css, sorted(set(values) - found)
 
 # Extra rules, appended to the module: the UI compass look (compass.xml).
 # SILVER and RING are filled from the palette; the logo block is left out
@@ -477,6 +511,11 @@ def main():
             if name not in names:
                 print(f'! {name}: not in this launcher version, skipped'); continue
             css, unknown = themed(get(name), values, extra_rules(name, P, logo))
+            if unknown: print(f'! {name}: no longer declares {", ".join(unknown)}')
+            files[name] = css
+        for name, values in scoped_vars(P).items():
+            if name not in names: print(f'! {name}: not in this launcher version, skipped'); continue
+            css, unknown = set_vars(files.get(name) or get(name), values)
             if unknown: print(f'! {name}: no longer declares {", ".join(unknown)}')
             files[name] = css
         for name in sorted(LITERAL_FILES):

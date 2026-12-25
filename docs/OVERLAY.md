@@ -27,7 +27,7 @@ Before it writes, the script copies the folder to `overlay-backup-<date>` next t
 
 ### Palette file
 
-[palette.json](../assets/overlay/palette.json) holds **every** colour the script writes: 56 names, the FCT included. With it the current look can be rebuilt **1:1**. The FCT preset states all of its colours, so nothing depends on the launcher's defaults.
+[palette.json](../assets/overlay/palette.json) holds **every** colour the script writes: 59 names, the FCT included. With it the current look can be rebuilt **1:1**. The FCT preset states all of its colours, so nothing depends on the launcher's defaults.
 
 ```json
 {
@@ -63,6 +63,7 @@ These are not colours, but they are part of the look. In the launcher's overlay 
 - The font: `--font-title` and `--font-body` become `'Toka'`. The launcher ships Toka as IBM Plex Sans, the font of the UI. The launcher deletes copies of its shared files (`base.css`, `fonts.css`, the helper scripts) from the overlay folder within a minute. So the font cannot go into `base.css`: every file the script writes ends with a small `:root` block for the font, and the four presets carry it too.
 - `shop.css` holds the `--sh-*` colours that the shop, item and dialog windows paint with: prism, currency, merchant, vault, market, auction, siege, quest dialogs.
 - Some windows paint with fixed colours in their rules instead of variables: the launcher's bright teal (`#4BEACC`, `#5EEAD4`, `#35DCFF` …) for active tabs, toggles and "ready" marks, and bluish slate for surfaces. In the files in `LITERAL_FILES` the script rewrites these values, but never custom properties or `url()`. A teal accent becomes Eden teal `#38A59D`. Dark or pale teal and slate become the neutral grey of the same brightness, so stacked surfaces keep their contrast. Other hues (realms, item quality, compare arrows, warnings) stay as they are. That covers, among others, the shop, market, merchant, quest and currency windows, the Explorer, the maps, the cast bar and the item windows.
+- A few modules declare colours on an element instead of the first `:root`: `#tasks` in timed-missions, `#prism`, the Explorer's panels. The customizer does not see them, so `scoped_vars()` rewrites these variables in place, wherever the module declares them (comments are left alone).
 - FCT, Action, Perf and Fight get their colours as `<module>-presets/custom.css`.
 - The compass also gets the rules for the look of the UI compass (see below).
 - Copies of launcher files that the script does not write (old `.css`, `.vars.json`, `.geometry.json`, `crafting.wasm` …) are removed. They only hide the newer files of the launcher. That was why the compass broke in December 2026.
@@ -85,6 +86,7 @@ These are not colours, but they are part of the look. In the launcher's overlay 
 | Titles, names | `#FFFFFF` |
 | Faint text | `#808080` |
 | Headings, values, active state, map accents | `#38A59D` Eden teal |
+| Hover and highlight of teal (`--teal-hi`, Explorer hover, online mark) | `#5FC4BC`, lighter `#87D6CF`; the foot of teal button gradients `#2A7F79` |
 | Quest names, rewards, column titles | `#E2B862` gold |
 | Warnings, debuffs, failures, losses | `#C22F2F` |
 | Success, wins | `#3C9A46` |
