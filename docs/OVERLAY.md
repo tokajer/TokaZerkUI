@@ -6,35 +6,69 @@ The overlay files are not part of this repo. They are in the launcher's settings
 
 ## Use
 
+Only Python 3 is needed, no extra packages.
+
 ```
 python3 -B assets/overlay/build_overlay.py --dry-run   # show what it would do
 python3 -B assets/overlay/build_overlay.py             # do it
 ```
 
-- On Linux the script reads the launcher from `~/AppImages/eden_launcher.appimage` (`--appimage PATH` for another place). On Windows give the launcher's `resources\app.asar` with `--asar PATH`.
-- It writes to `~/.config/eden-launcher/overlay/`, on Windows `%APPDATA%\eden-launcher\overlay\` (`--overlay PATH` for another folder).
-- Before it writes, it copies the folder to `overlay-backup-<date>` next to it. To undo, copy that folder back.
+| Option | Meaning |
+|---|---|
+| none | Finds the launcher on its own. Linux: the AppImage named in an `eden*launcher*.desktop` entry, else the newest `eden*launcher*.appimage` in `~/AppImages`, `~/Applications`, `~/.local/bin`, `~/Downloads` or `/opt`. Windows: `resources\app.asar` under `%LOCALAPPDATA%\Programs`, `Program Files` or `Program Files (x86)`. It prints which launcher it uses. |
+| `--appimage PATH`, `--asar PATH` | Use this AppImage, or this `resources/app.asar`. |
+| `--overlay PATH` | Write to this folder. Default `~/.config/eden-launcher/overlay/`, on Windows `%APPDATA%\eden-launcher\overlay\`. |
+| `--palette FILE` | Take the colours from a JSON file (see below). |
+| `--write-palette FILE` | Save the built-in palette as JSON, as a starting point, and stop. |
+| `--logo PATH`, `--no-logo` | PNG for the middle of the compass, or none. Default: [daoc_logo.png](../assets/psd-files/tokazerk/daoc_logo.png) of the repo. Without the file the compass gets no logo, and the script says so. |
+| `--dry-run` | Only report, write nothing. |
 
-Then, in the launcher's overlay settings:
+Before it writes, the script copies the folder to `overlay-backup-<date>` next to it. To undo, copy that folder back.
 
-1. Set **Design** to **Eden - Dark** for every module that offers it.
+### Palette file
+
+[palette.json](../assets/overlay/palette.json) holds **every** colour the script writes: 56 names, the FCT included. With it the current look can be rebuilt **1:1**. The FCT preset states all of its colours, so nothing depends on the launcher's defaults.
+
+```json
+{
+  "palette":   { "teal": "#38a59d", "gold": "#e2b862", "fct_miss": "#c0c0c0", "...": "..." },
+  "overrides": { "maps.css": { "--maps-dark-accent": "#e2b862" } },
+  "presets":   { "fct": { "--font-size-base": "40px" } }
+}
+```
+
+- `palette`: named colours. Names that are left out keep their built-in value. An unknown name stops the script, which catches typing errors.
+- `overrides`: single variables per module file, on top of the palette.
+- `presets`: single variables of the FCT, Action, Perf and Fight presets.
+
+Without `--palette` the script uses the same values as `palette.json`. If you change a colour in the script, run `--write-palette assets/overlay/palette.json` again so that both stay the same.
+
+### Launcher settings
+
+These are not colours, but they are part of the look. In the launcher's overlay settings:
+
+1. Set **Design** to **Eden - Dark** for every module that offers it. That is the default.
 2. Set the preset of **FCT, Action, Perf and Fight** to **custom**.
+3. Compass: **Style** "Round dial", **Cardinal size** and **In-between size** 155 %. Ring and logo only exist in "Round dial".
+4. Group Pets: **Dense** on, **Tint** 100 %. The tint then fills the whole row in health red, like the mini group of the UI.
 
-With hot reload on, open overlays update at once. New preset files need a restart of the launcher.
+**When the launcher reads the files:** It reads the module files and presets when the overlay starts, which happens when the game starts. A run of the script while the game is running only shows at the next game start.
+
+**Customize Overlays:** The launcher's own customizer saves its values into the same `<module>-presets/custom.css` files that the script writes. The next run of the script overwrites them. To keep a value you set there, put it into `palette.json` (or `presets`) as well.
 
 ## How it works
 
 - A `<module>.css` in the settings folder replaces the file the launcher ships. So the script always starts from the files of the **current** launcher (in `resources/app.asar` → `resources/overlay/`), not from what is in the folder.
 - In each module it adds our values at the end of the **first** `:root { … }` block. The customizer in the launcher reads only that block. A later declaration wins, so the launcher's defaults stay above ours and can be compared. For Eden - Dark it sets the `dark` twins (`--c-dark-text`, `--maps-dark-bg`, `--sh-dark-…`, …). In modules without a design switch it sets the base names.
-- `base.css` gets `--font-title` and `--font-body`: `'Toka'`. The launcher ships Toka as IBM Plex Sans, the font of the UI, so every overlay gets our font.
+- The font: `--font-title` and `--font-body` become `'Toka'`. The launcher ships Toka as IBM Plex Sans, the font of the UI. The launcher deletes copies of its shared files (`base.css`, `fonts.css`, the helper scripts) from the overlay folder within a minute. So the font cannot go into `base.css`: every file the script writes ends with a small `:root` block for the font, and the four presets carry it too.
 - `shop.css` holds the `--sh-*` colours that the shop, item and dialog windows paint with: prism, currency, merchant, vault, market, auction, siege, quest dialogs.
 - Some windows paint with fixed colours in their rules instead of variables: the launcher's bright teal (`#4BEACC`, `#5EEAD4`, `#35DCFF` …) for active tabs, toggles and "ready" marks, and bluish slate for surfaces. In the files in `LITERAL_FILES` the script rewrites these values, but never custom properties or `url()`. A teal accent becomes Eden teal `#38A59D`. Dark or pale teal and slate become the neutral grey of the same brightness, so stacked surfaces keep their contrast. Other hues (realms, item quality, compare arrows, warnings) stay as they are. That covers, among others, the shop, market, merchant, quest and currency windows, the Explorer, the maps, the cast bar and the item windows.
 - FCT, Action, Perf and Fight get their colours as `<module>-presets/custom.css`.
 - The compass also gets the rules for the look of the UI compass (see below).
 - Copies of launcher files that the script does not write (old `.css`, `.vars.json`, `.geometry.json`, `crafting.wasm` …) are removed. They only hide the newer files of the launcher. That was why the compass broke in December 2026.
-- If a module no longer has a variable, the script prints `no longer declares …`. Then look up the new name in that module and change it in `THEME`.
+- If a module no longer has a variable, the script prints `no longer declares …`. Then look up the new name in that module and change it in `make_theme()` or in `overrides`.
 
-**Left alone on purpose:** markers on the maps, the Sned skins of the compass, item-compare, the status colours of crafting items, the class and skill colours of cooldowns. They have to stand out on the game picture. The FCT keeps its own colours.
+**Left alone on purpose:** markers on the maps, the Sned skins of the compass, item-compare, the status colours of crafting items, the class and skill colours of cooldowns. They have to stand out on the game picture. The FCT takes the nearest UI colours, only critical hit, critical heal, immune and miss keep their own (`fct_…` in the palette).
 
 ## Colours
 
@@ -59,7 +93,7 @@ With hot reload on, open overlays update at once. New preset files need a restar
 | Mez / disease / nearsight | `#00FFFF` / `#FD8F4D` / `#D19DFB` |
 | Font | `'Toka'` |
 
-The value of every single variable is in `THEME` and `PRESETS` in [build_overlay.py](../assets/overlay/build_overlay.py). To change a colour, change it there and run the script again.
+Which variable gets which palette colour is in `make_theme()` in [build_overlay.py](../assets/overlay/build_overlay.py). To change a colour, change it in a palette file and run the script with `--palette`.
 
 ## Compass
 

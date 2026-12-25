@@ -127,26 +127,26 @@ One flat colour per tile, depending on the value.
 
 ## Overlay
 
-The Eden launcher overlays use the UI colours above and the UI font. [build_overlay.py](../assets/overlay/build_overlay.py) writes them; [OVERLAY.md](OVERLAY.md) explains how and lists the colours. Only the floating combat text keeps its own colours:
+The Eden launcher overlays use the UI colours above and the UI font. [build_overlay.py](../assets/overlay/build_overlay.py) writes them; [OVERLAY.md](OVERLAY.md) explains how and lists the colours. The floating combat text takes the nearest UI colour where there is one. Critical hit, critical damage taken, critical heal, immune and miss keep their own:
 
 ### Floating combat text
 
 | Text | Colour |
 |---|---|
-| Damage | `#FFA500` |
-| Spell damage | `#FFA500` |
-| Critical hit | `#B300B3` |
-| Damage taken | `#FF0000` |
-| Pet damage | `#22D3EE` |
-| Heal | `#005DD6` |
-| Critical heal | `#00A0D6` |
-| Heal res | `#00D6C7` |
+| Damage, spell damage | `#E2B862` gold |
+| Critical hit | `#B300B3` (own) |
+| Damage taken | `#C22F2F` |
+| Critical damage taken | `#FF0000` (own) |
+| Pet damage | `#38A59D` teal |
+| Heal | `#3F6FD8` |
+| Critical heal | `#00A0D6` (own) |
+| Heal received | `#38A59D` teal |
 | Immune | `#800080` |
 | Miss | `#C0C0C0` |
-| Block | `#60A5FA` |
-| Parry | `#C084FC` |
-| Evade | `#4ADE80` |
-| Morth | `#C89BFF` |
-| Centred message | `#6D5E41` |
-| Alternative message 1 | `#88BBFF` |
+| Block | `#9CC4DC` |
+| Parry | `#D19DFB` |
+| Evade | `#9BFF85` |
+| Morph | `#D19DFB` |
+| Centred message | `#E2B862` gold |
+| Alternative message 1 | `#9CC4DC` |
 | Alternative message 2 | `#C0C0C0` |

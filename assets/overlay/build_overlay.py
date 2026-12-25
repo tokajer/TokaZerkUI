@@ -6,8 +6,13 @@ colours below into the first :root block of each module and saves the result
 in the launcher's overlay folder. Run it again after every launcher update:
 an override that stays behind goes stale, because it replaces the newer file.
 
-    python3 assets/overlay/build_overlay.py                 # Linux, AppImage
-    python3 assets/overlay/build_overlay.py --asar PATH     # Windows or extracted
+    python3 assets/overlay/build_overlay.py --dry-run        # show what it would do
+    python3 assets/overlay/build_overlay.py                  # find the launcher, apply
+    python3 assets/overlay/build_overlay.py --asar PATH      # a given resources/app.asar
+    python3 assets/overlay/build_overlay.py --write-palette my.json
+    python3 assets/overlay/build_overlay.py --palette my.json
+
+Only the Python standard library is needed.
 
 Explained in docs/OVERLAY.md, colours from docs/COLOURS.md.
 """
@@ -17,176 +22,218 @@ HERE = pathlib.Path(__file__).resolve().parent
 REPO = HERE.parent.parent
 
 # ---- palette (docs/COLOURS.md) ---------------------------------------------
-BG = 'rgba(21, 21, 21, 0.83)'      # window background #151515, alpha 212
-BG_S = '#151515'                   # the same, opaque
-TIP = 'rgba(12, 12, 12, 0.96)'     # tooltip #0C0C0C, alpha 245
-RAISED = '#1c1c1c'                 # raised panel
-WELL = 'rgba(10, 10, 10, 0.83)'    # input fields and lists #0A0A0A, alpha 213
-WELL_S = '#0a0a0a'
-EDGE = 'rgba(204, 205, 210, 0.35)'
-EDGE_SOFT = 'rgba(204, 205, 210, 0.15)'
-SILVER, LGREY, WHITE, GREY = '#cccdd2', '#e5e5e5', '#ffffff', '#808080'
-TEAL, GOLD = '#38a59d', '#e2b862'
-RED = '#c22f2f'                                   # warnings
-HP, END, POW, BLUE, PET = '#721010', '#1c7507', '#f1d032', '#1f4169', '#93541c'
-ALB, MID, HIB = '#c22f2f', '#3f6fd8', '#3c9a46'
-MEZ, DISEASE, NEARSIGHT = '#00ffff', '#fd8f4d', '#d19dfb'
-FONT = "'Toka', sans-serif"        # the launcher's 'Toka' is IBM Plex Sans, the UI font
+# The named colours the themes below are built from. --palette FILE replaces
+# any of them; --write-palette FILE saves these defaults as a starting point.
+DEFAULT_PALETTE = {
+    'bg': 'rgba(21, 21, 21, 0.83)',     # window background #151515, alpha 212
+    'bg_solid': '#151515',              # the same, opaque
+    'tooltip': 'rgba(12, 12, 12, 0.96)',  # tooltip #0C0C0C, alpha 245
+    'raised': '#1c1c1c',                # raised panel
+    'well': 'rgba(10, 10, 10, 0.83)',   # input fields and lists #0A0A0A, alpha 213
+    'well_solid': '#0a0a0a',
+    'edge': 'rgba(204, 205, 210, 0.35)',
+    'edge_soft': 'rgba(204, 205, 210, 0.15)',
+    'silver': '#cccdd2', 'light_grey': '#e5e5e5', 'white': '#ffffff', 'grey': '#808080',
+    'teal': '#38a59d', 'gold': '#e2b862',
+    'red': '#c22f2f',                   # warnings
+    'health': '#721010', 'endurance': '#1c7507', 'power': '#f1d032', 'blue': '#1f4169', 'pet': '#93541c',
+    'albion': '#c22f2f', 'midgard': '#3f6fd8', 'hibernia': '#3c9a46',
+    'mez': '#00ffff', 'disease': '#fd8f4d', 'nearsight': '#d19dfb',
+    'black': '#000000', 'menu': '#0c0c0c',  # tooltip and menu rows, opaque
+    'well_soft': '#0f0f0f',             # bag list, the shallower inset
+    # Buffs, storm and cast bar
+    'resist': '#9999ff',                # resists header: the resist text colour of Mini Resists
+    'storm': '#d19dfb',
+    'cast_pet': '#93541c', 'cast_uninterruptible': 'rgba(255, 255, 255, 0.75)',
+    'style_fill': '#e2b862', 'quickcast_glow': '#e2b862', 'moc_glow': '#d19dfb',
+    'interrupted': '#c22f2f', 'interrupted_edge': '#721010',
+    # Floating combat text (docs/COLOURS.md, Floating combat text): the nearest UI
+    # colour where there is one; crit, crit heal, immune and miss keep their own.
+    'fct_damage': '#e2b862', 'fct_spell_damage': '#e2b862', 'fct_crit': '#b300b3',
+    'fct_damage_taken': '#c22f2f', 'fct_damage_taken_crit': '#ff0000', 'fct_pet': '#38a59d', 'fct_heal': '#3f6fd8',
+    'fct_heal_crit': '#00a0d6', 'fct_heal_res': '#38a59d', 'fct_immune': '#800080',
+    'fct_miss': '#c0c0c0', 'fct_block': '#9cc4dc', 'fct_parry': '#d19dfb', 'fct_evade': '#9bff85',
+    'fct_morph': '#d19dfb', 'fct_message': '#e2b862', 'fct_message_alt1': '#9cc4dc',
+    'fct_message_alt2': '#c0c0c0',
+    'font': "'Toka', sans-serif",       # the launcher's 'Toka' is IBM Plex Sans, the UI font
+}
 
 def rgba(hex_, a):
     h = hex_.lstrip('#')
     return f'rgba({int(h[0:2],16)}, {int(h[2:4],16)}, {int(h[4:6],16)}, {a})'
 
-# Panels with an "Eden - Dark" design take the colours in their --*-dark-* twins.
-TEXT_PANEL = {  # tooltip and notify share these names
-    '--dark-panel-bg': TIP, '--dark-panel-border': SILVER,
-    '--dark-header-bg': RAISED, '--dark-header-border': EDGE,
-    '--dark-spell-name-text': WHITE, '--dark-body-text': LGREY,
-    '--dark-stat-label-text': SILVER, '--dark-stat-value-text': TEAL,
-    '--dark-section-heading-text': TEAL, '--dark-description-text': LGREY,
-    '--dark-sheen': WHITE,
-}
-SLATE_TEXT = {  # dialog and timed missions: no design switch, base names
-    '--spell-name-text': WHITE, '--body-text': LGREY, '--stat-label-text': SILVER,
-    '--stat-value-text': TEAL, '--sheen': WHITE, '--gold': GOLD,
-    '--tone-success': HIB, '--tone-warning': POW, '--tone-danger': RED,
-}
-FRONT = {  # war and logistics
-    '--teal': TEAL, '--gold': GOLD, '--red': RED, '--alb': ALB, '--mid': MID, '--hib': HIB,
-    '--dark-bg-1': BG, '--dark-surface-floor': BG_S, '--dark-surface-tint': BG_S,
-    '--dark-sheen': WHITE, '--dark-ink': LGREY, '--dark-ink-dim': SILVER,
-    '--dark-ink-faint': GREY, '--dark-cream': LGREY,
-}
+def make_theme(P):
+    """THEME (module file -> variables) and PRESETS (module -> variables) for palette P."""
+    BG, BG_S, TIP, RAISED = P['bg'], P['bg_solid'], P['tooltip'], P['raised']
+    WELL, WELL_S, EDGE, EDGE_SOFT = P['well'], P['well_solid'], P['edge'], P['edge_soft']
+    SILVER, LGREY, WHITE, GREY = P['silver'], P['light_grey'], P['white'], P['grey']
+    TEAL, GOLD, RED = P['teal'], P['gold'], P['red']
+    HP, END, POW, BLUE, PET = P['health'], P['endurance'], P['power'], P['blue'], P['pet']
+    ALB, MID, HIB = P['albion'], P['midgard'], P['hibernia']
+    MEZ, DISEASE, NEARSIGHT = P['mez'], P['disease'], P['nearsight']
+    FONT = P['font']
+    F = lambda k: P['fct_' + k]
+    # Panels with an "Eden - Dark" design take the colours in their --*-dark-* twins.
+    TEXT_PANEL = {  # tooltip and notify share these names
+        '--dark-panel-bg': TIP, '--dark-panel-border': SILVER,
+        '--dark-header-bg': RAISED, '--dark-header-border': EDGE,
+        '--dark-spell-name-text': WHITE, '--dark-body-text': LGREY,
+        '--dark-stat-label-text': SILVER, '--dark-stat-value-text': TEAL,
+        '--dark-section-heading-text': TEAL, '--dark-description-text': LGREY,
+        '--dark-sheen': WHITE,
+    }
+    SLATE_TEXT = {  # dialog and timed missions: no design switch, base names
+        '--spell-name-text': WHITE, '--body-text': LGREY, '--stat-label-text': SILVER,
+        '--stat-value-text': TEAL, '--sheen': WHITE, '--gold': GOLD,
+        '--tone-success': HIB, '--tone-warning': POW, '--tone-danger': RED,
+    }
+    FRONT = {  # war and logistics
+        '--teal': TEAL, '--gold': GOLD, '--red': RED, '--alb': ALB, '--mid': MID, '--hib': HIB,
+        '--dark-bg-1': BG, '--dark-surface-floor': BG_S, '--dark-surface-tint': BG_S,
+        '--dark-sheen': WHITE, '--dark-ink': LGREY, '--dark-ink-dim': SILVER,
+        '--dark-ink-faint': GREY, '--dark-cream': LGREY,
+    }
 
-THEME = {
-    'base.css': {'--font-title': FONT, '--font-body': FONT},
-    'buffwindow.css': {'--bw-debuff': RED, '--bw-immunity': SILVER, '--bw-low': POW,
-                       '--bw-pulse': TEAL, '--bw-resist': '#b300b3', '--bw-coexist': RED},
-    'debuffwindow.css': {'--bw-debuff': RED, '--bw-immunity': SILVER, '--bw-low': POW, '--bw-pulse': TEAL},
-    'concwindow.css': {'--cw-pool': BLUE, '--cw-pool-high': POW, '--cw-pool-full': RED,
-                       '--cw-mine': POW, '--cw-charge': PET},
-    'pulsewindow.css': {'--pw-bar': BLUE, '--pw-tick': WHITE, '--pw-num': WHITE, '--pw-warn': RED},
-    'storm.css': {'--storm-fill': '#800080', '--bg-darker': BG},
-    'links.css': {'--link-guard': END, '--link-protect': BLUE, '--link-intercept': POW, '--link-engage': HP},
-    'hidder.css': {'--color-text': TEAL},
-    'cooldown.css': {'--bg-icon': RAISED, '--border-icon': EDGE, '--color-name': LGREY, '--color-timer': WHITE},
-    'group-pets.css': {
-        '--gp-cc-mez': MEZ, '--gp-cc-stun': BLUE, '--gp-cc-root': POW, '--gp-cc-disease': DISEASE,
-        '--gp-cc-nearsight': NEARSIGHT, '--gp-cc-diffregion': SILVER,
-        '--gp-dark-surf': BG, '--gp-dark-border': rgba(SILVER, 0.75), '--gp-dark-name': SILVER,
-        '--gp-dark-lvl': WHITE, '--gp-dark-hi': HP, '--gp-dark-mid': HP, '--gp-dark-low': HP,
-        '--gp-dark-scroll': SILVER},
-    'tooltip.css': TEXT_PANEL,
-    'notify.css': {**TEXT_PANEL, '--tone-success': HIB, '--tone-warning': POW, '--tone-error': RED},
-    'tasks.css': {
-        '--dark-spell-name-text': GOLD, '--dark-body-text': LGREY, '--dark-stat-label-text': SILVER,
-        '--dark-stat-value-text': TEAL, '--dark-section-heading-text': TEAL,
-        '--dark-objective-text': LGREY, '--tone-success': HIB, '--tone-warning': POW,
-        '--zone-here-text': WHITE},
-    'dialog.css': SLATE_TEXT,
-    'timed-missions.css': {**SLATE_TEXT, '--realm-alb': ALB, '--realm-mid': MID, '--realm-hib': HIB},
-    'compass.css': {
-        '--c-dark-b1': rgba(WELL_S, 0.59), '--c-dark-b2': rgba(WELL_S, 0.59), '--c-dark-surf': BG,
-        '--c-dark-tick': rgba(SILVER, 0.35), '--c-dark-tickmaj': rgba(SILVER, 0.8),
-        '--c-dark-acc': GOLD, '--c-dark-char': TEAL, '--c-dark-n': SILVER,
-        '--c-dark-text': SILVER, '--c-dark-dim': rgba(SILVER, 0.67), '--c-dark-bd': SILVER,
-        '--c-dark-wp': POW, '--c-dark-rally': WHITE},
-    'maps.css': {
-        '--maps-dark-bg': BG, '--maps-dark-surface': BG, '--maps-dark-surface-2': WELL,
-        '--maps-dark-map-frame': WELL_S, '--maps-dark-edge': EDGE, '--maps-dark-edge-soft': EDGE_SOFT,
-        '--maps-dark-title': WHITE, '--maps-dark-text': LGREY, '--maps-dark-muted': SILVER,
-        '--maps-dark-faint': GREY, '--maps-dark-accent': TEAL, '--maps-dark-accent-bright': WHITE,
-        '--maps-dark-accent-dim': TEAL, '--maps-dark-on-accent': BG_S, '--maps-dark-scrim': TIP,
-        '--maps-dark-panel-floor': BG_S, '--maps-dark-panel-tint': BG_S, '--maps-dark-card': RAISED,
-        '--maps-dark-card-well': WELL_S, '--maps-dark-ink-on-dim': BG_S, '--maps-dark-feed': GOLD,
-        '--maps-dark-sheen': WHITE},
-    'crafting.css': {
-        '--teal': TEAL, '--gold': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.16),
-        '--serif': FONT, '--sans': FONT,
-        '--dark-bg-0': BG_S, '--dark-bg-1': BG, '--dark-well': WELL,
-        '--dark-edge': rgba(SILVER, 0.55), '--dark-edge-hi': SILVER,
-        '--dark-surface-floor': BG_S, '--dark-surface-tint': BG_S, '--dark-surface-well': WELL_S,
-        '--dark-surface-well-soft': '#0f0f0f', '--dark-surface-deep': WELL_S, '--dark-surface-tile': RAISED,
-        '--dark-surface-track': '#000000', '--dark-surface-scrim': '#0c0c0c',
-        '--dark-surface-float-hi': RAISED, '--dark-surface-float-lo': BG_S, '--dark-sheen': WHITE,
-        '--dark-ink': LGREY, '--dark-ink-dim': SILVER, '--dark-ink-faint': GREY, '--dark-cream': LGREY,
-        '--dark-teal-soft': SILVER},
-    'war.css': FRONT,
-    'logistics.css': {**FRONT, '--dark-surface-float-lo': BG_S, '--dark-teal-soft': SILVER},
-    # The shop, item and dialog windows (prism, currency, merchant, vault,
-    # market, auction, siege, quests ...) all paint with these --sh-* names.
-    'shop.css': {
-        '--sh-dark-bg': BG_S, '--sh-dark-surface': WELL_S, '--sh-dark-surface-2': RAISED,
-        '--sh-dark-surface-tile': RAISED, '--sh-dark-panel-tint': BG_S, '--sh-dark-sheen': WHITE,
-        '--sh-dark-edge': EDGE_SOFT, '--sh-dark-edge-hi': EDGE, '--sh-dark-title': WHITE,
-        '--sh-dark-text': LGREY, '--sh-dark-muted': SILVER, '--sh-dark-faint': GREY,
-        '--sh-dark-teal': TEAL, '--sh-dark-teal-soft': TEAL, '--sh-dark-gold': GOLD,
-        '--sh-red': RED},
-    'item-card.css': {
-        '--ic-d-surface': '#0c0c0c', '--ic-d-tile': RAISED, '--ic-d-edge': EDGE, '--ic-d-title': WHITE,
-        '--ic-d-text': LGREY, '--ic-d-muted': SILVER, '--ic-d-faint': GREY, '--ic-d-teal': TEAL,
-        '--ic-d-teal-soft': TEAL, '--ic-d-gold': GOLD},
-    # No design switch: the base names.
-    'groupbuilder.css': {
-        '--bg-0': BG_S, '--bg-1': BG, '--well': WELL, '--edge': EDGE, '--edge-hi': rgba(SILVER, 0.6),
-        '--ink': LGREY, '--ink-dim': SILVER, '--ink-faint': GREY, '--teal': TEAL, '--gold': GOLD,
-        '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18), '--cream': LGREY, '--red': RED},
-    'conquests.css': {'--cq-bg': BG, '--cq-edge': EDGE, '--cq-title': GOLD, '--cq-text': LGREY,
-                      '--cq-dim': GREY, '--cq-act': RED},
-    'fightreplay.css': {'--fr-face': FONT, '--fr-ink': WHITE, '--fr-ink-2': LGREY, '--fr-ink-3': SILVER,
-                        '--fr-ink-4': GREY, '--fr-danger': RED, '--fr-hp-top': HP, '--fr-hp-mid': HP,
-                        '--fr-hp-low': HP, '--fr-end-top': END, '--fr-end-low': END,
-                        '--fr-pow-top': POW, '--fr-pow-low': POW, '--fr-mez': MEZ},
-    'crusades.css': {
-        '--bg-window': BG, '--bg-map-area': WELL_S, '--border-window': EDGE, '--color-text': LGREY,
-        '--color-accent': TEAL, '--color-muted': GREY, '--color-muted-hover': SILVER,
-        '--bg-realm-alb-active': rgba(ALB, 0.4), '--bg-realm-mid-active': rgba(MID, 0.4),
-        '--bg-realm-hib-active': rgba(HIB, 0.4), '--color-keep-alb': ALB, '--color-keep-mid': MID,
-        '--color-keep-hib': HIB, '--color-keep-none': GREY, '--bg-tooltip': TIP, '--border-tooltip': SILVER,
-        '--color-tooltip-info': SILVER, '--color-item': SILVER, '--color-order-type': TEAL,
-        '--color-order-target': SILVER, '--color-order-completed': GREY, '--color-group-leader': GOLD,
-        '--color-activity': SILVER, '--color-activity-time': GREY, '--color-player': TEAL,
-        '--color-empty': GREY},
-    'warmap.css': {'--bg-window': BG, '--border-window': EDGE, '--color-text': LGREY, '--color-muted': GREY,
-                   '--color-section-hd': TEAL, '--color-alb': ALB, '--color-mid': MID, '--color-hib': HIB,
-                   '--color-none': GREY},
-}
+    THEME = {
+        'buffwindow.css': {'--bw-debuff': RED, '--bw-immunity': SILVER, '--bw-low': POW,
+                           '--bw-pulse': TEAL, '--bw-resist': P['resist'], '--bw-coexist': RED},
+        'debuffwindow.css': {'--bw-debuff': RED, '--bw-immunity': SILVER, '--bw-low': POW, '--bw-pulse': TEAL},
+        'concwindow.css': {'--cw-pool': BLUE, '--cw-pool-high': POW, '--cw-pool-full': RED,
+                           '--cw-mine': POW, '--cw-charge': PET},
+        'pulsewindow.css': {'--pw-bar': BLUE, '--pw-tick': WHITE, '--pw-num': WHITE, '--pw-warn': RED},
+        'storm.css': {'--storm-fill': P['storm'], '--bg-darker': BG},
+        'links.css': {'--link-guard': END, '--link-protect': BLUE, '--link-intercept': POW, '--link-engage': HP},
+        'hidder.css': {'--color-text': TEAL},
+        'cooldown.css': {'--bg-icon': RAISED, '--border-icon': EDGE, '--color-name': LGREY, '--color-timer': WHITE},
+        'group-pets.css': {
+            '--gp-cc-mez': MEZ, '--gp-cc-stun': BLUE, '--gp-cc-root': POW, '--gp-cc-disease': DISEASE,
+            '--gp-cc-nearsight': NEARSIGHT, '--gp-cc-diffregion': SILVER,
+            '--gp-dark-surf': BG, '--gp-dark-border': rgba(SILVER, 0.75), '--gp-dark-name': SILVER,
+            '--gp-dark-lvl': WHITE, '--gp-dark-hi': HP, '--gp-dark-mid': HP, '--gp-dark-low': HP,
+            '--gp-dark-scroll': SILVER},
+        'tooltip.css': TEXT_PANEL,
+        'notify.css': {**TEXT_PANEL, '--tone-success': HIB, '--tone-warning': POW, '--tone-error': RED},
+        'tasks.css': {
+            '--dark-spell-name-text': GOLD, '--dark-body-text': LGREY, '--dark-stat-label-text': SILVER,
+            '--dark-stat-value-text': TEAL, '--dark-section-heading-text': TEAL,
+            '--dark-objective-text': LGREY, '--tone-success': HIB, '--tone-warning': POW,
+            '--zone-here-text': WHITE},
+        'dialog.css': SLATE_TEXT,
+        'timed-missions.css': {**SLATE_TEXT, '--realm-alb': ALB, '--realm-mid': MID, '--realm-hib': HIB},
+        'compass.css': {
+            '--c-dark-b1': rgba(WELL_S, 0.59), '--c-dark-b2': rgba(WELL_S, 0.59), '--c-dark-surf': BG,
+            '--c-dark-tick': rgba(SILVER, 0.35), '--c-dark-tickmaj': rgba(SILVER, 0.8),
+            '--c-dark-acc': GOLD, '--c-dark-char': TEAL, '--c-dark-n': SILVER,
+            '--c-dark-text': SILVER, '--c-dark-dim': rgba(SILVER, 0.67), '--c-dark-bd': SILVER,
+            '--c-dark-wp': POW, '--c-dark-rally': WHITE},
+        'maps.css': {
+            '--maps-dark-bg': BG, '--maps-dark-surface': BG, '--maps-dark-surface-2': WELL,
+            '--maps-dark-map-frame': WELL_S, '--maps-dark-edge': EDGE, '--maps-dark-edge-soft': EDGE_SOFT,
+            '--maps-dark-title': WHITE, '--maps-dark-text': LGREY, '--maps-dark-muted': SILVER,
+            '--maps-dark-faint': GREY, '--maps-dark-accent': TEAL, '--maps-dark-accent-bright': WHITE,
+            '--maps-dark-accent-dim': TEAL, '--maps-dark-on-accent': BG_S, '--maps-dark-scrim': TIP,
+            '--maps-dark-panel-floor': BG_S, '--maps-dark-panel-tint': BG_S, '--maps-dark-card': RAISED,
+            '--maps-dark-card-well': WELL_S, '--maps-dark-ink-on-dim': BG_S, '--maps-dark-feed': GOLD,
+            '--maps-dark-sheen': WHITE},
+        'crafting.css': {
+            '--teal': TEAL, '--gold': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.16),
+            '--serif': FONT, '--sans': FONT,
+            '--dark-bg-0': BG_S, '--dark-bg-1': BG, '--dark-well': WELL,
+            '--dark-edge': rgba(SILVER, 0.55), '--dark-edge-hi': SILVER,
+            '--dark-surface-floor': BG_S, '--dark-surface-tint': BG_S, '--dark-surface-well': WELL_S,
+            '--dark-surface-well-soft': P['well_soft'], '--dark-surface-deep': WELL_S, '--dark-surface-tile': RAISED,
+            '--dark-surface-track': P['black'], '--dark-surface-scrim': P['menu'],
+            '--dark-surface-float-hi': RAISED, '--dark-surface-float-lo': BG_S, '--dark-sheen': WHITE,
+            '--dark-ink': LGREY, '--dark-ink-dim': SILVER, '--dark-ink-faint': GREY, '--dark-cream': LGREY,
+            '--dark-teal-soft': SILVER},
+        'war.css': FRONT,
+        'logistics.css': {**FRONT, '--dark-surface-float-lo': BG_S, '--dark-teal-soft': SILVER},
+        # The shop, item and dialog windows (prism, currency, merchant, vault,
+        # market, auction, siege, quests ...) all paint with these --sh-* names.
+        'shop.css': {
+            '--sh-dark-bg': BG_S, '--sh-dark-surface': WELL_S, '--sh-dark-surface-2': RAISED,
+            '--sh-dark-surface-tile': RAISED, '--sh-dark-panel-tint': BG_S, '--sh-dark-sheen': WHITE,
+            '--sh-dark-edge': EDGE_SOFT, '--sh-dark-edge-hi': EDGE, '--sh-dark-title': WHITE,
+            '--sh-dark-text': LGREY, '--sh-dark-muted': SILVER, '--sh-dark-faint': GREY,
+            '--sh-dark-teal': TEAL, '--sh-dark-teal-soft': TEAL, '--sh-dark-gold': GOLD,
+            '--sh-red': RED},
+        'item-card.css': {
+            '--ic-d-surface': P['menu'], '--ic-d-tile': RAISED, '--ic-d-edge': EDGE, '--ic-d-title': WHITE,
+            '--ic-d-text': LGREY, '--ic-d-muted': SILVER, '--ic-d-faint': GREY, '--ic-d-teal': TEAL,
+            '--ic-d-teal-soft': TEAL, '--ic-d-gold': GOLD},
+        # No design switch: the base names.
+        'groupbuilder.css': {
+            '--bg-0': BG_S, '--bg-1': BG, '--well': WELL, '--edge': EDGE, '--edge-hi': rgba(SILVER, 0.6),
+            '--ink': LGREY, '--ink-dim': SILVER, '--ink-faint': GREY, '--teal': TEAL, '--gold': GOLD,
+            '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18), '--cream': LGREY, '--red': RED},
+        'conquests.css': {'--cq-bg': BG, '--cq-edge': EDGE, '--cq-title': GOLD, '--cq-text': LGREY,
+                          '--cq-dim': GREY, '--cq-act': RED},
+        'fightreplay.css': {'--fr-face': FONT, '--fr-ink': WHITE, '--fr-ink-2': LGREY, '--fr-ink-3': SILVER,
+                            '--fr-ink-4': GREY, '--fr-danger': RED, '--fr-hp-top': HP, '--fr-hp-mid': HP,
+                            '--fr-hp-low': HP, '--fr-end-top': END, '--fr-end-low': END,
+                            '--fr-pow-top': POW, '--fr-pow-low': POW, '--fr-mez': MEZ},
+        'crusades.css': {
+            '--bg-window': BG, '--bg-map-area': WELL_S, '--border-window': EDGE, '--color-text': LGREY,
+            '--color-accent': TEAL, '--color-muted': GREY, '--color-muted-hover': SILVER,
+            '--bg-realm-alb-active': rgba(ALB, 0.4), '--bg-realm-mid-active': rgba(MID, 0.4),
+            '--bg-realm-hib-active': rgba(HIB, 0.4), '--color-keep-alb': ALB, '--color-keep-mid': MID,
+            '--color-keep-hib': HIB, '--color-keep-none': GREY, '--bg-tooltip': TIP, '--border-tooltip': SILVER,
+            '--color-tooltip-info': SILVER, '--color-item': SILVER, '--color-order-type': TEAL,
+            '--color-order-target': SILVER, '--color-order-completed': GREY, '--color-group-leader': GOLD,
+            '--color-activity': SILVER, '--color-activity-time': GREY, '--color-player': TEAL,
+            '--color-empty': GREY},
+        'warmap.css': {'--bg-window': BG, '--border-window': EDGE, '--color-text': LGREY, '--color-muted': GREY,
+                       '--color-section-hd': TEAL, '--color-alb': ALB, '--color-mid': MID, '--color-hib': HIB,
+                       '--color-none': GREY},
+    }
 
-# Presets: the launcher puts these over the module when its preset is "custom".
-PRESETS = {
-    'fct': {  # the FCT keeps its own colours (docs/COLOURS.md)
-        '--font-size-end': '24px', '--font-size-base': '36px', '--font-size-crit': '48px',
-        '--font-family-numbers': FONT, '--color-message-0': '#6d5e41', '--color-message-1': '#88bbff',
-        '--color-message-2': '#c0c0c0', '--color-pet': '#22d3ee', '--color-healing-in': '#00d6c7',
-        '--color-healing-out': '#005dd6', '--color-healing-out-crit': '#00a0d6', '--color-evade-in': '#4ade80',
-        '--color-parry-in': '#c084fc', '--color-block-in': '#60a5fa', '--color-damage-out-crit': '#b300b3',
-        '--color-miss': '#c0c0c0'},
-    'action': {
-        '--text': WHITE, '--text-mute': LGREY, '--bg-1': BG, '--bg-2': BG,
-        '--cast-fill': BLUE, '--ramp-flash': BLUE, '--ramp-tick': '#000000',
-        '--cast-uninterruptable': 'rgba(255, 255, 255, 0.75)', '--pet-fill': '#22d3ee',
-        '--style-fill': '#ffa500', '--style-tick': TEAL, '--style-fail': RED, '--style-grace': RED,
-        '--glow-quickcast': '#ffa500', '--glow-moc': '#c89bff',
-        '--interrupted-bg': '#800080', '--interrupted-stroke': '#b300b3', '--interrupted-text': WHITE,
-        '--classic-bg-1': BG, '--classic-bg-2': BG, '--classic-bg-darker': WELL_S, '--classic-text': LGREY,
-        '--classic-teal': TEAL, '--classic-interrupted-stroke': RED, '--classic-interrupted-text': WHITE},
-    'perf': {'--bg-panel': BG, '--color-label': SILVER, '--color-value': TEAL, '--border-panel': EDGE,
-             '--font-family-mono': FONT, '--radius-panel': '4px'},
-    'fight': {
-        '--bg-window-tint': BG, '--border-window': EDGE, '--border-header': rgba(SILVER, 0.2),
-        '--border-th': rgba(SILVER, 0.12),
-        '--bg-realm-alb': rgba(ALB, 0.15), '--bg-realm-alb-hover': rgba(ALB, 0.25), '--bg-realm-alb-alt': rgba(ALB, 0.08),
-        '--bg-realm-mid': rgba(MID, 0.15), '--bg-realm-mid-hover': rgba(MID, 0.25), '--bg-realm-mid-alt': rgba(MID, 0.08),
-        '--bg-realm-hib': rgba(HIB, 0.15), '--bg-realm-hib-hover': rgba(HIB, 0.25), '--bg-realm-hib-alt': rgba(HIB, 0.08),
-        '--color-text': LGREY, '--color-th': GOLD, '--color-class': SILVER, '--color-guild': GREY,
-        '--color-mode': SILVER, '--color-close': SILVER, '--color-duration': TEAL, '--color-duration-hover': WHITE,
-        '--color-winner': HIB, '--color-loser': RED, '--color-kills': GOLD, '--color-deaths': RED,
-        '--color-dmg-done': '#ffa500', '--color-dmg-taken': '#ff0000', '--color-heal-done': '#005dd6',
-        '--color-heal-recv': '#00d6c7', '--color-cc': POW},
-}
+    # Presets: the launcher puts these over the module when its preset is "custom".
+    PRESETS = {
+        'fct': {  # the FCT keeps its own colours (docs/COLOURS.md)
+            '--font-size-end': '24px', '--font-size-base': '36px', '--font-size-crit': '48px',
+            '--font-family-numbers': FONT,
+            # every colour of the FCT, so nothing depends on the launcher's defaults
+            '--color-damage-out': F('damage'), '--color-damage-out-crit': F('crit'),
+            '--color-damage-in': F('damage_taken'), '--color-damage-in-crit': F('damage_taken_crit'),
+            '--color-spell-damage': F('spell_damage'),
+            '--color-spell-resist': F('immune'), '--color-pet': F('pet'),
+            '--color-healing-out': F('heal'), '--color-healing-out-crit': F('heal_crit'),
+            '--color-healing-in': F('heal_res'),
+            '--color-miss': F('miss'), '--color-miss-in': F('miss'), '--color-miss-out': F('miss'),
+            '--color-block': F('block'), '--color-block-in': F('block'), '--color-block-out': F('block'),
+            '--color-parry': F('parry'), '--color-parry-in': F('parry'), '--color-parry-out': F('parry'),
+            '--color-evade': F('evade'), '--color-evade-in': F('evade'), '--color-evade-out': F('evade'),
+            '--color-morph': F('morph'), '--color-message-0': F('message'),
+            '--color-message-1': F('message_alt1'), '--color-message-2': F('message_alt2')},
+        'action': {
+            '--text': WHITE, '--text-mute': LGREY, '--bg-1': BG, '--bg-2': BG,
+            '--cast-fill': BLUE, '--ramp-flash': BLUE, '--ramp-tick': P['black'],
+            '--cast-uninterruptable': P['cast_uninterruptible'], '--pet-fill': P['cast_pet'],
+            '--style-fill': P['style_fill'], '--style-tick': TEAL, '--style-fail': RED, '--style-grace': RED,
+            '--glow-quickcast': P['quickcast_glow'], '--glow-moc': P['moc_glow'],
+            '--interrupted-bg': P['interrupted'], '--interrupted-stroke': P['interrupted_edge'], '--interrupted-text': WHITE,
+            '--classic-bg-1': BG, '--classic-bg-2': BG, '--classic-bg-darker': WELL_S, '--classic-text': LGREY,
+            '--classic-teal': TEAL, '--classic-interrupted-stroke': RED, '--classic-interrupted-text': WHITE},
+        'perf': {'--bg-panel': BG, '--color-label': SILVER, '--color-value': TEAL, '--border-panel': EDGE,
+                 '--font-family-mono': FONT, '--radius-panel': '4px'},
+        'fight': {
+            '--bg-window-tint': BG, '--border-window': EDGE, '--border-header': rgba(SILVER, 0.2),
+            '--border-th': rgba(SILVER, 0.12),
+            '--bg-realm-alb': rgba(ALB, 0.15), '--bg-realm-alb-hover': rgba(ALB, 0.25), '--bg-realm-alb-alt': rgba(ALB, 0.08),
+            '--bg-realm-mid': rgba(MID, 0.15), '--bg-realm-mid-hover': rgba(MID, 0.25), '--bg-realm-mid-alt': rgba(MID, 0.08),
+            '--bg-realm-hib': rgba(HIB, 0.15), '--bg-realm-hib-hover': rgba(HIB, 0.25), '--bg-realm-hib-alt': rgba(HIB, 0.08),
+            '--color-text': LGREY, '--color-th': GOLD, '--color-class': SILVER, '--color-guild': GREY,
+            '--color-mode': SILVER, '--color-close': SILVER, '--color-duration': TEAL, '--color-duration-hover': WHITE,
+            '--color-winner': HIB, '--color-loser': RED, '--color-kills': GOLD, '--color-deaths': RED,
+            '--color-dmg-done': F('damage'), '--color-dmg-taken': F('damage_taken'), '--color-heal-done': F('heal'),
+            '--color-heal-recv': F('heal_res'), '--color-cc': POW},
+    }
+    return THEME, PRESETS
 
 # Extra rules, appended to the module: the UI compass look (compass.xml).
-COMPASS_RULES = '''
+# SILVER and RING are filled from the palette; the logo block is left out
+# when there is no logo file.
+COMPASS_RULES = """
 /* ---- TokaZerk (Eden - Dark) ------------------------------------------------
    Look of the TokaZerk UI compass, round dial only. The pointer becomes the
    UI's ring at 12 o'clock, behind the letters and sized from the cardinal
@@ -202,22 +249,28 @@ COMPASS_RULES = '''
   top: calc(16px + 8px * var(--c-cardscale, 1)); transform: translate(-50%, -50%);
   width: calc(26px * var(--c-cardscale, 1)); height: calc(26px * var(--c-cardscale, 1));
   border: 1.5px solid var(--c-acc); border-radius: 50%;
-  background: rgba(10, 10, 10, 0.92); filter: none;
+  background: RING; filter: none;
 }
-.cm-root.design-dark.style-round .cm-dial::after {
+"""
+COMPASS_LOGO = """.cm-root.design-dark.style-round .cm-dial::after {
   content: ''; position: absolute; left: 50%; top: 50%; z-index: 0;
   width: 46px; height: 41px; transform: translate(-50%, -50%);
-  background: #cccdd2; pointer-events: none;
+  background: SILVER; pointer-events: none;
   -webkit-mask: url("data:image/png;base64,LOGO") center / contain no-repeat;
           mask: url("data:image/png;base64,LOGO") center / contain no-repeat;
 }
 .cm-root.design-dark.style-round:not(.no-deg) .cm-dial::after { visibility: hidden; }
-'''
-def extra_rules(name):
-    if name == 'compass.css':
-        logo = base64.b64encode((REPO / 'assets/psd-files/tokazerk/daoc_logo.png').read_bytes()).decode()
-        return COMPASS_RULES.replace('LOGO', logo)
-    return ''
+"""
+DEFAULT_LOGO = REPO / 'assets/psd-files/tokazerk/daoc_logo.png'
+
+def extra_rules(name, P, logo):
+    """Rules appended after a module, or ''. logo: path of a PNG or None."""
+    if name != 'compass.css': return ''
+    css = COMPASS_RULES.replace('RING', rgba(P['well_solid'], 0.92))
+    if logo:
+        data = base64.b64encode(pathlib.Path(logo).read_bytes()).decode()
+        css += COMPASS_LOGO.replace('SILVER', P['silver']).replace('LOGO', data)
+    return css
 
 # ---- fixed colours in the rules ---------------------------------------------
 # Some windows paint with fixed values instead of variables: the launcher's
@@ -228,53 +281,63 @@ def extra_rules(name):
 # Not touched: other hues (realms, item quality, compare arrows, warnings) and
 # files whose fixed colours are meaning or art (fct, compass skins, item-compare).
 LITERAL_FILES = {
-    'base.css', 'window-skin.css', 'shop.css', 'maps.css', 'action.css', 'logistics.css',
+    'window-skin.css', 'shop.css', 'maps.css', 'action.css', 'logistics.css',
     'groupbuilder.css', 'quest-dialog.css', 'siege.css', 'search-shelf.css', 'currency.css',
     'appearance-picker.css', 'item-preview.css', 'item-panel.css', 'item-card.css',
     'item-viewport.css', 'twitch.css', 'twitch-poster.css', 'timed-missions.css', 'explorer.css',
     'item-chat-wheel.css', 'market-results.css', 'market.css', 'merchant.css', 'prism.css',
     'player-merchant.css', 'auction.css', 'slot-list.css', 'crafting.css', 'tasks.css',
 }
-_TEAL = (0x38, 0xa5, 0x9d)
 _COLOUR = re.compile(r'#[0-9a-fA-F]{3,8}\b|rgba?\(\s*\d+(?:\s*,\s*|\s+)\d+(?:\s*,\s*|\s+)\d+[^)]*\)')
 
 def _neutral(rgb):
     y = round(0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2])
     return (y, y, y)
 
-def recolour(rgb):
+def recolour(rgb, teal):
     """New (r, g, b) for an Eden teal or slate, or None to keep it."""
     import colorsys
     r, g, b = (x / 255 for x in rgb)
     h, l, s = colorsys.rgb_to_hls(r, g, b); h *= 360
     if max(rgb) - min(rgb) < 6: return None                        # already neutral
     if 150 <= h <= 195:                                            # teal / cyan
-        return _TEAL if (0.25 <= l <= 0.8 and s >= 0.4) else _neutral(rgb)
+        return teal if (0.25 <= l <= 0.8 and s >= 0.4) else _neutral(rgb)
     if 195 < h <= 230 and l < 0.25: return _neutral(rgb)           # dark slate
     return None
 
-def _swap(m):
+def _swap(m, teal):
     t = m.group(0)
     if t.startswith('#'):
         h = t[1:]
         if len(h) in (3, 4): h = ''.join(c * 2 for c in h)
         if len(h) not in (6, 8): return t
-        new = recolour(tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)))
+        new = recolour(tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)), teal)
         return t if new is None else '#' + ''.join(f'{x:02x}' for x in new) + h[6:]
     nums = re.match(r'(rgba?\(\s*)(\d+)((?:\s*,\s*|\s+))(\d+)((?:\s*,\s*|\s+))(\d+)(.*)', t, re.S)
-    new = recolour(tuple(int(nums.group(i)) for i in (2, 4, 6)))
+    new = recolour(tuple(int(nums.group(i)) for i in (2, 4, 6)), teal)
     if new is None: return t
     return f'{nums.group(1)}{new[0]}{nums.group(3)}{new[1]}{nums.group(5)}{new[2]}{nums.group(7)}'
 
-def _decl(m):
-    prop, sep, val = m.group(1), m.group(2), m.group(3)
-    if prop.startswith('--'): return m.group(0)
-    parts = re.split(r'(url\([^)]*\))', val)
-    return prop + sep + ''.join(p if p.startswith('url(') else _COLOUR.sub(_swap, p) for p in parts)
-
-def fixed_colours(css):
+def fixed_colours(css, teal_hex):
     """Rewrite the fixed colours in all declarations except custom properties and url()."""
-    return re.sub(r'([\w-]+)(\s*:\s*)([^;{}]+)', _decl, css)
+    h = teal_hex.lstrip('#'); teal = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
+    swap = lambda m: _swap(m, teal)
+    def decl(m):
+        prop, sep, val = m.group(1), m.group(2), m.group(3)
+        if prop.startswith('--'): return m.group(0)
+        parts = re.split(r'(url\([^)]*\))', val)
+        return prop + sep + ''.join(p if p.startswith('url(') else _COLOUR.sub(swap, p) for p in parts)
+    return re.sub(r'([\w-]+)(\s*:\s*)([^;{}]+)', decl, css)
+
+# The launcher deletes copies of its shared files (base.css, fonts.css, the
+# helper scripts) from the overlay folder within a minute, so the font cannot
+# go into base.css: every file the script writes ends with this block, and the
+# presets carry the same two variables. A module's sheet loads after base.css,
+# so its :root wins.
+SHARED = {'base.css', 'fonts.css', 'helpers.js', 'icons.js', 'classes.js', 'zones.js'}
+
+def font_block(font):
+    return f'\n:root {{ /* TokaZerk font (build_overlay.py) */ --font-title: {font}; --font-body: {font}; }}\n'
 
 MARK = '/* TokaZerk colours (build_overlay.py, docs/OVERLAY.md in the TokaZerk UI) */'
 
@@ -291,6 +354,44 @@ def read_asar(path):
         e = node['files'][name]
         f.seek(base + int(e['offset'])); return f.read(e['size']).decode('utf-8')
     return {k for k in node['files']}, get
+
+def find_launcher():
+    """('asar', path) or ('appimage', path) of an installed Eden launcher, or None."""
+    home = pathlib.Path.home()
+    if os.name == 'nt':
+        for root in (os.environ.get('LOCALAPPDATA'), os.environ.get('PROGRAMFILES'),
+                     os.environ.get('PROGRAMFILES(X86)')):
+            if not root: continue
+            for sub in ('Programs/eden-launcher', 'Programs/Eden Launcher', 'eden-launcher', 'Eden Launcher'):
+                p = pathlib.Path(root) / sub / 'resources/app.asar'
+                if p.is_file(): return ('asar', p)
+        return None
+    # A desktop entry names the AppImage the user really starts.
+    for d in (home / '.local/share/applications', pathlib.Path('/usr/share/applications')):
+        for e in sorted(d.glob('*eden*launcher*.desktop')) if d.is_dir() else ():
+            for line in e.read_text(errors='ignore').splitlines():
+                if line.startswith('Exec='):
+                    for word in line[5:].split():
+                        if word.lower().endswith('.appimage') and pathlib.Path(word).is_file():
+                            return ('appimage', pathlib.Path(word))
+    for d in (home / 'AppImages', home / 'Applications', home / '.local/bin', home / 'Downloads',
+              pathlib.Path('/opt')):
+        if d.is_dir():
+            hits = sorted((p for p in d.iterdir() if re.search(r'eden.*launcher.*\.appimage$', p.name, re.I)),
+                          key=lambda p: p.stat().st_mtime, reverse=True)
+            if hits: return ('appimage', hits[0])
+    for p in (pathlib.Path('/opt/eden-launcher/resources/app.asar'),
+              pathlib.Path('/usr/lib/eden-launcher/resources/app.asar')):
+        if p.is_file(): return ('asar', p)
+    return None
+
+def load_palette(path):
+    """Palette, extra variables and extra presets from a JSON file (see --write-palette)."""
+    data = json.loads(pathlib.Path(path).read_text(encoding='utf-8'))
+    unknown = sorted(set(data.get('palette', {})) - set(DEFAULT_PALETTE))
+    if unknown: sys.exit(f'{path}: unknown palette names: {", ".join(unknown)}')
+    return ({**DEFAULT_PALETTE, **data.get('palette', {})},
+            data.get('overrides', {}), data.get('presets', {}))
 
 def asar_from_appimage(appimage, tmp):
     subprocess.run([str(appimage), '--appimage-extract', 'resources/app.asar'], cwd=tmp,
@@ -315,43 +416,75 @@ def first_root(s):
 def declared(body):
     return set(re.findall(r'(--[\w-]+)\s*:', re.sub(r'/\*.*?\*/', '', body, flags=re.S)))
 
-def themed(name, css, values):
+def themed(css, values, extra=''):
     a, b = first_root(css)
     body = css[a:b]
     unknown = sorted(set(values) - declared(body))
     block = '\n  ' + MARK + '\n' + ''.join(f'  {k}: {v};\n' for k, v in values.items())
-    return css[:a] + body.rstrip() + block + css[b:] + extra_rules(name), unknown
+    return css[:a] + body.rstrip() + block + css[b:] + extra, unknown
 
 def preset_css(values):
     return ':root {\n' + ''.join(f'  {k}: {v};\n' for k, v in values.items()) + '}\n'
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--appimage', default=os.path.expanduser('~/AppImages/eden_launcher.appimage'))
-    ap.add_argument('--asar', help='resources/app.asar of the launcher (instead of the AppImage)')
-    ap.add_argument('--overlay', help='overlay folder of the launcher settings')
+    ap.add_argument('--appimage', help='the Eden launcher AppImage (found on its own when left out)')
+    ap.add_argument('--asar', help="the launcher's resources/app.asar, instead of the AppImage")
+    ap.add_argument('--overlay', help="overlay folder of the launcher's settings")
+    ap.add_argument('--palette', help='JSON file with palette, overrides and presets (see --write-palette)')
+    ap.add_argument('--write-palette', metavar='FILE', help='save the default palette as JSON and stop')
+    ap.add_argument('--logo', help='PNG for the middle of the compass (default: the DAoC logo of the repo)')
+    ap.add_argument('--no-logo', action='store_true', help='compass without a logo')
     ap.add_argument('--dry-run', action='store_true', help='only report, write nothing')
     o = ap.parse_args()
+
+    if o.write_palette:
+        pathlib.Path(o.write_palette).write_text(json.dumps(
+            {'palette': DEFAULT_PALETTE, 'overrides': {}, 'presets': {}}, indent=2) + '\n', encoding='utf-8')
+        print(f'wrote {o.write_palette}'); return
+    P, overrides, extra_presets = load_palette(o.palette) if o.palette else (dict(DEFAULT_PALETTE), {}, {})
+    THEME, PRESETS = make_theme(P)
+    for name, values in overrides.items(): THEME[name] = {**THEME.get(name, {}), **values}
+    for mod in PRESETS:
+        PRESETS[mod] = {'--font-title': P['font'], '--font-body': P['font'], **PRESETS[mod]}
+    for mod, values in extra_presets.items(): PRESETS[mod] = {**PRESETS.get(mod, {}), **values}
+
+    logo = None
+    if not o.no_logo:
+        logo = pathlib.Path(o.logo) if o.logo else DEFAULT_LOGO
+        if not logo.is_file():
+            if o.logo: sys.exit(f'logo not found: {logo}')
+            print(f'! no logo at {logo}: compass without logo (use --logo PATH)'); logo = None
+
     if o.overlay: out = pathlib.Path(o.overlay)
     elif os.name == 'nt': out = pathlib.Path(os.environ['APPDATA']) / 'eden-launcher/overlay'
     else: out = pathlib.Path.home() / '.config/eden-launcher/overlay'
-    if not out.is_dir(): sys.exit(f'overlay folder not found: {out}')
+    if not out.is_dir(): sys.exit(f'overlay folder not found: {out} (use --overlay PATH)')
+
+    if o.asar: source = ('asar', pathlib.Path(o.asar))
+    elif o.appimage: source = ('appimage', pathlib.Path(o.appimage))
+    else:
+        source = find_launcher()
+        if not source: sys.exit('Eden launcher not found: use --appimage PATH or --asar PATH')
+    if not source[1].is_file(): sys.exit(f'not found: {source[1]}')
+    print(f'launcher: {source[1]}')
 
     with tempfile.TemporaryDirectory() as tmp:
-        asar = pathlib.Path(o.asar) if o.asar else asar_from_appimage(o.appimage, tmp)
+        asar = source[1] if source[0] == 'asar' else asar_from_appimage(source[1], tmp)
         names, get = read_asar(asar)
         files = {}
         for name, values in THEME.items():
             if name not in names:
                 print(f'! {name}: not in this launcher version, skipped'); continue
-            css, unknown = themed(name, get(name), values)
+            css, unknown = themed(get(name), values, extra_rules(name, P, logo))
             if unknown: print(f'! {name}: no longer declares {", ".join(unknown)}')
             files[name] = css
         for name in sorted(LITERAL_FILES):
             if name not in names: print(f'! {name}: not in this launcher version, skipped'); continue
             src = files.get(name) or get(name)
-            css = fixed_colours(src)
+            css = fixed_colours(src, P['teal'])
             if css != src or name in files: files[name] = css
+        files = {n: css + font_block(P['font']) for n, css in files.items() if n not in SHARED}
         # Any other copy of a launcher file (css, vars.json, geometry, wasm, svg)
         # only hides the newer one the launcher ships: remove it.
         stale = [p.name for p in out.iterdir()
@@ -359,9 +492,13 @@ def main():
 
     if o.dry_run:
         print('would write:', ', '.join(sorted(files)))
+        print('would write presets:', ', '.join(f'{m}-presets/custom.css' for m in PRESETS))
         print('would remove (stale copies):', ', '.join(sorted(stale)) or '-')
         return
     backup = out.with_name(f'overlay-backup-{time.strftime("%Y-%m-%d-%H%M%S")}')
+    n = 1
+    while backup.exists():  # two runs in the same second
+        n += 1; backup = out.with_name(f'overlay-backup-{time.strftime("%Y-%m-%d-%H%M%S")}-{n}')
     shutil.copytree(out, backup)
     for name, css in files.items():
         (out / name).write_text(css, encoding='utf-8')
