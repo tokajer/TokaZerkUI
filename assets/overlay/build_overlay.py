@@ -460,6 +460,80 @@ def themed(css, values, extra=''):
 def preset_css(values):
     return ':root {\n' + ''.join(f'  {k}: {v};\n' for k, v in values.items()) + '}\n'
 
+# ---- share codes ----------------------------------------------------------------
+# The launcher's Customize Overlays shares one overlay as a code: base64 of
+# {"version": 1 (2 for fct), "overlay": id, "vars": {css var: value},
+#  "customVars": {option: value}}. "Import settings" takes it. A code carries only
+# the variables of the first :root and the options in <module>.vars.json; the
+# extra rules (compass ring and logo), fixed-colour rewrites, scoped variables
+# and the font do not travel with it.
+
+def root_values(css):
+    a, b = first_root(css)
+    body = re.sub(r'/\*.*?\*/', '', css[a:b], flags=re.S)
+    return {k: v.strip() for k, v in re.findall(r'(--[\w-]+)\s*:\s*([^;]+);', body)}
+
+def share_code(overlay, vars_, custom):
+    data = {'version': 2 if overlay == 'fct' else 1, 'overlay': overlay, 'vars': vars_}
+    if custom: data['customVars'] = custom
+    return base64.b64encode(json.dumps(data, separators=(',', ':'), ensure_ascii=False).encode()).decode()
+
+def write_share(dest, names, get, THEME, PRESETS, files, profile_dir, P, logo):
+    """Share codes for every overlay in share-codes.txt, and the compass as files."""
+    dest.mkdir(parents=True, exist_ok=True)
+    overlays = sorted({n[:-4] for n in THEME if n.endswith('.css')} | set(PRESETS))
+    lines, skipped = [], []
+    for ov in overlays:
+        if f'{ov}.html' not in names or f'{ov}.css' not in names: skipped.append(ov); continue
+        try: shipped = root_values(get(f'{ov}.css'))
+        except ValueError: skipped.append(ov); continue
+        wanted = {**THEME.get(f'{ov}.css', {}), **PRESETS.get(ov, {})}
+        vars_ = {k: v for k, v in wanted.items() if k in shipped and shipped[k] != v}
+        custom = {}
+        vf, pf = f'{ov}.vars.json', (profile_dir / f'{ov}.vars-values.json' if profile_dir else None)
+        if vf in names and pf and pf.is_file():
+            defaults = {d['name']: d.get('default') for d in json.loads(get(vf)) if 'name' in d}
+            saved = json.loads(pf.read_text(encoding='utf-8'))
+            custom = {k: v for k, v in saved.items() if k in defaults and defaults[k] != v}
+        if not vars_ and not custom: continue
+        lines.append(f'## {ov} ({len(vars_)} colours/values, {len(custom)} options)\n{share_code(ov, vars_, custom)}\n')
+    head = ('TokaZerk overlay settings for the Eden launcher, one share code per overlay.\n'
+            'Apply: Customize Overlays > pick the overlay > Tools > Import settings > paste > Save Changes.\n'
+            'Design "Eden - Dark". Made by build_overlay.py (TokaZerk UI).\n'
+            'The compass ring and logo are not in the code: see the compass folder.\n\n')
+    (dest / 'share-codes.txt').write_text(head + '\n'.join(lines), encoding='utf-8')
+    comp = dest / 'compass'; comp.mkdir(exist_ok=True)
+    (comp / 'compass.css').write_text(files['compass.css'], encoding='utf-8')
+    (comp / 'compass-tokazerk.css').write_text(
+        root_block(THEME['compass.css']) + extra_rules('compass.css', P, logo), encoding='utf-8')
+    (comp / 'README.md').write_text(COMPASS_README, encoding='utf-8')
+    print(f'wrote {dest / "share-codes.txt"} ({len(lines)} overlays) and {comp}/')
+    if skipped: print('no share code (no customizer of their own):', ', '.join(skipped))
+
+def root_block(values):
+    return ':root {\n' + ''.join(f'  {k}: {v};\n' for k, v in values.items()) + '}\n'
+
+COMPASS_README = """# TokaZerk compass for the Eden launcher overlay
+
+The look of the TokaZerk UI compass in the **Round dial** style with the
+**Eden - Dark** design: a gold ring as view pointer at 12 o'clock, behind the
+letters, the DAoC logo in silver in the middle, silver letters and rim.
+
+Settings it is made for: Style "Round dial", Cardinal size and In-between
+size 155 %.
+
+- `compass.css`: the launcher's compass.css of this version with our values
+  and rules, ready to drop into the overlay folder.
+- `compass-tokazerk.css`: only what we add: the variables (first :root) and
+  the rules. They only act on `.cm-root.design-dark.style-round`, so other
+  styles and the light design stay as they are. The logo is a CSS mask with
+  the PNG inline (base64).
+
+Colours: disc #0A0A0A, rim, letters and logo #CCCDD2, ring #E2B862 on
+#0A0A0A, facing marker #38A59D. The share code for the compass (colours and
+options) is in share-codes.txt.
+"""
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--appimage', help='the Eden launcher AppImage (found on its own when left out)')
@@ -470,6 +544,10 @@ def main():
     ap.add_argument('--logo', help='PNG for the middle of the compass (default: the DAoC logo of the repo)')
     ap.add_argument('--no-logo', action='store_true', help='compass without a logo')
     ap.add_argument('--dry-run', action='store_true', help='only report, write nothing')
+    ap.add_argument('--share', metavar='DIR', help='write share codes and the compass folder to DIR, '
+                    'leave the overlay folder alone')
+    ap.add_argument('--profile', default='default',
+                    help='launcher profile whose options go into the share codes (default: default)')
     o = ap.parse_args()
 
     if o.write_palette:
@@ -528,6 +606,11 @@ def main():
         # only hides the newer one the launcher ships: remove it.
         stale = [p.name for p in out.iterdir()
                  if p.is_file() and p.name not in files and p.name in names]
+        if o.share:
+            prof = out / 'profiles' / o.profile.replace(':', '%3A')
+            write_share(pathlib.Path(o.share), names, get, THEME, PRESETS, files,
+                        prof if prof.is_dir() else None, P, logo)
+            return
 
     if o.dry_run:
         print('would write:', ', '.join(sorted(files)))

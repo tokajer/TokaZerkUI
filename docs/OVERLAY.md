@@ -22,6 +22,8 @@ python3 -B assets/overlay/build_overlay.py             # do it
 | `--write-palette FILE` | Save the built-in palette as JSON, as a starting point, and stop. |
 | `--logo PATH`, `--no-logo` | PNG for the middle of the compass, or none. Default: [daoc_logo.png](../assets/psd-files/tokazerk/daoc_logo.png) of the repo. Without the file the compass gets no logo, and the script says so. |
 | `--dry-run` | Only report, write nothing. |
+| `--share DIR` | Write share codes and the compass folder to `DIR` instead of the overlay folder (see [Sharing](#sharing)). |
+| `--profile NAME` | Launcher profile whose options (compass style, sizes …) go into the share codes. Default: `default`. A character profile is `char:Name`. |
 
 Before it writes, the script copies the folder to `overlay-backup-<date>` next to it. To undo, copy that folder back.
 
@@ -111,3 +113,13 @@ The compass looks like the UI compass from `compass.xml` (`tokazerk_compass`), i
 | Waypoint / rally point | `#F1D032` / `#FFFFFF` |
 
 N is not coloured, as in the UI. The script (`COMPASS_RULES`) turns the view pointer into a ring. The ring sits behind the letters and is sized from the cardinal size, so the front letter sits inside it. Its centre is at radius `64 - 8 × cardscale`: the label arm is 60px, and the letter sits 4px past it. The logo is a CSS mask made from [daoc_logo.png](../assets/psd-files/tokazerk/daoc_logo.png) in silver. It is hidden while the degrees readout is on. In the UI the logo turns red in combat. The overlay cannot do that, because it does not know whether you are in combat.
+
+## Sharing
+
+`python3 assets/overlay/build_overlay.py --palette assets/overlay/palette.json --share assets/overlay/eden-share` writes [eden-share/](../assets/overlay/eden-share/):
+
+- `share-codes.txt`: one share code per overlay, in the format of the launcher's **Copy settings**. Apply one with Customize Overlays → the overlay → Tools → **Import settings** → paste → **Save Changes**. A code is base64 of `{"version", "overlay", "vars", "customVars"}`. It carries only the values that differ from the launcher's defaults: the variables of the first `:root` and the options of the overlay (from the profile).
+- `compass/`: what a code cannot carry, for the Eden developers: `compass.css` (the launcher's file with our values and rules), `compass-tokazerk.css` (only our variables and rules) and a README.
+
+Not in the codes: the compass ring and logo, the rewritten fixed colours, the variables of `scoped_vars()`, the font, and the shop and item-card windows, which have no customizer of their own.
+
