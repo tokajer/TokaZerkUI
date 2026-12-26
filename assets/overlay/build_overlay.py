@@ -595,33 +595,50 @@ def eden_alpha(data):
             if section == '[Panels]' and key in WINDOW_ALPHA: found[key] = (i, value.split(','))
             elif re.fullmatch(r'ChatWindow\d+', key): found[key] = (i, value.split(','))
     panels = [k for k in found if k in WINDOW_ALPHA and k != 'TimeDisplay']
-    if len(panels) < 10: return None
-    for k in panels:
-        f = found[k][1]
-        if any(n >= len(f) or f[n] != '100' for n in WINDOW_ALPHA[k]): return None
+    untouched = len(panels) >= 10 and all(
+        all(n < len(found[k][1]) and found[k][1][n] == '100' for n in WINDOW_ALPHA[k]) for k in panels)
+    if untouched:
+        for k, (i, f) in found.items():
+            want = WINDOW_ALPHA.get(k) or ({CHAT_FIELD: CHAT_ALPHA[f[0]]} if f[0] in CHAT_ALPHA else {})
+            for n, a in want.items():
+                if n < len(f) and f[n] == '100': f[n] = str(a)
+    # A chat window shows the alpha of its active tab. Tabs of one window share its place
+    # and size; a tab still at 100 gets the alpha of the window's Main or Combat tab.
+    chats = [f for k, (i, f) in found.items() if k.startswith('ChatWindow') and len(f) > CHAT_FIELD]
+    for f in chats:
+        if f[CHAT_FIELD] != '100': continue
+        lead = next((g for g in chats if g[0] in CHAT_ALPHA and g[1:5] == f[1:5] and g[CHAT_FIELD] != '100'), None)
+        if lead: f[CHAT_FIELD] = lead[CHAT_FIELD]
     for k, (i, f) in found.items():
-        want = WINDOW_ALPHA.get(k) or ({CHAT_FIELD: CHAT_ALPHA[f[0]]} if f[0] in CHAT_ALPHA else {})
-        for n, a in want.items():
-            if n < len(f) and f[n] == '100': f[n] = str(a)
         end = '\r' if lines[i].endswith('\r') else ''
         lines[i] = f'{k}={",".join(f)}{end}'
     out = '\n'.join(lines).encode('latin-1')
     return out if out != data else None
 
-def character_dirs():
-    """Folders with Eden's character files: %APPDATA%, or the Wine prefix this repo lies in."""
+def character_dirs(config=None):
+    """Folders with Eden's character files: %APPDATA%, else the Wine prefix this repo lies in
+    and the Wine and Proton prefixes named in the launcher's config.json."""
     sub = 'Electronic Arts/Dark Age of Camelot/eden'
-    if os.name == 'nt': dirs = [pathlib.Path(os.environ['APPDATA']) / sub]
-    else:
-        drive = next((d for d in pathlib.Path(__file__).resolve().parents if d.name == 'drive_c'), None)
-        dirs = sorted(drive.glob(f'users/*/AppData/Roaming/{sub}')) if drive else []
-    return [d for d in dirs if d.is_dir()]
+    if os.name == 'nt': return [d for d in [pathlib.Path(os.environ['APPDATA']) / sub] if d.is_dir()]
+    drives = [d for d in pathlib.Path(__file__).resolve().parents if d.name == 'drive_c'][:1]
+    try: cfg = json.loads(config.read_text(encoding='utf-8')) if config else {}
+    except (OSError, ValueError): cfg = {}
+    for key in ('protonPrefix', 'winePrefix'):
+        if isinstance(cfg.get(key), str) and cfg[key]:
+            prefix = pathlib.Path(cfg[key]).expanduser()
+            drives += [prefix / 'pfx/drive_c', prefix / 'drive_c']
+    dirs = {}
+    for drive in drives:
+        for d in sorted(drive.glob(f'users/*/AppData/Roaming/{sub}')):
+            if d.is_dir(): dirs.setdefault(d.resolve(), d)
+    return list(dirs.values())
 
 def game_running():
     cmd = ['tasklist'] if os.name == 'nt' else ['ps', '-eo', 'comm']  # names only: arguments also match editors
     try: out = subprocess.run(cmd, capture_output=True, text=True, errors='replace').stdout
     except OSError: return False
-    return 'game.dll' in out.lower()
+    # Eden starts eden.dll through eden.exe (Proton) or game.dll; Wine shows the .exe name
+    return any(n in out.lower() for n in ('game.dll', 'eden.dll', 'eden.exe', 'camelot.exe'))
 
 def write_window_alpha(dirs, dry_run):
     if not dirs:
@@ -661,7 +678,6 @@ def main():
     ap.add_argument('--characters', metavar='DIR', help="folder with the game's character files (*.ini)")
     ap.add_argument('--no-characters', action='store_true', help='leave the character files alone')
     o = ap.parse_args()
-    chars = [] if o.no_characters else [pathlib.Path(o.characters)] if o.characters else character_dirs()
 
     if o.write_palette:
         pathlib.Path(o.write_palette).write_text(json.dumps(
@@ -690,6 +706,8 @@ def main():
     elif os.name == 'nt': out = pathlib.Path(os.environ['APPDATA']) / 'eden-launcher/overlay'
     else: out = pathlib.Path.home() / '.config/eden-launcher/overlay'
     if not out.is_dir(): sys.exit(f'overlay folder not found: {out} (use --overlay PATH)')
+    chars = [] if o.no_characters else [pathlib.Path(o.characters)] if o.characters \
+        else character_dirs(out.parent / 'config.json')
 
     if o.asar: source = ('asar', pathlib.Path(o.asar))
     elif o.appimage: source = ('appimage', pathlib.Path(o.appimage))
