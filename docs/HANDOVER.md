@@ -40,7 +40,7 @@ Flat, dark, rounded corners. Colours stay as they are in Git unless a change is 
 | Endurance | `#1C7507` |
 | Power | `#F1D032` |
 | Target | `#0B6132` |
-| Window background | `#151515`, alpha 212 |
+| Window background | `#151515`, alpha 191 (75 %) |
 | Mez / disease / poison / nearsight | `#00FFFF` / `#FD8F4D` / `#9BFF85` / `#D19DFB` |
 
 Fixed requests:

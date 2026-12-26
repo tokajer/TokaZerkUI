@@ -25,11 +25,11 @@ REPO = HERE.parent.parent
 # The named colours the themes below are built from. --palette FILE replaces
 # any of them; --write-palette FILE saves these defaults as a starting point.
 DEFAULT_PALETTE = {
-    'bg': 'rgba(21, 21, 21, 0.83)',     # window background #151515, alpha 212
+    'bg': 'rgba(21, 21, 21, 0.75)',     # window background #151515, alpha 191
     'bg_solid': '#151515',              # the same, opaque
     'tooltip': 'rgba(12, 12, 12, 0.96)',  # tooltip #0C0C0C, alpha 245
     'raised': '#1c1c1c',                # raised panel
-    'well': 'rgba(10, 10, 10, 0.83)',   # input fields and lists #0A0A0A, alpha 213
+    'well': 'rgba(10, 10, 10, 0.25)',   # lists and inputs #0A0A0A, alpha 64, on top of bg
     'well_solid': '#0a0a0a',
     'edge': 'rgba(204, 205, 210, 0.35)',
     'edge_soft': 'rgba(204, 205, 210, 0.15)',
@@ -130,7 +130,7 @@ def make_theme(P):
             '--c-dark-text': SILVER, '--c-dark-dim': rgba(SILVER, 0.67), '--c-dark-bd': SILVER,
             '--c-dark-wp': POW, '--c-dark-rally': WHITE},
         'maps.css': {
-            '--maps-dark-bg': BG, '--maps-dark-surface': BG, '--maps-dark-surface-2': WELL,
+            '--maps-dark-bg': BG, '--maps-dark-surface': BG, '--maps-dark-surface-2': rgba(WELL_S, 0.75),
             '--maps-dark-map-frame': WELL_S, '--maps-dark-edge': EDGE, '--maps-dark-edge-soft': EDGE_SOFT,
             '--maps-dark-title': WHITE, '--maps-dark-text': LGREY, '--maps-dark-muted': SILVER,
             '--maps-dark-faint': GREY, '--maps-dark-accent': TEAL, '--maps-dark-accent-bright': WHITE,
@@ -168,7 +168,7 @@ def make_theme(P):
             '--ic-d-teal-soft': TEAL, '--ic-d-gold': GOLD},
         # No design switch: the base names.
         'groupbuilder.css': {
-            '--bg-0': BG_S, '--bg-1': BG, '--well': WELL, '--edge': EDGE, '--edge-hi': rgba(SILVER, 0.6),
+            '--bg-0': BG, '--bg-1': BG, '--well': WELL, '--edge': EDGE, '--edge-hi': rgba(SILVER, 0.6),
             '--ink': LGREY, '--ink-dim': SILVER, '--ink-faint': GREY, '--teal': TEAL, '--teal-hi': TEAL_HI,
             '--gold': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18), '--cream': LGREY, '--red': RED},
         'conquests.css': {'--cq-bg': BG, '--cq-edge': EDGE, '--cq-title': GOLD, '--cq-text': LGREY,
@@ -351,6 +351,20 @@ def _swap(m, teal):
     new = recolour(tuple(int(nums.group(i)) for i in (2, 4, 6)), teal)
     if new is None: return t
     return f'{nums.group(1)}{new[0]}{nums.group(3)}{new[1]}{nums.group(5)}{new[2]}{nums.group(7)}'
+
+# Some windows fix their opacity in the rule (shop 0.86, currency 0.92, map 0.76)
+# instead of taking it from the colour. They get the alpha of 'bg', and the map's side
+# rails, which lie on top of the window, the alpha of 'well'. The launcher's own
+# opacity setting (--overlay-bg-opacity) still works on top.
+_FLOOR = re.compile(r'(rgb\(from var\(--(sh-bg|maps-bg|maps-surface)(?:,[^)]*)?\) r g b / calc\()(0?\.\d+)( \* var\(--overlay-bg-opacity)')
+
+def alpha_of(colour):
+    m = re.fullmatch(r'rgba\(.*,\s*([\d.]+)\s*\)', colour)
+    return m.group(1) if m else '1'
+
+def fixed_opacity(css, P):
+    return _FLOOR.sub(lambda m: m.group(1) + alpha_of(P['well' if m.group(2) == 'maps-surface' else 'bg'])
+                      + m.group(4), css)
 
 def fixed_colours(css, teal_hex):
     """Rewrite the fixed colours in all declarations except custom properties and url()."""
@@ -599,7 +613,7 @@ def main():
         for name in sorted(LITERAL_FILES):
             if name not in names: print(f'! {name}: not in this launcher version, skipped'); continue
             src = files.get(name) or get(name)
-            css = fixed_colours(src, P['teal'])
+            css = fixed_opacity(fixed_colours(src, P['teal']), P)
             if css != src or name in files: files[name] = css
         files = {n: css + font_block(P['font']) for n, css in files.items() if n not in SHARED}
         # Any other copy of a launcher file (css, vars.json, geometry, wasm, svg)

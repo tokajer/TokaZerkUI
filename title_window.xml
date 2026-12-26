@@ -44,6 +44,22 @@
         </FullResizeImageDef>
 
 
+        <!-- Second layer: Eden starts this window at alpha 68, two layers bring it back to 75 %. See docs/COLOURS.md -->
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>435</Width>
+            <Height>281</Height>
+        </FullResizeImageDef>
+
+
         <HorizontalResizeImageDef>
             <Position>
                 <X>0</X>

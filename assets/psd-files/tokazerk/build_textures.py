@@ -86,7 +86,8 @@ def frame(n,x,y,w,h,r,fill,line):
     F.cell(n,x,y,w,h)
     if fill:rr(F,'Surface',x,y,w,h,r,fill)
     if line:rr(F,'Hairline',x,y,w,h,r,line,1)
-frame('window',0,0,62,62,5,C('151515',212),W+(36,))
+PANEL=C('151515',191)  # Fensterhintergrund, 75 %
+frame('window',0,0,62,62,5,PANEL,W+(36,))
 frame('panel',64,0,62,62,4,C('000000',150),None)
 frame('panel_raised',128,0,62,62,4,C('1C1C1C',235),None)
 frame('tooltip',192,0,62,62,4,C('0C0C0C',245),W+(44,))
@@ -96,7 +97,8 @@ F.cell('row_selected',128,64,62,20);rect(F.L('Surface'),128,64,62,20,W+(30,))  #
 F.cell('divider',64,86,62,1);rect(F.L('Hairline'),64,86,62,1,W+(36,))
 F.cell('divider3',128,86,62,3);rect(F.L('Hairline'),128,87,62,1,W+(48,))
 # Basar-Fenster: Eingabefeld und Titelleiste (nur oben gerundet, Linie unten)
-FIELD=C('0A0A0A',213);FLINE=W+(48,)
+FIELD=C('0A0A0A',64);FLINE=W+(48,)
+NUMBER=C('0A0A0A',213)  # Feld hinter Zahlen auf Balken (Gruppenkacheln), bleibt dunkel
 frame('field',192,64,62,62,4,FIELD,FLINE)
 F.cell('titlebar',128,92,62,26);part(F,'Surface',128,92,62,36,5,C('000000',150),0,62,26);rect(F.L('Hairline'),128,117,62,1,W+(48,))
 F.cell('tab_active',64,90,62,18);rect(F.L('Accent'),64,106,62,2,TEAL)
@@ -152,7 +154,7 @@ B.cell('menu_arrow',424,218,8,16);poly(B,'Icons',420,218,16,IC['right'][0],W+(19
 B.cell('menu_check',434,218,10,14);poly(B,'Icons',434,220,10,((.12,.5),(.4,.78),(.88,.22)),C('CCCDD2'),1.6)
 def icon(n,x,w,line,draw):
     # Feld und Symbol in einem Bild (die Position verschiebt nur das Bild); in der Luecke (line = x, Breite) scheint die Hover-Linie des Knopfes durch
-    B.cell(n,x,218,w,21);rr(B,'Container',x,218,w,21,4,FIELD);rr(B,'Outline',x,218,w,21,4,FLINE,1)
+    B.cell(n,x,218,w,21);rr(B,'Container',x,218,w,21,4,PANEL);rr(B,'Outline',x,218,w,21,4,FLINE,1)
     dict(B.layers)['Container'].paste((0,0,0,0),(x+line[0],236,x+line[0]+line[1],238))
     k=8;m=Image.new('L',(20*k,20*k),0);draw(ImageDraw.Draw(m),k);stamp(B,'Icons',m.resize((20,20),Image.Resampling.BOX),x,218,C('CCCDD2'))
 def _bubble(d,k):
@@ -164,11 +166,11 @@ def _smile(d,k):
     d.arc((6.6*k,7*k,13.4*k,13.8*k),20,160,fill=255,width=round(1.4*k))
 icon('chat_channel',380,21,(6,9),_bubble);icon('chat_emote',402,20,(5,10),_smile)
 # Knopf dahinter: der Client setzt ihn 3 px unter die Oberkante der Eingabezeile, deshalb nur 18 px hoch und bis auf die Linie leer
-for r,(st,c) in enumerate((('normal',FIELD),('hover',C('CCCDD2')),('pressed',C('E2B862')))):
+for r,(st,c) in enumerate((('normal',PANEL),('hover',C('CCCDD2')),('pressed',C('E2B862')))):
     y=140+r*20;B.cell('chat_button_'+st,448,y,62,18);rect(B.L('Accent'),453,y+15,52,2,c)
 # Reiter ueber dem Chat: Farbe und Rahmen wie der Chat-Hintergrund (Fenster), aktiv tuerkis
 for r,st in enumerate(('normal','hover','active')):
-    y=201+r*18;B.cell('chat_tab_'+st,448,y,62,17);rr(B,'Container',448,y,62,17,4,C('151515',212));rr(B,'Outline',448,y,62,17,4,W+(140 if st=='hover' else 36,),1)
+    y=201+r*18;B.cell('chat_tab_'+st,448,y,62,17);rr(B,'Container',448,y,62,17,4,PANEL);rr(B,'Outline',448,y,62,17,4,W+(140 if st=='hover' else 36,),1)
     if st=='active':
         # deckend und tuerkis getoent, damit er sich auch vor grauem Boden abhebt
         rr(B,'Container',448,y,62,17,4,C('151515'));rr(B,'State layer',448,y,62,17,4,TEAL[:3]+(90,));rr(B,'Outline',448,y,62,17,4,TEAL,1)
@@ -429,7 +431,7 @@ def healer():
         x=i*64;a.cell(f'level{i}',x,0,64,64)
         if i:rr(a,'Track',x,0,64,64,5,C('000000',105 if i==27 else 191))
         rr(a,'Outline',x,0,64,64,5,SILVER[:3]+(140,) if i==0 else W+(36,),1)
-        for f in(4,33) if i else():rr(a,'Field',x+f,33,27,15,4,FIELD)  # je ein dunkles Feld hinter Ausdauer und Mana
+        for f in(4,33) if i else():rr(a,'Field',x+f,33,27,15,4,NUMBER)  # je ein dunkles Feld hinter Ausdauer und Mana
         if 0<i<27:
             c=C('721010' if i<12 else 'F1D032' if i<22 else '0B6132');h=round(i*64/27);m=Image.new('L',(64,64),0)
             t=Atlas('t',(64,64));rr(t,'m',0,0,64,64,5,W+(255,));m.paste(dict(t.layers)['m'].getchannel('A').crop((0,64-h,64,64)),(0,64-h))
@@ -444,7 +446,7 @@ def grouptile():
         x=i*93;a.cell(f'level{i}',x,0,93,46)
         rr(a,'Track',x,0,93,46,5,C('721010',105) if i==0 else C('000000',105 if i==30 else 191))
         rr(a,'Outline',x,0,93,46,5,W+(36,),1)
-        for y in(3,17,31) if i else():rr(a,'Field',x+63,y,27,12,4,FIELD)  # je ein Feld fuer Leben, Ausdauer, Mana
+        for y in(3,17,31) if i else():rr(a,'Field',x+63,y,27,12,4,NUMBER)  # je ein Feld fuer Leben, Ausdauer, Mana
         if 0<i<30:m=full.copy();m.paste(0,(round(i*93/30),0,93,46));stamp(a,'Fill',m,x,0,C('721010' if i<11 else 'F1D032' if i<21 else '0B6132'))
     a.cell('normal',2900,0,93,46)
     for n,x,c in(('hover',3000,SILVER),('pressed',3100,GOLD)):a.cell(n,x,0,93,46);rr(a,'Fill',x,0,93,46,5,W+(28,));rr(a,'Outline',x,0,93,46,5,c,1)

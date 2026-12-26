@@ -1,10 +1,10 @@
 {
   "palette": {
-    "bg": "rgba(21, 21, 21, 0.83)",
+    "bg": "rgba(21, 21, 21, 0.75)",
     "bg_solid": "#151515",
     "tooltip": "rgba(12, 12, 12, 0.96)",
     "raised": "#1c1c1c",
-    "well": "rgba(10, 10, 10, 0.83)",
+    "well": "rgba(10, 10, 10, 0.25)",
     "well_solid": "#0a0a0a",
     "edge": "rgba(204, 205, 210, 0.35)",
     "edge_soft": "rgba(204, 205, 210, 0.15)",

@@ -71,7 +71,7 @@
                 <GrowWidth>true</GrowWidth>
                 <GrowHeight>true</GrowHeight>
             </Alignment>
-            <TemplateName>none</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>350</Width>
             <Height>200</Height>
         </FullResizeImageDef>
@@ -107,7 +107,7 @@
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <TemplateName>tokazerk_field</TemplateName>
+            <TemplateName>tokazerk_window</TemplateName>
             <Width>343</Width>
             <Height>16</Height>
         </FullResizeImageDef>

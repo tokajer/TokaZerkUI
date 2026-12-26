@@ -51,7 +51,7 @@
   /* TokaZerk colours (build_overlay.py, docs/OVERLAY.md in the TokaZerk UI) */
   --c-dark-b1: rgba(10, 10, 10, 0.59);
   --c-dark-b2: rgba(10, 10, 10, 0.59);
-  --c-dark-surf: rgba(21, 21, 21, 0.83);
+  --c-dark-surf: rgba(21, 21, 21, 0.75);
   --c-dark-tick: rgba(204, 205, 210, 0.35);
   --c-dark-tickmaj: rgba(204, 205, 210, 0.8);
   --c-dark-acc: #e2b862;

@@ -15,7 +15,7 @@ Approved on 2026-12-22: flat dark material style, rounded corners, black/white, 
 | target in `summary.xml` (`tokazerk_target_blue_21`) | `#1F4169` |
 | target in `new_summary_window.xml` | red, `tokazerk_health_9` |
 | track | black, alpha 213 |
-| window | `#151515`, alpha 212 |
+| window | `#151515`, alpha 191 |
 
 Checkboxes, maintainer request 2026-12-22, valid for ALL checkbox templates: ticked box flat silver `#CCCDD2` (hover `#DFDFE4`), ticked label silver, label hover gold `#E2B862`. No Eden green on checkboxes any more.
 

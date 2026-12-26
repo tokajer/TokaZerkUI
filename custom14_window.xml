@@ -1873,18 +1873,6 @@
             </TabControl>
             <TabControl>
                 <TabId>1</TabId>
-                <ControlId>1100</ControlId>
-            </TabControl>
-            <TabControl>
-                <TabId>1</TabId>
-                <ControlId>1101</ControlId>
-            </TabControl>
-            <TabControl>
-                <TabId>1</TabId>
-                <ControlId>1102</ControlId>
-            </TabControl>
-            <TabControl>
-                <TabId>1</TabId>
                 <ControlId>1103</ControlId>
             </TabControl>
             <TabControl>
@@ -12248,42 +12236,6 @@
 
 
         <!-- Info -->
-
-
-        <FullResizeImageDef>
-            <ControlId>1100</ControlId>
-            <Position>
-                <X>10</X>
-                <Y>51</Y>
-            </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>712</Width>
-            <Height>369</Height>
-        </FullResizeImageDef>
-
-
-        <FullResizeImageDef>
-            <ControlId>1101</ControlId>
-            <Position>
-                <X>10</X>
-                <Y>51</Y>
-            </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>712</Width>
-            <Height>369</Height>
-        </FullResizeImageDef>
-
-
-        <FullResizeImageDef>
-            <ControlId>1102</ControlId>
-            <Position>
-                <X>10</X>
-                <Y>51</Y>
-            </Position>
-            <TemplateName>tokazerk_window</TemplateName>
-            <Width>712</Width>
-            <Height>369</Height>
-        </FullResizeImageDef>
 
 
         <FullResizeImageDef>

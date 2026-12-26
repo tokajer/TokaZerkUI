@@ -36,9 +36,10 @@ Coloured text:
 
 | Purpose | Colour |
 |---|---|
-| Window background | `#151515`, alpha 212 |
+| Window background | `#151515`, alpha 191 (75 %) |
 | Bar track | `#000000`, alpha 213 |
-| Input fields and lists | `#0A0A0A`, alpha 213 |
+| Input fields and lists | `#0A0A0A`, alpha 64, on top of the window (together about 81 %) |
+| Field behind numbers on group tiles | `#0A0A0A`, alpha 213 |
 | Raised panel | `#1C1C1C`, alpha 235 |
 | Tooltip, menu rows | `#0C0C0C`, alpha 245 |
 | Button / disabled button | `#000000` / `#101010` |
@@ -46,6 +47,8 @@ Coloured text:
 | Tick inside the silver box | `#121212` |
 | Active chat tab | `#151515` with `#38A59D` at alpha 90, teal edge, white text |
 | Circle behind a hovered or selected symbol | `#0A0A0A`, alpha 179, silver edge |
+
+**Window opacity.** The client multiplies our texture with the *Window Alpha* of each window. Eden's `default.ini` starts these windows at 68 in every resolution: community, mount, title, concentration, mini friends, mini pet, group buffs, floating group, new summary, group finder, group results and the character pages (`stats_*`). They draw `tokazerk_window` twice, which gives 76 %, the same as 75 % at alpha 100. A new window that starts at 68 needs the second layer too. The chat (Main 58, Combat 38) has the window frame in `Background` and in the chat field: about 68 % and 49 %. Nobody has to change a setting for this.
 
 The inventory picture cannot be see-through, so it uses solid greys for areas and lines. The housing garden uses one of them for its grid.
 

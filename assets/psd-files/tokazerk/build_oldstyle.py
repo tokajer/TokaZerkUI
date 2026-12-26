@@ -6,8 +6,8 @@ Darum bleiben Groesse, Farbtiefe und Position aller Teile gleich, nur die Bildpu
 """
 import os,struct
 from PIL import Image,ImageDraw,ImageFont
-from build_textures import Atlas,rr,rect,stamp,C,W,FIELD,FLINE
-GOLD=C('E2B862');SILVER=C('CCCDD2');PANEL=C('151515',212);LINE=W+(36,);KEY=(0,255,0)
+from build_textures import Atlas,rr,rect,stamp,C,W,FIELD,FLINE,PANEL
+GOLD=C('E2B862');SILVER=C('CCCDD2');LINE=W+(36,);KEY=(0,255,0)
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
 class Bmp:
     def __init__(s,name):

@@ -65,6 +65,7 @@ These are not colours, but they are part of the look. In the launcher's overlay 
 - The font: `--font-title` and `--font-body` become `'Toka'`. The launcher ships Toka as IBM Plex Sans, the font of the UI. The launcher deletes copies of its shared files (`base.css`, `fonts.css`, the helper scripts) from the overlay folder within a minute. So the font cannot go into `base.css`: every file the script writes ends with a small `:root` block for the font, and the four presets carry it too.
 - `shop.css` holds the `--sh-*` colours that the shop, item and dialog windows paint with: prism, currency, merchant, vault, market, auction, siege, quest dialogs.
 - Some windows paint with fixed colours in their rules instead of variables: the launcher's bright teal (`#4BEACC`, `#5EEAD4`, `#35DCFF` …) for active tabs, toggles and "ready" marks, and bluish slate for surfaces. In the files in `LITERAL_FILES` the script rewrites these values, but never custom properties or `url()`. A teal accent becomes Eden teal `#38A59D`. Dark or pale teal and slate become the neutral grey of the same brightness, so stacked surfaces keep their contrast. Other hues (realms, item quality, compare arrows, warnings) stay as they are. That covers, among others, the shop, market, merchant, quest and currency windows, the Explorer, the maps, the cast bar and the item windows.
+- Shop, item, currency and map windows fix their opacity in the rule (0.76 to 0.92). `fixed_opacity()` gives them the alpha of `bg` (75 %), and the map's side rails the alpha of `well`. The launcher's opacity sliders still work on top. Perf (50 %), notify (85 %) and tooltip (95 %) take their opacity only from their slider.
 - A few modules declare colours on an element instead of the first `:root`: `#tasks` in timed-missions, `#prism`, the Explorer's panels. The customizer does not see them, so `scoped_vars()` rewrites these variables in place, wherever the module declares them (comments are left alone).
 - FCT, Action, Perf and Fight get their colours as `<module>-presets/custom.css`.
 - The compass also gets the rules for the look of the UI compass (see below).
@@ -77,11 +78,11 @@ These are not colours, but they are part of the look. In the launcher's overlay 
 
 | Purpose | Colour |
 |---|---|
-| Panel background | `rgba(21, 21, 21, 0.83)` (`#151515`, like the windows) |
+| Panel background | `rgba(21, 21, 21, 0.75)` (`#151515`, like the windows) |
 | Opaque panel floors | `#151515` |
 | Tooltips and overlays on the map | `rgba(12, 12, 12, 0.96)` (`#0C0C0C`) |
 | Raised panels, cards, tiles | `#1C1C1C` |
-| Inputs, wells, map frame | `#0A0A0A` (`rgba(10, 10, 10, 0.83)` when see-through) |
+| Inputs, wells, map frame | `#0A0A0A` (`rgba(10, 10, 10, 0.25)` on top of a panel) |
 | Frames | silver at 0.35, soft lines at 0.15 |
 | Labels, secondary text | `#CCCDD2` silver |
 | Body text | `#E5E5E5` |
