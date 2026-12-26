@@ -47,6 +47,8 @@ Test real windows: `/mob create DOL.GS.Trainer.AcolyteTrainer 1` or `DOL.GS.Game
 
 **Warmap (2026-12-22)**: realmwar_key restyled, `g_rwsymbol_*` redrawn (atlas `tokazerk_realms`). Maintainer wants the warmaps themselves left as they are. NF and OF variants now live in `Options/RealmWar/`; change them together with the root files.
 
+**Warmap links (2026-12-26)**: alb, hib and mid (root and `Options/RealmWar/NF`, not `OF`) have a round switch beside the realm symbol that shows the keep links. Drawn by `build_warmap_links.py` into `warmap/*/links_*.tga`; keep positions measured in the game, routes gold and red (`#C22F2F`), milegate links dashed silver. The checkbox is as large as the map; invisible buttons leave only the switch clickable, so they must come before the realm symbol, buttons and hotspots in the XML.
+
 **map, command, emoticon, alpha_chooser, summary (2026-12-22)**: done. Map window background stays TRANSPARENT (maps can be enlarged). `generic_menu_transparent` uses tokazerk_buttons; `tokazerk_notches` = 10 % marks on the summary health bar. In narrow windows give a `CenterHorizontally` title the full window width, 112 in 135 sat 11 px left. compass done: round, `tokazerk_compass` (32 frames 64x64), the DAoC logo sits in the middle (silver, red in combat). `Maps_large`/`Maps_small` are in `Options/`.
 
 custom11 (second compass strip) is a FREE placeholder like custom9 since 2026-12-22, maintainer request; `compass2` and compass.bmp removed.

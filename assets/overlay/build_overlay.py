@@ -6,6 +6,9 @@ colours below into the first :root block of each module and saves the result
 in the launcher's overlay folder. Run it again after every launcher update:
 an override that stays behind goes stale, because it replaces the newer file.
 
+It also gives characters whose windows are all at the client's built-in alpha 100
+the values of Eden's default.ini, which our windows are made for.
+
     python3 assets/overlay/build_overlay.py --dry-run        # show what it would do
     python3 assets/overlay/build_overlay.py                  # find the launcher, apply
     python3 assets/overlay/build_overlay.py --asar PATH      # a given resources/app.asar
@@ -565,6 +568,81 @@ def write_options(folder):
             p.write_text(json.dumps(merged, indent=2) + '\n', encoding='utf-8')
             print(f'options set for {mod}:', ', '.join(k for k in wanted if k not in saved))
 
+# Window alpha of the game itself. Our windows are made for the values of Eden's
+# default.ini. Characters the client set up without that file have its built-in 100 in
+# every window and look much darker. Only that untouched pattern is changed: one window at
+# another value means the player has chosen, and the file stays as it is.
+# {window: {field after "=": alpha}}, the same in all resolutions of Eden's default.ini
+WINDOW_ALPHA = {
+    **{w: {3: 68} for w in ('MiniGroup', 'MiniConc', 'MiniFriends', 'MiniPet', 'GroupFinder', 'CharInfo',
+                            'Title', 'Mount', 'Community', 'MenuBar', 'NewGroup', 'NewSummary', 'FloatTarget')},
+    **{w: {2: 68} for w in ('GroupBuffs', 'CasualGroupFinder', 'MapWindow')},
+    'Stats': {4: 68, 5: 80, 6: 68, 7: 68, 8: 68, 9: 68, 18: 68},
+    'TimeDisplay': {3: 38},
+}
+CHAT_ALPHA = {'Main': 58, 'Combat': 38}
+CHAT_FIELD = 5  # ChatWindowN=name,x,y,width,height,alpha,font alpha,...
+
+def eden_alpha(data):
+    """The character file with Eden's window alphas, or None when it needs no change."""
+    lines = data.decode('latin-1').split('\n')
+    section, found = '', {}
+    for i, line in enumerate(lines):
+        text = line.strip()
+        if text.startswith('['): section = text
+        elif '=' in text:
+            key, value = text.split('=', 1)
+            if section == '[Panels]' and key in WINDOW_ALPHA: found[key] = (i, value.split(','))
+            elif re.fullmatch(r'ChatWindow\d+', key): found[key] = (i, value.split(','))
+    panels = [k for k in found if k in WINDOW_ALPHA and k != 'TimeDisplay']
+    if len(panels) < 10: return None
+    for k in panels:
+        f = found[k][1]
+        if any(n >= len(f) or f[n] != '100' for n in WINDOW_ALPHA[k]): return None
+    for k, (i, f) in found.items():
+        want = WINDOW_ALPHA.get(k) or ({CHAT_FIELD: CHAT_ALPHA[f[0]]} if f[0] in CHAT_ALPHA else {})
+        for n, a in want.items():
+            if n < len(f) and f[n] == '100': f[n] = str(a)
+        end = '\r' if lines[i].endswith('\r') else ''
+        lines[i] = f'{k}={",".join(f)}{end}'
+    out = '\n'.join(lines).encode('latin-1')
+    return out if out != data else None
+
+def character_dirs():
+    """Folders with Eden's character files: %APPDATA%, or the Wine prefix this repo lies in."""
+    sub = 'Electronic Arts/Dark Age of Camelot/eden'
+    if os.name == 'nt': dirs = [pathlib.Path(os.environ['APPDATA']) / sub]
+    else:
+        drive = next((d for d in pathlib.Path(__file__).resolve().parents if d.name == 'drive_c'), None)
+        dirs = sorted(drive.glob(f'users/*/AppData/Roaming/{sub}')) if drive else []
+    return [d for d in dirs if d.is_dir()]
+
+def game_running():
+    cmd = ['tasklist'] if os.name == 'nt' else ['ps', '-eo', 'comm']  # names only: arguments also match editors
+    try: out = subprocess.run(cmd, capture_output=True, text=True, errors='replace').stdout
+    except OSError: return False
+    return 'game.dll' in out.lower()
+
+def write_window_alpha(dirs, dry_run):
+    if not dirs:
+        print('! no character files found: window alphas not checked (use --characters PATH)'); return
+    for d in dirs:
+        todo = {}
+        for p in sorted(d.glob('*.ini')):
+            if not p.name.startswith('BACKUP_') and (new := eden_alpha(p.read_bytes())): todo[p] = new
+        if not todo: print('window alphas: nothing to change'); continue
+        if dry_run:
+            print(f'would set Eden\'s window alphas for {len(todo)} characters:', ', '.join(p.stem for p in todo))
+            continue
+        if game_running():
+            print(f'! the game is running and would write its values back: {len(todo)} characters still have '
+                  'window alpha 100. Close the game and run this again.'); return
+        backup = d.with_name(f'{d.name}-backup-{time.strftime("%Y-%m-%d-%H%M%S")}')
+        backup.mkdir()
+        for p, new in todo.items():
+            shutil.copy2(p, backup / p.name); p.write_bytes(new)
+        print(f'window alphas: Eden\'s defaults set for {len(todo)} characters, backup: {backup}')
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--appimage', help='the Eden launcher AppImage (found on its own when left out)')
@@ -580,7 +658,10 @@ def main():
     ap.add_argument('--profile', default='default',
                     help='launcher profile that gets the options, or whose options go into the share codes '
                     '(default: default)')
+    ap.add_argument('--characters', metavar='DIR', help="folder with the game's character files (*.ini)")
+    ap.add_argument('--no-characters', action='store_true', help='leave the character files alone')
     o = ap.parse_args()
+    chars = [] if o.no_characters else [pathlib.Path(o.characters)] if o.characters else character_dirs()
 
     if o.write_palette:
         pathlib.Path(o.write_palette).write_text(json.dumps(
@@ -653,6 +734,7 @@ def main():
         print('would write:', ', '.join(sorted(files)))
         print('would write presets:', ', '.join(f'{m}-presets/custom.css' for m in PRESETS))
         print('would remove (stale copies):', ', '.join(sorted(stale)) or '-')
+        if not o.no_characters: write_window_alpha(chars, True)
         return
     backup = out.with_name(f'overlay-backup-{time.strftime("%Y-%m-%d-%H%M%S")}')
     n = 1
@@ -669,6 +751,7 @@ def main():
     write_options(out / 'profiles' / o.profile.replace(':', '%3A'))
     print(f'backup: {backup}')
     print(f'wrote {len(files)} modules and {len(PRESETS)} presets, removed stale: {", ".join(stale) or "-"}')
+    if not o.no_characters: write_window_alpha(chars, False)
     print('Shown at the next game start. Leave Design on "Eden - Dark", that is the default.')
 
 if __name__ == '__main__':

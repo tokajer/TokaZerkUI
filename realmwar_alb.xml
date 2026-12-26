@@ -11,6 +11,12 @@
     </Texture>
 
 
+    <Texture>
+        <Name>warmap_links_alb</Name>
+        <File>custom/warmap/alb/links_alb.tga</File>
+    </Texture>
+
+
     <ImageAreaTemplate>
         <Name>warmap_pennine</Name>
         <TextureName>warmap_alb</TextureName>
@@ -65,6 +71,41 @@
             <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
+
+
+    <CheckBoxTemplate>
+        <Name>warmap_links_alb</Name>
+        <Size>
+            <X>256</X>
+            <Y>384</Y>
+        </Size>
+        <Font>
+            <Name>TokaSmall</Name>
+        </Font>
+        <Texture>
+            <TextureName>warmap_links_alb</TextureName>
+            <Normal>
+                <X>0</X>
+                <Y>0</Y>
+            </Normal>
+            <Pressed>
+                <X>256</X>
+                <Y>0</Y>
+            </Pressed>
+            <NormalHighlit>
+                <X>0</X>
+                <Y>0</Y>
+            </NormalHighlit>
+            <PressedHighlit>
+                <X>256</X>
+                <Y>0</Y>
+            </PressedHighlit>
+            <Disabled>
+                <X>0</X>
+                <Y>0</Y>
+            </Disabled>
+        </Texture>
+    </CheckBoxTemplate>
 
 
     <WindowTemplate>
@@ -146,6 +187,66 @@
             </Alignment>
             <TemplateName>warmap_snowdonia</TemplateName>
         </ImageAreaDef>
+
+
+        <!--Keep links: the checkbox is as large as the map, the invisible buttons leave only the round switch clickable-->
+
+
+        <CheckBoxDef>
+            <Position>
+                <X>38</X>
+                <Y>0</Y>
+            </Position>
+            <TemplateName>warmap_links_alb</TemplateName>
+        </CheckBoxDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>38</X>
+                <Y>0</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>256</Width>
+            <Height>46</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>38</X>
+                <Y>46</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>227</Width>
+            <Height>22</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>287</X>
+                <Y>46</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>7</Width>
+            <Height>22</Height>
+        </InvisibleButtonDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>38</X>
+                <Y>68</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent></OnClickEvent>
+            <Width>256</Width>
+            <Height>316</Height>
+        </InvisibleButtonDef>
 
 
         <ButtonDef>

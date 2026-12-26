@@ -48,7 +48,7 @@ Coloured text:
 | Active chat tab | `#151515` with `#38A59D` at alpha 90, teal edge, white text |
 | Circle behind a hovered or selected symbol | `#0A0A0A`, alpha 179, silver edge |
 
-**Window opacity.** The client multiplies our texture with the *Window Alpha* of each window. Eden's `default.ini` starts these windows at 68 in every resolution: community, mount, title, concentration, mini friends, mini pet, group buffs, floating group, new summary, group finder, group results and the character pages (`stats_*`). They draw `tokazerk_window` twice, which gives 76 %, the same as 75 % at alpha 100. A new window that starts at 68 needs the second layer too. The chat (Main 58, Combat 38) has the window frame in `Background` and in the chat field: about 68 % and 49 %. Nobody has to change a setting for this.
+**Window opacity.** The client multiplies our texture with the *Window Alpha* of each window. Eden's `default.ini` starts these windows at 68 in every resolution: community, mount, title, concentration, mini friends, mini pet, group buffs, floating group, new summary, group finder, group results and the character pages (`stats_*`). They draw `tokazerk_window` twice, which gives 76 %, the same as 75 % at alpha 100. A new window that starts at 68 needs the second layer too. The chat (Main 58, Combat 38) has the window frame in `Background` and in the chat field: about 68 % and 49 %. Characters the client set up without these values have 100 everywhere: the double windows are then about 94 %, readable but darker. The UI files cannot detect that; `build_overlay.py` corrects it (see [OVERLAY.md](OVERLAY.md)).
 
 The inventory picture cannot be see-through, so it uses solid greys for areas and lines. The housing garden uses one of them for its grid.
 

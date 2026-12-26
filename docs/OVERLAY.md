@@ -24,8 +24,12 @@ python3 -B assets/overlay/build_overlay.py             # do it
 | `--dry-run` | Only report, write nothing. |
 | `--share DIR` | Write share codes and the compass folder to `DIR` instead of the overlay folder (see [Sharing](#sharing)). |
 | `--profile NAME` | Launcher profile whose options (compass style, sizes …) go into the share codes. Default: `default`. A character profile is `char:Name`. |
+| `--characters DIR` | Folder with the game's character files, when the script does not find it. |
+| `--no-characters` | Leave the character files alone. |
 
 Before it writes, the script copies the folder to `overlay-backup-<date>` next to it. To undo, copy that folder back.
+
+**Window alpha of the game.** Our windows are made for the values of Eden's `default.ini` (68 for most windows, chat Main 58 and Combat 38, clock 38). Characters the client set up without them have its built-in 100 everywhere and look darker (about 94 % instead of 76 %). The script sets Eden's values for these characters. It only touches files in which all these windows are still at 100, so own settings stay. Close the game first, it writes its values back when a character logs out. The old files go to `eden-backup-<date>` next to the folder `eden`.
 
 ### Palette file
 
