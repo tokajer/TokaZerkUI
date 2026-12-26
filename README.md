@@ -128,6 +128,7 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | Folder | Changes |
 |---|---|
 | `Options/HUD` | New Summary window |
+| `Options/Summary/Compact` | Compact Summary window: target on top, health below it, endurance and power side by side. `square` has the same window with square ends |
 | `Options/floatTargetWindow` | Floating target (the default version) |
 | `Options/TargetWindow` | Target health, in blue (default) or purple |
 | `Options/FloatingBars/square` | Floating health, endurance, power, target and experience bars and both Summary windows with square ends instead of round ones |

@@ -5,7 +5,8 @@ Usage: python3 assets/psd-files/tokazerk/build_round_bars.py
 The client always draws the end caps of a normal bar, even at 0 %. These bars are
 finished pictures instead, one per level, so level 0 is really empty.
 The windows are made from the ones in Options/FloatingBars/square: change those and run
-this again. It writes the main folder and both variants in Options/TargetWindow.
+this again. It writes the main folder, both variants in Options/TargetWindow and
+Options/Summary/Compact, whose source is its own square folder.
 """
 import os,re,struct
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
@@ -24,6 +25,7 @@ BARS={
  'health_9':(128,125,9,RED,DARK,True),'endurance_9':(128,125,9,C('1C7507'),DARK,True),'power_9':(128,125,9,YELLOW,DARK,True),
  'tile_health':(128,100,21,RED,DARK,True),'tile_endurance':(128,100,9,C('1C7507'),DARK,True),'tile_power':(128,100,9,YELLOW,DARK,True),
  'group_health':(256,235,17,RED,DARK,True),'pet_health':(256,200,21,RED,DARK,True),
+ 'health_13':(256,200,13,RED,DARK,True),'endurance_half':(128,99,9,GREEN,DARK,True),'power_half':(128,99,9,YELLOW,DARK,True),
  'tab_health':(128,98,13,RED,DARK,True),'tab_endurance':(32,30,13,C('1C7507'),DARK,True),'tab_power':(64,46,13,YELLOW,DARK,True)}
 # window written: {template in the square window: round template}
 T='tokazerk_target_blue_light_21'
@@ -32,6 +34,7 @@ WINDOWS={
  'custom5_window':{'tokazerk_health_21':'health'},'custom16_window':{'tokazerk_target_19':'endurance'},'custom17_window':{'tokazerk_power_19':'power'},
  'float_level_exp_window':{'tokazerk_xp_level_13':'xp_level'},'float_realm_exp_window':{'tokazerk_xp_realm_13':'xp_realm'},'float_champ_exp_window':{'tokazerk_xp_champion_13':'xp_champion'},
  'summary':{T:'target','tokazerk_health_23':'health_23','tokazerk_target_11':'endurance_11','tokazerk_power_11':'power_11'},
+ 'Options/Summary/Compact/summary':{T:'target','tokazerk_health_13':'health_13','tokazerk_endurance_9':'endurance_half','tokazerk_power_9':'power_half'},
  'new_summary_window':{'tokazerk_health_9':'health_9','tokazerk_endurance_9':'endurance_9','tokazerk_power_9':'power_9'},
  'custom7_window':{'tokazerk_health_21':'tile_health','tokazerk_endurance_9':'tile_endurance','tokazerk_power_9':'tile_power'},
  'new_group_window':{'tokazerk_health_17':'group_health'},'minipet_window':{'tokazerk_health_21':'pet_health'},
@@ -82,4 +85,7 @@ for win,names in WINDOWS.items():
         b=m[1];old=re.search('<TemplateName>(.*?)<',b)[1]
         if old not in names:return m[0]
         return '<StatusIconDef>'+re.sub(r'[ \t]*<Width>\d+</Width>\r?\n','',b.replace(f'>{old}<',f'>tokazerk_round_{names[old]}<'))+'</StatusIconDef>'
-    wr(win+'.xml',re.sub(r'<StatusBarDef>(.*?)</StatusBarDef>',swap,rd(SRC+os.path.basename(win)+'.xml'),flags=re.S))
+    # a square folder beside the window is its own source, otherwise Options/FloatingBars/square
+    own=os.path.join(os.path.dirname(win),'square',os.path.basename(win)+'.xml')
+    src=own if os.path.dirname(win) and os.path.exists(own) else SRC+os.path.basename(win)+'.xml'
+    wr(win+'.xml',re.sub(r'<StatusBarDef>(.*?)</StatusBarDef>',swap,rd(src),flags=re.S))

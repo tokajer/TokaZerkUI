@@ -5890,4 +5890,64 @@
     </ImageAreaTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_round_health_13</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_health_13.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_health_13</Name>
+        <TextureName>tokazerk_round_health_13</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_endurance_half</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_endurance_half.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_endurance_half</Name>
+        <TextureName>tokazerk_round_endurance_half</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>99</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_power_half</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_power_half.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_power_half</Name>
+        <TextureName>tokazerk_round_power_half</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>99</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>
