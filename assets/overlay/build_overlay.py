@@ -15,7 +15,8 @@ the values of Eden's default.ini, which our windows are made for.
     python3 assets/overlay/build_overlay.py --write-palette my.json
     python3 assets/overlay/build_overlay.py --palette my.json
 
-Only the Python standard library is needed.
+Only the Python standard library is needed. On Windows without Python use
+TokaZerkOverlay.exe from the release: the same script, started with a double click.
 
 Explained in docs/OVERLAY.md, colours from docs/COLOURS.md.
 """
@@ -298,7 +299,10 @@ COMPASS_LOGO = """.cm-root.design-dark.style-round .cm-dial::after {
 }
 .cm-root.design-dark.style-round:not(.no-deg) .cm-dial::after { visibility: hidden; }
 """
-DEFAULT_LOGO = REPO / 'assets/psd-files/tokazerk/daoc_logo.png'
+# The Windows exe (see .github/workflows/release.yml) carries the logo inside itself.
+FROZEN = getattr(sys, 'frozen', False)
+DEFAULT_LOGO = (pathlib.Path(sys._MEIPASS) / 'daoc_logo.png' if FROZEN
+                else REPO / 'assets/psd-files/tokazerk/daoc_logo.png')
 
 def extra_rules(name, P, logo):
     """Rules appended after a module, or ''. logo: path of a PNG or None."""
@@ -773,4 +777,12 @@ def main():
     print('Shown at the next game start. Leave Design on "Eden - Dark", that is the default.')
 
 if __name__ == '__main__':
-    main()
+    if not FROZEN: main()
+    else:
+        # Started with a double click: keep the window open until the result is read.
+        try: main()
+        except SystemExit as e:
+            if e.code not in (None, 0): print(e.code if isinstance(e.code, str) else f'error {e.code}')
+        except Exception as e: print(f'error: {e}')
+        try: input('\nPress Enter to close.')
+        except EOFError: pass  # no console input, e.g. in the release build

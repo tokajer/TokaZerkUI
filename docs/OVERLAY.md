@@ -13,6 +13,8 @@ python3 -B assets/overlay/build_overlay.py --dry-run   # show what it would do
 python3 -B assets/overlay/build_overlay.py             # do it
 ```
 
+On Windows, with Python from python.org, use `py` instead of `python3` (`py -B assets\overlay\build_overlay.py`). Without Python, use `TokaZerkOverlay.exe` from the release: the same script, built by [release.yml](../.github/workflows/release.yml) with PyInstaller on Windows, with the DAoC logo inside. A double click runs it without options and keeps the window open until Enter. Options work as with the script (`TokaZerkOverlay.exe --dry-run`).
+
 | Option | Meaning |
 |---|---|
 | none | Finds the launcher on its own. Linux: the AppImage named in an `eden*launcher*.desktop` entry, else the newest `eden*launcher*.appimage` in `~/AppImages`, `~/Applications`, `~/.local/bin`, `~/Downloads` or `/opt`. Windows: `resources\app.asar` under `%LOCALAPPDATA%\Programs`, `Program Files` or `Program Files (x86)`. It prints which launcher it uses. |

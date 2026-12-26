@@ -11,8 +11,43 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  overlay-exe:
+    name: Build TokaZerkOverlay.exe
+    runs-on: windows-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Build exe
+        shell: bash
+        run: |
+          pip install pyinstaller
+          pyinstaller --onefile --console --name TokaZerkOverlay \
+            --add-data "assets/psd-files/tokazerk/daoc_logo.png;." \
+            assets/overlay/build_overlay.py
+
+      - name: Check exe
+        shell: bash
+        run: |
+          ./dist/TokaZerkOverlay.exe --help < /dev/null | grep -q -- '--dry-run' || { echo "exe does not start"; exit 1; }
+          ./dist/TokaZerkOverlay.exe --write-palette palette-check.json < /dev/null
+          python -c "import json,sys; sys.exit(json.load(open('palette-check.json')) != json.load(open('assets/overlay/palette.json')))" \
+            || { echo "exe palette differs from assets/overlay/palette.json"; exit 1; }
+
+      - name: Upload exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: overlay-exe
+          path: dist/TokaZerkOverlay.exe
+
   release:
     name: Build & Publish Release
+    needs: overlay-exe
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -75,6 +110,11 @@ jobs:
             unzip -Z1 "$MAPS" | grep -qx 'custom/maps/areas.dat' || { echo "$MAPS missing custom/maps/areas.dat"; exit 1; }
           done
 
+      - name: Get TokaZerkOverlay.exe
+        uses: actions/download-artifact@v4
+        with:
+          name: overlay-exe
+
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
@@ -87,3 +127,4 @@ jobs:
             ${{ env.NOMAPS_NAME }}
             TokaZerkMaps-large-${{ github.ref_name }}.zip
             TokaZerkMaps-small-${{ github.ref_name }}.zip
+            TokaZerkOverlay.exe

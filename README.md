@@ -143,16 +143,48 @@ Three custom windows are empty and labelled **FREE** in Interface Elements. [CUS
 
 ### Eden Launcher Overlays and Window Alpha
 
-The script [build_overlay.py](assets/overlay/build_overlay.py) gives the overlays of the Eden launcher (FCT, cast bar, compass, buffs, maps, shop and more) the colours and the font of this UI. It needs Python 3 and nothing else. **Close the game first**, then run in the `custom` folder:
+The Eden launcher draws its own overlays over the game (FCT, cast bar, compass, buffs, maps, shop and more). They can get the colours of this UI. The game windows are also made for the window alpha of Eden's `default.ini`. Characters that never got those values look darker. Both can be done by hand or with a script.
+
+#### By hand
+
+**Overlays**
+
+1. In the launcher's overlay settings, set **Design** to **Eden - Dark** for every overlay that offers it. That is the default.
+2. Open [share-codes.txt](assets/overlay/eden-share/share-codes.txt). It has one code per overlay. For each one: **Customize Overlays** → pick the overlay → **Tools** → **Import settings** → paste the code → **Save Changes**.
+3. Compass: **Style** "Round dial", **Cardinal size** and **In-between size** 155 %. Group Pets: **Dense** on, **Tint** 100 %.
+
+The codes only carry the colours of the customizer. The compass ring and logo, the font, the shop and item windows and the fixed colours inside some windows only come with the script.
+
+**Window alpha**
+
+Right-click a window in the game, choose **Window Alpha** and set the value:
+
+| Window | Alpha |
+|---|---|
+| Most windows (group, pet, friends, character, map, menu bar, summary, target …) | 68 |
+| Chat tab Main | 58 |
+| Chat tab Combat and the clock | 38 |
+
+A chat window shows the alpha of the tab that is open. So click each tab (Group, Guild …) and give it the value of the Main or Combat tab in the same window. Otherwise the chat turns dark when you click it.
+
+#### Automatic: the script
+
+The script [build_overlay.py](assets/overlay/build_overlay.py) does all of the above. It needs Python 3 and nothing else, on Windows there is also an exe. **Close the game first**, then run in the `custom` folder:
 
 ```
 python3 -B assets/overlay/build_overlay.py --dry-run   # show what it would do
 python3 -B assets/overlay/build_overlay.py             # do it
 ```
 
+**Windows without Python:** download `TokaZerkOverlay.exe` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest), close the game and double-click it. It is the same script and needs nothing else. Windows may warn about an unknown app: **More info** → **Run anyway**. To see first what it would do, run `TokaZerkOverlay.exe --dry-run` in a command prompt. The options in [OVERLAY.md](docs/OVERLAY.md) work the same way.
+
+With Python from python.org, the command on Windows is `py` instead of `python3`: `py -B assets\overlay\build_overlay.py`.
+
 Run it again after every launcher update. The overlays change at the next game start.
 
-The script also sets the window alpha of your characters to the values of Eden's `default.ini`, which this UI is made for. Chat Main gets 58 and Combat 38, so the chat no longer turns dark when you click the Group or Guild tab. It only changes characters whose windows are still at the game's built-in 100, so your own settings stay. On Linux it finds the character files in the Wine or Proton prefix of the launcher. If it does not, give the folder with `--characters DIR`. If the game is running, the script does not touch the character files, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
+It finds the launcher, the overlay folder and the character files on its own: on Windows in `%LOCALAPPDATA%`, `%APPDATA%` and `Program Files`, on Linux the AppImage and the Wine or Proton prefix of the launcher. If it does not find them, give them with `--asar PATH`, `--overlay PATH` or `--characters DIR`.
+
+It only changes the window alpha of characters whose windows are still at the game's built-in 100, so your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
 
 Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 
