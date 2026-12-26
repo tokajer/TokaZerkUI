@@ -8,7 +8,7 @@
     <WindowTemplate>
         <Name>menu_bar_window</Name>
         <WindowId>menu_bar</WindowId>
-        <CloseButton>true</CloseButton>
+        <CloseButton>false</CloseButton>
         <MoveButton>true</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
         <BottomRightResizeButton>false</BottomRightResizeButton>
