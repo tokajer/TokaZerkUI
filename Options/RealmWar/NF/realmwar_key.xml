@@ -1001,10 +1001,10 @@
 
         <ImageAreaDef>
             <Position>
-                <X>13</X>
-                <Y>257</Y>
+                <X>10</X>
+                <Y>254</Y>
             </Position>
-            <TemplateName>player_location</TemplateName>
+            <TemplateName>player_location2</TemplateName>
         </ImageAreaDef>
 
 

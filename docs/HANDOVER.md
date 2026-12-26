@@ -64,6 +64,7 @@ Fixed requests:
   - `build_oldstyle.py` draws the images in `oldstyle/`.
   - `build_map_icons.py` draws the 3D warmap symbols (default for New Frontiers, `OF_3D` for Old Frontiers). The folders in `Options/RealmWarSymbols` hold only a `realmwar_key.xml` that loads another image. When `realmwar_key.xml` changes in `Options/RealmWar`, change it there too.
   - `build_warmap_links.py` draws the keep links of the New Frontiers warmaps.
+  - `build_map_pointer.py` draws the player pointer of the map and the warmaps (template `player_location2`) and the variants in `Options/MapPointer`.
   - `check_ui.py` finds missing files, textures and templates, and duplicate names.
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.

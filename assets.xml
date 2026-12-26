@@ -254,6 +254,12 @@
     </Texture>
 
 
+    <Texture>
+        <Name>tokazerk_map_pointer</Name>
+        <File>custom/assets/tokazerk/tokazerk_map_pointer.tga</File>
+    </Texture>
+
+
 
 
 </Root_Element>

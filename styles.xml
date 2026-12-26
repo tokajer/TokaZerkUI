@@ -2574,14 +2574,14 @@
 
     <ImageAreaTemplate>
         <Name>player_location2</Name>
-        <TextureName>map_icons_custom</TextureName>
+        <TextureName>tokazerk_map_pointer</TextureName>
         <Size>
-            <X>13</X>
-            <Y>13</Y>
+            <X>19</X>
+            <Y>19</Y>
         </Size>
         <TopLeft>
-            <X>98</X>
-            <Y>81</Y>
+            <X>0</X>
+            <Y>0</Y>
         </TopLeft>
     </ImageAreaTemplate>
 
