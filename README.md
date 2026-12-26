@@ -22,6 +22,7 @@
   - [Changing the Map Style](#changing-the-map-style)
   - [Other Variants](#other-variants)
   - [Free Window Slots](#free-window-slots)
+  - [Eden Launcher Overlays and Window Alpha](#eden-launcher-overlays-and-window-alpha)
 - [Contributing](#contributing)
 - [License](#license)
 - [Contact](#contact)
@@ -138,6 +139,21 @@ The `Options` folder has other versions of some windows. To use one, close the g
 ### Free Window Slots
 
 Three custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
+
+### Eden Launcher Overlays and Window Alpha
+
+The script [build_overlay.py](assets/overlay/build_overlay.py) gives the overlays of the Eden launcher (FCT, cast bar, compass, buffs, maps, shop and more) the colours and the font of this UI. It needs Python 3 and nothing else. **Close the game first**, then run in the `custom` folder:
+
+```
+python3 -B assets/overlay/build_overlay.py --dry-run   # show what it would do
+python3 -B assets/overlay/build_overlay.py             # do it
+```
+
+Run it again after every launcher update. The overlays change at the next game start.
+
+The script also sets the window alpha of your characters to the values of Eden's `default.ini`, which this UI is made for. Chat Main gets 58 and Combat 38, so the chat no longer turns dark when you click the Group or Guild tab. It only changes characters whose windows are still at the game's built-in 100, so your own settings stay. On Linux it finds the character files in the Wine or Proton prefix of the launcher. If it does not, give the folder with `--characters DIR`. If the game is running, the script does not touch the character files, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
+
+Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 
 ---
 
