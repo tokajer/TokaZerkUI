@@ -548,6 +548,23 @@ Colours: disc #0A0A0A, rim, letters and logo #CCCDD2, ring #E2B862 on
 options) is in share-codes.txt.
 """
 
+# Launcher options that belong to the look. Stored per profile; a value the player has
+# already set is kept.
+OPTIONS = {
+    'compass': {'style': 'Round dial', 'cardSize': 155, 'interSize': 155},
+    'group-pets': {'dense': True, 'tint': 100, 'lowAnim': 'Glow pulse'},
+}
+
+def write_options(folder):
+    for mod, wanted in OPTIONS.items():
+        p = folder / f'{mod}.vars-values.json'
+        saved = json.loads(p.read_text(encoding='utf-8')) if p.is_file() else {}
+        merged = {**wanted, **saved}
+        if merged != saved:
+            folder.mkdir(parents=True, exist_ok=True)
+            p.write_text(json.dumps(merged, indent=2) + '\n', encoding='utf-8')
+            print(f'options set for {mod}:', ', '.join(k for k in wanted if k not in saved))
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--appimage', help='the Eden launcher AppImage (found on its own when left out)')
@@ -561,7 +578,8 @@ def main():
     ap.add_argument('--share', metavar='DIR', help='write share codes and the compass folder to DIR, '
                     'leave the overlay folder alone')
     ap.add_argument('--profile', default='default',
-                    help='launcher profile whose options go into the share codes (default: default)')
+                    help='launcher profile that gets the options, or whose options go into the share codes '
+                    '(default: default)')
     o = ap.parse_args()
 
     if o.write_palette:
@@ -574,6 +592,11 @@ def main():
     for mod in PRESETS:
         PRESETS[mod] = {'--font-title': P['font'], '--font-body': P['font'], **PRESETS[mod]}
     for mod, values in extra_presets.items(): PRESETS[mod] = {**PRESETS.get(mod, {}), **values}
+    # The same values in the module itself: that is what the launcher shows as long as
+    # nobody has picked the preset "custom" (FCT, Action, Perf, Fight).
+    for mod, values in PRESETS.items():
+        THEME[f'{mod}.css'] = {**{k: v for k, v in values.items() if k not in ('--font-title', '--font-body')},
+                               **THEME.get(f'{mod}.css', {})}
 
     logo = None
     if not o.no_logo:
@@ -643,9 +666,10 @@ def main():
     for mod, values in PRESETS.items():
         d = out / f'{mod}-presets'; d.mkdir(exist_ok=True)
         (d / 'custom.css').write_text(preset_css(values), encoding='utf-8')
+    write_options(out / 'profiles' / o.profile.replace(':', '%3A'))
     print(f'backup: {backup}')
     print(f'wrote {len(files)} modules and {len(PRESETS)} presets, removed stale: {", ".join(stale) or "-"}')
-    print('Set the presets of FCT, Action, Perf and Fight to "custom" and Design to "Eden - Dark".')
+    print('Shown at the next game start. Leave Design on "Eden - Dark", that is the default.')
 
 if __name__ == '__main__':
     main()

@@ -50,7 +50,7 @@ Without `--palette` the script uses the same values as `palette.json`. If you ch
 These are not colours, but they are part of the look. In the launcher's overlay settings:
 
 1. Set **Design** to **Eden - Dark** for every module that offers it. That is the default.
-2. Set the preset of **FCT, Action, Perf and Fight** to **custom**.
+2. Preset of **FCT, Action, Perf and Fight**: leave it at the default, or pick **custom**. Both show our colours.
 3. Compass: **Style** "Round dial", **Cardinal size** and **In-between size** 155 %. Ring and logo only exist in "Round dial".
 4. Group Pets: **Dense** on, **Tint** 100 %. The tint then fills the whole row in health red, like the mini group of the UI.
 
@@ -67,7 +67,8 @@ These are not colours, but they are part of the look. In the launcher's overlay 
 - Some windows paint with fixed colours in their rules instead of variables: the launcher's bright teal (`#4BEACC`, `#5EEAD4`, `#35DCFF` …) for active tabs, toggles and "ready" marks, and bluish slate for surfaces. In the files in `LITERAL_FILES` the script rewrites these values, but never custom properties or `url()`. A teal accent becomes Eden teal `#38A59D`. Dark or pale teal and slate become the neutral grey of the same brightness, so stacked surfaces keep their contrast. Other hues (realms, item quality, compare arrows, warnings) stay as they are. That covers, among others, the shop, market, merchant, quest and currency windows, the Explorer, the maps, the cast bar and the item windows.
 - Shop, item, currency and map windows fix their opacity in the rule (0.76 to 0.92). `fixed_opacity()` gives them the alpha of `bg` (75 %), and the map's side rails the alpha of `well`. The launcher's opacity sliders still work on top. Perf (50 %), notify (85 %) and tooltip (95 %) take their opacity only from their slider.
 - A few modules declare colours on an element instead of the first `:root`: `#tasks` in timed-missions, `#prism`, the Explorer's panels. The customizer does not see them, so `scoped_vars()` rewrites these variables in place, wherever the module declares them (comments are left alone).
-- FCT, Action, Perf and Fight get their colours as `<module>-presets/custom.css`.
+- FCT, Action, Perf and Fight get their colours in `<module>.css`, which the launcher shows by default, and as `<module>-presets/custom.css` for players who picked the preset "custom".
+- The options of the compass (Round dial, 155 %) and of Group Pets (dense, tint 100 %, glow pulse) go into `profiles/<profile>/<module>.vars-values.json`. Options the player has already set are kept (`write_options()`).
 - The compass also gets the rules for the look of the UI compass (see below).
 - Copies of launcher files that the script does not write (old `.css`, `.vars.json`, `.geometry.json`, `crafting.wasm` …) are removed. They only hide the newer files of the launcher. That was why the compass broke in December 2026.
 - If a module no longer has a variable, the script prints `no longer declares …`. Then look up the new name in that module and change it in `make_theme()` or in `overrides`.
