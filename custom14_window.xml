@@ -1872,6 +1872,14 @@
                 <ControlId>8157</ControlId>
             </TabControl>
             <TabControl>
+                <TabId>99</TabId>
+                <ControlId>1101</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>99</TabId>
+                <ControlId>1102</ControlId>
+            </TabControl>
+            <TabControl>
                 <TabId>1</TabId>
                 <ControlId>1103</ControlId>
             </TabControl>
@@ -12236,6 +12244,32 @@
 
 
         <!-- Info -->
+
+
+        <!-- The client shows every page until a tab is clicked. These two cover the
+             others until then; tab 99 does not exist, so the first click hides them. -->
+        <FullResizeImageDef>
+            <ControlId>1101</ControlId>
+            <Position>
+                <X>10</X>
+                <Y>51</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>712</Width>
+            <Height>369</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>1102</ControlId>
+            <Position>
+                <X>10</X>
+                <Y>51</Y>
+            </Position>
+            <TemplateName>tool_tip_background</TemplateName>
+            <Width>712</Width>
+            <Height>369</Height>
+        </FullResizeImageDef>
 
 
         <FullResizeImageDef>
