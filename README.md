@@ -23,6 +23,7 @@
   - [Other Variants](#other-variants)
   - [Free Window Slots](#free-window-slots)
   - [Eden Launcher Overlays and Window Alpha](#eden-launcher-overlays-and-window-alpha)
+  - [TokaZerk Maps in the Eden Launcher (Linux)](#tokazerk-maps-in-the-eden-launcher-linux)
 - [Contributing](#contributing)
 - [License](#license)
 - [Contact](#contact)
@@ -161,7 +162,8 @@ Right-click a window in the game, choose **Window Alpha** and set the value:
 
 | Window | Alpha |
 |---|---|
-| Most windows (group, pet, friends, character, map, menu bar, summary, target …) | 68 |
+| Most windows (group, pet, friends, character, map, menu bar …) | 68 |
+| Summary and target | 100 |
 | Chat tab Main | 58 |
 | Chat tab Combat and the clock | 38 |
 
@@ -187,6 +189,23 @@ It finds the launcher, the overlay folder and the character files on its own: on
 It only changes the window alpha of characters whose windows are still at the game's built-in 100, so your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
 
 Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
+
+### TokaZerk Maps in the Eden Launcher (Linux)
+
+[eden_launcher_tokazerk.appimage](assets/launcher-maps/eden_launcher_tokazerk.appimage) starts the Eden launcher with the [TokaZerk maps](https://github.com/ZZerker/daoc-ui-maps) in the launcher and its overlay. It contains only a start script. The Eden launcher itself is not included and not changed.
+
+- It needs `python3` (3.11 or newer) and `bwrap` (bubblewrap), and the Eden launcher at `~/AppImages/eden_launcher.appimage`. If yours is somewhere else, set `EDEN_APPIMAGE` to its path.
+- Download the file, make it executable and start it instead of the Eden launcher. The first start downloads about 135 MB of maps.
+- The launcher replaces some in-game maps in `custom/maps` with its own at every start. The script puts them back from `Options/Maps_large` or `Options/Maps_small`, whichever you use.
+- **Gear Lever:** add the file from your download folder, not from `~/AppImages`, or you get a second copy.
+- To see the original maps in the launcher, start the Eden launcher directly.
+
+After a change to the script [eden-launcher-tokazerk](assets/launcher-maps/eden-launcher-tokazerk), build the AppImage again (needs `mksquashfs` and `desktop-file-validate`):
+
+```
+cd assets/launcher-maps
+./build.sh icon.png ~/AppImages/eden_launcher.appimage eden_launcher_tokazerk.appimage
+```
 
 ---
 

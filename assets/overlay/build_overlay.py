@@ -576,9 +576,10 @@ def write_options(folder):
 # default.ini. Characters the client set up without that file have its built-in 100 in
 # every window and look much darker. Only that untouched pattern is changed: one window at
 # another value means the player has chosen, and the file stays as it is.
+# The summary (CharInfo) and target (Custom2) windows stay at 100 on purpose: solid bars.
 # {window: {field after "=": alpha}}, the same in all resolutions of Eden's default.ini
 WINDOW_ALPHA = {
-    **{w: {3: 68} for w in ('MiniGroup', 'MiniConc', 'MiniFriends', 'MiniPet', 'GroupFinder', 'CharInfo',
+    **{w: {3: 68} for w in ('MiniGroup', 'MiniConc', 'MiniFriends', 'MiniPet', 'GroupFinder',
                             'Title', 'Mount', 'Community', 'MenuBar', 'NewGroup', 'NewSummary', 'FloatTarget')},
     **{w: {2: 68} for w in ('GroupBuffs', 'CasualGroupFinder', 'MapWindow')},
     'Stats': {4: 68, 5: 80, 6: 68, 7: 68, 8: 68, 9: 68, 18: 68},

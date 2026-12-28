@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Starts the Eden launcher AppImage with the TokaZerk maps laid over its own.
+
+The AppImage is not changed. Start it directly to see the original maps.
+The launcher's file patcher also replaces some in-game maps in ui/custom/maps. They are put
+back from Options/Maps_large or Options/Maps_small, whichever the player uses.
+  --prepare   only build and check the map folder, do not start the launcher
+"""
+import filecmp, hashlib, json, os, re, shutil, subprocess, sys, threading, urllib.request, zipfile
+from pathlib import Path
+
+APPIMAGE = Path(os.environ.get("EDEN_APPIMAGE", Path.home() / "AppImages/eden_launcher.appimage"))
+DATA = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share") / "tokazerk-launcher-maps"
+RELEASES = "https://api.github.com/repos/ZZerker/daoc-ui-maps/releases"
+ASSET = "daoc-ui-maps-launcher-maps.zip"
+CONFIG = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config") / "eden-launcher"
+ZONES = "resources/app.asar.unpacked/out/renderer/zones"
+IMAGE = re.compile(r"(strip/)?zone\d{3}\.jpg")
+# The launcher's war map reads these only up to the size of the original (see LauncherMapInstaller.cs).
+LIMITED = {str(n) for n in [*range(163, 166), *range(167, 179), *range(234, 242), 254]}
+
+
+def fail(text):
+    """Started from a menu nobody sees the terminal, so the message is also a notification."""
+    notify(text)
+    sys.exit(text)
+
+
+def notify(text):
+    try:
+        subprocess.run(["notify-send", "-a", "Eden Launcher TokaZerk", "Eden Launcher TokaZerk", text],
+                       timeout=5, check=False)
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+
+
+def restore_game_maps(custom, patched):
+    """Puts our own file back for every map the launcher has replaced."""
+    maps = custom / "maps"
+    if not maps.is_dir():
+        return
+    others = [f.name for f in maps.glob("*.dds") if f.name not in patched]
+
+    def matches(style):
+        return sum((style / n).is_file() and filecmp.cmp(maps / n, style / n, shallow=False) for n in others)
+
+    styles = [(matches(s), s) for s in (custom / "Options/Maps_large", custom / "Options/Maps_small") if s.is_dir()]
+    best, style = max(styles, default=(0, None))
+    if best * 2 <= len(others):
+        print("In-game maps left alone: they are not one of the TokaZerk sets", flush=True)
+        return
+    back = gone = 0
+    for name in sorted(patched):
+        ours, live = style / name, maps / name
+        if ours.is_file():
+            if not live.is_file() or not filecmp.cmp(ours, live, shallow=False):
+                shutil.copyfile(ours, live)
+                back += 1
+        elif live.is_file():  # not part of our set, only the launcher brings it
+            live.unlink()
+            gone += 1
+    print(f"In-game maps ({style.name}): {back} restored, {gone} extra files removed", flush=True)
+
+
+def watch_patcher(old_logs, stop):
+    """Follows the log of this launcher session and restores the maps after each patcher run."""
+    log, position, patched, custom = None, 0, set(), None
+    while True:
+        last = stop.wait(0.5)  # one more look after the launcher has closed
+        try:
+            if log is None:
+                log = max(set((CONFIG / "logs").glob("launcher_*.log")) - old_logs, default=None)
+            if log is not None:
+                with open(log, "rb") as f:
+                    f.seek(position)
+                    lines = f.read().splitlines(keepends=True)
+                for raw in lines:
+                    if not raw.endswith(b"\n"):
+                        break
+                    position += len(raw)
+                    line = raw.decode("utf-8", "replace")
+                    if found := re.search(r"File patcher: run\(\) called \(gameDir=(.+) server=", line):
+                        custom, patched = Path(found[1]) / "ui/custom", set()
+                    elif found := re.search(r"Updated: ui/custom/maps/([\w.-]+\.dds)\s*$", line, re.I):
+                        patched.add(found[1])
+                    elif "File patcher done" in line and custom and patched:
+                        restore_game_maps(custom, patched)
+                        patched = set()
+        except OSError as error:
+            print(f"In-game maps not restored: {error}", file=sys.stderr, flush=True)
+            notify(f"In-game maps not restored: {error}")
+            patched = set()
+        if last:
+            return
+
+
+def newest_pack():
+    """Path of the newest map pack; without a connection the one downloaded last."""
+    packs = sorted(DATA.glob("pack-*.zip"), key=lambda p: p.stat().st_mtime)
+    try:
+        with urllib.request.urlopen(RELEASES, timeout=10) as answer:
+            releases = json.load(answer)
+        tag, asset = next((r["tag_name"], a) for r in releases if not r["draft"]
+                          for a in r["assets"] if a["name"] == ASSET)
+        pack = DATA / f"pack-{re.sub(r'[^A-Za-z0-9._-]', '_', tag)}.zip"
+        if pack.exists():
+            return pack
+        print(f"Downloading the maps {tag} ({asset['size'] // 1_000_000} MB) ...", flush=True)
+        part = pack.with_suffix(".part")
+        with urllib.request.urlopen(asset["browser_download_url"], timeout=30) as src, open(part, "wb") as dst:
+            shutil.copyfileobj(src, dst)
+        with open(part, "rb") as f:
+            digest = "sha256:" + hashlib.file_digest(f, "sha256").hexdigest()
+        if part.stat().st_size != asset["size"] or asset.get("digest") not in (None, digest):
+            part.unlink()
+            raise OSError("the download is damaged")
+        part.rename(pack)
+        for old in packs:
+            old.unlink()
+        return pack
+    except (OSError, StopIteration, ValueError) as error:
+        if packs:
+            print(f"No map update: {error}", file=sys.stderr)
+            return packs[-1]
+        fail(f"The maps could not be downloaded: {error}")
+
+
+def build(mount, pack):
+    """The launcher's own zones folder with our images in it. Rebuilt when launcher or maps change."""
+    asar = (mount / "resources/app.asar").stat()
+    stamp = f"{pack.name} {asar.st_size} {asar.st_mtime_ns}"
+    target, marker = DATA / "zones", DATA / "zones.stamp"
+    if target.is_dir() and marker.exists() and marker.read_text() == stamp:
+        return target
+    marker.unlink(missing_ok=True)
+    new = DATA / "zones.new"
+    for folder in (new, target):
+        if folder.exists():
+            shutil.rmtree(folder)
+    shutil.copytree(mount / ZONES, new)
+    replaced = kept = 0
+    with zipfile.ZipFile(pack) as archive:
+        for name in archive.namelist():
+            if not IMAGE.fullmatch(name) or not (new / name).is_file():
+                continue
+            image = archive.read(name)
+            if name[-7:-4] in LIMITED:
+                size = (new / name).stat().st_size
+                if len(image) > size:
+                    kept += 1
+                    continue
+                image = image.ljust(size, b"\0")
+            (new / name).write_bytes(image)
+            replaced += 1
+    if not replaced:
+        fail("The map pack contains no maps for this launcher")
+    new.rename(target)
+    marker.write_text(stamp)
+    print(f"{replaced} maps replaced, {kept} originals kept (ours are too large)")
+    return target
+
+
+def launcher_runs():
+    for exe in Path("/proc").glob("[0-9]*/exe"):
+        try:
+            if os.path.basename(os.readlink(exe)) == "eden-launcher":
+                return True
+        except OSError:
+            pass
+    return False
+
+
+def main():
+    args = sys.argv[1:]
+    prepare = args == ["--prepare"]
+    if not APPIMAGE.is_file():
+        fail(f"Not found: {APPIMAGE}")
+    if not prepare and launcher_runs():
+        fail("The Eden launcher is running. Close it (and the game) first.")
+    DATA.mkdir(parents=True, exist_ok=True)
+    pack = newest_pack()
+    holder = subprocess.Popen([APPIMAGE, "--appimage-mount"], stdout=subprocess.PIPE, text=True)
+    try:
+        mount = Path(holder.stdout.readline().strip())
+        if not (mount / ZONES).is_dir():
+            fail("This launcher version keeps its maps somewhere else")
+        zones = build(mount, pack)
+        command = ["bwrap", "--dev-bind", "/", "/", "--bind", zones, mount / ZONES]
+        if prepare:
+            command += ["sha256sum", mount / ZONES / "zone001.jpg", zones / "zone001.jpg"]
+        else:
+            command += [mount / "AppRun", "--no-sandbox", *(a for a in args if a != "--no-sandbox")]
+        env = dict(os.environ, APPIMAGE=str(APPIMAGE), APPDIR=str(mount), ARGV0=str(APPIMAGE), OWD=os.getcwd())
+        if prepare:
+            return subprocess.run(command, env=env).returncode
+        stop = threading.Event()
+        watcher = threading.Thread(target=watch_patcher, args=(set((CONFIG / "logs").glob("launcher_*.log")), stop))
+        watcher.start()
+        try:
+            return subprocess.run(command, env=env).returncode
+        finally:
+            stop.set()
+            watcher.join()
+    finally:
+        holder.terminate()
+        holder.wait()
+
+
+if __name__ == "__main__":
+    sys.exit(main())
