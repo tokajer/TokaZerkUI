@@ -59,7 +59,7 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 **The whole UI** (preview with example data)
 
-![The UI with a group, a target, the warmap, chat and quickbars](docs/images/hud.jpg)
+![The UI with a group, a target, the warmap and chat](docs/images/hud.jpg)
 
 **Group windows** (example data)
 
