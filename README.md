@@ -16,6 +16,7 @@
 - [Screenshots](#screenshots)
 - [Getting Started](#getting-started)
   - [Installation](#installation)
+  - [Manual Installation](#manual-installation)
   - [Updating](#updating)
 - [Usage](#usage)
   - [Opening Windows](#opening-windows)
@@ -83,18 +84,37 @@ More than 90 pictures of the other windows are in the [window gallery](docs/SCRE
 
 ### Installation
 
-1. Download `TokaZerkUI-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases) and unzip it.
-2. Copy the entire `custom` folder into the `ui` folder of your game. This is typically located at:
-   ```
-   C:\Program Files (x86)\Electronic Arts\Dark Age of Camelot\ui
-   ```
+**Recommended: the TokaZerk UI Manager.** It installs and updates the UI, saves your old UI as a backup and lets you choose fonts, maps and window versions with a live preview.
+
+| Download the latest manager | |
+|---|---|
+| **Windows** | [TokaZerkUIManager-win-x64.exe](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-win-x64.exe) |
+| **Linux** | [TokaZerkUIManager-linux-x64.AppImage](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-linux-x64.AppImage) |
+
+1. Close the game and start the manager. There is nothing to install.
+   - **Windows** may warn about an unknown app: **More info** → **Run anyway**.
+   - **Linux:** make the file executable first: `chmod +x TokaZerkUIManager-linux-x64.AppImage`
+2. Check the game folder and click **Install TokaZerk UI**.
 3. Launch DAoC and, on the **character selection screen**, go to:  
    `Options > Interface > Custom Skin`  
    Then select the custom UI.
 
+More about it is on the [page of the manager](https://github.com/ZZerker/tokazerk-ui-manager).
+
+### Manual Installation
+
+1. Download `TokaZerkUI-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and unzip it.
+2. Copy the entire `custom` folder into the `ui` folder of your game. This is typically located at:
+   ```
+   C:\Program Files (x86)\Electronic Arts\Dark Age of Camelot\ui
+   ```
+3. Select the custom UI in the game, as in step 3 above.
+
 ### Updating
 
-Close the game, back up your own changes and delete the old `custom` folder before you copy the new one. This way no old files are left behind.
+**With the manager:** start it. It tells you when a new version is out, and it keeps your fonts, maps and window versions.
+
+**By hand:** close the game, back up your own changes and delete the old `custom` folder before you copy the new one. This way no old files are left behind.
 
 ---
 
@@ -110,6 +130,8 @@ Windows without a title bar are moved with **Shift + left click**.
 
 ### Changing the Map Style
 
+The [manager](#installation) does this for you on its **Maps** page. By hand it works like this:
+
 The `maps` folder inside `custom` holds the active map style. Each release has both styles as separate downloads:
 
 - `TokaZerkMaps-large-….zip` for **large maps**
@@ -122,6 +144,8 @@ Close the game, unzip the one you want into the `ui` folder and overwrite the ex
 Both styles are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
 
 ### Other Variants
+
+The [manager](#installation) lets you choose most of these on its **Fonts & Windows** page and shows them right away. By hand it works like this:
 
 The `Options` folder has other versions of some windows. To use one, close the game and copy its files into the `custom` folder, replacing the existing ones. Keep a copy of the originals if you want to switch back.
 
