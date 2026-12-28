@@ -1,4 +1,7 @@
 # TokaZerk DAoC User Interface
+
+**Install it with the TokaZerk UI Manager:** [Download for Windows](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-win-x64.exe) | [Download for Linux](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-linux-x64.AppImage) | [How to install](#installation)
+
 [![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  
 [![Last Commit](https://img.shields.io/github/last-commit/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/commits/main)  
 [![GitHub Stars](https://img.shields.io/github/stars/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/stargazers)  
@@ -42,21 +45,21 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 ## Features
 
-- 🎨 **One consistent look** – Flat, dark windows with silver icons and a single gold tone, including the windows built into the client, such as the inventory, quickbars and dialogs.
-- 🧭 **Everything in one place** – **Interface Elements** opens almost every window, sorted into groups.
-- 🔤 **Font-based text** – TokaZerk uses true fonts instead of text drawn as images, so text stays crisp and readable.
-- 🛡️ **Group windows** – Group Helper, Group Helper V2, Healers Helper and Mini Group.
-- 📖 **In-game guides** – Crafting Journal, Realm Rank Chart, Armor Resists and Target Resists.
-- 🗺️ **Switchable maps** – Choose between **large** and **small** map layouts.
-- 🔧 **Variants and free slots** – Swap single windows for another version, or build your own in three free window slots.
+- **One consistent look:** Flat, dark windows with silver icons and a single gold tone, including the windows built into the client, such as the inventory, quickbars and dialogs.
+- **Everything in one place:** **Interface Elements** opens almost every window, sorted into groups.
+- **Font-based text:** TokaZerk uses true fonts instead of text drawn as images, so text stays crisp and readable.
+- **Group windows:** Group Helper, Group Helper V2, Healers Helper and Mini Group.
+- **In-game guides:** Crafting Journal, Realm Rank Chart, Armor Resists and Target Resists.
+- **Switchable maps:** Choose between **large** and **small** map layouts.
+- **Variants and free slots:** Swap single windows for another version, or build your own in three free window slots.
 
 ---
 
 ## Screenshots
 
-**In the game**
+**The whole UI** (preview with example data)
 
-![HUD with a target selected](docs/images/hud.jpg)
+![The UI with a group, a target, the warmap, chat and quickbars](docs/images/hud.jpg)
 
 **Group windows** (example data)
 
