@@ -5950,4 +5950,24 @@
     </StatusIconTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_logo</Name>
+        <File>custom/assets/tokazerk/tokazerk_logo.tga</File>
+    </Texture>
+
+
+    <ImageAreaTemplate>
+        <Name>tokazerk_logo</Name>
+        <TextureName>tokazerk_logo</TextureName>
+        <Size>
+            <X>215</X>
+            <Y>72</Y>
+        </Size>
+        <TopLeft>
+            <X>0</X>
+            <Y>0</Y>
+        </TopLeft>
+    </ImageAreaTemplate>
+
+
 </Root_Element>

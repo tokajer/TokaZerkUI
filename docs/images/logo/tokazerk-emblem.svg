@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="TokaZerk UI"><title>TokaZerk UI</title>
+<g transform="translate(256 256) scale(1.1) translate(-256 -251)"><path d="M88 104 L256 74 L424 104 L424 268 L390 350 L256 474 L122 350 L88 268 Z" fill="#CCCDD2"/><path d="M88 104 L256 74 L424 104 L424 268 L390 350 L256 474 L122 350 L88 268 Z" fill="#0A0A0A" transform="translate(256 270) scale(.965) translate(-256 -270)"/>
+<path d="M104 118 L256 90 L408 118 L408 265 L377 341 L256 453 L135 341 L104 265 Z" fill="#1B1C1F"/><path d="M256 90 L408 118 L408 265 L377 341 L256 453 Z" fill="#131416"/>
+<path d="M374 160 L374 194 L228 312 L150 350 L150 316 L294 200 Z" fill="#B98B3A"/>
+<path d="M134 160 H378 L374 194 L366.600 200 H156 Z" fill="#E2B862"/>
+<path d="M150 350 V316 L155 312 H364 L342 350 Z" fill="#E2B862"/>
+<path d="M233 200 H279 V404 L256 442 L233 404 Z" fill="#151618"/>
+<path d="M241 200 H256 V428 L241 402 Z" fill="#F0F1F4"/><path d="M271 200 H256 V428 L271 402 Z" fill="#9A9CA4"/>
+<path d="M240 160 V66 H272 V160 Z" fill="#0A0A0A"/>
+<path d="M247 160 V60 H256 V160 Z" fill="#CCCDD2"/><path d="M265 160 V60 H256 V160 Z" fill="#85878F"/>
+<path d="M256 22 L280 46 L256 70 L232 46 Z" fill="#0A0A0A"/><path d="M256 28 L238 46 L256 64 Z" fill="#F2CF86"/><path d="M256 28 L274 46 L256 64 Z" fill="#B98B3A"/>
+<path d="M256 156 L280 180 L256 204 L232 180 Z" fill="#0A0A0A"/><path d="M256 163 L239 180 L256 197 Z" fill="#5CCBC2"/><path d="M256 163 L273 180 L256 197 Z" fill="#2B8079"/></g>
+</svg>

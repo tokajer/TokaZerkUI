@@ -18,7 +18,7 @@
         <TitleWidth>520</TitleWidth>
         <TitleHeight>18</TitleHeight>
         <Width>520</Width>
-        <Height>590</Height>
+        <Height>672</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -39,7 +39,7 @@
             </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
             <Width>520</Width>
-            <Height>590</Height>
+            <Height>672</Height>
         </FullResizeImageDef>
 
 
@@ -1164,10 +1164,19 @@
         </HorizontalResizeButtonDef>
 
 
+        <ImageAreaDef>
+            <Position>
+                <X>152</X>
+                <Y>572</Y>
+            </Position>
+            <TemplateName>tokazerk_logo</TemplateName>
+        </ImageAreaDef>
+
+
         <LabelDef>
             <Position>
                 <X>0</X>
-                <Y>568</Y>
+                <Y>650</Y>
             </Position>
             <Alignment>
                 <CenterHorizontally>true</CenterHorizontally>
