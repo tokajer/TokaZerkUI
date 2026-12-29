@@ -94,7 +94,7 @@ def make_theme(P):
         '--tone-success': HIB, '--tone-warning': POW, '--tone-danger': RED,
     }
     FRONT = {  # war and logistics
-        '--teal': TEAL, '--teal-hi': TEAL_HI, '--gold': GOLD, '--red': RED,
+        '--teal': TEAL, '--teal-hi': TEAL_HI, '--gold': GOLD, '--gold-hi': GOLD, '--red': RED,
         '--alb': ALB, '--mid': MID, '--hib': HIB,
         '--dark-bg-1': BG, '--dark-surface-floor': BG_S, '--dark-surface-tint': BG_S,
         '--dark-sheen': WHITE, '--dark-ink': LGREY, '--dark-ink-dim': SILVER,
@@ -143,7 +143,7 @@ def make_theme(P):
             '--maps-dark-card-well': WELL_S, '--maps-dark-ink-on-dim': BG_S, '--maps-dark-feed': GOLD,
             '--maps-dark-sheen': WHITE},
         'crafting.css': {
-            '--teal': TEAL, '--teal-hi': TEAL_HI, '--gold': GOLD,
+            '--teal': TEAL, '--teal-hi': TEAL_HI, '--gold': GOLD, '--gold-hi': GOLD,
             '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.16), '--badge-bg': RAISED,
             '--serif': FONT, '--sans': FONT,
             '--dark-bg-0': BG_S, '--dark-bg-1': BG, '--dark-well': WELL,
@@ -164,17 +164,15 @@ def make_theme(P):
             '--sh-dark-edge': EDGE_SOFT, '--sh-dark-edge-hi': EDGE, '--sh-dark-title': WHITE,
             '--sh-dark-text': LGREY, '--sh-dark-muted': SILVER, '--sh-dark-faint': GREY,
             '--sh-dark-teal': TEAL, '--sh-dark-teal-hi': TEAL_HI, '--sh-dark-teal-soft': TEAL,
-            '--sh-dark-gold': GOLD,
+            '--sh-dark-gold': GOLD, '--sh-dark-gold-hi': GOLD,
+            '--sh-gold-edge': rgba(GOLD, 0.42), '--sh-gold-glow': rgba(GOLD, 0.18),
             '--sh-red': RED},
-        'item-card.css': {
-            '--ic-d-surface': P['menu'], '--ic-d-tile': RAISED, '--ic-d-edge': EDGE, '--ic-d-title': WHITE,
-            '--ic-d-text': LGREY, '--ic-d-muted': SILVER, '--ic-d-faint': GREY, '--ic-d-teal': TEAL,
-            '--ic-d-teal-soft': TEAL, '--ic-d-gold': GOLD},
         # No design switch: the base names.
         'groupbuilder.css': {
             '--bg-0': BG, '--bg-1': BG, '--well': WELL, '--edge': EDGE, '--edge-hi': rgba(SILVER, 0.6),
             '--ink': LGREY, '--ink-dim': SILVER, '--ink-faint': GREY, '--teal': TEAL, '--teal-hi': TEAL_HI,
-            '--gold': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18), '--cream': LGREY, '--red': RED},
+            '--gold': GOLD, '--gold-hi': GOLD, '--gold-edge': rgba(GOLD, 0.42), '--gold-glow': rgba(GOLD, 0.18),
+            '--cream': LGREY, '--red': RED},
         'conquests.css': {'--cq-bg': BG, '--cq-edge': EDGE, '--cq-title': GOLD, '--cq-text': LGREY,
                           '--cq-dim': GREY, '--cq-act': RED},
         'fightreplay.css': {'--fr-face': FONT, '--fr-ink': WHITE, '--fr-ink-2': LGREY, '--fr-ink-3': SILVER,
@@ -222,7 +220,7 @@ def make_theme(P):
             '--glow-quickcast': P['quickcast_glow'], '--glow-moc': P['moc_glow'],
             '--interrupted-bg': P['interrupted'], '--interrupted-stroke': P['interrupted_edge'], '--interrupted-text': WHITE,
             '--classic-bg-1': BG, '--classic-bg-2': BG, '--classic-bg-darker': WELL_S, '--classic-text': LGREY,
-            '--classic-teal': TEAL, '--classic-interrupted-stroke': RED, '--classic-interrupted-text': WHITE},
+            '--classic-teal': TEAL, '--classic-teal-hi': TEAL_HI, '--classic-interrupted-stroke': RED, '--classic-interrupted-text': WHITE},
         'perf': {'--bg-panel': BG, '--color-label': SILVER, '--color-value': TEAL, '--border-panel': EDGE,
                  '--font-family-mono': FONT, '--radius-panel': '4px'},
         'fight': {
@@ -244,11 +242,19 @@ def scoped_vars(P):
     Explorer's panels ...). The customizer does not see them, so they are rewritten
     in place, wherever the module declares them."""
     TEAL, HI, LIT, DARK = P['teal'], P['teal_hi'], P['teal_lit'], P['teal_dark']
+    GOLD, SILVER = P['gold'], P['silver']
+    bare = lambda hex_: rgba(hex_, 1)[5:-4]  # 'r, g, b', for rgba(var(--accent-rgb), a)
     grad = lambda *stops: 'linear-gradient(180deg, ' + ', '.join(stops) + ')'
     return {
-        'timed-missions.css': {'--teal-hi': HI},
-        'prism.css': {'--teal-hi': HI},
+        'timed-missions.css': {'--teal-hi': HI, '--gold-hi': GOLD, '--k-label': SILVER},
+        'prism.css': {'--teal-hi': HI, '--gold-hi': GOLD, '--k-label': SILVER},
+        # Declared again for Eden - Dark and on .ic-panel, below the first :root.
+        'item-card.css': {
+            '--ic-d-surface': P['menu'], '--ic-d-tile': P['raised'], '--ic-d-edge': P['edge'],
+            '--ic-d-title': P['white'], '--ic-d-text': P['light_grey'], '--ic-d-muted': SILVER,
+            '--ic-d-faint': P['grey'], '--ic-d-teal': TEAL, '--ic-d-teal-soft': TEAL, '--ic-d-gold': GOLD},
         'explorer.css': {
+            '--accent-rgb': bare(TEAL), '--accent-deep-rgb': bare(TEAL), '--accent-glow': rgba(TEAL, 0.22),
             '--accent-hover': HI, '--status-online': HI, '--accent-bright': HI, '--accent-lit': LIT,
             '--btn-solid-bg': grad('var(--accent-bright) 0%', 'var(--accent-deep) 60%', f'{DARK} 100%'),
             '--btn-solid-bg-hover': grad(f'{LIT} 0%', f'{HI} 60%', f'{TEAL} 100%'),
@@ -304,8 +310,26 @@ FROZEN = getattr(sys, 'frozen', False)
 DEFAULT_LOGO = (pathlib.Path(sys._MEIPASS) / 'daoc_logo.png' if FROZEN
                 else REPO / 'assets/psd-files/tokazerk/daoc_logo.png')
 
+# Toka's figures are wider than Rajdhani's: without this the profession list cuts
+# off "Weaponcrafting" and "Leathercrafting".
+CRAFTING_RULES = """
+/* ---- TokaZerk: room for the wider figures in the profession list ---- */
+.prof { padding-left: 4px; padding-right: 4px; }
+.prof-s { font-size: 12px; letter-spacing: 0; }
+"""
+
+# The launcher paints these column titles in its "upgrade" green; the other shop
+# windows have them in silver.
+RESULTS_RULES = """
+/* ---- TokaZerk: column titles like in the other shop windows ---- */
+.mr-sort { color: var(--sh-muted); }
+.mr-sort:hover { color: var(--sh-teal-hi); }
+"""
+
 def extra_rules(name, P, logo):
     """Rules appended after a module, or ''. logo: path of a PNG or None."""
+    if name == 'crafting.css': return CRAFTING_RULES
+    if name == 'market-results.css': return RESULTS_RULES
     if name != 'compass.css': return ''
     css = COMPASS_RULES.replace('RING', rgba(P['well_solid'], 0.92))
     if logo:
@@ -319,6 +343,7 @@ def extra_rules(name, P, logo):
 # their surfaces. In these files every such value outside a custom property is
 # rewritten: a teal accent becomes Eden teal, dark or pale teal and slate become
 # the neutral grey of the same brightness, so layers keep their contrast.
+# The launcher's pale and dull golds become our one gold.
 # Not touched: other hues (realms, item quality, compare arrows, warnings) and
 # files whose fixed colours are meaning or art (fct, compass skins, item-compare).
 LITERAL_FILES = {
@@ -328,15 +353,22 @@ LITERAL_FILES = {
     'item-viewport.css', 'twitch.css', 'twitch-poster.css', 'timed-missions.css', 'explorer.css',
     'item-chat-wheel.css', 'market-results.css', 'market.css', 'merchant.css', 'prism.css',
     'player-merchant.css', 'auction.css', 'slot-list.css', 'crafting.css', 'tasks.css',
+    'war.css', 'fight.css', 'fightreplay.css', 'conquests.css', 'buffwindow.css', 'concwindow.css',
+    'pulsewindow.css', 'tooltip.css', 'notify.css', 'links.css',
 }
+# Here the custom properties are rewritten too: they sit on the panels of the
+# Explorer and the online market, and scoped_vars() names only the accents.
+VAR_FILES = {'explorer.css', 'market.css'}
+GOLDS = {(245, 215, 155), (240, 212, 146), (210, 178, 104)}
 _COLOUR = re.compile(r'#[0-9a-fA-F]{3,8}\b|rgba?\(\s*\d+(?:\s*,\s*|\s+)\d+(?:\s*,\s*|\s+)\d+[^)]*\)')
 
 def _neutral(rgb):
     y = round(0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2])
     return (y, y, y)
 
-def recolour(rgb, teal):
-    """New (r, g, b) for an Eden teal or slate, or None to keep it."""
+def recolour(rgb, teal, gold):
+    """New (r, g, b) for an Eden teal, slate or gold, or None to keep it."""
+    if rgb in GOLDS: return gold
     import colorsys
     r, g, b = (x / 255 for x in rgb)
     h, l, s = colorsys.rgb_to_hls(r, g, b); h *= 360
@@ -346,16 +378,16 @@ def recolour(rgb, teal):
     if 195 < h <= 230 and l < 0.25: return _neutral(rgb)           # dark slate
     return None
 
-def _swap(m, teal):
+def _swap(m, teal, gold):
     t = m.group(0)
     if t.startswith('#'):
         h = t[1:]
         if len(h) in (3, 4): h = ''.join(c * 2 for c in h)
         if len(h) not in (6, 8): return t
-        new = recolour(tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)), teal)
+        new = recolour(tuple(int(h[i:i + 2], 16) for i in (0, 2, 4)), teal, gold)
         return t if new is None else '#' + ''.join(f'{x:02x}' for x in new) + h[6:]
     nums = re.match(r'(rgba?\(\s*)(\d+)((?:\s*,\s*|\s+))(\d+)((?:\s*,\s*|\s+))(\d+)(.*)', t, re.S)
-    new = recolour(tuple(int(nums.group(i)) for i in (2, 4, 6)), teal)
+    new = recolour(tuple(int(nums.group(i)) for i in (2, 4, 6)), teal, gold)
     if new is None: return t
     return f'{nums.group(1)}{new[0]}{nums.group(3)}{new[1]}{nums.group(5)}{new[2]}{nums.group(7)}'
 
@@ -373,16 +405,28 @@ def fixed_opacity(css, P):
     return _FLOOR.sub(lambda m: m.group(1) + alpha_of(P['well' if m.group(2) == 'maps-surface' else 'bg'])
                       + m.group(4), css)
 
-def fixed_colours(css, teal_hex):
-    """Rewrite the fixed colours in all declarations except custom properties and url()."""
-    h = teal_hex.lstrip('#'); teal = tuple(int(h[i:i + 2], 16) for i in (0, 2, 4))
-    swap = lambda m: _swap(m, teal)
+def fixed_colours(css, P, variables=False):
+    """Rewrite the fixed colours in all declarations except url(), or, with
+    variables, only those in custom properties."""
+    teal, gold = (tuple(int(P[n].lstrip('#')[i:i + 2], 16) for i in (0, 2, 4)) for n in ('teal', 'gold'))
+    swap = lambda m: _swap(m, teal, gold)
     def decl(m):
         prop, sep, val = m.group(1), m.group(2), m.group(3)
-        if prop.startswith('--'): return m.group(0)
+        if prop.startswith('--') != variables or prop == '--fam': return m.group(0)  # --fam: category colours
         parts = re.split(r'(url\([^)]*\))', val)
         return prop + sep + ''.join(p if p.startswith('url(') else _COLOUR.sub(swap, p) for p in parts)
-    return re.sub(r'([\w-]+)(\s*:\s*)([^;{}]+)', decl, css)
+    parts = re.split(r'(/\*.*?\*/)', css, flags=re.S)  # leave comments alone
+    return ''.join(p if p.startswith('/*') else
+                   re.sub(r'([\w-]+)(\s*:\s*)([^;{}]+)', decl, p) for p in parts)
+
+# Many rules name the launcher's fonts directly or in variables of their own
+# (--sans, --serif, --num): they get the family of the palette's font.
+_FONTS = re.compile(r'''(?<![\w'"-])(?:(['"])(?:Inter|Rajdhani|Cinzel|Nunito Sans)\1|(?:Inter|Rajdhani|Cinzel)(?![\w'"-]))''')
+
+def fixed_fonts(css, font):
+    family = font.split(',')[0].strip()
+    return re.sub(r'(?<![\w-])((?:font|font-family|--sans|--serif|--num|--font-[\w-]+)\s*:)([^;{}]+)',
+                  lambda m: m.group(1) + _FONTS.sub(family, m.group(2)), css)
 
 # The launcher deletes copies of its shared files (base.css, fonts.css, the
 # helper scripts) from the overlay folder within a minute, so the font cannot
@@ -734,15 +778,19 @@ def main():
             files[name] = css
         for name, values in scoped_vars(P).items():
             if name not in names: print(f'! {name}: not in this launcher version, skipped'); continue
-            css, unknown = set_vars(files.get(name) or get(name), values)
+            src = files.get(name) or get(name)
+            if name in VAR_FILES: src = fixed_colours(src, P, variables=True)
+            css, unknown = set_vars(src, values)
             if unknown: print(f'! {name}: no longer declares {", ".join(unknown)}')
             files[name] = css
         for name in sorted(LITERAL_FILES):
             if name not in names: print(f'! {name}: not in this launcher version, skipped'); continue
             src = files.get(name) or get(name)
-            css = fixed_opacity(fixed_colours(src, P['teal']), P)
+            if name in VAR_FILES and name not in files: src = fixed_colours(src, P, variables=True)
+            css = fixed_opacity(fixed_colours(src, P), P)
+            if name not in THEME: css += extra_rules(name, P, logo)
             if css != src or name in files: files[name] = css
-        files = {n: css + font_block(P['font']) for n, css in files.items() if n not in SHARED}
+        files = {n: fixed_fonts(css, P['font']) + font_block(P['font']) for n, css in files.items() if n not in SHARED}
         # Any other copy of a launcher file (css, vars.json, geometry, wasm, svg)
         # only hides the newer one the launcher ships: remove it.
         stale = [p.name for p in out.iterdir()

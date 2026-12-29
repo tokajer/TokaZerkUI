@@ -126,7 +126,7 @@
 .cm-label { height: 60px; }
 .cm-label span {
   position: absolute; top: -4px; left: 50%; transform: translateX(-50%);
-  font-family: var(--font-title, 'Cinzel', serif); line-height: 1; white-space: nowrap;
+  font-family: var(--font-title, 'Toka', serif); line-height: 1; white-space: nowrap;
 }
 .cm-label.card span { font-size: calc(16px * var(--c-cardscale, 1)); font-weight: 700; color: var(--c-text); }
 .cm-label.card.n span { color: var(--c-n); }
@@ -147,7 +147,7 @@
 }
 .cm-out {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-  font-family: var(--font-title, 'Cinzel', serif); font-size: 19px; font-weight: 700;
+  font-family: var(--font-title, 'Toka', serif); font-size: 19px; font-weight: 700;
   color: var(--c-text); text-shadow: 0 1px 3px rgba(0, 0, 0, 0.75); pointer-events: none;
 }
 
@@ -259,7 +259,7 @@
 .cm-strip-mk i { display: block; width: 2px; height: 7px; margin: 0 auto; background: var(--c-tick); }
 .cm-strip-mk.major i { height: 10px; background: var(--c-tickmaj); }
 .cm-strip-mk span {
-  display: block; font-family: var(--font-title, 'Cinzel', serif);
+  display: block; font-family: var(--font-title, 'Toka', serif);
   font-size: calc(12px * var(--c-cardscale, 1)); font-weight: 700; color: var(--c-text); margin-top: 2px;
 }
 .cm-strip-mk.n span { color: var(--c-n); }
@@ -277,7 +277,7 @@
   border-left: 5px solid transparent; border-right: 5px solid transparent; border-bottom: 8px solid var(--c-char);
 }
 .cm-strip-out {
-  position: absolute; top: 3px; right: 7px; font-family: var(--font-title, 'Cinzel', serif);
+  position: absolute; top: 3px; right: 7px; font-family: var(--font-title, 'Toka', serif);
   font-size: 11px; font-weight: 700; color: var(--c-acc); text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7);
 }
 
@@ -297,7 +297,7 @@
   border-bottom: 7px solid var(--c-acc);
 }
 .cm-min-card {
-  font-family: var(--font-title, 'Cinzel', serif); font-size: 26px; font-weight: 700;
+  font-family: var(--font-title, 'Toka', serif); font-size: 26px; font-weight: 700;
   color: var(--c-text); line-height: 1; text-shadow: 0 1px 3px rgba(0, 0, 0, 0.7);
 }
 .cm-min-card.n { color: var(--c-n); }
@@ -305,7 +305,7 @@
    resizes the pill or leaves a gap; the visibility-only toggle stays freeze-safe. */
 .cm-min-deg {
   position: absolute; top: 100%; left: 50%; transform: translateX(-50%); margin-top: 4px;
-  font-family: var(--font-title, 'Cinzel', serif); font-size: 12px; font-weight: 600;
+  font-family: var(--font-title, 'Toka', serif); font-size: 12px; font-weight: 600;
   color: var(--c-text); text-shadow: 0 1px 2px #000, 0 0 4px #000; white-space: nowrap;
 }
 
@@ -434,7 +434,7 @@
    showDegrees defaults off, so in the default config this is the only text. */
 .cm-wp-dist {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, 12px);
-  font-family: var(--font-title, 'Cinzel', serif); font-size: 12px; font-weight: 700;
+  font-family: var(--font-title, 'Toka', serif); font-size: 12px; font-weight: 700;
   color: var(--c-wp); text-shadow: 0 1px 3px rgba(0, 0, 0, .85); pointer-events: none;
   line-height: 1;
 }
@@ -509,7 +509,7 @@
 .cm-wp-s.off-l i { clip-path: polygon(100% 0, 100% 100%, 0 50%); }
 .cm-wp-s.off-r i { clip-path: polygon(0 0, 0 100%, 100% 50%); }
 .cm-wp-s b {
-  font-family: var(--font-title, 'Cinzel', serif); font-size: 9px; font-weight: 700;
+  font-family: var(--font-title, 'Toka', serif); font-size: 9px; font-weight: 700;
   color: var(--c-wp); text-shadow: 0 1px 2px rgba(0, 0, 0, .9);
 }
 /* Clamped: anchored to the edge, NOT centred on it. The strip clips overflow,
@@ -528,7 +528,7 @@
   border-bottom: 7px solid var(--c-wp); filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .7));
 }
 .cm-wp-m b {
-  font-family: var(--font-title, 'Cinzel', serif); font-size: 9px; font-weight: 700;
+  font-family: var(--font-title, 'Toka', serif); font-size: 9px; font-weight: 700;
   color: var(--c-wp); text-shadow: 0 1px 2px rgba(0, 0, 0, .9);
 }
 
