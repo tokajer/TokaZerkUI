@@ -1,12 +1,8 @@
 # TokaZerk DAoC User Interface
 
-**Install it with the TokaZerk UI Manager:** [Download for Windows](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-win-x64.exe) | [Download for Linux](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-linux-x64.AppImage) | [How to install](#installation)
+[![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) [![Last Commit](https://img.shields.io/github/last-commit/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/commits/main) [![GitHub Stars](https://img.shields.io/github/stars/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/network/members) [![Downloads](https://img.shields.io/github/downloads/tokajer/TokaZerkUI/total?cacheSeconds=60)](https://github.com/tokajer/TokaZerkUI/releases)
 
-[![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  
-[![Last Commit](https://img.shields.io/github/last-commit/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/commits/main)  
-[![GitHub Stars](https://img.shields.io/github/stars/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/stargazers)  
-[![GitHub Forks](https://img.shields.io/github/forks/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/network/members)  
-![GitHub all releases](https://img.shields.io/github/downloads/tokajer/TokaZerkUI/total?cacheSeconds=60)
+**Install it with the TokaZerk UI Manager:** [Download for Windows](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-win-x64.exe) | [Download for Linux](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-linux-x64.AppImage) | [How to install](#installation)
 
 ![TokaZerk UI in Camelot with the map, Interface Elements, Game Options and group windows open](docs/images/overview.jpg)
 
