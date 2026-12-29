@@ -1,6 +1,6 @@
 # ToDo
 
-As of 2026-12-23, branch `Refactor`
+As of 2026-12-23, branch `main`
 
 ## To decide
 
@@ -22,7 +22,7 @@ These windows were only tested with sample values, not with a real group.
 
 ## Afterwards
 
-- [ ] Merge `Refactor` into `main`
+- [x] Merge `Refactor` into `main`
 - [ ] Publish a new release (tag `vX.Y.Z`)
 
 ## Done

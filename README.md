@@ -145,8 +145,6 @@ Close the game, unzip the one you want into the `ui` folder and overwrite the ex
 
 **Linux, when updating from an older version:** delete the old `Maps` folder first. It is now called `maps`, and with both folders the game shows the wrong maps.
 
-The small and large maps are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
-
 The map window has a dark surface behind the map, which must have the size of the maps. If you copy maps with another size than 512 px yourself, also copy the matching `map_window.xml` into `custom`: `Options/MapWindow/small_maps` for 256 px or `Options/MapWindow/xlarge_maps` for 1024 px. The 4K package is made for 1024 px and needs no other file for them.
 
 ### Other Variants
@@ -245,7 +243,7 @@ Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 
 - It needs `python3` (3.11 or newer) and `bwrap` (bubblewrap), and the Eden launcher at `~/AppImages/eden_launcher.appimage`. If yours is somewhere else, set `EDEN_APPIMAGE` to its path.
 - Download the file, make it executable and start it instead of the Eden launcher. The first start downloads about 135 MB of maps.
-- The launcher replaces some in-game maps in `custom/maps` with its own at every start. The script puts them back from `Options/Maps_large` or `Options/Maps_small`, whichever you use.
+- The launcher replaces some in-game maps in `custom/maps` with its own at every start. The script puts the TokaZerk maps back, in the size you use. It downloads them from [daoc-ui-maps](https://github.com/ZZerker/daoc-ui-maps/releases) when they are needed (8 to 107 MB, depending on the size).
 - **Gear Lever:** add the file from your download folder, not from `~/AppImages`, or you get a second copy.
 - To see the original maps in the launcher, start the Eden launcher directly.
 

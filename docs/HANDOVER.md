@@ -6,7 +6,7 @@ What you need to know to keep working on the TokaZerk UI, for Claude and for peo
 
 1. Clone the repo as `custom` into the `ui` folder of the game installation. Rename an existing `custom` folder first.
    ```
-   git clone -b Refactor https://github.com/tokajer/TokaZerkUI.git custom
+   git clone https://github.com/tokajer/TokaZerkUI.git custom
    ```
 2. Install Python 3 with Pillow, resvg-py and freetype-py (`pip install Pillow resvg-py freetype-py`) and `xmllint` (package `libxml2`).
 3. Check that everything works:
@@ -81,7 +81,7 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - The surface has the size of the map picture: `Options/MapWindow` has `small_maps` (256 px), `large_maps` (512 px, a copy of the root file) and `xlarge_maps` (1024 px). Change all four files together. In the 4K version the root file has 1024 px, the variants keep their sizes.
 - Every release has `TokaZerkMaps-small`, `-large` and `-xlarge`, each with the maps and the matching `map_window.xml`.
 - `release.yml` takes the zone maps of all packages from the latest release of https://github.com/ZZerker/daoc-ui-maps (the "labels" files), nothing has to be updated here for newer maps. The release notes name the map version.
-- `maps`, `Options/Maps_large` (both 512 px) and `Options/Maps_small` (256 px) in the repo are only for a cloned `custom` folder and do not get into a release. They have version v1.5.0. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` are ours and are part of the packages with maps (the small ones from `Options/Maps_small`).
+- `maps` in the repo (512 px, version v1.5.0) is only for a cloned `custom` folder and does not get into a release. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` in it are ours and are part of the packages with maps. Other sizes are not in the repo.
 - The manager copies the matching `map_window.xml` when it switches the map size.
 
 ## 4K version
@@ -90,7 +90,7 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - `release.yml` runs it for every release and publishes `TokaZerkUI-4K-<tag>.zip` and `TokaZerkUI-4K-nomaps-<tag>.zip`, the second one for the manager. Its name must not start with `TokaZerkUI-nomaps-v`, because the manager installs such a file as the normal UI. Started by hand, the workflow builds all packages only as an artifact for testing.
 - Textures are rendered from `svg/textures/`. Run the normal build scripts first, so the SVG files are up to date.
 - Pixel values in the XML are doubled. The script stops at an unknown number tag: add it to `PIXEL` or `KNOWN`.
-- The warmaps, the options window (`KEEP`), `Options/RealmWar` and `Options/RealmWarSymbols` stay in normal size, because their content is placed at fixed pixels. All other variants in `Options` are doubled, `Maps_large` and `Maps_small` are left out.
+- The warmaps, the options window (`KEEP`), `Options/RealmWar` and `Options/RealmWarSymbols` stay in normal size, because their content is placed at fixed pixels. All other variants in `Options` are doubled.
 - `fixed()` handles places where the client uses its own pixel values: list icons and rows, list headings, chat tabs, the two buttons in the chat line. Lists use a smaller font, because the client sets the column widths. Windows with one wide column (`WIDE`: merchant, vault) use the normal font. Quickbars and inventory stay small, XML cannot change that.
 - The game draws zone maps in the size of their picture, so the 4K version needs maps with 1024 px.
 - `ui_scale=2000` in `user.dat` (1000 = normal) doubles the normal UI inside the client, including quickbars and inventory. The client renders fonts at the small size and doubles the pixels, so text is not sharp and other font settings do not help. Double-size textures do not work with it, because the client takes the cut-outs from the real texture size.

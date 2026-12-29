@@ -3,16 +3,18 @@
 
 The AppImage is not changed. Start it directly to see the original maps.
 The launcher's file patcher also replaces some in-game maps in ui/custom/maps. They are put
-back from Options/Maps_large or Options/Maps_small, whichever the player uses.
+back from the map releases, in the size the player uses.
   --prepare   only build and check the map folder, do not start the launcher
 """
-import filecmp, hashlib, json, os, re, shutil, subprocess, sys, threading, urllib.request, zipfile
+import functools, hashlib, json, os, re, shutil, subprocess, sys, threading, urllib.request, zipfile, zlib
+from collections import Counter
 from pathlib import Path
 
 APPIMAGE = Path(os.environ.get("EDEN_APPIMAGE", Path.home() / "AppImages/eden_launcher.appimage"))
 DATA = Path(os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share") / "tokazerk-launcher-maps"
 RELEASES = "https://api.github.com/repos/ZZerker/daoc-ui-maps/releases"
 ASSET = "daoc-ui-maps-launcher-maps.zip"
+GAME_RELEASES = 2  # so many releases back the in-game maps are recognised
 CONFIG = Path(os.environ.get("XDG_CONFIG_HOME") or Path.home() / ".config") / "eden-launcher"
 ZONES = "resources/app.asar.unpacked/out/renderer/zones"
 IMAGE = re.compile(r"(strip/)?zone\d{3}\.jpg")
@@ -34,32 +36,48 @@ def notify(text):
         pass
 
 
+def width(image):
+    """Width of a DDS picture, 0 if it is none."""
+    with open(image, "rb") as f:
+        head = f.read(20)
+    return int.from_bytes(head[16:20], "little") if head[:4] == b"DDS " else 0
+
+
 def restore_game_maps(custom, patched):
     """Puts our own file back for every map the launcher has replaced."""
     maps = custom / "maps"
     if not maps.is_dir():
         return
-    others = [f.name for f in maps.glob("*.dds") if f.name not in patched]
-
-    def matches(style):
-        return sum((style / n).is_file() and filecmp.cmp(maps / n, style / n, shallow=False) for n in others)
-
-    styles = [(matches(s), s) for s in (custom / "Options/Maps_large", custom / "Options/Maps_small") if s.is_dir()]
-    best, style = max(styles, default=(0, None))
+    others = [f for f in maps.glob("*.dds") if f.name not in patched]
+    if not others:
+        return
+    size = Counter(map(width, others)).most_common(1)[0][0]
+    have = {f.name: (f.stat().st_size, zlib.crc32(f.read_bytes())) for f in others}
+    best, ours, style = 0, {}, None
+    for pack in game_packs(size):
+        with zipfile.ZipFile(pack) as archive:
+            files = {os.path.basename(i.filename): i for i in archive.infolist() if i.filename.endswith(".dds")}
+        same = sum(n in files and (files[n].file_size, files[n].CRC) == key for n, key in have.items())
+        if same > best:
+            best, ours, style = same, files, pack
+        if same == len(files.keys() - patched):  # nothing can fit better
+            break
     if best * 2 <= len(others):
         print("In-game maps left alone: they are not one of the TokaZerk sets", flush=True)
         return
     back = gone = 0
-    for name in sorted(patched):
-        ours, live = style / name, maps / name
-        if ours.is_file():
-            if not live.is_file() or not filecmp.cmp(ours, live, shallow=False):
-                shutil.copyfile(ours, live)
-                back += 1
-        elif live.is_file():  # not part of our set, only the launcher brings it
-            live.unlink()
-            gone += 1
-    print(f"In-game maps ({style.name}): {back} restored, {gone} extra files removed", flush=True)
+    with zipfile.ZipFile(style) as archive:
+        for name in sorted(patched):
+            live = maps / name
+            if name in ours:
+                image = archive.read(ours[name])
+                if not live.is_file() or live.read_bytes() != image:
+                    live.write_bytes(image)
+                    back += 1
+            elif live.is_file():  # not part of our set, only the launcher brings it
+                live.unlink()
+                gone += 1
+    print(f"In-game maps ({style.stem}): {back} restored, {gone} extra files removed", flush=True)
 
 
 def watch_patcher(old_logs, stop):
@@ -94,27 +112,59 @@ def watch_patcher(old_logs, stop):
             return
 
 
+@functools.cache
+def releases():
+    with urllib.request.urlopen(RELEASES, timeout=10) as answer:
+        return json.load(answer)
+
+
+def releases_with(name):
+    """(tag, asset) of every release that has this file, newest first."""
+    return [(re.sub(r"[^A-Za-z0-9._-]", "_", r["tag_name"]), a) for r in releases() if not r["draft"]
+            for a in r["assets"] if a["name"] == name]
+
+
+def download(tag, asset, pack):
+    print(f"Downloading the maps {tag} ({asset['size'] // 1_000_000} MB) ...", flush=True)
+    part = pack.with_suffix(".part")
+    with urllib.request.urlopen(asset["browser_download_url"], timeout=30) as src, open(part, "wb") as dst:
+        shutil.copyfileobj(src, dst)
+    with open(part, "rb") as f:
+        digest = "sha256:" + hashlib.file_digest(f, "sha256").hexdigest()
+    if part.stat().st_size != asset["size"] or asset.get("digest") not in (None, digest):
+        part.unlink()
+        raise OSError("the download is damaged")
+    part.rename(pack)
+
+
+def game_packs(size):
+    """The in-game maps of the last releases in this size, newest first. Without a connection the ones on disk."""
+    try:
+        found = {}
+        for kind in ("labels", "nolabels"):
+            for tag, asset in releases_with(f"daoc-ui-maps-{size}-{kind}.zip")[:GAME_RELEASES]:
+                found[DATA / f"game-{size}-{tag}-{kind}.zip"] = (tag, asset)
+    except (OSError, ValueError) as error:
+        print(f"No map update: {error}", file=sys.stderr, flush=True)
+        yield from sorted(DATA.glob(f"game-{size}-*.zip"), reverse=True)
+        return
+    for old in set(DATA.glob("game-*.zip")) - set(found):
+        old.unlink()
+    for pack, (tag, asset) in found.items():
+        if not pack.exists():
+            download(tag, asset, pack)
+        yield pack
+
+
 def newest_pack():
     """Path of the newest map pack; without a connection the one downloaded last."""
     packs = sorted(DATA.glob("pack-*.zip"), key=lambda p: p.stat().st_mtime)
     try:
-        with urllib.request.urlopen(RELEASES, timeout=10) as answer:
-            releases = json.load(answer)
-        tag, asset = next((r["tag_name"], a) for r in releases if not r["draft"]
-                          for a in r["assets"] if a["name"] == ASSET)
-        pack = DATA / f"pack-{re.sub(r'[^A-Za-z0-9._-]', '_', tag)}.zip"
+        tag, asset = next(iter(releases_with(ASSET)))
+        pack = DATA / f"pack-{tag}.zip"
         if pack.exists():
             return pack
-        print(f"Downloading the maps {tag} ({asset['size'] // 1_000_000} MB) ...", flush=True)
-        part = pack.with_suffix(".part")
-        with urllib.request.urlopen(asset["browser_download_url"], timeout=30) as src, open(part, "wb") as dst:
-            shutil.copyfileobj(src, dst)
-        with open(part, "rb") as f:
-            digest = "sha256:" + hashlib.file_digest(f, "sha256").hexdigest()
-        if part.stat().st_size != asset["size"] or asset.get("digest") not in (None, digest):
-            part.unlink()
-            raise OSError("the download is damaged")
-        part.rename(pack)
+        download(tag, asset, pack)
         for old in packs:
             old.unlink()
         return pack

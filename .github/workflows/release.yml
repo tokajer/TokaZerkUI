@@ -115,7 +115,6 @@ jobs:
             --exclude="/assets/.psd" \
             --exclude="/maps/[zr][0-9]*" \
             --exclude="/maps/*.dat" \
-            --exclude="/Options/Maps_*" \
             . "$WORK/normal/custom/"
 
       - name: Build the 4K UI
@@ -129,10 +128,8 @@ jobs:
           mkdir "$OUT"
 
           add_maps() {
-            OWN=maps
-            if [ "$1" = small ]; then OWN=Options/Maps_small; fi
             mkdir -p "$2"
-            cp "$OWN/DirPlaceHolder.txt" "$OWN/map_gitter.dds" "$OWN/no_map.dds" "$WORK/maps/$1"/* "$2/"
+            cp maps/DirPlaceHolder.txt maps/map_gitter.dds maps/no_map.dds "$WORK/maps/$1"/* "$2/"
           }
 
           pack() {
@@ -147,8 +144,6 @@ jobs:
           # The manager installs every TokaZerkUI-nomaps-v* as the normal UI, so the 4K name must differ.
           pack "$WORK/normal" TokaZerkUI-nomaps
           add_maps large "$WORK/normal/custom/maps"
-          add_maps large "$WORK/normal/custom/Options/Maps_large"
-          add_maps small "$WORK/normal/custom/Options/Maps_small"
           pack "$WORK/normal" TokaZerkUI
 
           pack "$WORK/4k" TokaZerkUI-4K-nomaps
@@ -194,7 +189,7 @@ jobs:
             unzip -p "$ZIP" custom/versioninfo.txt | grep -qF "Eden ${TAG#v}" || fail "$NAME: versioninfo.txt without version"
             case "$NAME" in
               *nomaps)
-                if grep -E '^custom/(maps/([zr][0-9]|.*\.dat$)|Options/Maps_)' "$WORK/list.txt"; then fail "$NAME contains maps"; fi ;;
+                if grep -E '^custom/maps/([zr][0-9]|.*\.dat$)' "$WORK/list.txt"; then fail "$NAME contains maps"; fi ;;
               *)
                 require "$NAME" maps/z001.dds maps/areas.dat maps/regions.dat ;;
             esac

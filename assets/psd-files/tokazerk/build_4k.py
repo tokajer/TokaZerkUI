@@ -8,7 +8,7 @@ OUT gets a complete `custom` folder without the zone maps. The repo itself is no
 
 Windows whose content the client or Eden places at fixed pixels stay at the old size (KEEP):
 they use copies of their templates, textures and fonts with the suffix _1x.
-The variants in Options are built the same way, without the maps. RealmWar and RealmWarSymbols stay at the old size.
+The variants in Options are built the same way. RealmWar and RealmWarSymbols stay at the old size.
 """
 import argparse,glob,os,re,shutil,sys
 from PIL import Image
@@ -88,7 +88,7 @@ def grow(t,dy,external):
 
 def main():
     xml={p:rd(p) for p in sorted(glob.glob('*.xml'))}
-    options={p:rd(p) for p in sorted(glob.glob('Options/**/*.xml',recursive=True)) if not p.startswith('Options/Maps_')}
+    options={p:rd(p) for p in sorted(glob.glob('Options/**/*.xml',recursive=True))}
     textag=lambda b,t:re.search(rf'<{t}>\s*([^<]*?)\s*</{t}>',b).group(1)
     blocks={}
     for p,t in xml.items():
