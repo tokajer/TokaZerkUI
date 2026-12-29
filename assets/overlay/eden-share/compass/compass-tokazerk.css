@@ -12,6 +12,7 @@
   --c-dark-bd: #cccdd2;
   --c-dark-wp: #f1d032;
   --c-dark-rally: #ffffff;
+  --c-dialscale: 0.5;
 }
 
 /* ---- TokaZerk (Eden - Dark) ------------------------------------------------
@@ -21,6 +22,21 @@
    it, line-height 1). Written by build_overlay.py in the TokaZerk UI. */
 .cm-root.design-dark .cm-label span,
 .cm-root.design-dark .cm-out { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85); }
+/* Size of the whole dial: --c-dialscale in the first :root, 1 = the launcher's 160px.
+   Box and dial follow it. Up to 0.65 the letters NE, SE, SW and NW are too small to
+   read and become dots: --c-letters is 1 above that and 0 below. */
+.cm-root.design-dark.style-round {
+  --cm-w: calc(188px * var(--c-dialscale, 1)); --cm-h: calc(188px * var(--c-dialscale, 1));
+  --c-letters: clamp(0, (var(--c-dialscale, 1) - 0.65) * 1000, 1);
+}
+.cm-root.design-dark.style-round .cm-dial { zoom: var(--c-dialscale, 1); }
+.cm-root.design-dark.style-round .cm-label.inter span {
+  font-size: calc(9px * var(--c-interscale, 1) * var(--c-letters));
+}
+.cm-root.design-dark.style-round .cm-label.inter span::before {
+  content: ''; display: block; border-radius: 50%; background: var(--c-dim);
+  width: calc(6px * (1 - var(--c-letters))); height: calc(6px * (1 - var(--c-letters)));
+}
 .cm-root.design-dark.style-round .cm-dial { border-width: 1.5px; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); }
 .cm-root.design-dark.style-round .cm-ring { z-index: 2; }
 .cm-root.design-dark.style-round .cm-char { z-index: 3; }

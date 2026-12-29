@@ -121,6 +121,8 @@ The compass looks like the UI compass from `compass.xml` (`tokazerk_compass`), i
 | Marker for the way the character faces | `#38A59D` |
 | Waypoint / rally point | `#F1D032` / `#FFFFFF` |
 
+The size of the whole dial is one variable, `--c-dialscale` (ours: 0.5 = 80px, the launcher's 160px is 1). Ring, logo, letters and the window box follow it. Up to 0.65 NE, SE, SW and NW cannot be read, so they are dots, as in the UI. To change the size, set it in a palette file, `"overrides": { "compass.css": { "--c-dialscale": "0.7" } }`, or in `make_theme()`.
+
 N is not coloured, as in the UI. The script (`COMPASS_RULES`) turns the view pointer into a ring. The ring sits behind the letters and is sized from the cardinal size, so the front letter sits inside it. Its centre is at radius `64 - 8 × cardscale`: the label arm is 60px, and the letter sits 4px past it. The logo is a CSS mask made from [daoc_logo.png](../assets/psd-files/tokazerk/daoc_logo.png) in silver. It is hidden while the degrees readout is on. In the UI the logo turns red in combat. The overlay cannot do that, because it does not know whether you are in combat.
 
 ## Sharing

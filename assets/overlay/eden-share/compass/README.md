@@ -7,6 +7,34 @@ letters, the DAoC logo in silver in the middle, silver letters and rim.
 Settings it is made for: Style "Round dial", Cardinal size and In-between
 size 155 %.
 
+## Size
+
+One variable sets the size of the whole dial, `--c-dialscale` in the first
+`:root` of both files. Ring, logo, letters and the window box follow it.
+
+| `--c-dialscale` | Dial | NE, SE, SW, NW |
+|---|---|---|
+| `1` | 160px, the launcher's size | letters |
+| `0.7` | 112px | letters |
+| `0.5` (ours) | 80px | dots |
+| `0.4` | 64px | dots |
+
+Up to 0.65 the four letters are too small to read, so they become dots.
+
+To make it an option for players, a slider in `compass.vars.json` could set the
+variable on `.cm-root`, the way "Cardinal size (%)" sets `--c-cardscale`:
+
+```json
+{ "name": "dialSize", "kind": "slider", "label": "Dial size (%)", "default": 100,
+  "min": 40, "max": 150, "step": 5, "group": "Layout",
+  "showWhen": { "style": ["Round dial"] } }
+```
+
+`compass.js` then has to set `--c-dialscale` to `dialSize / 100`. Without the
+variable the rules fall back to 1.
+
+## Files
+
 - `compass.css`: the launcher's compass.css of this version with our values
   and rules, ready to drop into the overlay folder.
 - `compass-tokazerk.css`: only what we add: the variables (first :root) and

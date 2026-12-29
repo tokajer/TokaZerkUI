@@ -132,7 +132,8 @@ def make_theme(P):
             '--c-dark-tick': rgba(SILVER, 0.35), '--c-dark-tickmaj': rgba(SILVER, 0.8),
             '--c-dark-acc': GOLD, '--c-dark-char': TEAL, '--c-dark-n': SILVER,
             '--c-dark-text': SILVER, '--c-dark-dim': rgba(SILVER, 0.67), '--c-dark-bd': SILVER,
-            '--c-dark-wp': POW, '--c-dark-rally': WHITE},
+            '--c-dark-wp': POW, '--c-dark-rally': WHITE,
+            '--c-dialscale': '0.5'},  # ours: size of the round dial, 1 = 160px
         'maps.css': {
             '--maps-dark-bg': BG, '--maps-dark-surface': BG, '--maps-dark-surface-2': rgba(WELL_S, 0.75),
             '--maps-dark-map-frame': WELL_S, '--maps-dark-edge': EDGE, '--maps-dark-edge-soft': EDGE_SOFT,
@@ -285,6 +286,21 @@ COMPASS_RULES = """
    it, line-height 1). Written by build_overlay.py in the TokaZerk UI. */
 .cm-root.design-dark .cm-label span,
 .cm-root.design-dark .cm-out { text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85); }
+/* Size of the whole dial: --c-dialscale in the first :root, 1 = the launcher's 160px.
+   Box and dial follow it. Up to 0.65 the letters NE, SE, SW and NW are too small to
+   read and become dots: --c-letters is 1 above that and 0 below. */
+.cm-root.design-dark.style-round {
+  --cm-w: calc(188px * var(--c-dialscale, 1)); --cm-h: calc(188px * var(--c-dialscale, 1));
+  --c-letters: clamp(0, (var(--c-dialscale, 1) - 0.65) * 1000, 1);
+}
+.cm-root.design-dark.style-round .cm-dial { zoom: var(--c-dialscale, 1); }
+.cm-root.design-dark.style-round .cm-label.inter span {
+  font-size: calc(9px * var(--c-interscale, 1) * var(--c-letters));
+}
+.cm-root.design-dark.style-round .cm-label.inter span::before {
+  content: ''; display: block; border-radius: 50%; background: var(--c-dim);
+  width: calc(6px * (1 - var(--c-letters))); height: calc(6px * (1 - var(--c-letters)));
+}
 .cm-root.design-dark.style-round .cm-dial { border-width: 1.5px; box-shadow: 0 1px 6px rgba(0, 0, 0, 0.45); }
 .cm-root.design-dark.style-round .cm-ring { z-index: 2; }
 .cm-root.design-dark.style-round .cm-char { z-index: 3; }
@@ -515,10 +531,13 @@ def first_root(s):
 def declared(body):
     return set(re.findall(r'(--[\w-]+)\s*:', re.sub(r'/\*.*?\*/', '', body, flags=re.S)))
 
+# Variables of our own rules, which no launcher file declares.
+OWN_VARS = {'--c-dialscale'}
+
 def themed(css, values, extra=''):
     a, b = first_root(css)
     body = css[a:b]
-    unknown = sorted(set(values) - declared(body))
+    unknown = sorted(set(values) - declared(body) - OWN_VARS)
     block = '\n  ' + MARK + '\n' + ''.join(f'  {k}: {v};\n' for k, v in values.items())
     return css[:a] + body.rstrip() + block + css[b:] + extra, unknown
 
@@ -586,6 +605,34 @@ letters, the DAoC logo in silver in the middle, silver letters and rim.
 
 Settings it is made for: Style "Round dial", Cardinal size and In-between
 size 155 %.
+
+## Size
+
+One variable sets the size of the whole dial, `--c-dialscale` in the first
+`:root` of both files. Ring, logo, letters and the window box follow it.
+
+| `--c-dialscale` | Dial | NE, SE, SW, NW |
+|---|---|---|
+| `1` | 160px, the launcher's size | letters |
+| `0.7` | 112px | letters |
+| `0.5` (ours) | 80px | dots |
+| `0.4` | 64px | dots |
+
+Up to 0.65 the four letters are too small to read, so they become dots.
+
+To make it an option for players, a slider in `compass.vars.json` could set the
+variable on `.cm-root`, the way "Cardinal size (%)" sets `--c-cardscale`:
+
+```json
+{ "name": "dialSize", "kind": "slider", "label": "Dial size (%)", "default": 100,
+  "min": 40, "max": 150, "step": 5, "group": "Layout",
+  "showWhen": { "style": ["Round dial"] } }
+```
+
+`compass.js` then has to set `--c-dialscale` to `dialSize / 100`. Without the
+variable the rules fall back to 1.
+
+## Files
 
 - `compass.css`: the launcher's compass.css of this version with our values
   and rules, ready to drop into the overlay folder.
