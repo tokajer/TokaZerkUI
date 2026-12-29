@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="384" height="420" viewBox="0 0 384 420">
+<title>options</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M0 0h384v20h-384Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M4 4h7v7h-7Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#151515" fill-opacity="0.749" d="M5 0h374a5 5 0 0 1 5 5v410a5 5 0 0 1 -5 5h-374a5 5 0 0 1 -5 -5v-410a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Titlebar">
+<g clip-path="url(#clip1)">
+<path fill="#000000" fill-opacity="0.5882" d="M5 0h374a5 5 0 0 1 5 5v410a5 5 0 0 1 -5 5h-374a5 5 0 0 1 -5 -5v-410a5 5 0 0 1 5 -5Z"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.1882" d="M1 20h382v1h-382Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Outline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M5 0h374a5 5 0 0 1 5 5v410a5 5 0 0 1 -5 5h-374a5 5 0 0 1 -5 -5v-410a5 5 0 0 1 5 -5ZM5 1h374a4 4 0 0 1 4 4v410a4 4 0 0 1 -4 4h-374a4 4 0 0 1 -4 -4v-410a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Grip and cross">
+<g clip-path="url(#clip2)">
+<path fill="none" stroke="#ffffff" stroke-opacity="0.5882" stroke-width="1" d="M4 7.85L7.85 4M4 11L11 4M4 14.15L14.15 4"/>
+</g>
+<path fill="none" stroke="#ffffff" stroke-opacity="0.6667" stroke-width="1.25" d="M373 3L381 11M373 11L381 3"/>
+</g>
+</svg>

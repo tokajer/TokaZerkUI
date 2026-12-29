@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38" height="38" viewBox="0 0 38 38">
+  <title>realm_alb: chalice</title>
+  <defs>
+    <path id="shape" fill-rule="evenodd" clip-rule="evenodd" d="M8.2 9H30C30 11 29.2 13.2 27.8 14.8C26.4 16.4 24.6 17.4 22.8 18.2C21.4 18.9 20.6 19.8 20.4 21V26.4C20.6 27.4 21.6 28 23.4 28.1L26.4 28.4C27.4 28.6 28 29 28 30H10C10 29 10.6 28.6 11.6 28.4L14.8 28.1C16.6 28 17.7 27.4 17.9 26.4V21C17.7 19.8 16.8 18.9 15.4 18.2C13.6 17.4 11.8 16.4 10.4 14.8C9 13.2 8.2 11 8.2 9Z"/>
+    <clipPath id="in"><use xlink:href="#shape"/></clipPath>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="stem" gradientUnits="userSpaceOnUse" x1="17.8" y1="0" x2="20.5" y2="0"><stop offset="0" stop-color="#7c271f"/><stop offset="0.4" stop-color="#6d2019"/><stop offset="0.6" stop-color="#4a1310"/><stop offset="1" stop-color="#5a1c18"/></linearGradient>
+    <linearGradient id="foot" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="28" y2="0"><stop offset="0" stop-color="#8f3a34"/><stop offset="0.25" stop-color="#c23a30"/><stop offset="0.42" stop-color="#c8362d"/><stop offset="0.55" stop-color="#6a1d15"/><stop offset="0.7" stop-color="#c8362d"/><stop offset="1" stop-color="#96433c"/></linearGradient>
+  </defs>
+  <!-- light outline -->
+  <use xlink:href="#shape" fill="#a6b3b2" stroke="#a6b3b2" stroke-width="3.2" stroke-linejoin="round" opacity=".28" filter="url(#b4)"/>
+  <use xlink:href="#shape" fill="#a6b3b2" stroke="#a6b3b2" stroke-width="1.8" stroke-linejoin="round" opacity=".92" filter="url(#b2)"/>
+  <g clip-path="url(#in)">
+    <use xlink:href="#shape" fill="#2c0c08"/>
+    <path fill="none" stroke="#a83c34" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M12.4 9.4H18.6" filter="url(#b2)"/>
+    <path fill="none" stroke="#541612" stroke-width=".8" stroke-linecap="round" stroke-linejoin="round" d="M12 10.4H18" filter="url(#b2)"/>
+    <path fill="none" stroke="#701b12" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M23 9.4H29.6V10.4" filter="url(#b2)"/>
+    <path fill="none" stroke="#7c2a24" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M29 10.4H30" filter="url(#b2)"/>
+    <path fill="none" stroke="#9c4a42" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M8.6 10.4C9.4 13 11 15 13.4 16.6C14.6 17.4 16 18 17 19" filter="url(#b2)"/>
+    <path fill="none" stroke="#8a3c36" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M29.4 12C28.4 14.4 26.4 16.2 24 17.4C22.8 18 21.6 18.4 21 19.2" filter="url(#b2)"/>
+    <path fill="none" stroke="#6e1c12" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M15.6 17.4H22" filter="url(#b4)"/>
+    <path fill="none" stroke="#ac423a" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M16.6 18.6H17.4M20.4 18.4H21.6" filter="url(#b2)"/>
+    <path fill="url(#stem)" d="M17.6 18.6H20.8V28H17.6Z"/>
+    <path fill="url(#foot)" d="M9.8 28H28.2V29H9.8Z"/>
+    <path fill="#571713" d="M9.8 29H28.2V30H9.8Z"/>
+    <path fill="#74211a" d="M23 29H28V30H23Z" filter="url(#b2)"/>
+  </g>
+</svg>

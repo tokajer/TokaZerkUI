@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28">
+  <title>inventory: open pouch</title>
+  <defs>
+    <g id="shape" stroke="currentColor"><path stroke="none" d="M18 7.3C18.8 7 19.8 6.9 20.6 7.3C21.4 8.8 22 10.4 22 12.2V17.9H20L19.8 16.2L19.1 16.6V18.6C18.9 19.6 18 20 16.8 20.1C15.8 20.2 14.8 20.1 14 19.9L14.2 18C14.9 15.6 15.8 13.8 17 11.8C17.8 10.4 18.5 9 18.6 8Z"/><path fill="none" stroke-width="1.15" stroke-linecap="round" d="M20 7.6L17.6 7.6C16 7.4 15.8 6.6 14.4 6.5H11C9.6 6.7 9.5 8 9.2 9.2C8.4 10.4 7.2 11 6.8 12.6C6.4 14.4 6.3 16 7.4 17.4C8.6 18.6 10.2 19.3 12.4 19.5"/><path fill="none" stroke-width="1.3" stroke-linecap="round" d="M8.2 10.6C9.4 11.2 10.2 11.8 10.6 12.8C11.4 13.7 12.6 13.8 13.4 13.1C14 12.5 14.8 12.2 15.3 11.5"/></g>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="6" y1="0" x2="19" y2="0"><stop offset="0" stop-color="#dcc67e"/><stop offset="0.25" stop-color="#c9b06a"/><stop offset="0.55" stop-color="#c4b877"/><stop offset="0.8" stop-color="#c0a75c"/><stop offset="1" stop-color="#e8dcae"/></linearGradient>
+    <linearGradient id="fade" gradientUnits="userSpaceOnUse" x1="12.6" y1="0" x2="15.2" y2="0"><stop offset="0" stop-color="#c2a860"/><stop offset="1" stop-color="#a49b62"/></linearGradient>
+    <linearGradient id="flap" gradientUnits="userSpaceOnUse" x1="14" y1="0" x2="22" y2="0"><stop offset="0" stop-color="#efe3ba"/><stop offset="0.35" stop-color="#e3cd8c"/><stop offset="0.6" stop-color="#c4a95b"/><stop offset="1" stop-color="#b39d55"/></linearGradient>
+    <clipPath id="fl"><path d="M18 7.3C18.8 7 19.8 6.9 20.6 7.3C21.4 8.8 22 10.4 22 12.2V17.9H20L19.8 16.2L19.1 16.6V18.6C18.9 19.6 18 20 16.8 20.1C15.8 20.2 14.8 20.1 14 19.9L14.2 18C14.9 15.6 15.8 13.8 17 11.8C17.8 10.4 18.5 9 18.6 8Z"/></clipPath>
+  </defs>
+  <!-- shadow: wide glow, then the dark edge at the lower right -->
+  <use xlink:href="#shape" x=".5" y=".5" fill="#002423" color="#002423" opacity=".5" filter="url(#glow)"/>
+  <use xlink:href="#shape" x=".95" y=".95" fill="#0a1110" color="#0a1110" opacity=".85" filter="url(#soft)"/>
+  <path fill="none" stroke="url(#rim)" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round" d="M20 7.6L17.6 7.6C16 7.4 15.8 6.6 14.4 6.5H11C9.6 6.7 9.5 8 9.2 9.2C8.4 10.4 7.2 11 6.8 12.6C6.4 14.4 6.3 16 7.4 17.4C8.6 18.6 10.2 19.3 12.4 19.5"/>
+  <path fill="none" stroke="#8a6c33" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M12.6 7.2C14 7.4 15 7.5 16.6 7.8" filter="url(#b2)"/>
+  <path fill="none" stroke="#f6e6a4" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M8.8 9.8C8.2 10.4 7.5 11 7.1 11.9"/>
+  <path fill="none" stroke="#c2a860" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M8.2 10.6C9.4 11.2 10.2 11.8 10.6 12.8C11.4 13.7 12.6 13.8 13.4 13.1C14 12.5 14.8 12.2 15.3 11.5"/>
+  <path fill="none" stroke="url(#fade)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" d="M12.6 13.6C13.8 13.2 14.4 12.2 15.2 11.6"/>
+  <path fill="url(#flap)" d="M18 7.3C18.8 7 19.8 6.9 20.6 7.3C21.4 8.8 22 10.4 22 12.2V17.9H20L19.8 16.2L19.1 16.6V18.6C18.9 19.6 18 20 16.8 20.1C15.8 20.2 14.8 20.1 14 19.9L14.2 18C14.9 15.6 15.8 13.8 17 11.8C17.8 10.4 18.5 9 18.6 8Z"/>
+  <g clip-path="url(#fl)">
+  <path fill="none" stroke="#ffffff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" d="M19 8.4C18.8 10 17.6 11.6 16.8 13.4C15.9 15.4 15.6 16.4 15.4 17.4" filter="url(#b4)"/>
+  <path fill="none" stroke="#ffee9c" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" d="M19.8 8.2C19.6 10.4 18.4 12.4 17.6 13.6" filter="url(#b4)"/>
+  <path fill="none" stroke="#957424" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M20.6 11V14.2" filter="url(#b7)"/>
+  <path fill="none" stroke="#927c3a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M15.6 18.8H18.4" filter="url(#b7)"/>
+  <path fill="none" stroke="#e6dfc4" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M14.4 19.6V18.4" filter="url(#b2)"/>
+  <path fill="none" stroke="#7e6a38" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M21.4 8.8V10.6" filter="url(#b4)"/>
+  <path fill="none" stroke="#5c5030" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M19.4 15.8V17.4" filter="url(#b2)"/>
+  </g>
+</svg>

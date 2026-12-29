@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="15" height="70" viewBox="0 0 15 70">
+<title>sacks</title>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#0f0f0f" d="M0 0h15v70h-15Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Bags">
+<path fill="#e2b862" d="M3 8.75a4.5 3.75 0 0 1 9 0a4.5 3.75 0 0 1 -9 0Z"/>
+<path fill="#e2b862" d="M6 6L9 6L10.5 2L4.5 2Z"/>
+<path fill="#151515" d="M5 4.4h5v0.95h-5Z"/>
+<path fill="#e2b862" d="M3 22.75a4.5 3.75 0 0 1 9 0a4.5 3.75 0 0 1 -9 0Z"/>
+<path fill="#e2b862" d="M6 20L9 20L10.5 16L4.5 16Z"/>
+<path fill="#151515" d="M5 18.4h5v0.95h-5Z"/>
+<path fill="#e2b862" d="M3 36.75a4.5 3.75 0 0 1 9 0a4.5 3.75 0 0 1 -9 0Z"/>
+<path fill="#e2b862" d="M6 34L9 34L10.5 30L4.5 30Z"/>
+<path fill="#151515" d="M5 32.4h5v0.95h-5Z"/>
+<path fill="#e2b862" d="M3 50.75a4.5 3.75 0 0 1 9 0a4.5 3.75 0 0 1 -9 0Z"/>
+<path fill="#e2b862" d="M6 48L9 48L10.5 44L4.5 44Z"/>
+<path fill="#151515" d="M5 46.4h5v0.95h-5Z"/>
+<path fill="#e2b862" d="M3 64.75a4.5 3.75 0 0 1 9 0a4.5 3.75 0 0 1 -9 0Z"/>
+<path fill="#e2b862" d="M6 62L9 62L10.5 58L4.5 58Z"/>
+<path fill="#151515" d="M5 60.4h5v0.95h-5Z"/>
+</g>
+</svg>

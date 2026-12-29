@@ -1,0 +1,285 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="4096" height="64" viewBox="0 0 4096 64">
+<title>tokazerk_grouptile</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M93 0h3v46h-3Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M186 0h6v46h-6Z"/></clipPath>
+<clipPath id="clip3"><path clip-rule="evenodd" d="M279 0h9v46h-9Z"/></clipPath>
+<clipPath id="clip4"><path clip-rule="evenodd" d="M372 0h12v46h-12Z"/></clipPath>
+<clipPath id="clip5"><path clip-rule="evenodd" d="M465 0h16v46h-16Z"/></clipPath>
+<clipPath id="clip6"><path clip-rule="evenodd" d="M558 0h19v46h-19Z"/></clipPath>
+<clipPath id="clip7"><path clip-rule="evenodd" d="M651 0h22v46h-22Z"/></clipPath>
+<clipPath id="clip8"><path clip-rule="evenodd" d="M744 0h25v46h-25Z"/></clipPath>
+<clipPath id="clip9"><path clip-rule="evenodd" d="M837 0h28v46h-28Z"/></clipPath>
+<clipPath id="clip10"><path clip-rule="evenodd" d="M930 0h31v46h-31Z"/></clipPath>
+<clipPath id="clip11"><path clip-rule="evenodd" d="M1023 0h34v46h-34Z"/></clipPath>
+<clipPath id="clip12"><path clip-rule="evenodd" d="M1116 0h37v46h-37Z"/></clipPath>
+<clipPath id="clip13"><path clip-rule="evenodd" d="M1209 0h40v46h-40Z"/></clipPath>
+<clipPath id="clip14"><path clip-rule="evenodd" d="M1302 0h43v46h-43Z"/></clipPath>
+<clipPath id="clip15"><path clip-rule="evenodd" d="M1395 0h46v46h-46Z"/></clipPath>
+<clipPath id="clip16"><path clip-rule="evenodd" d="M1488 0h50v46h-50Z"/></clipPath>
+<clipPath id="clip17"><path clip-rule="evenodd" d="M1581 0h53v46h-53Z"/></clipPath>
+<clipPath id="clip18"><path clip-rule="evenodd" d="M1674 0h56v46h-56Z"/></clipPath>
+<clipPath id="clip19"><path clip-rule="evenodd" d="M1767 0h59v46h-59Z"/></clipPath>
+<clipPath id="clip20"><path clip-rule="evenodd" d="M1860 0h62v46h-62Z"/></clipPath>
+<clipPath id="clip21"><path clip-rule="evenodd" d="M1953 0h65v46h-65Z"/></clipPath>
+<clipPath id="clip22"><path clip-rule="evenodd" d="M2046 0h68v46h-68Z"/></clipPath>
+<clipPath id="clip23"><path clip-rule="evenodd" d="M2139 0h71v46h-71Z"/></clipPath>
+<clipPath id="clip24"><path clip-rule="evenodd" d="M2232 0h74v46h-74Z"/></clipPath>
+<clipPath id="clip25"><path clip-rule="evenodd" d="M2325 0h78v46h-78Z"/></clipPath>
+<clipPath id="clip26"><path clip-rule="evenodd" d="M2418 0h81v46h-81Z"/></clipPath>
+<clipPath id="clip27"><path clip-rule="evenodd" d="M2511 0h84v46h-84Z"/></clipPath>
+<clipPath id="clip28"><path clip-rule="evenodd" d="M2604 0h87v46h-87Z"/></clipPath>
+<clipPath id="clip29"><path clip-rule="evenodd" d="M2697 0h90v46h-90Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Track">
+<path fill="#721010" fill-opacity="0.4118" d="M5 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M98 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M191 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M284 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M377 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M470 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M563 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M656 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M749 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M842 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M935 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1028 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1121 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1214 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1307 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1400 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1493 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1586 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1679 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1772 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1865 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M1958 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2051 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2144 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2237 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2330 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2423 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2516 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2609 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.749" d="M2702 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.4118" d="M2795 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Fill">
+<g clip-path="url(#clip1)">
+<path fill="#721010" d="M98 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip2)">
+<path fill="#721010" d="M191 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip3)">
+<path fill="#721010" d="M284 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip4)">
+<path fill="#721010" d="M377 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip5)">
+<path fill="#721010" d="M470 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip6)">
+<path fill="#721010" d="M563 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip7)">
+<path fill="#721010" d="M656 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip8)">
+<path fill="#721010" d="M749 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip9)">
+<path fill="#721010" d="M842 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip10)">
+<path fill="#721010" d="M935 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip11)">
+<path fill="#f1d032" d="M1028 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip12)">
+<path fill="#f1d032" d="M1121 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip13)">
+<path fill="#f1d032" d="M1214 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip14)">
+<path fill="#f1d032" d="M1307 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip15)">
+<path fill="#f1d032" d="M1400 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip16)">
+<path fill="#f1d032" d="M1493 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip17)">
+<path fill="#f1d032" d="M1586 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip18)">
+<path fill="#f1d032" d="M1679 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip19)">
+<path fill="#f1d032" d="M1772 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip20)">
+<path fill="#f1d032" d="M1865 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip21)">
+<path fill="#0b6132" d="M1958 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip22)">
+<path fill="#0b6132" d="M2051 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip23)">
+<path fill="#0b6132" d="M2144 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip24)">
+<path fill="#0b6132" d="M2237 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip25)">
+<path fill="#0b6132" d="M2330 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip26)">
+<path fill="#0b6132" d="M2423 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip27)">
+<path fill="#0b6132" d="M2516 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip28)">
+<path fill="#0b6132" d="M2609 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip29)">
+<path fill="#0b6132" d="M2702 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.1098" d="M3005 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+<path fill="#ffffff" fill-opacity="0.1098" d="M3105 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Outline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M5 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM5 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M98 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM98 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M191 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM191 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M284 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM284 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M377 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM377 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M470 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM470 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M563 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM563 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M656 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM656 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M749 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM749 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M842 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM842 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M935 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM935 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1028 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1028 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1121 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1121 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1214 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1214 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1307 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1307 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1400 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1400 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1493 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1493 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1586 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1586 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1679 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1679 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1772 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1772 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1865 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1865 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M1958 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM1958 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2051 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2051 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2144 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2144 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2237 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2237 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2330 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2330 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2423 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2423 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2516 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2516 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2609 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2609 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2702 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2702 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M2795 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM2795 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#cccdd2" fill-rule="evenodd" d="M3005 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM3005 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+<path fill="#e2b862" fill-rule="evenodd" d="M3105 0h83a5 5 0 0 1 5 5v36a5 5 0 0 1 -5 5h-83a5 5 0 0 1 -5 -5v-36a5 5 0 0 1 5 -5ZM3105 1h83a4 4 0 0 1 4 4v36a4 4 0 0 1 -4 4h-83a4 4 0 0 1 -4 -4v-36a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Field">
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M160 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M160 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M160 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M253 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M253 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M253 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M346 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M346 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M346 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M439 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M439 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M439 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M532 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M532 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M532 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M625 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M625 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M625 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M718 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M718 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M718 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M811 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M811 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M811 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M904 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M904 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M904 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M997 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M997 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M997 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1090 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1090 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1090 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1183 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1183 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1183 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1276 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1276 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1276 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1369 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1369 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1369 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1462 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1462 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1462 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1555 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1555 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1555 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1648 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1648 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1648 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1741 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1741 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1741 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1834 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1834 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1834 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1927 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1927 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M1927 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2020 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2020 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2020 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2113 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2113 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2113 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2206 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2206 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2206 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2299 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2299 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2299 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2392 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2392 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2392 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2485 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2485 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2485 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2578 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2578 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2578 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2671 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2671 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2671 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2764 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2764 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2764 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2857 3h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2857 17h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8353" d="M2857 31h19a4 4 0 0 1 4 4v4a4 4 0 0 1 -4 4h-19a4 4 0 0 1 -4 -4v-4a4 4 0 0 1 4 -4Z"/>
+</g>
+</svg>

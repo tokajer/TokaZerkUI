@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="32" height="32" viewBox="0 0 32 32">
+<title>tokazerk_map_pointer_red</title>
+<g inkscape:groupmode="layer" inkscape:label="Line">
+<path fill="none" stroke="#0b0b0b" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M9.5 2.2L15.34 16.216L9.5 13.004L3.66 16.216Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Arrow">
+<path fill="#ff0000" d="M9.5 2.2L15.34 16.216L9.5 13.004L3.66 16.216Z"/>
+</g>
+</svg>

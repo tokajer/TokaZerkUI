@@ -1,85 +1,14 @@
-"""Baut alle tokazerk_*-Texturen (TGA) und ihre Ebenen-Quellen (PSD) neu.
+"""Zeichnet alle tokazerk_*-Texturen als SVG und rendert daraus TGA und PSD.
 
-Aufruf: python3 assets/psd-files/tokazerk/build_textures.py   (braucht Pillow)
-ACHTUNG: ueberschreibt von Hand geaenderte PSD- und TGA-Dateien gleichen Namens.
+Aufruf: python3 assets/psd-files/tokazerk/build_textures.py   (braucht Pillow, resvg-py, freetype-py)
+ACHTUNG: ueberschreibt svg/textures/*.svg und die PSD- und TGA-Dateien gleichen Namens.
+Von Hand gezeichnet sind nur die Symbole in svg/*.svg, alles andere entsteht hier aus Formen (Werkzeug: svgkit.py).
 cells.json enthaelt danach Position und Groesse jeder Zelle fuer die XML-Koordinaten.
 """
-import math,struct,json
-from PIL import Image,ImageChops,ImageDraw,ImageFilter,ImageFont
-def C(h,a=255):h=h.lstrip('#');return tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
+import gzip,math,json,re
+from svgkit import *
+from build_icons import picture
 TEAL=C('38A59D');BLACK=C('0A0A0A')
-class Atlas:
-    def __init__(s,name,size):s.name=name;s.size=size;s.layers=[];s.map={};s.cells=[]
-    def L(s,n):
-        for k,i in s.layers:
-            if k==n:return ImageDraw.Draw(i)
-        i=Image.new('RGBA',s.size,(0,0,0,0));s.layers.append((n,i));return ImageDraw.Draw(i)
-    def cell(s,n,x,y,w,h):
-        assert x+w<=s.size[0] and y+h<=s.size[1],n
-        for m,(a,b,c,d) in s.map.items():assert x>=a+c or a>=x+w or y>=b+d or b>=y+h,(n,m)
-        s.map[n]=[x,y,w,h]
-    def flat(s):
-        o=Image.new('RGBA',s.size,(0,0,0,0))
-        for _,i in s.layers:o=Image.alpha_composite(o,i)
-        return o
-def rect(d,x,y,w,h,c):d.rectangle((x,y,x+w-1,y+h-1),fill=c)
-def border(d,x,y,w,h,c):d.rectangle((x,y,x+w-1,y+h-1),outline=c)
-def tga(p,im):
-    px=im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).tobytes('raw','BGRA')
-    open(p,'wb').write(struct.pack('<BBBHHBHHHHBB',0,0,2,0,0,0,0,0,*im.size,32,8)+px+bytes(8)+b'TRUEVISION-XFILE.\0')
-def packbits(row):
-    o=bytearray();i=0;n=len(row)
-    while i<n:
-        j=i+1
-        while j<n and j-i<128 and row[j]==row[i]:j+=1
-        if j-i>1:o+=bytes((257-(j-i),row[i]));i=j;continue
-        while j<n and j-i<128 and (j+1>=n or row[j]!=row[j+1]):j+=1
-        o+=bytes((j-i-1,))+row[i:j];i=j
-    return bytes(o)
-def rle(ch):
-    w,h=ch.size;b=ch.tobytes();return [packbits(b[y*w:y*w+w]) for y in range(h)]
-def psd_rle(rows):return struct.pack(f'>{len(rows)}H',*map(len,rows))+b''.join(rows)
-def psd(p,a,pack=False):
-    # unterste Ebene zuerst; zusätzlich ausgeblendete Hilfsebene mit den Zellgrenzen
-    guide=Image.new('RGBA',a.size,(0,0,0,0));g=ImageDraw.Draw(guide)
-    for x,y,w,h in a.map.values():border(g,x,y,w,h,(255,0,255,255))
-    rec=b'';dat=b''
-    ls=[(n,i,False) for n,i in a.layers]+[('GUIDE cells (hidden, do not export)',guide,True)]
-    for n,i,hid in ls:
-        bb=i.getbbox();c=i.crop(bb);l,t,r,b=bb;ch=c.split()
-        data=[b'\0\1'+psd_rle(rle(ch[k])) if pack else b'\0\0'+ch[k].tobytes() for k in(3,0,1,2)]
-        rec+=struct.pack('>4iH',t,l,b,r,4)
-        for cid,d in zip((-1,0,1,2),data):rec+=struct.pack('>hI',cid,len(d))
-        nm=n.encode('ascii');ps=bytes([len(nm)])+nm;ps+=bytes(-len(ps)%4)
-        ex=struct.pack('>II',0,0)+ps
-        rec+=b'8BIMnorm'+bytes([255,0,2 if hid else 0,0])+struct.pack('>I',len(ex))+ex
-        dat+=b''.join(data)
-    li=struct.pack('>h',-len(ls))+rec+dat;li+=bytes(len(li)%2)
-    lm=struct.pack('>I',len(li))+li+struct.pack('>I',0)
-    f=a.flat();w,h=a.size
-    open(p,'wb').write(b'8BPS'+struct.pack('>H6xHIIHH',1,4,h,w,8,3)+struct.pack('>II',0,0)+struct.pack('>I',len(lm))+lm+(b'\0\1'+psd_rle([q for c in f.split() for q in rle(c)]) if pack else b'\0\0'+b''.join(c.tobytes() for c in f.split())))
-
-
-W=(255,255,255)
-def rr(a,layer,x,y,w,h,r,c,width=0):
-    # weich gerundetes Rechteck, 8-fach überabgetastet; width>0 = nur Umriss
-    a.L(layer);k=8;m=Image.new('L',(w*k,h*k),0);d=ImageDraw.Draw(m)
-    d.rounded_rectangle((0,0,w*k-1,h*k-1),r*k,fill=255)
-    if width:d.rounded_rectangle((width*k,width*k,(w-width)*k-1,(h-width)*k-1),max(0,r-width)*k,fill=0)
-    stamp(a,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
-def stamp(a,layer,m,x,y,c):
-    al=c[3] if len(c)>3 else 255;i=Image.new('RGBA',m.size,tuple(c[:3])+(0,));i.putalpha(m.point(lambda v:round(v*al/255)))
-    dict(a.layers)[layer].alpha_composite(i,(x,y))
-def poly(a,layer,x,y,s,pts,c,wd):
-    a.L(layer);k=8;m=Image.new('L',(s*k,s*k),0);d=ImageDraw.Draw(m);p=[(u*s*k,v*s*k) for u,v in pts]
-    d.line(p,fill=255,width=round(wd*k),joint='curve')
-    for u,v in p:q=wd*k/2;d.ellipse((u-q,v-q,u+q,v+q),fill=255)
-    stamp(a,layer,m.resize((s,s),Image.Resampling.BOX),x,y,c)
-
-def part(a,layer,x,y,w,h,r,c,ox,cw,ch,width=0):
-    # Ausschnitt (ab ox, cw x ch) eines gerundeten Rechtecks w x h, fuer Felder aus mehreren Teilen
-    t=Atlas('t',(w,h));rr(t,'m',0,0,w,h,r,W+(255,),width);a.L(layer)
-    stamp(a,layer,dict(t.layers)['m'].getchannel('A').crop((ox,0,ox+cw,ch)),x,y,c)
 F=Atlas('tokazerk_frames',(256,128))
 for n in('Surface','Hairline','Accent'):F.L(n)
 def frame(n,x,y,w,h,r,fill,line):
@@ -154,16 +83,16 @@ B.cell('menu_arrow',424,218,8,16);poly(B,'Icons',420,218,16,IC['right'][0],W+(19
 B.cell('menu_check',434,218,10,14);poly(B,'Icons',434,220,10,((.12,.5),(.4,.78),(.88,.22)),C('CCCDD2'),1.6)
 def icon(n,x,w,line,draw):
     # Feld und Symbol in einem Bild (die Position verschiebt nur das Bild); in der Luecke (line = x, Breite) scheint die Hover-Linie des Knopfes durch
-    B.cell(n,x,218,w,21);rr(B,'Container',x,218,w,21,4,PANEL);rr(B,'Outline',x,218,w,21,4,FLINE,1)
-    dict(B.layers)['Container'].paste((0,0,0,0),(x+line[0],236,x+line[0]+line[1],238))
-    k=8;m=Image.new('L',(20*k,20*k),0);draw(ImageDraw.Draw(m),k);stamp(B,'Icons',m.resize((20,20),Image.Resampling.BOX),x,218,C('CCCDD2'))
-def _bubble(d,k):
-    d.polygon([(6*k,13*k),(6*k,17.5*k),(11*k,13*k)],fill=255);d.rounded_rectangle((3*k,4*k,17*k,14*k),3*k,fill=255)
-    for i in(7,10,13):d.ellipse(((i-1)*k,8*k,(i+1)*k,10*k),fill=0)
-def _smile(d,k):
-    d.ellipse((3*k,3*k,17*k,17*k),fill=255);d.ellipse((4.4*k,4.4*k,15.6*k,15.6*k),fill=0)
-    for i in(7.6,12.4):d.ellipse(((i-1)*k,7.2*k,(i+1)*k,9.2*k),fill=255)
-    d.arc((6.6*k,7*k,13.4*k,13.8*k),20,160,fill=255,width=round(1.4*k))
+    B.cell(n,x,218,w,21);rr(B,'Outline',x,218,w,21,4,FLINE,1)
+    with B.L('Container').cut(rect_d(x,218,w,21)+rect_d(x+line[0],236,line[1],2)):rr(B,'Container',x,218,w,21,4,PANEL)
+    with B.L('Icons').group(f'transform="translate({x} 218)"') as l:draw(l,C('CCCDD2'))
+def _bubble(l,c):
+    l.path(poly_d([(6,13),(6,17.5),(11,13)]),c);l.path(rr_d(3,4,14,10,3)+''.join(dot_d(i,9,1) for i in(7,10,13)),c,True)
+def _smile(l,c):
+    l.path(dot_d(10,10,7)+dot_d(10,10,5.6),c,True)
+    for x in(7.6,12.4):l.path(dot_d(x,8.2,1),c)
+    a,b=math.radians(20),math.radians(160);R,r=3.4,2;q=lambda r,t:f'{num(10+r*math.cos(t))} {num(10.4+r*math.sin(t))}'
+    l.path(f'M{q(R,a)}A{R} {R} 0 0 1 {q(R,b)}L{q(r,b)}A{r} {r} 0 0 0 {q(r,a)}Z',c)
 icon('chat_channel',380,21,(6,9),_bubble);icon('chat_emote',402,20,(5,10),_smile)
 # Knopf dahinter: der Client setzt ihn 3 px unter die Oberkante der Eingabezeile, deshalb nur 18 px hoch und bis auf die Linie leer
 for r,(st,c) in enumerate((('normal',PANEL),('hover',C('CCCDD2')),('pressed',C('E2B862')))):
@@ -209,92 +138,82 @@ def fill(name,col):
     for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
     return a
 # HUD-Boegen (float_target_window): 21 Stufen je 40x256, Stufe 0-20 nebeneinander
-def arc_mask(level,right):
-    k=8;m=Image.new('L',(40*k,256*k),0);d=ImageDraw.Draw(m);q=5.25;bot=251-q;top=min(bot,251-12.5*level+q)
-    n=max(1,round((bot-top)*4))
-    for i in range(n+1):
-        y=bot-(bot-top)*i/n;x=10.5+337-(337**2-(y-126)**2)**.5   # Kreisbogen, Radius 337
-        if right:x=41.5-x
-        d.ellipse(((x-q)*k,(y-q)*k,(x+q)*k-1,(y+q)*k-1),fill=255)
-    return m.resize((40,256),Image.Resampling.BOX)
+def arc(level,right,x0):
+    q=5.25;bot=251-q;top=min(bot,251-12.5*level+q)   # Kreisbogen, Radius 337
+    X=lambda y:x0+(lambda x:41.5-x if right else x)(10.5+337-(337**2-(y-126)**2)**.5)
+    return f'M{num(X(bot))} {num(bot)}'+(f'A337 337 0 0 {0 if right else 1} {num(X(top))} {num(top)}' if top<bot else 'h.001')
 # Name: Farbe, rechte Seite, Spur auch bei Stufe 0 (Ziel und Mana sind bei 0 unsichtbar)
 HUD={'health':('721010',False,True),'endurance':('1C7507',True,True),'power':('F1D032',True,False),'target':('1F4169',False,False)}
 def hud(name):
-    col,right,empty=HUD[name];a=Atlas('tokazerk_hud_'+name,(1024,256));full=arc_mask(20,right)
+    col,right,empty=HUD[name];a=Atlas('tokazerk_hud_'+name,(1024,256))
     for n in('Track','Fill'):a.L(n)
     for i in range(21):
         a.cell(f'level{i}',i*40,0,40,256)
-        if i or empty:stamp(a,'Track',full,i*40,0,XP_TRACK)
-        if i:stamp(a,'Fill',arc_mask(i,right),i*40,0,C(col))
+        if i or empty:a.L('Track').line(arc(20,right,i*40),XP_TRACK,10.5)
+        if i:a.L('Fill').line(arc(i,right,i*40),C(col),10.5)
     return a
-# Symbolleisten (stats_index, custom8, custom9): Formen aus symbol_shapes.png, silber = Standard, tuerkis = ausgewaehlt oder Mauszeiger
+# Symbolleisten (stats_index, custom8, custom9): Formen aus svg/, silber = Standard, tuerkis = ausgewaehlt oder Mauszeiger
 I=Atlas('tokazerk_icons',(256,256))
 IDX=('attributes','inventory','abilities','combat','spells','group')
-BAR=(('realmwar',1,29),('map',30,29),('bonuses',59,29),('journal',88,29),('mljournal',117,29),('clock',146,29),('friends',175,29),('command',204,29),('daoc',117,58),('group_invite',1,58),('group_buffs',30,58),('group_conc',59,58))
+BAR=('realmwar','map','bonuses','journal','mljournal','clock','friends','command','daoc','group_invite','group_buffs','group_conc')
 SILVER,SILVER_HI,GOLD=C('CCCDD2'),C('DFDFE4'),C('E2B862')
-def tint(im,c):
-    """Helligkeit und Deckkraft bleiben, der Farbton wird c; nur Glanzlichter gehen Richtung Weiss."""
-    px=[(max(q[:3]),q[3]) for q in zip(*[iter(im.tobytes())]*4)];v=sorted(m for m,al in px if al>200 and m>60);ref=v[len(v)*3//4]
-    def t(m):
-        k=m/ref
-        return tuple(round(q*k) if k<=1 else round(q+(255-q)*min(1,k-1)) for q in c[:3])
-    o=Image.new('RGBA',im.size);o.putdata([t(m)+(al,) for m,al in px]);return o
-def ring_colour(im):
-    """Kreis hinter dem Symbol: dunkle Flaeche und silberner Rand statt des Gruenstichs der Vorlage, Deckkraft bleibt."""
-    def t(r,g,b,al):
-        k=1 if al<150 else min(1,max(0,(max(r,g,b)-13)/154))
-        return tuple(round(10+(q-10)*k) for q in SILVER[:3])+(al,)
-    o=Image.new('RGBA',im.size);o.putdata([t(*q) for q in zip(*[iter(im.tobytes())]*4)]);return o
-def _slash(d,k):  # Commands: Chatfeld mit Schraegstrich
-    d.rounded_rectangle((5*k,7*k,23*k,21*k),2.5*k,fill=255);d.polygon([(x*k,y*k) for x,y in((14.6,9),(17,9),(13.4,19),(11,19))],fill=0)
-def _gear(d,k):   # Interface Elements: Zahnrad mit acht Zaehnen
+def ring_tint(r,g,b):
+    """Kreis hinter dem Symbol: dunkle Flaeche und silberner Rand statt des Gruenstichs der Vorlage."""
+    return SILVER[:3] if max(r,g,b)>60 else (10,10,10)
+def _slash(l,c):  # Commands: Chatfeld mit Schraegstrich
+    l.path(rr_d(5,7,18,14,2.5)+poly_d(((14.6,9),(17,9),(13.4,19),(11,19))),c,True)
+def _gear(l,c):   # Interface Elements: Zahnrad mit acht Zaehnen
     for i in range(8):
-        t=math.pi/4*i;q=lambda r,a:((14+r*math.cos(t+a))*k,(14+r*math.sin(t+a))*k);d.polygon([q(6,-.34),q(9.3,-.2),q(9.3,.2),q(6,.34)],fill=255)
-    d.ellipse((7.2*k,7.2*k,20.8*k,20.8*k),fill=255);d.ellipse((10.9*k,10.9*k,17.1*k,17.1*k),fill=0)
-def _map(d,k):    # Karte: Faltkarte mit Ortsnadel
-    P=lambda *a:[(x*k,y*k) for x,y in a]
-    for a in(((4.5,12),(10,10),(10,20.5),(4.5,22.5)),((11,10),(17,12),(17,22.5),(11,20.5)),((18,12),(23.5,10),(23.5,20.5),(18,22.5))):d.polygon(P(*a),fill=255)
-    for g,c in((1.2,0),(0,255)):   # dunkler Rand um die Nadel, dann die Nadel
-        q=4+g;d.ellipse(((14-q)*k,(8-q)*k,(14+q)*k,(8+q)*k),fill=c);d.polygon(P((10.28-g,9.6),(17.72+g,9.6),(14,17.4+g*1.5)),fill=c)
-    d.ellipse((12.4*k,6.4*k,15.6*k,9.6*k),fill=0)
-def _bonus(d,k):  # Bonuses: Schild mit Plus
-    d.polygon([(x*k,y*k) for x,y in((6.5,7),(14,5),(21.5,7),(21,14.5),(18.5,19),(14,22.8),(9.5,19),(7,14.5))],fill=255)
-    d.rectangle((12.7*k,9*k,15.3*k,17.6*k),fill=0);d.rectangle((9.8*k,12*k,18.2*k,14.6*k),fill=0)
-def _anvil(d,k):  # Crafting Journal: Amboss mit Hammer
-    P=lambda *a:[(x*k,y*k) for x,y in a]
-    d.polygon(P((4.5,12.6),(9,12.6),(9,11.6),(22.5,11.6),(22.5,14),(18.5,15.6),(17,18),(19.6,20.4),(19.6,22.2),(9.4,22.2),(9.4,20.4),(12,18),(11,15.8),(7,15)),fill=255)
-    d.line(P((10,9.6),(18,6.4)),fill=255,width=int(1.8*k));d.polygon(P((16.2,4.2),(19.4,3.2),(21.4,8.4),(18.2,9.6)),fill=255)
-def relief(draw):
-    """Neues Symbol 28x28: Licht von links oben und Schatten wie bei den alten Formen."""
-    k=8;m=Image.new('L',(28*k,28*k),0);d=ImageDraw.Draw(m);move=lambda im,q:ImageChops.offset(im,q,q)
-    draw(d,k)
-    soft=m.filter(ImageFilter.GaussianBlur(k*.8));light=ImageChops.subtract(soft,move(soft,k//2+2));dark=ImageChops.subtract(move(soft,k//2+2),soft)
-    v=ImageChops.subtract(ImageChops.add(Image.new('L',m.size,200),light.point(lambda q:q//3)),dark.point(lambda q:q//2))
-    o=Image.new('RGBA',m.size);o.putalpha(move(m,k).filter(ImageFilter.GaussianBlur(k*.7)).point(lambda q:q*170//255))
-    o.alpha_composite(Image.merge('RGBA',(v,v,v,m)));return o.resize((28,28),Image.Resampling.LANCZOS)
+        t=math.pi/4*i;q=lambda r,a:(14+r*math.cos(t+a),14+r*math.sin(t+a));l.path(poly_d([q(6,-.34),q(9.3,-.2),q(9.3,.2),q(6,.34)]),c)
+    l.path(dot_d(14,14,6.8)+dot_d(14,14,3.1),c,True)
+def _map(l,c):    # Karte: Faltkarte mit Ortsnadel
+    def pin(g):q=4+g;return dot_d(14,8,q),poly_d(((10.28-g,9.6),(17.72+g,9.6),(14,17.4+g*1.5)))
+    i=f'mask{l.a.uid()}';l.a.defs.append(f'<mask id="{i}" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28"><path fill="#fff" d="M0 0h28v28H0Z"/>'+''.join(f'<path fill="#000" d="{d}"/>' for d in pin(1.2))+'</mask>')
+    with l.group(f'mask="url(#{i})"'):   # dunkler Rand um die Nadel, dann die Nadel
+        for a in(((4.5,12),(10,10),(10,20.5),(4.5,22.5)),((11,10),(17,12),(17,22.5),(11,20.5)),((18,12),(23.5,10),(23.5,20.5),(18,22.5))):l.path(poly_d(a),c)
+    l.path(pin(0)[0]+dot_d(14,8,1.6),c,True);l.path(pin(0)[1],c)
+def _bonus(l,c):  # Bonuses: Schild mit Plus
+    l.path(poly_d(((6.5,7),(14,5),(21.5,7),(21,14.5),(18.5,19),(14,22.8),(9.5,19),(7,14.5)))
+        +poly_d(((12.7,9),(15.3,9),(15.3,12),(18.2,12),(18.2,14.6),(15.3,14.6),(15.3,17.6),(12.7,17.6),(12.7,14.6),(9.8,14.6),(9.8,12),(12.7,12))),c,True)
+def _anvil(l,c):  # Crafting Journal: Amboss mit Hammer
+    l.path(poly_d(((4.5,12.6),(9,12.6),(9,11.6),(22.5,11.6),(22.5,14),(18.5,15.6),(17,18),(19.6,20.4),(19.6,22.2),(9.4,22.2),(9.4,20.4),(12,18),(11,15.8),(7,15))),c)
+    l.path(poly_d(((9.67,8.76),(17.67,5.56),(18.33,7.24),(10.33,10.44))),c);l.path(poly_d(((16.2,4.2),(19.4,3.2),(21.4,8.4),(18.2,9.6))),c)
+def relief(l,x,y,draw,c):
+    """Neues Symbol 28x28: Licht von links oben und Schatten wie bei den alten Formen, als SVG-Filter."""
+    i='relief_%02x%02x%02x'%c[:3]
+    if not any(f'id="{i}"' in d for d in l.a.defs):
+        # Lichtkante erst in der Symbolfarbe, dann Richtung Weiss; Schattenkante und Schlagschatten schwarz
+        flood=lambda col,src,k,off,n:f'<feColorMatrix in="{src}" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 {k} {off}" result="{n}a"/><feFlood flood-color="{col}"/><feComposite operator="in" in2="{n}a"/><feComposite operator="in" in2="SourceAlpha" result="{n}"/>'
+        l.a.defs.append(f'<filter id="{i}" filterUnits="userSpaceOnUse" x="0" y="0" width="28" height="28" color-interpolation-filters="sRGB">'
+            '<feGaussianBlur in="SourceAlpha" stdDeviation=".8" result="s"/><feOffset in="s" dx=".75" dy=".75" result="t"/>'
+            '<feComposite operator="arithmetic" in="s" in2="t" k2="1" k3="-1" result="l"/><feComposite operator="arithmetic" in="t" in2="s" k2="1" k3="-1" result="d"/>'
+            +flood('#%02x%02x%02x'%c[:3],'l',4.25,0,'A')+flood('#ffffff','l',.386,-.09,'B')+flood('#000000','d',.64,0,'D')+
+            '<feOffset in="SourceAlpha" dx="1" dy="1"/><feGaussianBlur stdDeviation=".7"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .667 0" result="S"/>'
+            '<feMerge><feMergeNode in="S"/><feMergeNode in="SourceGraphic"/><feMergeNode in="A"/><feMergeNode in="B"/><feMergeNode in="D"/></feMerge></filter>')
+    with l.group(f'transform="translate({x} {y})"'),l.group(f'filter="url(#{i})"'):draw(l,tuple(round(v*200/220) for v in c[:3]))
+def logo(l,x,y,w,h,c,bold):l.symbol('daoc_logo',x,y,w,h,lambda *_:c[:3],f' fill="#fff" preserveAspectRatio="none" stroke="#%02x%02x%02x" stroke-width="{bold}"'%c[:3] if bold else ' preserveAspectRatio="none"')
 def icons():
-    src=Image.open('assets/psd-files/tokazerk/symbol_shapes.png')
-    cut=lambda x,y,w:src.crop((x,y,x+w,y+w))
     def put(n,x,y,w,im,c,ring):
         I.cell(n,x,y,w,w)
-        if ring:I.L('Ring')._image.paste(ring_colour(cut(*ring,w)),(x,y))
-        I.L('Icon')._image.paste(tint(im,c),(x,y))
+        if ring:I.L('Ring').symbol(ring,x,y,w,w,ring_tint)
+        if callable(im):relief(I.L('Icon'),x,y,im,c)
+        else:I.L('Icon').symbol(im,x,y,w,w,tinted(im,c))
     for n in('Ring','Icon'):I.L(n)
     for i,n in enumerate(IDX):
-        for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,(196,0)),('selected',TEAL,(168,0)),('selected_hover',TEAL,(196,0)))):
-            put(f'index_{n}_{st}',i*28,r*28,28,cut(i*28,0,28),c,ring)
+        for r,(st,c,ring) in enumerate((('normal',SILVER,None),('hover',SILVER_HI,'ring'),('selected',TEAL,'ring'),('selected_hover',TEAL,'ring'))):
+            put(f'index_{n}_{st}',i*28,r*28,28,n,c,ring)
     # T = Menueleiste (ToggleMenuBar), G = Gruppenleiste
-    for i,(n,x) in enumerate((('t',78),('g',93))):
-        put(f'index_{n}_normal',176+i*16,0,14,cut(x,95,14),SILVER,None)
-        put(f'index_{n}_hover',176+i*16,16,14,cut(x,95,14),TEAL,(108,95))
-    new={'map':_map,'bonuses':_bonus,'mljournal':_anvil}  # neu gezeichnet statt der alten Formen aus symbol_shapes.png
-    for i,(n,x,y) in enumerate(BAR):
-        u,v=i%9*28,112+i//9*56;im=relief(new[n]) if n in new else cut(x,y,28)
-        put(f'bar_{n}_normal',u,v,28,im,*((SILVER,None) if n.startswith('group_') else (SILVER_HI,(168,0))))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
-        put(f'bar_{n}_hover',u,v+28,28,im,GOLD if n.startswith('group_') else TEAL,(168,0))
+    for i,n in enumerate('tg'):
+        put(f'index_{n}_normal',176+i*16,0,14,n.upper(),SILVER,None)
+        put(f'index_{n}_hover',176+i*16,16,14,n.upper(),TEAL,'ring_small')
+    new={'map':_map,'bonuses':_bonus,'mljournal':_anvil}  # hier gezeichnet statt in svg/
+    for i,n in enumerate(BAR):
+        u,v=i%9*28,112+i//9*56;im=new.get(n,n)
+        put(f'bar_{n}_normal',u,v,28,im,*((SILVER,None) if n.startswith('group_') else (SILVER_HI,'ring')))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
+        put(f'bar_{n}_hover',u,v+28,28,im,GOLD if n.startswith('group_') else TEAL,'ring')
     # Commands und Interface Elements: eigene Symbole; der alte Schluessel (bar_command) bleibt als Reserve in der Textur
     for i,(n,f) in enumerate((('slash',_slash),('gear',_gear))):
-        for j,(st,c) in enumerate((('normal',SILVER_HI),('hover',TEAL))):put(f'bar_{n}_{st}',i*56+j*28,224,28,relief(f),c,(168,0))
+        for j,(st,c) in enumerate((('normal',SILVER_HI),('hover',TEAL))):put(f'bar_{n}_{st}',i*56+j*28,224,28,f,c,'ring')
     # Senkrechter Schieberegler: Pfeil oben, Spur, Pfeil unten, Griff
     line=W+(70,)
     for n,x,h in(('top',176,10),('track',196,7),('bottom',216,10)):I.cell('slider_'+n,x,60,16,h)
@@ -321,36 +240,31 @@ def icons():
     I.cell('scroll_thumb_inset',236,0,16,34);rr(I,'Icon',238,4,5,26,2,SILVER[:3]+(200,))
     I.cell('emote_hover',216,168,22,20);rr(I,'Icon',216,168,22,20,4,W+(58,))
     # Taschenknopf und Symbolfaecher (Reittier, Quest-Belohnungen)
-    bag=Image.open('assets/psd-files/tokazerk/bag_shape.png')
-    for i,(n,c) in enumerate((('normal',SILVER),('hover',GOLD))):
-        I.cell('bag_'+n,96+i*20,200,15,14);I.L('Icon')._image.paste(tint(bag,c),(96+i*20,200))
+    for i,(n,c) in enumerate((('normal',SILVER),('hover',GOLD))):I.cell('bag_'+n,96+i*20,200,15,14);I.L('Icon').symbol('bag',96+i*20,200,15,14,tinted('bag',c))
     for n,x,w in(('large',140,34),('small',180,18)):
         I.cell('socket_'+n,x,200,w,w);rr(I,'Ring',x,200,w,w,3,FIELD);rr(I,'Icon',x,200,w,w,3,FLINE,1)
     # Puls-Symbol (custom18): Mitte durchsichtig, immer sichtbare silberne Eckwinkel, beim Drueberfahren goldener Rahmen
     I.cell('pulse_normal',222,222,34,34);I.cell('pulse_hover',216,188,34,34);rr(I,'Icon',216,188,34,34,3,GOLD,1)
-    rr(I,'Icon',222,222,34,34,3,SILVER,1);im=I.L('Icon')._image;im.paste((0,0,0,0),(231,222,247,256));im.paste((0,0,0,0),(222,231,256,247))
-    # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten (daoc_logo.png = Ebene aus Daoc_logo.xcf)
-    L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
-    h=round(16*L.height/L.width);L=L.resize((16,h),Image.Resampling.LANCZOS)
-    for i,(st,c,k) in enumerate((('closed',SILVER,1),('open',SILVER,1.5),('hover',GOLD,1.5))):
-        I.cell('logo16_'+st,176+i*20,36,16,16);I.L('Icon')._image.paste(c[:3]+(255,),(176+i*20,36+(16-h)//2),L.point(lambda v:min(255,int(v*k))))
+    with I.L('Icon').cut(''.join(rect_d(x,y,9,9) for x in(222,247) for y in(222,247))):rr(I,'Icon',222,222,34,34,3,SILVER,1)
+    # DAoC-Logo als Auf-/Zuklapp-Zeichen der Baumlisten; bold gleicht die feinen Linien aus
+    for i,(st,c,b) in enumerate((('closed',SILVER,0),('open',SILVER,5),('hover',GOLD,5))):
+        I.cell('logo16_'+st,176+i*20,36,16,16);logo(I.L('Icon'),176+i*20,37,16,14,c,b)
     return I
 # Auswahlrahmen um 32x32-Symbole (Unterklassenfenster). Den Namen selected_icon verlangt game.dll, er steht in keiner Fenster-XML
 SEL=Atlas('tokazerk_selected',(64,64));SEL.cell('frame',14,14,36,36);rr(SEL,'Frame',14,14,36,36,3,GOLD,2)
 # Mini-Gruppe: 34 Stufen fehlende Lebenspunkte (Stufe 0 = tot, 33 = voll und unsichtbar), waechst von rechts
 MG=Atlas('tokazerk_minigroup',(128,1024))
 for n in('Health','Bars'):MG.L(n)
-rr(MG,'Health',0,0,100,26,4,C('2A0808'))
-for i in range(1,34):
-    y=i*26;rr(MG,'Health',0,y,100,26,4,C('721010'));MG.L('Health')._image.paste((0,0,0,0),(0,y,i*3,y+26))
+for i in range(34):
+    y=i*26
+    with MG.L('Health').clip(i*3,y,100-i*3,26):rr(MG,'Health',0,y,100,26,4,C('721010' if i else '2A0808'))
 MG.cell('health_levels',0,0,100,34*26)
 for i,(n,c) in enumerate((('endurance','1C7507'),('power','F1D032'))):MG.cell(n,104+i*10,0,7,26);rr(MG,'Bars',104+i*10,0,7,26,3,C(c))
 MG.cell('blank',104,40,7,26)
 # Leistungsanzeige, je 3 Stufen (schlecht, mittel, gut): x 0 = Quadrat, Dreieck, Kreis; x 16 = Signalbalken (Options/Performance)
 PF=Atlas('tokazerk_performance',(32,64));PF.cell('shape',0,0,16,48);PF.cell('signal',16,0,16,48)
 for n in('Schatten','Status'):PF.L(n)
-def triangle(layer,x,y,w,h,c):
-    m=Image.new('L',(w*8,h*8),0);ImageDraw.Draw(m).polygon(((w*4,0),(w*8-1,h*8-1),(0,h*8-1)),fill=255);stamp(PF,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
+def triangle(layer,x,y,w,h,c):PF.L(layer).path(poly_d(((x+w/2,y),(x+w,y+h),(x,y+h))),c)
 PFC=C('C22F2F'),C('F1D032'),C('3C9A46');PFS=C('000000',150)
 rr(PF,'Schatten',3,3,10,10,2,PFS);rr(PF,'Status',4,4,8,8,1,PFC[0])
 triangle('Schatten',1,17,14,13,PFS);triangle('Status',3,19,10,9,PFC[1])
@@ -362,57 +276,47 @@ for i,c in enumerate(PFC):
 # Reichssymbole der Warmaps (Knopf "Update"): Zeilen Albion, Midgard, Hibernia; Spalten normal, hover, gedrueckt
 RW=Atlas('tokazerk_realms',(256,256))
 for n in('Flaeche','Ring','Symbol','Text'):RW.L(n)
-def realm(n):
-    k=8;m=Image.new('L',(64*k,64*k),0);d=ImageDraw.Draw(m)
-    P=lambda *p:d.polygon([(x*k,y*k) for x,y in p],fill=255);E=lambda x,y,a,b:d.ellipse((x*k,y*k,a*k,b*k),fill=255)
-    if n=='alb':   # Kelch
-        d.pieslice((19*k,-6*k,45*k,28*k),0,180,fill=255);P((30.5,27),(33.5,27),(34,35),(38.5,38),(38.5,40),(25.5,40),(25.5,38),(30,35))
-    elif n=='mid': # Hammer
-        d.rounded_rectangle((18*k,11*k,46*k,23*k),2*k,fill=255);d.rounded_rectangle((29.5*k,20*k,34.5*k,41*k),1.5*k,fill=255)
-    else:          # Baum
-        for q in((17,16,31,28),(33,16,47,28),(21,10,36,24),(29,10,43,24),(24,15,40,29)):E(*q)
-        P((30,26),(34,26),(34.5,35),(39,41),(25,41),(29.5,35))
-    return m.resize((64,64),Image.Resampling.BOX)
+def realm(l,x,y,n,c):
+    P=lambda *p:l.path(poly_d(p),c);E=lambda *b:l.path(oval_d(*b),c)
+    with l.group(f'transform="translate({x} {y})"'):
+        if n=='alb':   # Kelch
+            l.path('M19 11A13 17 0 0 0 45 11Z',c);P((30.5,27),(33.5,27),(34,35),(38.5,38),(38.5,40),(25.5,40),(25.5,38),(30,35))
+        elif n=='mid': # Hammer
+            l.path(rr_d(18,11,28,12,2),c);l.path(rr_d(29.5,20,5,21,1.5),c)
+        else:          # Baum
+            for q in((17,16,31,28),(33,16,47,28),(21,10,36,24),(29,10,43,24),(24,15,40,29)):E(*q)
+            P((30,26),(34,26),(34.5,35),(39,41),(25,41),(29.5,35))
 def realms():
     for r,(n,c) in enumerate((('alb','C22F2F'),('mid','3F6FD8'),('hib','3C9A46'))):
         for i,(st,l) in enumerate((('normal',SILVER),('hover',TEAL),('pressed',TEAL))):
             x,y=i*64,r*64;RW.cell(f'{n}_{st}',x,y,64,64)
             rr(RW,'Flaeche',x+2,y+2,60,60,30,C('0A0A0A',235 if st!='pressed' else 255));rr(RW,'Ring',x+2,y+2,60,60,30,l,1.5)
-            stamp(RW,'Symbol',realm(n),x,y,C(c))
-            RW.L('Text').text((x+32,y+48),'Update',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',11),fill=l,anchor='mm')
-    # kleine Reichssymbole fuer Warmap und Karte 38x38 aus realm_symbols.png (alte Zeichnungen, so gewuenscht); Auswahlkreis und EV
-    src=Image.open('assets/psd-files/tokazerk/realm_symbols.png')
-    for i,n in enumerate(('alb','mid','hib')):RW.cell(f'{n}_small',i*40,194,38,38);RW.L('Symbol')._image.paste(src.crop((i*38,0,i*38+38,38)),(i*40,194))
+            realm(RW.L('Symbol'),x,y,n,C(c))
+            RW.L('Text').text((x+32,y+48),'Update',11,l)
+    # kleine Reichssymbole fuer Warmap und Karte 38x38 aus svg/realm_*.svg (nach den alten Zeichnungen, so gewuenscht); Auswahlkreis und EV
+    for i,n in enumerate(('alb','mid','hib')):RW.cell(f'{n}_small',i*40,194,38,38);RW.L('Symbol').symbol('realm_'+n,i*40,194,38,38)
     RW.cell('small_bg_normal',120,194,38,38)
     for x,st,l in((160,'hover',TEAL),(200,'selected',SILVER)):RW.cell('small_bg_'+st,x,194,38,38);rr(RW,'Flaeche',x+1,195,36,36,18,C('0A0A0A',235));rr(RW,'Ring',x+1,195,36,36,18,l,1.5)
-    RW.cell('ev',200,0,29,28);RW.L('Text').text((214,14),'EV',font=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',18),fill=SILVER,anchor='mm')
+    RW.cell('ev',200,0,29,28);RW.L('Text').text((214,14),'EV',18,SILVER)
     return RW
 # Kompass: 32 Blickrichtungen je 64x64 (0=N, 8=E, 16=S, 24=W), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
 def compass():
     from math import sin,cos,pi
-    K=Atlas('tokazerk_compass',(2048,256));k=8;ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',12*k)
+    K=Atlas('tokazerk_compass',(2048,256))
     for n in('Flaeche','Kreis','Punkte','Buchstaben','Ring','Logo'):K.L(n)
-    L,al=Image.open('assets/psd-files/tokazerk/daoc_logo.png').split();L=Image.composite(L,Image.new('L',L.size),al)
-    L=L.crop(L.getbbox());logo=L.resize((18,round(18*L.height/L.width)),Image.Resampling.LANCZOS).point(lambda v:min(255,int(v*1.6)))
-    def mask(s,fn):
-        m=Image.new('L',(s*k,s*k),0);fn(ImageDraw.Draw(m));return m.resize((s,s),Image.Resampling.BOX)
-    def dot(d,x,y,r,v=255):d.ellipse(((x-r)*k,(y-r)*k,(x+r)*k,(y+r)*k),fill=v)
     for i in range(32):
-        x=i*64;K.cell(f'dir_{i}',x,0,64,64);at=lambda j,r:(32+r*sin((j*4-i)*pi/16),32-r*cos((j*4-i)*pi/16))
+        x=i*64;K.cell(f'dir_{i}',x,0,64,64);at=lambda j,r:(x+32+r*sin((j*4-i)*pi/16),32-r*cos((j*4-i)*pi/16))
         col=GOLD if i%8==0 else SILVER
-        stamp(K,'Flaeche',mask(64,lambda d:dot(d,32,32,30.5)),x,0,C('0A0A0A',150))
-        stamp(K,'Kreis',mask(64,lambda d:dot(d,32,12.5,10)),x,0,C('0A0A0A',235))
-        def ring(d):dot(d,32,12.5,10);dot(d,32,12.5,8.8,0)
-        stamp(K,'Kreis',mask(64,ring),x,0,col)
-        stamp(K,'Punkte',mask(64,lambda d:[dot(d,*at(j,21),1.4) for j in(1,3,5,7)]),x,0,C('CCCDD2',170))
-        for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):
-            u,v=at(j,19.5);top=i%8==0 and j*4==i
-            stamp(K,'Buchstaben',mask(64,lambda d:d.text((u*k,v*k),t,font=ft,fill=255,anchor='mm')),x,0,GOLD if top else SILVER)
+        K.L('Flaeche').path(dot_d(x+32,32,30.5),C('0A0A0A',150))
+        K.L('Kreis').path(dot_d(x+32,12.5,10),C('0A0A0A',235))
+        K.L('Kreis').path(dot_d(x+32,12.5,10)+dot_d(x+32,12.5,8.8),col,True)
+        for j in(1,3,5,7):K.L('Punkte').path(dot_d(*at(j,21),1.4),C('CCCDD2',170))
+        for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):K.L('Buchstaben').text(at(j,19.5),t,12,GOLD if i%8==0 and j*4==i else SILVER,8)
     for i,c in enumerate((SILVER,C('C22F2F'))):
         y=64+i*66;K.cell(('idle','combat')[i],0,y,66,66)
         rr(K,'Ring',1,y+1,64,64,32,SILVER,1.5)
         # DAoC-Logo in der Mitte: ruhig silber, im Kampf rot
-        stamp(K,'Logo',logo,33-logo.width//2,y+34-logo.height//2,c)
+        logo(K.L('Logo'),24,y+26,18,16,c,5)
     return K
 # Gruppenhelfer (custom7): Warnrahmen um alle drei Balken, Stufe 0-2 rot, 3-5 gelb, 6-8 blau, 9 grau, 10 leer; rechts Hover-Flaeche
 GH=Atlas('tokazerk_grouphelper',(256,512))
@@ -433,74 +337,75 @@ def healer():
         rr(a,'Outline',x,0,64,64,5,SILVER[:3]+(140,) if i==0 else W+(36,),1)
         for f in(4,33) if i else():rr(a,'Field',x+f,33,27,15,4,NUMBER)  # je ein dunkles Feld hinter Ausdauer und Mana
         if 0<i<27:
-            c=C('721010' if i<12 else 'F1D032' if i<22 else '0B6132');h=round(i*64/27);m=Image.new('L',(64,64),0)
-            t=Atlas('t',(64,64));rr(t,'m',0,0,64,64,5,W+(255,));m.paste(dict(t.layers)['m'].getchannel('A').crop((0,64-h,64,64)),(0,64-h))
-            stamp(a,'Fill',m,x,0,c)
+            c=C('721010' if i<12 else 'F1D032' if i<22 else '0B6132');h=round(i*64/27)
+            with a.L('Fill').clip(x,64-h,64,h):rr(a,'Fill',x,0,64,64,5,c)
     return a
 # Gruppenhilfe V2 (custom1): 31 Stufen Lebenspunkte 93x46, waagrecht. 0 = tot, 30 = voll; dahinter leeres Feld, Hover- und Klickrahmen
 def grouptile():
     a=Atlas('tokazerk_grouptile',(4096,64))
     for n in('Track','Fill','Outline','Field'):a.L(n)
-    t=Atlas('t',(93,46));rr(t,'m',0,0,93,46,5,W+(255,));full=dict(t.layers)['m'].getchannel('A')
     for i in range(31):
         x=i*93;a.cell(f'level{i}',x,0,93,46)
         rr(a,'Track',x,0,93,46,5,C('721010',105) if i==0 else C('000000',105 if i==30 else 191))
         rr(a,'Outline',x,0,93,46,5,W+(36,),1)
         for y in(3,17,31) if i else():rr(a,'Field',x+63,y,27,12,4,NUMBER)  # je ein Feld fuer Leben, Ausdauer, Mana
-        if 0<i<30:m=full.copy();m.paste(0,(round(i*93/30),0,93,46));stamp(a,'Fill',m,x,0,C('721010' if i<11 else 'F1D032' if i<21 else '0B6132'))
+        if 0<i<30:
+            with a.L('Fill').clip(x,0,round(i*93/30),46):rr(a,'Fill',x,0,93,46,5,C('721010' if i<11 else 'F1D032' if i<21 else '0B6132'))
     a.cell('normal',2900,0,93,46)
     for n,x,c in(('hover',3000,SILVER),('pressed',3100,GOLD)):a.cell(n,x,0,93,46);rr(a,'Fill',x,0,93,46,5,W+(28,));rr(a,'Outline',x,0,93,46,5,c,1)
     return a
 # Statussymbole aus den Zauberboegen SPL_0/SPL_400 (dieselben Bilder wie die Zauber im Spiel). Je Zeile ein Zustand,
 # die Spalte ist die Stufe, die der Client meldet (1 bis 4): mez 1, diz (Krankheit) 2, psn 3, ns 4
 STATUS=(('mez','SPL_0',49,'MEZ','00FFFF'),('diz','SPL_0',94,'DIS','FD8F4D'),('psn','SPL_0',86,'PSN','9BFF85'),('ns','SPL_400',20,'NS','D19DFB'))
-def status_symbol(f,i,z):
-    im=Image.open(f+'.bmp').convert('RGB').crop((i%10*32+3,i//10*32+3,i%10*32+29,i//10*32+29)).convert('RGBA')
-    im.putdata([q[:3]+(min(255,max(0,max(q[:3])-28)*5),) for q in zip(*[iter(im.tobytes())]*4)])
-    im=im.crop(im.getbbox());w,h=im.size;e=max(w,h);sq=Image.new('RGBA',(e,e),(0,0,0,0));sq.paste(im,((e-w)//2,(e-h)//2))
-    return sq.resize((z,z),Image.Resampling.LANCZOS)
+def status_symbol(l,f,i,x,y,z,grey=None):
+    """Zauberbild aus svg/icons als Pfade in ein Feld z x z, Schwarz wird durchsichtig. grey = einfarbig in dieser Farbe."""
+    t=gzip.decompress(open(f'{HERE}svg/icons/{f}.svgz','rb').read()).decode();r,c=divmod(i,10)
+    t=re.search(rf'<g id="r{r}c{c}">.*?(<svg .*?</svg>)</g>',t,re.S)[1]
+    im=picture(f'<svg xmlns="{SVGNS}" viewBox="{c*32+3} {r*32+3} 26 26">{t}</svg>',26,26);m=[0,0,0]
+    for q in zip(*[iter(im.tobytes())]*3):m=[a+b for a,b in zip(m,q)]
+    k=m.index(max(m))                                    # staerkster Farbkanal = Helligkeit des Symbols
+    a,b,w,h=im.getchannel(k).point(lambda v:255 if v>28 else 0).getbbox();w-=a;h-=b;e=max(w,h)
+    row=lambda *v:' '.join(num(q) for q in v);one=[0,0,0];one[k]=1
+    M=([row(*[q*g/255 for q in one],0,0) for g in grey[:3]] if grey else ['1 0 0 0 0','0 1 0 0 0','0 0 1 0 0'])+[row(*[q*5 for q in one],0,-28*5/255)]
+    n=f'key{l.a.uid()}';l.a.defs.append(f'<filter id="{n}" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" x="{c*32}" y="{r*32}" width="32" height="32"><feColorMatrix values="{" ".join(M)}"/></filter>')
+    l.add(f'<svg x="{x}" y="{y}" width="{z}" height="{z}" viewBox="{num(c*32+3+a-(e-w)//2)} {num(r*32+3+b-(e-h)//2)} {e} {e}"><g{f' opacity="{num(80/255)}"' if grey else ''} filter="url(#{n})">{t}</g></svg>')
 def groupstatus():
     a=Atlas('tokazerk_group_status',(512,128))
     for n in('Field','Symbol'):a.L(n)
     for r,(n,f,i,_,_) in enumerate(STATUS):
-        x=(r+1)*18;y=r*18;a.cell(n,x,y,18,18);rr(a,'Field',x,y,18,18,4,C('0A0A0A',235));a.L('Symbol')._image.alpha_composite(status_symbol(f,i,16),(x+1,y+1))
+        x=(r+1)*18;y=r*18;a.cell(n,x,y,18,18);rr(a,'Field',x,y,18,18,4,C('0A0A0A',235));status_symbol(a.L('Symbol'),f,i,x+1,y+1,16)
     return a
 # Statusfenster (custom4): Kacheln 54x28 mit Symbol und Kuerzel, Rahmen und Schrift in der Spielfarbe des Zustands; ab y 128 dieselben im Ruhezustand.
 # Rechts der vier Zustaende muss alles leer bleiben: im RvR meldet der Client auch hoehere Stufen und liest dann weiter rechts
 def statustile():
-    a=Atlas('tokazerk_status',(1024,256));ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',10*8)
+    a=Atlas('tokazerk_status',(1024,256))
     for n in('Field','Outline','Symbol','Text'):a.L(n)
     for r,(n,f,i,s,c) in enumerate(STATUS):
         for on,x,y in((True,(r+1)*54,r*30),(False,r*60,128)):
             a.cell(n+('_on' if on else '_off'),x,y,54,28);rr(a,'Field',x,y,54,28,5,C('0A0A0A',235 if on else 150));rr(a,'Outline',x,y,54,28,5,C(c) if on else W+(36,),1)
-            im=status_symbol(f,i,22)
-            if not on:c3=im.split();g=ImageChops.lighter(ImageChops.lighter(c3[0],c3[1]),c3[2]);k=im.getchannel('A');im=Image.merge('RGBA',[g.point(lambda v,q=q:v*q//255) for q in SILVER[:3]]+[k.point(lambda v:v*80//255)])
-            a.L('Symbol')._image.alpha_composite(im,(x+3,y+3))
-            m=Image.new('L',(26*8,28*8),0);ImageDraw.Draw(m).text((13*8,14*8),s,font=ft,fill=255,anchor='mm')
-            stamp(a,'Text',m.resize((26,28),Image.Resampling.BOX),x+26,y,C(c) if on else SILVER[:3]+(110,))
+            status_symbol(a.L('Symbol'),f,i,x+3,y+3,22,None if on else SILVER)
+            a.L('Text').text((x+39,y+14),s,10,C(c) if on else SILVER[:3]+(110,),8)
     return a
 # Kleinteile, die frueher aus den ghost-Texturen kamen: Muenzen, Gruppenpunkte der Karte, Verschiebegriff, Eckwinkel, leeres Feld
 def parts():
     T=Atlas('tokazerk_parts',(128,256))
     for n in('Grund','Form','Glanz'):T.L(n)
-    def oval(layer,x,y,w,h,c):
-        m=Image.new('L',(w*8,h*8),0);ImageDraw.Draw(m).ellipse((0,0,w*8-1,h*8-1),fill=255);stamp(T,layer,m.resize((w,h),Image.Resampling.BOX),x,y,c)
+    def oval(layer,x,y,w,h,c):T.L(layer).path(oval_d(x,y,x+w,y+h),c)
     for i,(n,c) in enumerate((('copper','C07A45'),('silver','CCCDD2'),('gold','E2B862'),('platinum','9CC4DC'),('mithril','8A8F98'))):
         y=i*11;T.cell('coin_'+n,0,y,13,9);k=C(c)
         oval('Grund',0,y+2,13,7,tuple(v*45//100 for v in k[:3]));oval('Form',0,y,13,7,k)
         oval('Glanz',2,y+1,9,5,tuple(v*78//100 for v in k[:3]));oval('Glanz',3,y+2,7,3,k)
-    ft=ImageFont.truetype('assets/fonts/TokaFontBold.ttf',11*8)
     for i in range(8):
         x,y=16+i%4*18,i//4*18;T.cell(f'group_{i+1}',x,y,16,16);oval('Grund',x,y,16,16,W+(110,));oval('Form',x+1,y+1,14,14,BLACK)
-        m=Image.new('L',(128,128),0);ImageDraw.Draw(m).text((64,60),str(i+1),font=ft,fill=255,anchor='mm');stamp(T,'Glanz',m.resize((16,16),Image.Resampling.BOX),x,y,GOLD)
+        T.L('Glanz').text((x+8,y+7.5),str(i+1),11,GOLD,8)
     for i,(n,c) in enumerate((('normal',SILVER[:3]+(150,)),('hover',GOLD))):
-        T.cell('grip_'+n,92+i*12,0,10,10);g=T.L('Form')
-        for a in(9,12,15):
-            for u in range(3,10):
-                if 3<=a-u<=9:g.point((92+i*12+u,a-u),fill=c)
+        T.cell('grip_'+n,92+i*12,0,10,10)
+        for q in(9,12,15):  # drei Striche, je Bildpunkt eine Stufe
+            u=[u for u in range(3,10) if 3<=q-u<=9];T.L('Form').path(''.join(rect_d(92+i*12+v,q-v,1,1) for v in u),c)
     # dezenter Punkt in der Mitte des Statusfensters (custom4), damit man es findet, wenn niemand einen Zustand hat
     T.cell('status_marker',118,0,7,7);oval('Form',119,1,5,5,SILVER[:3]+(150,))
-    T.cell('corners',0,60,62,62);rr(T,'Form',0,60,62,62,3,SILVER,1);im=T.L('Form')._image;im.paste((0,0,0,0),(9,60,53,122));im.paste((0,0,0,0),(0,69,62,113))
+    T.cell('corners',0,60,62,62);
+    with T.L('Form').cut(''.join(rect_d(x,y,9,9) for x in(0,53) for y in(60,113))):rr(T,'Form',0,60,62,62,3,SILVER,1)
     T.cell('blank',0,130,97,11)
     # Feld ohne Inhalt, Groessen-Pfeile der Fenster, Farbfelder (Chat-Einstellungen), Ablageflaeche im Tresor
     T.cell('clear',0,146,18,18)
@@ -515,12 +420,5 @@ def parts():
 BARS={'health':'721010','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
-    m={}
-    for a in(F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),grouptile(),groupstatus(),statustile(),*map(hud,HUD)):
-        tga(f'assets/tokazerk/{a.name}.tga',a.flat());psd(f'assets/psd-files/tokazerk/{a.name}.psd',a,a.name.startswith(('tokazerk_hud','tokazerk_compass')));m[a.name]=a.map
-    json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
-
-    for k,h in BARS.items():
-        a=fill('tokazerk_'+k,C(h));tga(f'assets/tokazerk/tokazerk_{k}.tga',a.flat())
-        psd(f'assets/psd-files/tokazerk/tokazerk_{k}.psd',a);m['tokazerk_'+k]=a.map
-    json.dump(m,open('assets/psd-files/tokazerk/cells.json','w'),indent=1)
+    A_=[F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
+    each(export,A_);json.dump({a.name:a.map for a in A_},open(HERE+'cells.json','w'),indent=1)

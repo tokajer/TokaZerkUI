@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="38" height="38" viewBox="0 0 38 38">
+  <title>realm_mid: hammer</title>
+  <defs>
+    <path id="shape" fill-rule="evenodd" clip-rule="evenodd" d="M16.8 10.8C17.4 10 20.6 10 21.2 10.8H27C27.7 10.8 28 11.2 28 11.8V17C28 17.7 27.7 18 27 18H21.1V28.6C21.1 29.6 20.4 30 19 30C17.6 30 16.9 29.6 16.9 28.6V18H11C10.3 18 10 17.7 10 17V11.8C10 11.2 10.3 10.8 11 10.8Z"/>
+    <clipPath id="in"><use xlink:href="#shape"/></clipPath>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="46" height="46"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="navy" gradientUnits="userSpaceOnUse" x1="10" y1="0" x2="28" y2="0"><stop offset="0" stop-color="#25234f"/><stop offset="0.3" stop-color="#1b1a42"/><stop offset="0.5" stop-color="#100f24"/><stop offset="0.7" stop-color="#070611"/><stop offset="1" stop-color="#080714"/></linearGradient>
+    <linearGradient id="shaft" gradientUnits="userSpaceOnUse" x1="17" y1="0" x2="21" y2="0"><stop offset="0" stop-color="#4a409c"/><stop offset="0.25" stop-color="#463d95"/><stop offset="0.4" stop-color="#302e78"/><stop offset="0.5" stop-color="#15142e"/><stop offset="0.65" stop-color="#060510"/><stop offset="1" stop-color="#060510"/></linearGradient>
+  </defs>
+  <!-- light outline -->
+  <use xlink:href="#shape" fill="#a6b3b2" stroke="#a6b3b2" stroke-width="3.2" stroke-linejoin="round" opacity=".28" filter="url(#b4)"/>
+  <use xlink:href="#shape" fill="#a6b3b2" stroke="#a6b3b2" stroke-width="1.8" stroke-linejoin="round" opacity=".92" filter="url(#b2)"/>
+  <g clip-path="url(#in)">
+    <use xlink:href="#shape" fill="url(#navy)"/>
+    <ellipse cx="12.2" cy="13.4" rx="1.4" ry="1.8" fill="#36348a" filter="url(#b7)"/>
+    <ellipse cx="12" cy="15.8" rx="1.2" ry="1.1" fill="#6e5eae" filter="url(#b4)"/>
+    <path fill="none" stroke="#433b98" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M13 16.8H17.2" filter="url(#b4)"/>
+    <path fill="none" stroke="#1e1c46" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M10.6 11.6V13.6" filter="url(#b2)"/>
+    <path fill="none" stroke="#1b1a3e" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M21.6 17.6H23.4M24.6 17.6H27" filter="url(#b2)"/>
+    <path fill="none" stroke="#33305a" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M27.6 11.4V14" filter="url(#b2)"/>
+    <path fill="none" stroke="#1f1d49" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M21.4 11.4H26.6" filter="url(#b2)"/>
+    <path fill="url(#shaft)" d="M16.8 17.2H21.2V30.2H16.8Z"/>
+    <path fill="none" stroke="#7262b0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M17.4 21.4V27.4" filter="url(#b2)"/>
+    <path fill="none" stroke="#4a4660" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M17.6 29.4H18.6" filter="url(#b2)"/>
+  </g>
+</svg>

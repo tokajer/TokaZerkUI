@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="14" height="14" viewBox="0 0 14 14">
+  <title>T: letter T</title>
+  <defs>
+    <path id="shape" fill-rule="evenodd" d="M3.4 2.25H10.85V4H8.35V11H6V4H3.4Z"/>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="22" height="22"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="22" height="22"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="22" height="22"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="22" height="22"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="22" height="22"><feGaussianBlur stdDeviation=".7"/></filter>
+  </defs>
+  <use xlink:href="#shape" fill="#bbad55"/>
+</svg>

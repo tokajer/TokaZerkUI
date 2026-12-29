@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28">
+  <title>group: heads around a ring</title>
+  <defs>
+    <g id="shape"><path d="M13.5 3.2C15 3.2 16 4.4 16 6C16 7.6 15.1 8.4 14.9 10.4H12.3C12.2 8.4 11 7.7 11 6C11 4.4 12.1 3.2 13.5 3.2ZM6.8 18C6.8 16.2 7.68 15 9 15C10.32 15 11.2 16.2 11.2 18C11.2 19.8 10.32 21 9 21C7.68 21 6.8 19.8 6.8 18ZM16.3 18.4C16.3 16.36 17.259999999999998 14.999999999999998 18.7 14.999999999999998C20.14 14.999999999999998 21.099999999999998 16.36 21.099999999999998 18.4C21.099999999999998 20.439999999999998 20.14 21.799999999999997 18.7 21.799999999999997C17.259999999999998 21.799999999999997 16.3 20.439999999999998 16.3 18.4ZM11.8 19.9C11.8 18.099999999999998 12.68 16.9 14 16.9C15.32 16.9 16.2 18.099999999999998 16.2 19.9C16.2 21.7 15.32 22.9 14 22.9C12.68 22.9 11.8 21.7 11.8 19.9Z"/><path d="M5 14.6C5 11.8 9 9.8 14 9.8C19 9.8 23 11.8 23 14.6C23 16 22 17.2 20.4 18L18.6 17C20 16.4 20.4 15.6 20.3 14.9C20 13.6 17.6 12.9 14 12.9C10.4 12.9 8 13.6 7.6 14.9C7.5 15.6 7.8 16.4 9 17L7 18C5.8 17.2 5 16 5 14.6Z"/><path d="M10.4 17.8H17V19.8H10.4Z"/></g>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="hd" gradientUnits="userSpaceOnUse" x1="11" y1="0" x2="16" y2="0"><stop offset="0" stop-color="#c2ad6c"/><stop offset="0.4" stop-color="#d9b963"/><stop offset="1" stop-color="#a58c44"/></linearGradient>
+    <linearGradient id="ri" gradientUnits="userSpaceOnUse" x1="0" y1="10" x2="0" y2="18"><stop offset="0" stop-color="#e8e3b8"/><stop offset="0.25" stop-color="#bd9f50"/><stop offset="0.6" stop-color="#c7ad62"/><stop offset="1" stop-color="#d2b86e"/></linearGradient>
+    <linearGradient id="h1" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="21"><stop offset="0" stop-color="#f4f2e6"/><stop offset="0.3" stop-color="#f0e2ac"/><stop offset="0.5" stop-color="#c0a968"/><stop offset="1" stop-color="#a28c46"/></linearGradient>
+    <linearGradient id="h2" gradientUnits="userSpaceOnUse" x1="0" y1="15" x2="0" y2="21.8"><stop offset="0" stop-color="#f4f2e6"/><stop offset="0.3" stop-color="#f0e2ac"/><stop offset="0.5" stop-color="#c0a968"/><stop offset="1" stop-color="#a28c46"/></linearGradient>
+    <linearGradient id="h3" gradientUnits="userSpaceOnUse" x1="0" y1="17" x2="0" y2="23"><stop offset="0" stop-color="#f4f2e6"/><stop offset="0.3" stop-color="#f0e2ac"/><stop offset="0.5" stop-color="#c0a968"/><stop offset="1" stop-color="#a28c46"/></linearGradient>
+    <clipPath id="c0"><path d="M13.5 3.2C15 3.2 16 4.4 16 6C16 7.6 15.1 8.4 14.9 10.4H12.3C12.2 8.4 11 7.7 11 6C11 4.4 12.1 3.2 13.5 3.2Z"/></clipPath>
+    <clipPath id="c1"><path d="M5 14.6C5 11.8 9 9.8 14 9.8C19 9.8 23 11.8 23 14.6C23 16 22 17.2 20.4 18L18.6 17C20 16.4 20.4 15.6 20.3 14.9C20 13.6 17.6 12.9 14 12.9C10.4 12.9 8 13.6 7.6 14.9C7.5 15.6 7.8 16.4 9 17L7 18C5.8 17.2 5 16 5 14.6Z"/></clipPath>
+    <clipPath id="c2"><path d="M6.8 18C6.8 16.2 7.68 15 9 15C10.32 15 11.2 16.2 11.2 18C11.2 19.8 10.32 21 9 21C7.68 21 6.8 19.8 6.8 18ZM16.3 18.4C16.3 16.36 17.259999999999998 14.999999999999998 18.7 14.999999999999998C20.14 14.999999999999998 21.099999999999998 16.36 21.099999999999998 18.4C21.099999999999998 20.439999999999998 20.14 21.799999999999997 18.7 21.799999999999997C17.259999999999998 21.799999999999997 16.3 20.439999999999998 16.3 18.4ZM11.8 19.9C11.8 18.099999999999998 12.68 16.9 14 16.9C15.32 16.9 16.2 18.099999999999998 16.2 19.9C16.2 21.7 15.32 22.9 14 22.9C12.68 22.9 11.8 21.7 11.8 19.9Z"/></clipPath>
+  </defs>
+  <!-- shadow: wide glow, then the dark edge at the lower right -->
+  <use xlink:href="#shape" x=".5" y=".5" fill="#002423" color="#002423" opacity=".5" filter="url(#glow)"/>
+  <use xlink:href="#shape" x=".95" y=".95" fill="#0a1110" color="#0a1110" opacity=".85" filter="url(#soft)"/>
+  <path fill="url(#hd)" d="M13.5 3.2C15 3.2 16 4.4 16 6C16 7.6 15.1 8.4 14.9 10.4H12.3C12.2 8.4 11 7.7 11 6C11 4.4 12.1 3.2 13.5 3.2Z"/>
+  <g clip-path="url(#c0)">
+  <ellipse cx="13.8" cy="7" rx="1.5" ry="1.7" fill="#8d6e18" filter="url(#b4)"/>
+  <path fill="none" stroke="#ffffff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M12.4 4.6L12.2 6.4" filter="url(#b4)"/>
+  <path fill="none" stroke="#ffffff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M13 4.2H14.2" filter="url(#b2)"/>
+  <path fill="none" stroke="#9c9470" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" d="M11.3 5V7.4" filter="url(#b2)"/>
+  <path fill="none" stroke="#8f7a40" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M15.7 4.4V8" filter="url(#b2)"/>
+  <path fill="none" stroke="#d0b469" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M13.4 8.6V10" filter="url(#b2)"/>
+  </g>
+  <path fill="url(#ri)" d="M5 14.6C5 11.8 9 9.8 14 9.8C19 9.8 23 11.8 23 14.6C23 16 22 17.2 20.4 18L18.6 17C20 16.4 20.4 15.6 20.3 14.9C20 13.6 17.6 12.9 14 12.9C10.4 12.9 8 13.6 7.6 14.9C7.5 15.6 7.8 16.4 9 17L7 18C5.8 17.2 5 16 5 14.6Z"/>
+  <g clip-path="url(#c1)">
+  <path fill="none" stroke="#7a6733" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M9 12.6C11.4 12 16.6 12 19 12.6" filter="url(#b4)"/>
+  <path fill="none" stroke="#fdfbe0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M8.6 11.2C11.4 9.9 16.6 9.9 19.6 11.4" filter="url(#b4)"/>
+  <path fill="none" stroke="#ffffff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M6 13C6.6 12 7.6 11.4 8.6 11" filter="url(#b2)"/>
+  <path fill="none" stroke="#f1e6a0" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M5.5 13.6C5.4 15 5.8 16.4 6.6 17" filter="url(#b4)"/>
+  <path fill="none" stroke="#8d794a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M22.6 13.4C22.8 15 22 16.4 20.8 17.2" filter="url(#b4)"/>
+  </g>
+  <path fill="#a8955a" d="M10.4 17.8H17V19.6H10.4Z"/>
+  <path fill="url(#h1)" d="M6.8 18C6.8 16.2 7.68 15 9 15C10.32 15 11.2 16.2 11.2 18C11.2 19.8 10.32 21 9 21C7.68 21 6.8 19.8 6.8 18Z"/>
+  <path fill="url(#h2)" d="M16.3 18.4C16.3 16.36 17.259999999999998 14.999999999999998 18.7 14.999999999999998C20.14 14.999999999999998 21.099999999999998 16.36 21.099999999999998 18.4C21.099999999999998 20.439999999999998 20.14 21.799999999999997 18.7 21.799999999999997C17.259999999999998 21.799999999999997 16.3 20.439999999999998 16.3 18.4Z"/>
+  <path fill="url(#h3)" d="M11.8 19.9C11.8 18.099999999999998 12.68 16.9 14 16.9C15.32 16.9 16.2 18.099999999999998 16.2 19.9C16.2 21.7 15.32 22.9 14 22.9C12.68 22.9 11.8 21.7 11.8 19.9Z"/>
+  <g clip-path="url(#c2)">
+  <ellipse cx="8.6" cy="16" rx="1.3" ry="0.9" fill="#ffffff" filter="url(#b4)"/>
+  <ellipse cx="18.2" cy="16.4" rx="1.3" ry="1.1" fill="#ffffff" filter="url(#b4)"/>
+  <ellipse cx="13.6" cy="18.2" rx="1.2" ry="0.9" fill="#ffffff" filter="url(#b4)"/>
+  <ellipse cx="9.2" cy="19.4" rx="1" ry="0.8" fill="#87702a" filter="url(#b4)"/>
+  <ellipse cx="19" cy="19.8" rx="1" ry="1.1" fill="#83691f" filter="url(#b4)"/>
+  <ellipse cx="14.1" cy="21" rx="0.9" ry="1" fill="#6a511a" filter="url(#b4)"/>
+  <path fill="none" stroke="#f6d98a" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M12.5 19.4V21.4" filter="url(#b2)"/>
+  <path fill="none" stroke="#b39c55" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M15.6 19.4V21.6" filter="url(#b2)"/>
+  <path fill="none" stroke="#f0d88e" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M7.4 17.4V19" filter="url(#b2)"/>
+  <path fill="none" stroke="#a08c4e" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M20.6 17.4V20" filter="url(#b2)"/>
+  <path fill="none" stroke="#ac9850" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" d="M13 22.5H15" filter="url(#b2)"/>
+  </g>
+</svg>

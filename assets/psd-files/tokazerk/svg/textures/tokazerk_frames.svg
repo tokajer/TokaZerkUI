@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="256" height="128" viewBox="0 0 256 128">
+<title>tokazerk_frames</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M128 92h62v26h-62Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#151515" fill-opacity="0.749" d="M5 0h52a5 5 0 0 1 5 5v52a5 5 0 0 1 -5 5h-52a5 5 0 0 1 -5 -5v-52a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M68 0h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4Z"/>
+<path fill="#1c1c1c" fill-opacity="0.9216" d="M132 0h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4Z"/>
+<path fill="#0c0c0c" fill-opacity="0.9608" d="M196 0h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.0784" d="M68 64h54a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-12a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1176" d="M128 64h62v20h-62Z"/>
+<path fill="#0a0a0a" fill-opacity="0.251" d="M196 64h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4Z"/>
+<g clip-path="url(#clip1)">
+<path fill="#000000" fill-opacity="0.5882" d="M133 92h52a5 5 0 0 1 5 5v26a5 5 0 0 1 -5 5h-52a5 5 0 0 1 -5 -5v-26a5 5 0 0 1 5 -5Z"/>
+</g>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Hairline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M5 0h52a5 5 0 0 1 5 5v52a5 5 0 0 1 -5 5h-52a5 5 0 0 1 -5 -5v-52a5 5 0 0 1 5 -5ZM5 1h52a4 4 0 0 1 4 4v52a4 4 0 0 1 -4 4h-52a4 4 0 0 1 -4 -4v-52a4 4 0 0 1 4 -4Z"/>
+<path fill="#ffffff" fill-opacity="0.1725" fill-rule="evenodd" d="M196 0h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4ZM196 1h54a3 3 0 0 1 3 3v54a3 3 0 0 1 -3 3h-54a3 3 0 0 1 -3 -3v-54a3 3 0 0 1 3 -3Z"/>
+<path fill="#ffffff" fill-opacity="0.549" fill-rule="evenodd" d="M4 64h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4ZM4 65h54a3 3 0 0 1 3 3v54a3 3 0 0 1 -3 3h-54a3 3 0 0 1 -3 -3v-54a3 3 0 0 1 3 -3Z"/>
+<path fill="#ffffff" fill-opacity="0.1412" d="M64 86h62v1h-62Z"/>
+<path fill="#ffffff" fill-opacity="0.1882" d="M128 87h62v1h-62Z"/>
+<path fill="#ffffff" fill-opacity="0.1882" fill-rule="evenodd" d="M196 64h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4ZM196 65h54a3 3 0 0 1 3 3v54a3 3 0 0 1 -3 3h-54a3 3 0 0 1 -3 -3v-54a3 3 0 0 1 3 -3Z"/>
+<path fill="#ffffff" fill-opacity="0.1882" d="M128 117h62v1h-62Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Accent">
+<path fill="#38a59d" d="M64 106h62v2h-62Z"/>
+</g>
+</svg>

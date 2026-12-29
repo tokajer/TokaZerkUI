@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="32" height="32" viewBox="0 0 32 32">
+<title>hbar_min</title>
+<g inkscape:groupmode="layer" inkscape:label="Handles">
+<path fill="none" stroke="#ffffff" stroke-width="1.05" d="M1.3 4.7L4.7 1.3M1.4 7.6L7.6 1.4M4.55 7.75L7.75 4.55"/>
+<path fill="#ffffff" fill-opacity="0.702" fill-rule="evenodd" d="M24.5 2h2a2.5 2.5 0 0 1 2.5 2.5v0a2.5 2.5 0 0 1 -2.5 2.5h-2a2.5 2.5 0 0 1 -2.5 -2.5v0a2.5 2.5 0 0 1 2.5 -2.5ZM24.5 3.25h2a1.25 1.25 0 0 1 1.25 1.25v0a1.25 1.25 0 0 1 -1.25 1.25h-2a1.25 1.25 0 0 1 -1.25 -1.25v0a1.25 1.25 0 0 1 1.25 -1.25Z"/>
+<path fill="none" stroke="#ffffff" stroke-opacity="0.702" stroke-width="1.05" d="M3.1 15.1L5.5 17.5L7.9 15.1M3.1 19.1L5.5 21.5L7.9 19.1M3.1 23.1L5.5 25.5L7.9 23.1M22.1 17.9L24.5 15.5L26.9 17.9M22.1 21.9L24.5 19.5L26.9 21.9M22.1 25.9L24.5 23.5L26.9 25.9"/>
+</g>
+</svg>

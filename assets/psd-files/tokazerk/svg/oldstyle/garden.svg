@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="375" height="417" viewBox="0 0 375 417">
+<title>garden</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M0 0h375v20h-375Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M4 4h7v7h-7Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#151515" fill-opacity="0.749" d="M5 0h365a5 5 0 0 1 5 5v407a5 5 0 0 1 -5 5h-365a5 5 0 0 1 -5 -5v-407a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Titlebar">
+<g clip-path="url(#clip1)">
+<path fill="#000000" fill-opacity="0.5882" d="M5 0h365a5 5 0 0 1 5 5v407a5 5 0 0 1 -5 5h-365a5 5 0 0 1 -5 -5v-407a5 5 0 0 1 5 -5Z"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.1882" d="M1 20h373v1h-373Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Outline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M5 0h365a5 5 0 0 1 5 5v407a5 5 0 0 1 -5 5h-365a5 5 0 0 1 -5 -5v-407a5 5 0 0 1 5 -5ZM5 1h365a4 4 0 0 1 4 4v407a4 4 0 0 1 -4 4h-365a4 4 0 0 1 -4 -4v-407a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Grip and cross">
+<g clip-path="url(#clip2)">
+<path fill="none" stroke="#ffffff" stroke-opacity="0.5882" stroke-width="1" d="M4 7.85L7.85 4M4 11L11 4M4 14.15L14.15 4"/>
+</g>
+<path fill="none" stroke="#ffffff" stroke-opacity="0.6667" stroke-width="1.25" d="M364 3L372 11M364 11L372 3"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Grid">
+<path fill="#1c1c1c" d="M7 24h360v359h-360Z"/>
+<path fill="#303030" d="M7 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 24h360v1h-360Z"/>
+<path fill="#303030" d="M27 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 44h360v1h-360Z"/>
+<path fill="#303030" d="M47 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 64h360v1h-360Z"/>
+<path fill="#303030" d="M67 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 84h360v1h-360Z"/>
+<path fill="#303030" d="M87 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 104h360v1h-360Z"/>
+<path fill="#303030" d="M107 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 124h360v1h-360Z"/>
+<path fill="#303030" d="M127 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 144h360v1h-360Z"/>
+<path fill="#303030" d="M147 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 164h360v1h-360Z"/>
+<path fill="#303030" d="M167 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 184h360v1h-360Z"/>
+<path fill="#303030" d="M187 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 204h360v1h-360Z"/>
+<path fill="#303030" d="M207 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 224h360v1h-360Z"/>
+<path fill="#303030" d="M227 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 244h360v1h-360Z"/>
+<path fill="#303030" d="M247 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 264h360v1h-360Z"/>
+<path fill="#303030" d="M267 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 284h360v1h-360Z"/>
+<path fill="#303030" d="M287 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 304h360v1h-360Z"/>
+<path fill="#303030" d="M307 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 324h360v1h-360Z"/>
+<path fill="#303030" d="M327 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 344h360v1h-360Z"/>
+<path fill="#303030" d="M347 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 364h360v1h-360Z"/>
+<path fill="#303030" d="M366 24h1v359h-1Z"/>
+<path fill="#303030" d="M7 382h360v1h-360Z"/>
+</g>
+</svg>
