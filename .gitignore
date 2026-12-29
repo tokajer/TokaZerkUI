@@ -8,6 +8,12 @@ graphify-out/
 /TokaZerkMaps-*.zip
 /versioninfo.txt
 
+# Written by the UI manager when it works on this folder (docs/HANDOVER.md, Manager)
+/tokazerk.json
+/tokazerk_config/
+tokazerk-maps.json
+tokazerk-warmaps.json
+
 # Backups and editor leftovers
 __pycache__/
 *.bak

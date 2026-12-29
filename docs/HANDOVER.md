@@ -71,6 +71,7 @@ Fixed requests:
   - `build_warmap_links.py` draws the keep links of the New Frontiers warmaps.
   - `build_map_pointer.py` draws the player pointer of the map and the warmaps (template `player_location2`) and the variants in `Options/MapPointer`.
   - `build_logo.py` draws the logo in Interface Elements (`tokazerk_logo`) from `docs/images/logo/tokazerk-banner-transparent.svg`.
+  - `manager_files.py` lets the UI manager recognise a cloned folder, see [Manager](#manager).
   - `check_ui.py` finds missing files, textures and templates, and duplicate names.
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.
@@ -80,9 +81,15 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.
 - The surface has the size of the map picture: `Options/MapWindow` has `small_maps` (256 px), `large_maps` (512 px, a copy of the root file) and `xlarge_maps` (1024 px). Change all four files together. In the 4K version the root file has 1024 px, the variants keep their sizes.
 - Every release has `TokaZerkMaps-small`, `-large` and `-xlarge`, each with the maps and the matching `map_window.xml`.
-- `release.yml` takes the zone maps of all packages from the latest release of https://github.com/ZZerker/daoc-ui-maps (the "labels" files), nothing has to be updated here for newer maps. The release notes name the map version.
+- `release.yml` takes the zone maps and the war maps with zone names of all packages from the latest release of https://github.com/ZZerker/daoc-ui-maps (the "labels" files), nothing has to be updated here for newer maps. The release notes name the map version.
+- The war map pictures in `warmap` are only for a cloned folder too, the build replaces them. It stops if a picture there has another name or size than ours. `links_*.tga` is ours and stays.
 - `maps` in the repo (512 px, version v1.5.0) is only for a cloned `custom` folder and does not get into a release. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` in it are ours and are part of the packages with maps. Other sizes are not in the repo.
 - The manager copies the matching `map_window.xml` when it switches the map size.
+
+## Manager
+
+- The manager recognises the UI by `tokazerk.json`, which only the release build writes. In a cloned folder it says "Another UI is installed" and shows no maps, fonts and windows. `python3 assets/psd-files/tokazerk/manager_files.py` writes it with the version of the newest tag, together with `versioninfo.txt`. Git ignores both. Run it again after a new release.
+- It does not install or update the UI in a Git folder. **Apply** on the pages Maps and Fonts & Windows does change files there. `git status` shows them, do not commit them.
 
 ## 4K version
 

@@ -87,19 +87,37 @@ jobs:
           gh api "repos/$MAPS_REPO/releases/latest" > "$WORK/maps.json"
           MAPS_VERSION="$(jq -r .tag_name "$WORK/maps.json")"
           [[ "$MAPS_VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "The latest release of $MAPS_REPO is '$MAPS_VERSION', not an Eden version"; exit 1; }
+          download() {
+            SHA="$(jq -r --arg f "$1" '.assets[] | select(.name == $f) | .digest' "$WORK/maps.json")"
+            [[ "$SHA" == sha256:* ]] || { echo "$MAPS_REPO $MAPS_VERSION has no $1 with a checksum"; exit 1; }
+            curl -fsSL --retry 3 -o "$WORK/$1" "https://github.com/$MAPS_REPO/releases/download/$MAPS_VERSION/$1"
+            echo "${SHA#sha256:}  $WORK/$1" | sha256sum -c -
+          }
+
           for ENTRY in small:256 large:512 xlarge:1024; do
             SIZE="${ENTRY%:*}"
             PX="${ENTRY#*:}"
             FILE="daoc-ui-maps-$PX-labels.zip"
-            SHA="$(jq -r --arg f "$FILE" '.assets[] | select(.name == $f) | .digest' "$WORK/maps.json")"
-            [[ "$SHA" == sha256:* ]] || { echo "$MAPS_REPO $MAPS_VERSION has no $FILE with a checksum"; exit 1; }
-            curl -fsSL --retry 3 -o "$WORK/$FILE" "https://github.com/$MAPS_REPO/releases/download/$MAPS_VERSION/$FILE"
-            echo "${SHA#sha256:}  $WORK/$FILE" | sha256sum -c -
+            download "$FILE"
             unzip -qj "$WORK/$FILE" -d "$WORK/maps/$SIZE"
             WIDTH="$(od -An -tu4 -j16 -N4 "$WORK/maps/$SIZE/z001.dds" | tr -d ' ')"
             [ "$WIDTH" = "$PX" ] || { echo "$FILE: maps have $WIDTH px instead of $PX"; exit 1; }
           done
-          echo "Zone maps: $MAPS_REPO $MAPS_VERSION"
+
+          # The war maps replace the ones of the checkout, so the normal and the 4K UI both get them.
+          FILE=daoc-ui-maps-warmaps-labels.zip
+          download "$FILE"
+          unzip -Z1 "$WORK/$FILE" | grep -v '/$' > "$WORK/warmaps.txt"
+          while read -r MAP; do
+            [[ "$MAP" == warmap/* && -f "$MAP" ]] || { echo "$FILE: the UI has no $MAP"; exit 1; }
+            [ "$(unzip -p "$WORK/$FILE" "$MAP" | wc -c)" = "$(wc -c < "$MAP")" ] || { echo "$FILE: $MAP has another size than ours"; exit 1; }
+          done < "$WORK/warmaps.txt"
+          for MAP in alb/nf_albmap.tga hib/nf_hibmap.tga mid/nf_midmap.tga; do
+            grep -qx "warmap/$MAP" "$WORK/warmaps.txt" || { echo "$FILE has no warmap/$MAP"; exit 1; }
+          done
+          unzip -qo "$WORK/$FILE"
+
+          echo "Zone maps and war maps: $MAPS_REPO $MAPS_VERSION"
           echo "version=$MAPS_VERSION" >> "$GITHUB_OUTPUT"
 
       - name: Prepare the normal UI
@@ -241,7 +259,7 @@ jobs:
         with:
           name: TokaZerk UI ${{ github.ref_name }}
           prerelease: ${{ contains(github.ref_name, '-beta.') }}
-          body: "Zone maps: [daoc-ui-maps ${{ needs.packages.outputs.maps-version }}](https://github.com/ZZerker/daoc-ui-maps/releases/tag/${{ needs.packages.outputs.maps-version }})"
+          body: "Zone maps and war maps: [daoc-ui-maps ${{ needs.packages.outputs.maps-version }}](https://github.com/ZZerker/daoc-ui-maps/releases/tag/${{ needs.packages.outputs.maps-version }})"
           generate_release_notes: true
           fail_on_unmatched_files: true
           files: |
