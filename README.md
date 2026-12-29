@@ -8,7 +8,9 @@
 [![GitHub Forks](https://img.shields.io/github/forks/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/network/members)  
 ![GitHub all releases](https://img.shields.io/github/downloads/tokajer/TokaZerkUI/total?cacheSeconds=60)
 
-![TokaZerk UI with the main menu, Interface Elements and options open](docs/images/overview.jpg)
+![TokaZerk UI in Camelot with the map, Interface Elements, Game Options and group windows open](docs/images/overview.jpg)
+
+*Preview with example data, made with the TokaZerk UI Manager*
 
 ---
 
