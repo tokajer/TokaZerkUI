@@ -581,18 +581,15 @@ def write_options(folder):
 WINDOW_ALPHA = {
     **{w: {3: 68} for w in ('MiniGroup', 'MiniConc', 'MiniFriends', 'MiniPet', 'GroupFinder',
                             'Title', 'Mount', 'Community', 'MenuBar', 'NewGroup', 'NewSummary', 'FloatTarget')},
-    **{w: {2: 68} for w in ('GroupBuffs', 'CasualGroupFinder')},
+    **{w: {2: 68} for w in ('GroupBuffs', 'CasualGroupFinder', 'MapWindow')},
     'Stats': {4: 68, 5: 80, 6: 68, 7: 68, 8: 68, 9: 68, 18: 68},
     'TimeDisplay': {3: 38},
 }
-# The client multiplies the map picture with the alpha too, so Eden's 68 makes the map
-# see-through. It is always raised to 100; any other value is the player's choice.
-MAP_FIELD, MAP_EDEN = 2, '68'
 CHAT_ALPHA = {'Main': 58, 'Combat': 38}
 CHAT_FIELD = 5  # ChatWindowN=name,x,y,width,height,alpha,font alpha,...
 
 def eden_alpha(data):
-    """The character file with Eden's window alphas and a solid map, or None when it needs no change."""
+    """The character file with Eden's window alphas, or None when it needs no change."""
     lines = data.decode('latin-1').split('\n')
     section, found = '', {}
     for i, line in enumerate(lines):
@@ -600,7 +597,7 @@ def eden_alpha(data):
         if text.startswith('['): section = text
         elif '=' in text:
             key, value = text.split('=', 1)
-            if section == '[Panels]' and (key in WINDOW_ALPHA or key == 'MapWindow'): found[key] = (i, value.split(','))
+            if section == '[Panels]' and key in WINDOW_ALPHA: found[key] = (i, value.split(','))
             elif re.fullmatch(r'ChatWindow\d+', key): found[key] = (i, value.split(','))
     panels = [k for k in found if k in WINDOW_ALPHA and k != 'TimeDisplay']
     untouched = len(panels) >= 10 and all(
@@ -610,9 +607,6 @@ def eden_alpha(data):
             want = WINDOW_ALPHA.get(k) or ({CHAT_FIELD: CHAT_ALPHA[f[0]]} if f[0] in CHAT_ALPHA else {})
             for n, a in want.items():
                 if n < len(f) and f[n] == '100': f[n] = str(a)
-    if 'MapWindow' in found:
-        f = found['MapWindow'][1]
-        if len(f) > MAP_FIELD and f[MAP_FIELD] == MAP_EDEN: f[MAP_FIELD] = '100'
     # A chat window shows the alpha of its active tab. Tabs of one window share its place
     # and size; a tab still at 100 gets the alpha of the window's Main or Combat tab.
     chats = [f for k, (i, f) in found.items() if k.startswith('ChatWindow') and len(f) > CHAT_FIELD]
@@ -660,16 +654,16 @@ def write_window_alpha(dirs, dry_run):
             if not p.name.startswith('BACKUP_') and (new := eden_alpha(p.read_bytes())): todo[p] = new
         if not todo: print('window alphas: nothing to change'); continue
         if dry_run:
-            print(f'would correct the window alphas of {len(todo)} characters:', ', '.join(p.stem for p in todo))
+            print(f'would set Eden\'s window alphas for {len(todo)} characters:', ', '.join(p.stem for p in todo))
             continue
         if game_running():
             print(f'! the game is running and would write its values back: {len(todo)} characters still have '
-                  'wrong window alphas. Close the game and run this again.'); return
+                  'window alpha 100. Close the game and run this again.'); return
         backup = d.with_name(f'{d.name}-backup-{time.strftime("%Y-%m-%d-%H%M%S")}')
         backup.mkdir()
         for p, new in todo.items():
             shutil.copy2(p, backup / p.name); p.write_bytes(new)
-        print(f'window alphas corrected for {len(todo)} characters, backup: {backup}')
+        print(f'window alphas: Eden\'s defaults set for {len(todo)} characters, backup: {backup}')
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)

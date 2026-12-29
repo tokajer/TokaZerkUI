@@ -74,6 +74,12 @@ Fixed requests:
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.
 
+## Map window
+
+- The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.
+- The surface has the size of the map picture: 512 px, or 256 px in `Options/MapWindow/small_maps`. `Options/MapWindow/large_maps` is a copy of the root file: change all three together.
+- The manager should copy the matching `map_window.xml` when it switches the map size.
+
 ## 4K version
 
 - Only the normal version is maintained. `python3 assets/psd-files/tokazerk/build_4k.py OUT --maps FOLDER` builds a complete `custom` folder in double size from it, outside the repo. Never edit the output.

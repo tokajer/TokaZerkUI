@@ -146,6 +146,8 @@ Close the game, unzip the one you want into the `ui` folder and overwrite the ex
 
 Both styles are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
 
+**With small maps**, also copy `map_window.xml` from `Options/MapWindow/small_maps` into `custom`. The map window has a dark surface behind the map, and this file has it in the size of the small maps.
+
 ### Other Variants
 
 The [manager](#installation) lets you choose most of these on its **Fonts & Windows** page and shows them right away. By hand it works like this:
@@ -161,6 +163,7 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/FloatingBars/square` | Floating health, endurance, power, target and experience bars and both Summary windows with square ends instead of round ones |
 | `Options/Performance` | Performance meter with signal bars |
 | `Options/RealmWar` | Warmap for New Frontiers (`NF`, e.g. Eden, active by default) or Old Frontiers (`OF`, e.g. Blackthorn). On the New Frontiers maps, click the small round switch beside the realm symbol to show or hide the lines between the keeps |
+| `Options/MapWindow` | Map window for the small maps (`small_maps`) or the large maps (`large_maps`, default) |
 | `Options/MapPointer` | Your own position on the map and the warmap: `pink` arrow (default), the same arrow in `red`, or `red_classic`, the old red drop. Copy the `assets` folder inside it into `custom` |
 | `Options/RealmWarSymbols` | Symbols on the warmap. New Frontiers uses the 3D symbols by default, `NF_Classic` brings back the old ones. Old Frontiers uses the old ones by default, `OF_3D` has the 3D symbols. To go back, copy `realmwar_key.xml` from `Options/RealmWar/NF` or `OF` |
 
@@ -202,8 +205,8 @@ Right-click a window in the game, choose **Window Alpha** and set the value:
 
 | Window | Alpha |
 |---|---|
-| Most windows (group, pet, friends, character, menu bar …) | 68 |
-| Map, summary and target | 100 |
+| Most windows (group, pet, friends, character, map, menu bar …) | 68 |
+| Summary and target | 100 |
 | Chat tab Main | 58 |
 | Chat tab Combat and the clock | 38 |
 
@@ -226,7 +229,7 @@ Run it again after every launcher update. The overlays change at the next game s
 
 It finds the launcher, the overlay folder and the character files on its own: on Windows in `%LOCALAPPDATA%`, `%APPDATA%` and `Program Files`, on Linux the AppImage and the Wine or Proton prefix of the launcher. If it does not find them, give them with `--asar PATH`, `--overlay PATH` or `--characters DIR`.
 
-It only changes the window alpha of characters whose windows are still at the game's built-in 100, so your own settings stay. The one exception is the map: Eden starts it at 68, which makes the map picture see-through, so a map at 68 is set to 100. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
+It only changes the window alpha of characters whose windows are still at the game's built-in 100, so your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
 
 Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 
