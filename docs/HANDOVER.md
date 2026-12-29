@@ -79,14 +79,15 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 
 - The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.
 - The surface has the size of the map picture: `Options/MapWindow` has `small_maps` (256 px), `large_maps` (512 px, a copy of the root file) and `xlarge_maps` (1024 px). Change all four files together. In the 4K version the root file has 1024 px, the variants keep their sizes.
-- Every release has `TokaZerkMaps-small`, `-large` and `-xlarge`, each with the maps and the matching `map_window.xml`. The 1024 px maps are not in the repo: `release.yml` takes them from the 4K package, which gets them in `build-4k.yml` (`MAPS_TAG`).
-- `maps`, `Options/Maps_large` (both 512 px) and `Options/Maps_small` (256 px) are the "labels" files of https://github.com/ZZerker/daoc-ui-maps, version v1.5.0. For newer maps update all three folders together with `MAPS_TAG` and `MAPS_SHA256` in `build-4k.yml`. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` are ours and stay.
+- Every release has `TokaZerkMaps-small`, `-large` and `-xlarge`, each with the maps and the matching `map_window.xml`.
+- `release.yml` takes the zone maps of all packages from the latest release of https://github.com/ZZerker/daoc-ui-maps (the "labels" files), nothing has to be updated here for newer maps. The release notes name the map version.
+- `maps`, `Options/Maps_large` (both 512 px) and `Options/Maps_small` (256 px) in the repo are only for a cloned `custom` folder and do not get into a release. They have version v1.5.0. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` are ours and are part of the packages with maps (the small ones from `Options/Maps_small`).
 - The manager copies the matching `map_window.xml` when it switches the map size.
 
 ## 4K version
 
 - Only the normal version is maintained. `python3 assets/psd-files/tokazerk/build_4k.py OUT --maps FOLDER` builds a complete `custom` folder in double size from it, outside the repo. Never edit the output.
-- `.github/workflows/build-4k.yml` runs it on GitHub. Every release calls it and publishes `TokaZerkUI-4K-<tag>.zip` and `TokaZerkUI-4K-nomaps-<tag>.zip`, the second one for the manager. Its name must not start with `TokaZerkUI-nomaps-v`, because the manager installs such a file as the normal UI. Started by hand, it only creates an artifact for testing. For newer maps change `MAPS_TAG` and `MAPS_SHA256` there.
+- `release.yml` runs it for every release and publishes `TokaZerkUI-4K-<tag>.zip` and `TokaZerkUI-4K-nomaps-<tag>.zip`, the second one for the manager. Its name must not start with `TokaZerkUI-nomaps-v`, because the manager installs such a file as the normal UI. Started by hand, the workflow builds all packages only as an artifact for testing.
 - Textures are rendered from `svg/textures/`. Run the normal build scripts first, so the SVG files are up to date.
 - Pixel values in the XML are doubled. The script stops at an unknown number tag: add it to `PIXEL` or `KNOWN`.
 - The warmaps, the options window (`KEEP`), `Options/RealmWar` and `Options/RealmWarSymbols` stay in normal size, because their content is placed at fixed pixels. All other variants in `Options` are doubled, `Maps_large` and `Maps_small` are left out.
