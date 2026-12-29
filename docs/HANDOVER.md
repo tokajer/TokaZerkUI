@@ -8,7 +8,7 @@ What you need to know to keep working on the TokaZerk UI, for Claude and for peo
    ```
    git clone -b Refactor https://github.com/tokajer/TokaZerkUI.git custom
    ```
-2. Install Python 3 with Pillow (`pip install Pillow`) and `xmllint` (package `libxml2`).
+2. Install Python 3 with Pillow, resvg-py and freetype-py (`pip install Pillow resvg-py freetype-py`) and `xmllint` (package `libxml2`).
 3. Check that everything works:
    ```
    xmllint --noout *.xml Options/*/*.xml Options/*/*/*.xml
@@ -60,15 +60,28 @@ Fixed requests:
 - `TokaZerkStyles.xml`: our shared templates, new ones go at the end. `styles.xml` and `assets.xml`: older templates and textures.
 - `Options/`: interchangeable variants. When a window changes, check its variant too.
 - `assets/psd-files/tokazerk/`:
+  - `svgkit.py` is the shared drawing kit. Every script below that uses it first writes a layered SVG and renders the TGA or BMP and the PSD from it. Never edit the generated files in `svg/textures/` and `svg/oldstyle/`, change the script or the symbol.
+  - `svg/*.svg`: the painted symbols, one file per symbol, drawn by hand as paths in the size of the texture cell. To change a symbol, edit its SVG and run `build_textures.py`. `daoc_logo.png` stays, the overlay (`assets/overlay/build_overlay.py`) uses it.
   - `build_textures.py` redraws all `tokazerk_*` textures as TGA and PSD and writes the coordinates to `cells.json`. It overwrites hand-edited files of the same name.
-  - `build_oldstyle.py` draws the images in `oldstyle/`.
+  - `build_oldstyle.py` draws the 20 images in `oldstyle/`, their PSDs are in `assets/psd-files/tokazerk/oldstyle/`.
+  - The icon sheets in the root are still the painted originals. The converted ones lose the soft glow behind the weapons (`wpn_1000`), so do not commit the BMP files that `build_icons.py` writes until that looks right.
+  - `build_icons.py` renders the icon sheets in the root (`SPL_*`, `CBT_*`, `combat*`, `itm_*`, `wpn_*`, `SKL_*`, `brdr_0`, `wglg_100`, `wgsm_0`) as BMP and PSD from `svg/icons/*.svgz`. An `.svgz` is a gzipped SVG, Inkscape opens and saves it; every icon is a group `r<row>c<column>`. After changing `SPL_0` or `SPL_400` also run `build_textures.py`, the status symbols come from there. `--trace` converts the painted originals from Git again (needs `vtracer`, takes about 4 minutes) and overwrites edited icons. The small signs in `wglg_100` and `wgsm_0` are drawn by hand in `signs()`; in normal size they are rendered without smoothing, so they stay as sharp as the old ones.
+  - `build_round_bars.py` draws the round floating bars (`tokazerk_round_*`).
   - `build_map_icons.py` draws the 3D warmap symbols (default for New Frontiers, `OF_3D` for Old Frontiers). The folders in `Options/RealmWarSymbols` hold only a `realmwar_key.xml` that loads another image. When `realmwar_key.xml` changes in `Options/RealmWar`, change it there too.
   - `build_warmap_links.py` draws the keep links of the New Frontiers warmaps.
   - `build_map_pointer.py` draws the player pointer of the map and the warmaps (template `player_location2`) and the variants in `Options/MapPointer`.
-  - `build_logo.py` draws the logo in Interface Elements (`tokazerk_logo`) from `docs/images/logo/tokazerk-banner-transparent.png`.
+  - `build_logo.py` draws the logo in Interface Elements (`tokazerk_logo`) from `docs/images/logo/tokazerk-banner-transparent.svg`.
   - `check_ui.py` finds missing files, textures and templates, and duplicate names.
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.
+
+## Map window
+
+- The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.
+- The surface has the size of the map picture: `Options/MapWindow` has `small_maps` (256 px), `large_maps` (512 px, a copy of the root file) and `xlarge_maps` (1024 px). Change all four files together.
+- Every release has `TokaZerkMaps-small` and `-large`, each with the maps and the matching `map_window.xml`.
+- `maps`, `Options/Maps_large` (both 512 px) and `Options/Maps_small` (256 px) are the "labels" files of https://github.com/ZZerker/daoc-ui-maps, version v1.5.0. For newer maps update all three folders together. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` are ours and stay.
+- The manager copies the matching `map_window.xml` when it switches the map size.
 
 ## Client quirks
 

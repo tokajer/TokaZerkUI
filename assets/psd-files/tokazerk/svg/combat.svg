@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28">
+  <title>combat: sword</title>
+  <defs>
+    <path id="shape" d="M12 17V6.8C12 6 12.8 5 13.8 5C15 5 16 6 16 7V17H16.1C16.6 17 16.7 16 17.5 16H19.5Q20 16 20 16.5V17.5Q20 18 19.5 18H15V20.6C15 21 16 20.9 16 21.8C16 22.6 15.5 23 14.9 23H13.1C12.5 23 12 22.6 12 21.8C12 20.9 13 21 13 20.6V18H8.5Q8 18 8 17.5V16.5Q8 16 8.5 16H10.5C11.3 16 11.4 17 11.9 17Z"/>
+    <clipPath id="in"><use xlink:href="#shape"/></clipPath>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="17"><stop offset="0" stop-color="#e4e1d8"/><stop offset="0.12" stop-color="#cbc7ba"/><stop offset="0.3" stop-color="#cfcba6"/><stop offset="0.7" stop-color="#cfcba9"/><stop offset="0.88" stop-color="#cfcecb"/><stop offset="1" stop-color="#e2e0c6"/></linearGradient>
+    <linearGradient id="light" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="18"><stop offset="0" stop-color="#fffef4"/><stop offset="0.11" stop-color="#ffffc9"/><stop offset="0.2" stop-color="#ecd07f"/><stop offset="0.3" stop-color="#ddc06e"/><stop offset="0.5" stop-color="#cbb065"/><stop offset="0.68" stop-color="#e9d083"/><stop offset="0.8" stop-color="#fff8bb"/><stop offset="0.88" stop-color="#f2dfa4"/><stop offset="1" stop-color="#d5c387"/></linearGradient>
+    <linearGradient id="dark" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="18"><stop offset="0" stop-color="#f6f3cc"/><stop offset="0.05" stop-color="#eeeac0"/><stop offset="0.12" stop-color="#c9ae5f"/><stop offset="0.2" stop-color="#a2873a"/><stop offset="0.5" stop-color="#9a7f32"/><stop offset="0.75" stop-color="#b59d57"/><stop offset="0.88" stop-color="#c6b376"/><stop offset="1" stop-color="#b49f5f"/></linearGradient>
+    <linearGradient id="back" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="18"><stop offset="0" stop-color="#6d6547"/><stop offset="0.1" stop-color="#ab9857"/><stop offset="0.3" stop-color="#a18b47"/><stop offset="0.6" stop-color="#9f8947"/><stop offset="0.8" stop-color="#b19e63"/><stop offset="1" stop-color="#b6a25f"/></linearGradient>
+    <linearGradient id="bar" gradientUnits="userSpaceOnUse" x1="0" y1="16" x2="0" y2="18"><stop offset="0" stop-color="#e6e4dc"/><stop offset="0.35" stop-color="#d3cfb8"/><stop offset="0.55" stop-color="#dcc682"/><stop offset="1" stop-color="#d4bd74"/></linearGradient>
+    <linearGradient id="grip" gradientUnits="userSpaceOnUse" x1="13" y1="0" x2="15" y2="0"><stop offset="0" stop-color="#efd994"/><stop offset="0.5" stop-color="#e2cb82"/><stop offset="1" stop-color="#c2ac66"/></linearGradient>
+    <radialGradient id="knob" gradientUnits="userSpaceOnUse" cx="12.7" cy="21.4" r="3.6"><stop offset="0" stop-color="#e6e3b4"/><stop offset=".35" stop-color="#bba660"/><stop offset=".7" stop-color="#a8924e"/><stop offset="1" stop-color="#7d6d3a"/></radialGradient>
+  </defs>
+  <!-- shadow: wide glow, then the dark edge at the lower right -->
+  <use xlink:href="#shape" x=".5" y=".5" fill="#002423" opacity=".5" filter="url(#glow)"/>
+  <use xlink:href="#shape" x=".95" y=".95" fill="#0a1110" opacity=".85" filter="url(#soft)"/>
+  <!-- cross guard, grip and pommel -->
+  <path fill="url(#bar)" d="M8.5 16H10.5C11.3 16 11.4 17 11.9 17H16.1C16.6 17 16.7 16 17.5 16H19.5Q20 16 20 16.5V17.5Q20 18 19.5 18H8.5Q8 18 8 17.5V16.5Q8 16 8.5 16Z"/>
+  <path fill="url(#grip)" d="M13 17.5H15V21.4H13Z"/>
+  <ellipse cx="13.6" cy="20.3" rx=".5" ry=".7" fill="#fbfad4" filter="url(#b2)"/>
+  <path fill="url(#knob)" d="M13 20.8H15C15.3 21 16 21 16 21.8C16 22.6 15.5 23 14.9 23H13.1C12.5 23 12 22.6 12 21.8C12 21 12.7 21 13 20.8Z"/>
+  <!-- blade: left bevel, lit face, shaded face, right bevel; all of them meet in the tip -->
+  <path fill="url(#edge)" d="M12 17.2V6.8C12 6 12.8 5 13.8 5L13 6.6V17.6Z"/>
+  <path fill="url(#light)" d="M13 17.6V6.6L13.8 5H14V18H13Z"/>
+  <path fill="url(#dark)" d="M14 18V5H13.8L15 6.8V18Z"/>
+  <path fill="url(#back)" d="M15 17.6V6.8L13.8 5C15 5 16 6 16 7V17.2Z"/>
+  <ellipse cx="13.8" cy="5.6" rx=".8" ry=".45" fill="#fdfbee" filter="url(#b2)"/>
+</svg>

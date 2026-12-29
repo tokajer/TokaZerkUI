@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 28 28">
+  <title>ring: round background</title>
+  <circle cx="14" cy="14" r="13.05" fill="#000d0d" fill-opacity=".702"/>
+  <circle cx="14" cy="14" r="13.5" fill="none" stroke="#98aa8b" stroke-opacity=".585"/>
+</svg>

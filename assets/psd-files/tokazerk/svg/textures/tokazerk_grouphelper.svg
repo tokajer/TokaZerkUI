@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="256" height="512" viewBox="0 0 256 512">
+<title>tokazerk_grouphelper</title>
+<g inkscape:groupmode="layer" inkscape:label="Rahmen">
+<path fill="#c22f2f" fill-rule="evenodd" d="M6 0h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 2h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#c22f2f" fill-rule="evenodd" d="M6 45h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 47h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#c22f2f" fill-rule="evenodd" d="M6 90h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 92h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#f1d032" fill-rule="evenodd" d="M6 135h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 137h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#f1d032" fill-rule="evenodd" d="M6 180h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 182h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#f1d032" fill-rule="evenodd" d="M6 225h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 227h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#3f6fd8" fill-rule="evenodd" d="M6 270h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 272h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#3f6fd8" fill-rule="evenodd" d="M6 315h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 317h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#3f6fd8" fill-rule="evenodd" d="M6 360h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 362h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+<path fill="#808080" fill-opacity="0.502" fill-rule="evenodd" d="M6 405h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM6 407h94a4 4 0 0 1 4 4v33a4 4 0 0 1 -4 4h-94a4 4 0 0 1 -4 -4v-33a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Hover">
+<path fill="#ffffff" fill-opacity="0.1098" d="M116 0h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6Z"/>
+<path fill="#cccdd2" fill-rule="evenodd" d="M116 0h94a6 6 0 0 1 6 6v33a6 6 0 0 1 -6 6h-94a6 6 0 0 1 -6 -6v-33a6 6 0 0 1 6 -6ZM116 1h94a5 5 0 0 1 5 5v33a5 5 0 0 1 -5 5h-94a5 5 0 0 1 -5 -5v-33a5 5 0 0 1 5 -5Z"/>
+<path fill="#ffffff" fill-opacity="0.1098" d="M115 100h54a5 5 0 0 1 5 5v54a5 5 0 0 1 -5 5h-54a5 5 0 0 1 -5 -5v-54a5 5 0 0 1 5 -5Z"/>
+<path fill="#cccdd2" fill-rule="evenodd" d="M115 100h54a5 5 0 0 1 5 5v54a5 5 0 0 1 -5 5h-54a5 5 0 0 1 -5 -5v-54a5 5 0 0 1 5 -5ZM115 101h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4Z"/>
+</g>
+</svg>

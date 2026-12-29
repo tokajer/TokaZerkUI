@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="96" viewBox="0 0 128 96">
+<title>leftbot</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M3 3h5v5h-5Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#151515" fill-opacity="0.749" d="M5 0h118a5 5 0 0 1 5 5v86a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-86a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Outline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M5 0h118a5 5 0 0 1 5 5v86a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-86a5 5 0 0 1 5 -5ZM5 1h118a4 4 0 0 1 4 4v86a4 4 0 0 1 -4 4h-118a4 4 0 0 1 -4 -4v-86a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Grip and cross">
+<g clip-path="url(#clip1)">
+<path fill="none" stroke="#ffffff" stroke-opacity="0.5882" stroke-width="1" d="M2.5 6.5L6.5 2.5M2.5 8.5L8.5 2.5M2.5 10.5L10.5 2.5"/>
+</g>
+<path fill="none" stroke="#ffffff" stroke-opacity="0.6667" stroke-width="1" d="M121 2L126 7M121 7L126 2"/>
+</g>
+</svg>

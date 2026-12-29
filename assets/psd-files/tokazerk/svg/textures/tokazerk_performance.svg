@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="32" height="64" viewBox="0 0 32 64">
+<title>tokazerk_performance</title>
+<g inkscape:groupmode="layer" inkscape:label="Schatten">
+<path fill="#000000" fill-opacity="0.5882" d="M5 3h6a2 2 0 0 1 2 2v6a2 2 0 0 1 -2 2h-6a2 2 0 0 1 -2 -2v-6a2 2 0 0 1 2 -2Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M8 17L15 30L1 30Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M8 35h0a5 5 0 0 1 5 5v0a5 5 0 0 1 -5 5h0a5 5 0 0 1 -5 -5v0a5 5 0 0 1 5 -5Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M18 8h3a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M22 5h3a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M26 2h3a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M18 24h3a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M22 21h3a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M26 18h3a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M18 40h3a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-4a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M22 37h3a1 1 0 0 1 1 1v7a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-7a1 1 0 0 1 1 -1Z"/>
+<path fill="#000000" fill-opacity="0.5882" d="M26 34h3a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-3a1 1 0 0 1 -1 -1v-10a1 1 0 0 1 1 -1Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Status">
+<path fill="#c22f2f" d="M5 4h6a1 1 0 0 1 1 1v6a1 1 0 0 1 -1 1h-6a1 1 0 0 1 -1 -1v-6a1 1 0 0 1 1 -1Z"/>
+<path fill="#f1d032" d="M8 19L13 28L3 28Z"/>
+<path fill="#3c9a46" d="M8 36h0a4 4 0 0 1 4 4v0a4 4 0 0 1 -4 4h0a4 4 0 0 1 -4 -4v0a4 4 0 0 1 4 -4Z"/>
+<path fill="#c22f2f" d="M19 9h1a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z"/>
+<path fill="#ffffff" fill-opacity="0.2745" d="M23 6h1a1 1 0 0 1 1 1v5a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5a1 1 0 0 1 1 -1Z"/>
+<path fill="#ffffff" fill-opacity="0.2745" d="M27 3h1a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1Z"/>
+<path fill="#f1d032" d="M19 25h1a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z"/>
+<path fill="#f1d032" d="M23 22h1a1 1 0 0 1 1 1v5a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5a1 1 0 0 1 1 -1Z"/>
+<path fill="#ffffff" fill-opacity="0.2745" d="M27 19h1a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1Z"/>
+<path fill="#3c9a46" d="M19 41h1a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-2a1 1 0 0 1 1 -1Z"/>
+<path fill="#3c9a46" d="M23 38h1a1 1 0 0 1 1 1v5a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-5a1 1 0 0 1 1 -1Z"/>
+<path fill="#3c9a46" d="M27 35h1a1 1 0 0 1 1 1v8a1 1 0 0 1 -1 1h-1a1 1 0 0 1 -1 -1v-8a1 1 0 0 1 1 -1Z"/>
+</g>
+</svg>

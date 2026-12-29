@@ -136,14 +136,16 @@ The [manager](#installation) does this for you on its **Maps** page. By hand it 
 
 The `maps` folder inside `custom` holds the active map style. Each release has both styles as separate downloads:
 
-- `TokaZerkMaps-large-….zip` for **large maps**
-- `TokaZerkMaps-small-….zip` for **small maps**
+- `TokaZerkMaps-large-….zip` for **large maps** (512 px, default)
+- `TokaZerkMaps-small-….zip` for **small maps** (256 px)
 
-Close the game, unzip the one you want into the `ui` folder and overwrite the existing files.
+Close the game, unzip the one you want into the `ui` folder and overwrite the existing files. The matching map window is included. Do this again after every update of the UI, which brings back the large maps.
 
 **Linux, when updating from an older version:** delete the old `Maps` folder first. It is now called `maps`, and with both folders the game shows the wrong maps.
 
 Both styles are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
+
+The map window has a dark surface behind the map, which must have the size of the maps. If you copy maps with another size than 512 px yourself, also copy the matching `map_window.xml` into `custom`: `Options/MapWindow/small_maps` for 256 px or `Options/MapWindow/xlarge_maps` for 1024 px.
 
 ### Other Variants
 
@@ -160,6 +162,7 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/FloatingBars/square` | Floating health, endurance, power, target and experience bars and both Summary windows with square ends instead of round ones |
 | `Options/Performance` | Performance meter with signal bars |
 | `Options/RealmWar` | Warmap for New Frontiers (`NF`, e.g. Eden, active by default) or Old Frontiers (`OF`, e.g. Blackthorn). On the New Frontiers maps, click the small round switch beside the realm symbol to show or hide the lines between the keeps |
+| `Options/MapWindow` | Map window for maps with 256 px (`small_maps`), 512 px (`large_maps`, default) or 1024 px (`xlarge_maps`) |
 | `Options/MapPointer` | Your own position on the map and the warmap: `pink` arrow (default), the same arrow in `red`, or `red_classic`, the old red drop. Copy the `assets` folder inside it into `custom` |
 | `Options/RealmWarSymbols` | Symbols on the warmap. New Frontiers uses the 3D symbols by default, `NF_Classic` brings back the old ones. Old Frontiers uses the old ones by default, `OF_3D` has the 3D symbols. To go back, copy `realmwar_key.xml` from `Options/RealmWar/NF` or `OF` |
 

@@ -576,6 +576,57 @@
     </FullResizeImageTemplate>
 
 
+    <!-- Solid surface behind the zone map: the client draws the map with the window alpha (68 on Eden) -->
+    <FullResizeImageTemplate>
+        <Name>tokazerk_map_back</Name>
+        <TopHeight>2</TopHeight>
+        <MiddleHeight>16</MiddleHeight>
+        <BottomHeight>2</BottomHeight>
+        <LeftWidth>2</LeftWidth>
+        <MiddleWidth>16</MiddleWidth>
+        <RightWidth>2</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_buttons</TextureName>
+            <TopLeft>
+                <X>197</X>
+                <Y>194</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>199</X>
+                <Y>194</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>215</X>
+                <Y>194</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>197</X>
+                <Y>196</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>199</X>
+                <Y>196</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>215</X>
+                <Y>196</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>197</X>
+                <Y>212</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>199</X>
+                <Y>212</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>215</X>
+                <Y>212</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
     <FullResizeImageTemplate>
         <Name>tokazerk_window</Name>
         <TopHeight>6</TopHeight>

@@ -86,6 +86,51 @@
         </ButtonDef>
 
 
+        <!-- Three layers, so nothing shines through at window alpha 68 -->
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>47</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_map_back</TemplateName>
+            <Width>512</Width>
+            <Height>512</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>47</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_map_back</TemplateName>
+            <Width>512</Width>
+            <Height>512</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>47</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_map_back</TemplateName>
+            <Width>512</Width>
+            <Height>512</Height>
+        </FullResizeImageDef>
+
+
         <DynamicImageDef>
             <ControlId>1000</ControlId>
             <Position>

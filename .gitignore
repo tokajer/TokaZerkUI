@@ -9,6 +9,7 @@ graphify-out/
 /versioninfo.txt
 
 # Backups and editor leftovers
+__pycache__/
 *.bak
 *.tmp
 *.swp

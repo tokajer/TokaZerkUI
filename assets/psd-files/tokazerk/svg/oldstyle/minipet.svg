@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="0 0 128 128">
+<title>minipet</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M0 0h128v20h-128Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M4 4h7v7h-7Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#151515" fill-opacity="0.749" d="M5 0h118a5 5 0 0 1 5 5v118a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-118a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Titlebar">
+<g clip-path="url(#clip1)">
+<path fill="#000000" fill-opacity="0.5882" d="M5 0h118a5 5 0 0 1 5 5v118a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-118a5 5 0 0 1 5 -5Z"/>
+</g>
+<path fill="#ffffff" fill-opacity="0.1882" d="M1 20h126v1h-126Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Outline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M5 0h118a5 5 0 0 1 5 5v118a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-118a5 5 0 0 1 5 -5ZM5 1h118a4 4 0 0 1 4 4v118a4 4 0 0 1 -4 4h-118a4 4 0 0 1 -4 -4v-118a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Grip and cross">
+<g clip-path="url(#clip2)">
+<path fill="none" stroke="#ffffff" stroke-opacity="0.5882" stroke-width="1" d="M4 7.85L7.85 4M4 11L11 4M4 14.15L14.15 4"/>
+</g>
+<path fill="none" stroke="#ffffff" stroke-opacity="0.6667" stroke-width="1.25" d="M117 3L125 11M117 11L125 3"/>
+</g>
+</svg>

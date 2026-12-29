@@ -3,16 +3,15 @@
 Usage: python3 assets/psd-files/tokazerk/build_round_bars.py
 
 The client always draws the end caps of a normal bar, even at 0 %. These bars are
-finished pictures instead, one per level, so level 0 is really empty.
+finished pictures instead, one per level, so level 0 is really empty. Every picture is
+drawn as SVG (svg/textures) and rendered from it, see svgkit.py.
 The windows are made from the ones in Options/FloatingBars/square: change those and run
 this again. It writes the main folder, both variants in Options/TargetWindow and
 Options/Summary/Compact, whose source is its own square folder.
 """
-import os,re,struct
+import os,re
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
-from PIL import Image,ImageDraw
-K=8  # supersampling
-C=lambda h,a=255:tuple(int(h[i:i+2],16) for i in(0,2,4))+(a,)
+from svgkit import *
 DARK,LIGHT=C('000000',213),C('000000',83)
 H=1024
 # template: (texture width, bar width, height, fill, track, track at level 0)
@@ -39,22 +38,21 @@ WINDOWS={
  'custom7_window':{'tokazerk_health_21':'tile_health','tokazerk_endurance_9':'tile_endurance','tokazerk_power_9':'tile_power'},
  'new_group_window':{'tokazerk_health_17':'group_health'},'minipet_window':{'tokazerk_health_21':'pet_health'},
  'stats_group_window':{'tokazerk_health_13':'tab_health','tokazerk_endurance_13':'tab_endurance','tokazerk_power_13':'tab_power'}}
-def bar(w,W,h,c):
-    m=Image.new('L',(W*K,h*K))
-    if w>0:ImageDraw.Draw(m).rounded_rectangle((0,0,w*K-1,h*K-1),min(4,h//3,w/2)*K,fill=255)
-    m=m.resize((W,h),Image.BOX);i=Image.new('RGBA',(W,h),c[:3]+(0,));i.putalpha(m.point(lambda v:v*c[3]//255));return i
-def tga(p,im):
-    px=im.transpose(Image.Transpose.FLIP_TOP_BOTTOM).tobytes('raw','BGRA')
-    open(p,'wb').write(struct.pack('<BBBHHBHHHHBB',0,0,2,0,0,0,0,0,*im.size,32,8)+px+bytes(8)+b'TRUEVISION-XFILE.\0')
+def bar(l,y,w,h,c):
+    if w>0:l.path(rr_d(0,y,w,h,min(4,h//3,w/2)),c)
+def picture(item):
+    name,(tw,W,h,fill,track,empty)=item;a=Atlas('tokazerk_round_'+name,(tw,H));n=min(H//h,101)
+    for k in('Track','Fill'):a.L(k)
+    for l in range(n):
+        if l or empty:bar(a.L('Track'),l*h,W,h,track)
+        bar(a.L('Fill'),l*h,W*l/(n-1),h,fill)
+    print(export(a),n,'levels')
+each(picture,BARS.items())
 STY='TokaZerkStyles.xml';SRC='Options/FloatingBars/square/'
 rd=lambda p:open(p,'rb').read().decode('latin-1')
 def wr(p,t):open(p,'wb').write(t.encode('latin-1'))
 for name,(tw,W,h,fill,track,empty) in BARS.items():
-    new='tokazerk_round_'+name;n=min(H//h,101);im=Image.new('RGBA',(tw,H),(0,0,0,0))
-    for l in range(n):
-        i=bar(W,W,h,track) if l or empty else Image.new('RGBA',(W,h),(0,0,0,0))
-        im.paste(Image.alpha_composite(i,bar(W*l/(n-1),W,h,fill)),(0,l*h))
-    tga(f'assets/tokazerk/{new}.tga',im);print(new,n,'levels')
+    new='tokazerk_round_'+name;n=min(H//h,101)
     c=rd(STY);nl='\r\n' if '\r\n' in c else '\n'
     if f'<Name>{new}<' in c:continue
     head=f"""    <Texture>

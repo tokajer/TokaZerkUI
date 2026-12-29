@@ -5486,9 +5486,9 @@ zone_height=256
 zone0_number=277
 zone0_left=0
 zone0_top=0
-zone0_offsetx=16158
-zone0_offsety=22170
-zone0_width=11966
-zone0_height=11966
+zone0_offsetx=15000
+zone0_offsety=21500
+zone0_width=13000
+zone0_height=13000
 zone0_desc=
 ; Frozen Cavern

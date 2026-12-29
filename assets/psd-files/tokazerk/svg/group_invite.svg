@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28">
+  <title>group_invite: plus</title>
+  <defs>
+    <path id="shape" fill-rule="evenodd" clip-rule="evenodd" d="M13 8H14.85V13.55H20V15.15H14.85V20.6H13V15.15H7.6V13.55H13Z"/>
+    <clipPath id="in"><use xlink:href="#shape"/></clipPath>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="hor" gradientUnits="userSpaceOnUse" x1="7.6" y1="0" x2="20" y2="0"><stop offset="0" stop-color="#d6b75c"/><stop offset="0.5" stop-color="#e0bd58"/><stop offset="1" stop-color="#f3cf59"/></linearGradient>
+    <linearGradient id="ver" gradientUnits="userSpaceOnUse" x1="0" y1="8" x2="0" y2="21"><stop offset="0" stop-color="#c9b062"/><stop offset="0.45" stop-color="#d8bb5e"/><stop offset="0.55" stop-color="#efcc5a"/><stop offset="1" stop-color="#dcbf5a"/></linearGradient>
+  </defs>
+  <!-- dark halo on all sides -->
+  <use xlink:href="#shape" fill="#1c2a2c" stroke="#1c2a2c" stroke-width="3.6" opacity=".45" filter="url(#glow)"/>
+  <use xlink:href="#shape" fill="#0e1a1a" stroke="#0e1a1a" stroke-width="2.9" stroke-linejoin="round" opacity=".85" filter="url(#b4)"/>
+  <g clip-path="url(#in)">
+    <use xlink:href="#shape" fill="url(#hor)"/>
+    <path fill="url(#ver)" d="M13 8H14.85V20.6H13Z"/>
+    <path fill="#a8964f" d="M14 8H14.85V20.6H14Z" filter="url(#b2)" opacity=".75"/>
+    <path fill="#bda34e" d="M7.6 13.55H13V14H7.6ZM14.85 13.55H20V14H14.85Z"/>
+    <path fill="#f3cf59" d="M14 14H20V15H14Z" filter="url(#b2)"/>
+  </g>
+</svg>

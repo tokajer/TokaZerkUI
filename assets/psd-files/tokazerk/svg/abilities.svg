@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28">
+  <title>abilities: open hand</title>
+  <defs>
+    <path id="shape" d="M6 10.9C5.9 10 7 9.7 7.8 10.4C8.3 10.9 8.7 11.3 9.1 11.4C9.4 11.3 9.3 10.6 9.1 9.8L8.7 8.4C8.4 7.2 9.1 6.7 9.8 6.8C10.6 6.8 10.9 7.4 11 8.2L11.3 9.7C11.5 10.1 12 10 12 9.5V6.2C12 5.3 12.5 4.9 13.3 4.9C14.2 4.9 14.6 5.4 14.7 6.2L15 8.3C15.2 9.1 16 9 16 8.2V7.1C16 6.3 16.4 5.9 17 5.9C17.7 5.9 18.1 6.3 18.1 7.1V13.6C18.1 14.8 19 14.9 19 13.9V12.6C19 11.6 19.5 11 20.3 11C21.2 11 21.8 11.7 21.8 12.7C21.8 14 21.5 14.7 21.3 15.6C21.1 17.4 20.1 19 18.8 20.3C17.6 21.5 16.2 21.9 14.6 21.9C12.7 21.9 11.4 21.5 10.4 20.3C9.4 19 9.1 17.6 9 15.9C9 14.9 8.4 14.4 7.7 13.7C6.8 12.8 6.1 12 6 10.9Z"/>
+    <clipPath id="in"><use xlink:href="#shape"/></clipPath>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="body" gradientUnits="userSpaceOnUse" x1="0" y1="5" x2="0" y2="22"><stop offset="0" stop-color="#dcbd68"/><stop offset="0.4" stop-color="#d9bf74"/><stop offset="0.6" stop-color="#d0bd86"/><stop offset="0.76" stop-color="#c2ac6a"/><stop offset="0.84" stop-color="#95803c"/><stop offset="0.93" stop-color="#8a732f"/><stop offset="1" stop-color="#64552b"/></linearGradient>
+  </defs>
+  <!-- shadow: wide glow, then the dark edge at the lower right -->
+  <use xlink:href="#shape" x=".5" y=".5" fill="#002423" opacity=".5" filter="url(#glow)"/>
+  <use xlink:href="#shape" x=".95" y=".95" fill="#0a1110" opacity=".85" filter="url(#soft)"/>
+  <use xlink:href="#shape" fill="url(#body)"/>
+  <g clip-path="url(#in)" fill="none" stroke-linecap="round">
+    <!-- light on the palm: below the fingers and on the ball of the thumb -->
+    <path fill="#fbf9f4" filter="url(#b7)" d="M9.4 11.9C11 11.1 13.4 11.1 14.9 11.9C14.6 13.6 12.6 14.7 11 14.9C9.6 15 8.9 13.6 9.4 11.9Z"/>
+    <path fill="#dcd6bb" opacity=".7" filter="url(#b7)" d="M10 14C11 13.6 12.8 13.8 12.8 14.6C12.8 16 12.4 17.4 11.6 17.6C10.6 17.6 10 15.6 10 14Z"/>
+    <path fill="#faf7f0" filter="url(#b7)" d="M14.9 17.9C15.2 16.4 17 15.5 18.8 15.5C18.7 17.2 17.4 18.7 16 18.9C15.2 18.9 14.8 18.6 14.9 17.9Z"/>
+    <path fill="#b09650" opacity=".9" filter="url(#b7)" d="M14.8 13.8C15.4 12.6 16.8 12.4 17.8 12.8C17.6 14.4 16.2 15 14.8 14.8Z"/>
+    <!-- shaded right side of every finger -->
+    <path stroke="#7a6a45" stroke-width=".9" filter="url(#b4)" d="M6.4 12.5C7.2 13.5 8.2 14.2 8.7 15.2"/>
+    <path stroke="#a38b4c" stroke-width="1" filter="url(#b2)" d="M10.8 7.4L11.3 10"/>
+    <path stroke="#a18a4a" stroke-width="1.1" filter="url(#b2)" d="M14.6 5.8L15 10.4"/>
+    <path stroke="#9a8445" stroke-width="1.2" filter="url(#b4)" d="M18 7.4V14"/>
+    <path stroke="#736442" stroke-width="1.1" filter="url(#b2)" d="M21.7 11.9C21.8 13.4 21.5 14.4 21.3 15.6"/>
+    <!-- lit left side and tip of every finger -->
+    <path stroke="#fff3a6" stroke-width=".9" filter="url(#b4)" d="M6.4 11.1C7.4 11.2 8.4 11.8 9 12.6"/>
+    <path stroke="#fff6a6" stroke-width="1" filter="url(#b4)" d="M9.2 8L9.7 10"/>
+    <path stroke="#c6c28c" stroke-width=".9" filter="url(#b2)" d="M12.4 6.8V10.4"/>
+    <path stroke="#ffffc8" stroke-width=".9" filter="url(#b4)" d="M16.4 7.2V9"/>
+    <path stroke="#c9c5a4" stroke-width=".8" filter="url(#b2)" d="M19.3 12.4V14.4"/>
+    <path stroke="#fff59c" stroke-width=".9" filter="url(#b4)" d="M20.3 12V13.2M19.2 15.4L19.7 15"/>
+    <g fill="#ffffff" filter="url(#b2)"><ellipse cx="6.7" cy="10.4" rx=".65" ry=".4"/><ellipse cx="9.6" cy="7.3" rx=".55" ry=".42"/><ellipse cx="13.1" cy="5.4" rx=".7" ry=".38"/></g>
+    <g fill="#c9c3b0" filter="url(#b2)"><ellipse cx="16.8" cy="6.3" rx=".6" ry=".35"/><ellipse cx="20.1" cy="11.4" rx=".6" ry=".35"/></g>
+    <!-- hollows between the fingers -->
+    <g fill="#6b6442" filter="url(#b4)"><ellipse cx="9" cy="11.6" rx="1" ry=".6"/><ellipse cx="11.6" cy="10.3" rx=".5" ry=".75"/><ellipse cx="12.6" cy="11.3" rx=".5" ry=".4"/><ellipse cx="15.5" cy="9.8" rx=".5" ry=".9"/></g>
+    <!-- edge of the hand -->
+    <path stroke="#f3e08f" stroke-width=".9" filter="url(#b4)" d="M9.5 14.6V16.6"/>
+    <path stroke="#6e6142" stroke-width=".8" opacity=".7" filter="url(#b4)" d="M9.2 17.4C9.4 18.8 9.9 19.8 10.6 20.7"/>
+    <path stroke="#8d7a3e" stroke-width="1" filter="url(#b4)" d="M21 16.2C20.8 17.8 19.8 19.2 18.4 20.6"/>
+  </g>
+</svg>

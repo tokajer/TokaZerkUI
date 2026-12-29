@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="256" height="96" viewBox="0 0 256 96">
+<title>rename</title>
+<g inkscape:groupmode="layer" inkscape:label="Surface">
+<path fill="#151515" fill-opacity="0.749" d="M20 0h216a5 5 0 0 1 5 5v86a5 5 0 0 1 -5 5h-216a5 5 0 0 1 -5 -5v-86a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Titlebar">
+<path fill="#000000" fill-opacity="0.5882" d="M16 1h224v20h-224Z"/>
+<path fill="#ffffff" fill-opacity="0.1882" d="M16 21h224v1h-224Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Outline">
+<path fill="#ffffff" fill-opacity="0.1412" fill-rule="evenodd" d="M20 0h216a5 5 0 0 1 5 5v86a5 5 0 0 1 -5 5h-216a5 5 0 0 1 -5 -5v-86a5 5 0 0 1 5 -5ZM20 1h216a4 4 0 0 1 4 4v86a4 4 0 0 1 -4 4h-216a4 4 0 0 1 -4 -4v-86a4 4 0 0 1 4 -4Z"/>
+</g>
+</svg>

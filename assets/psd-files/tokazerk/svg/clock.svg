@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28" height="28" viewBox="0 0 28 28">
+  <title>clock: clock face</title>
+  <defs>
+    <g id="shape" fill="none" stroke="currentColor" stroke-linecap="round"><circle cx="14.4" cy="13.95" r="8.55" stroke-width="1.1"/><path stroke-width=".85" d="M11.2 7.6L14.3 13.8L16.7 10.9"/></g>
+    <filter id="soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
+    <filter id="glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
+    <filter id="b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
+    <filter id="b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
+    <filter id="b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
+    <linearGradient id="dial" gradientUnits="userSpaceOnUse" x1="7.4" y1="9" x2="21.6" y2="18.8"><stop offset="0" stop-color="#f1e8b8"/><stop offset="0.08" stop-color="#d3c795"/><stop offset="0.2" stop-color="#a59159"/><stop offset="0.36" stop-color="#75632f"/><stop offset="0.5" stop-color="#57491f"/><stop offset="0.64" stop-color="#75632f"/><stop offset="0.8" stop-color="#a59159"/><stop offset="0.92" stop-color="#d3c795"/><stop offset="1" stop-color="#f1e8b8"/></linearGradient>
+  </defs>
+  <!-- shadow: wide glow, then the dark edge at the lower right -->
+  <use xlink:href="#shape" x=".5" y=".5" fill="#002423" color="#002423" opacity=".5" filter="url(#glow)"/>
+  <use xlink:href="#shape" x=".95" y=".95" fill="#0a1110" color="#0a1110" opacity=".85" filter="url(#soft)"/>
+  <circle cx="14.4" cy="13.95" r="8.55" fill="none" stroke="url(#dial)" stroke-width="1.1"/>
+  <path fill="none" stroke="#7d7554" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" d="M11.2 7.6L14.2 13.4"/>
+  <path fill="none" stroke="#c9bd86" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" d="M14.5 14L16.7 11"/>
+  <ellipse cx="14.5" cy="14" rx="0.75" ry="0.85" fill="#d9cc94"/>
+</svg>
