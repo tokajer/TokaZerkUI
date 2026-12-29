@@ -183,7 +183,8 @@ def main():
         if os.path.basename(p) in KEEP:
             for f in re.findall(r'<File>\s*custom/([^<]*?)\s*</File>',rd(p)):os.makedirs(os.path.dirname(f'{OUT}/{f}'),exist_ok=True);shutil.copy(f,f'{OUT}/{f}')
     for n in('pink','red','red_classic'):
-        d=f'{OUT}/Options/MapPointer/{n}/assets/tokazerk';os.makedirs(d,exist_ok=True);tga(d+'/tokazerk_map_pointer.tga',redrawn('tokazerk_map_pointer_'+n))
+        d=f'{OUT}/Options/MapPointer/{n}/assets';os.makedirs(d+'/tokazerk',exist_ok=True);tga(d+'/tokazerk/tokazerk_map_pointer.tga',redrawn('tokazerk_map_pointer_'+n))
+        os.makedirs(d+'/1x',exist_ok=True);shutil.copy(f'Options/MapPointer/{n}/assets/tokazerk/tokazerk_map_pointer.tga',d+'/1x/')
     svg={os.path.basename(f)[:-4] for f in glob.glob(SVG+'*.svg')}
     todo=[f for f in sorted(used) if f.endswith('.tga')]
     names={f:os.path.basename(f)[:-4] for f in todo};names={f:'tokazerk_map_pointer_pink' if n=='tokazerk_map_pointer' else n for f,n in names.items()}
