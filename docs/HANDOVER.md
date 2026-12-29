@@ -74,6 +74,17 @@ Fixed requests:
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.
 
+## 4K version
+
+- Only the normal version is maintained. `python3 assets/psd-files/tokazerk/build_4k.py OUT --maps FOLDER` builds a complete `custom` folder in double size from it, outside the repo. Never edit the output.
+- `.github/workflows/build-4k.yml` runs it on GitHub. Every release calls it and publishes `TokaZerkUI-4K-<tag>.zip` and `TokaZerkUI-4K-nomaps-<tag>.zip`, the second one for the manager. Its name must not start with `TokaZerkUI-nomaps-v`, because the manager installs such a file as the normal UI. Started by hand, it only creates an artifact for testing. For newer maps change `MAPS_TAG` and `MAPS_SHA256` there.
+- Textures are rendered from `svg/textures/`. Run the normal build scripts first, so the SVG files are up to date.
+- Pixel values in the XML are doubled. The script stops at an unknown number tag: add it to `PIXEL` or `KNOWN`.
+- The warmaps, the options window (`KEEP`), `Options/RealmWar` and `Options/RealmWarSymbols` stay in normal size, because their content is placed at fixed pixels. All other variants in `Options` are doubled, `Maps_large` and `Maps_small` are left out.
+- `fixed()` handles places where the client uses its own pixel values: list icons and rows, list headings, chat tabs, the two buttons in the chat line. Lists use a smaller font, because the client sets the column widths. Windows with one wide column (`WIDE`: merchant, vault) use the normal font. Quickbars and inventory stay small, XML cannot change that.
+- The game draws zone maps in the size of their picture, so the 4K version needs maps with 1024 px.
+- `ui_scale=2000` in `user.dat` (1000 = normal) doubles the normal UI inside the client, including quickbars and inventory. The client renders fonts at the small size and doubles the pixels, so text is not sharp and other font settings do not help. Double-size textures do not work with it, because the client takes the cut-outs from the real texture size.
+
 ## Client quirks
 
 **Files**

@@ -1,14 +1,12 @@
 # TokaZerk DAoC User Interface
 
+[![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE) [![Last Commit](https://img.shields.io/github/last-commit/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/commits/main) [![GitHub Stars](https://img.shields.io/github/stars/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/stargazers) [![GitHub Forks](https://img.shields.io/github/forks/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/network/members) [![Downloads](https://img.shields.io/github/downloads/tokajer/TokaZerkUI/total?cacheSeconds=60)](https://github.com/tokajer/TokaZerkUI/releases)
+
 **Install it with the TokaZerk UI Manager:** [Download for Windows](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-win-x64.exe) | [Download for Linux](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-linux-x64.AppImage) | [How to install](#installation)
 
-[![License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)  
-[![Last Commit](https://img.shields.io/github/last-commit/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/commits/main)  
-[![GitHub Stars](https://img.shields.io/github/stars/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/stargazers)  
-[![GitHub Forks](https://img.shields.io/github/forks/tokajer/TokaZerkUI)](https://github.com/tokajer/TokaZerkUI/network/members)  
-![GitHub all releases](https://img.shields.io/github/downloads/tokajer/TokaZerkUI/total?cacheSeconds=60)
+![TokaZerk UI in Camelot with the map, Interface Elements, Game Options and group windows open](docs/images/overview.jpg)
 
-![TokaZerk UI with the main menu, Interface Elements and options open](docs/images/overview.jpg)
+*Preview with example data, made with the TokaZerk UI Manager*
 
 ---
 
@@ -25,6 +23,7 @@
   - [Opening Windows](#opening-windows)
   - [Changing the Map Style](#changing-the-map-style)
   - [Other Variants](#other-variants)
+  - [4K Monitors](#4k-monitors)
   - [Free Window Slots](#free-window-slots)
   - [Eden Launcher Overlays and Window Alpha](#eden-launcher-overlays-and-window-alpha)
   - [TokaZerk Maps in the Eden Launcher (Linux)](#tokazerk-maps-in-the-eden-launcher-linux)
@@ -165,6 +164,20 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/MapPointer` | Your own position on the map and the warmap: `pink` arrow (default), the same arrow in `red`, or `red_classic`, the old red drop. Copy the `assets` folder inside it into `custom` |
 | `Options/RealmWarSymbols` | Symbols on the warmap. New Frontiers uses the 3D symbols by default, `NF_Classic` brings back the old ones. Old Frontiers uses the old ones by default, `OF_3D` has the 3D symbols. To go back, copy `realmwar_key.xml` from `Options/RealmWar/NF` or `OF` |
 
+### 4K Monitors
+
+There are two ways to make the UI twice as large on a 3840 x 2160 monitor. Use only one of them.
+
+| | 4K package | `ui_scale` |
+|---|---|---|
+| Text and windows | Sharp | A bit pixelated |
+| Quickbars and inventory | Stay small, the game draws them at a fixed size | Twice as large |
+| Warmap | Stays small | Twice as large |
+
+**4K package:** close the game, download `TokaZerkUI-4K-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and install it as in [Manual Installation](#manual-installation). Delete the old `custom` folder first. The large zone maps are included. Your windows have to be arranged once again. The manager does not know this package: updating with it brings back the normal version.
+
+**`ui_scale`:** keep the normal UI and close the game. Open `%APPDATA%\Electronic Arts\Dark Age of Camelot\eden\user.dat` in a text editor and change `ui_scale=1000` to `ui_scale=2000`. `1000` is the normal size.
+
 ### Free Window Slots
 
 Three custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
@@ -189,8 +202,8 @@ Right-click a window in the game, choose **Window Alpha** and set the value:
 
 | Window | Alpha |
 |---|---|
-| Most windows (group, pet, friends, character, map, menu bar …) | 68 |
-| Summary and target | 100 |
+| Most windows (group, pet, friends, character, menu bar …) | 68 |
+| Map, summary and target | 100 |
 | Chat tab Main | 58 |
 | Chat tab Combat and the clock | 38 |
 
@@ -213,7 +226,7 @@ Run it again after every launcher update. The overlays change at the next game s
 
 It finds the launcher, the overlay folder and the character files on its own: on Windows in `%LOCALAPPDATA%`, `%APPDATA%` and `Program Files`, on Linux the AppImage and the Wine or Proton prefix of the launcher. If it does not find them, give them with `--asar PATH`, `--overlay PATH` or `--characters DIR`.
 
-It only changes the window alpha of characters whose windows are still at the game's built-in 100, so your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
+It only changes the window alpha of characters whose windows are still at the game's built-in 100, so your own settings stay. The one exception is the map: Eden starts it at 68, which makes the map picture see-through, so a map at 68 is set to 100. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
 
 Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 

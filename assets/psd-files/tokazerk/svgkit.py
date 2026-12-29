@@ -111,9 +111,9 @@ class Atlas:
     def render(s):
         p=f'{HERE}svg/{s.folder}/{s.name}.svg';open(p,'w',encoding='utf-8',newline='\n').write(s.svg());return Picture(p,s.map)
 class Picture:
-    """Gerenderte SVG-Datei: eine Pixelebene je SVG-Ebene, in Texturgroesse."""
-    def __init__(s,path,cells={}):
-        s.map=cells;r=ET.parse(path).getroot();s.size=tuple(round(float(v)) for v in r.get('viewBox').split()[2:]);s.layers=[]
+    """Gerenderte SVG-Datei: eine Pixelebene je SVG-Ebene, in Texturgroesse mal z."""
+    def __init__(s,path,cells={},z=1):
+        s.map=cells;r=ET.parse(path).getroot();s.size=tuple(round(float(v))*z for v in r.get('viewBox').split()[2:]);s.layers=[]
         ls=[g for g in r if g.get(f'{{{INK}}}groupmode')=='layer']
         for g in ls:
             q=ET.Element(r.tag,r.attrib);q.extend(e for e in r if e not in ls);q.append(g)

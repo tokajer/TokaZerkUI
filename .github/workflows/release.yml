@@ -45,9 +45,13 @@ jobs:
           name: overlay-exe
           path: dist/TokaZerkOverlay.exe
 
+  ui-4k:
+    name: 4K package
+    uses: ./.github/workflows/build-4k.yml
+
   release:
     name: Build & Publish Release
-    needs: overlay-exe
+    needs: [overlay-exe, ui-4k]
     runs-on: ubuntu-latest
     permissions:
       contents: write
@@ -115,6 +119,11 @@ jobs:
         with:
           name: overlay-exe
 
+      - name: Get 4K package
+        uses: actions/download-artifact@v4
+        with:
+          name: ui-4k
+
       - name: Publish release
         uses: softprops/action-gh-release@v2
         with:
@@ -127,4 +136,6 @@ jobs:
             ${{ env.NOMAPS_NAME }}
             TokaZerkMaps-large-${{ github.ref_name }}.zip
             TokaZerkMaps-small-${{ github.ref_name }}.zip
+            TokaZerkUI-4K-${{ github.ref_name }}.zip
+            TokaZerkUI-4K-nomaps-${{ github.ref_name }}.zip
             TokaZerkOverlay.exe
