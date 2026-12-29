@@ -1,18 +1,18 @@
 # Window Gallery
 
-Almost every window of the TokaZerk UI, taken in the game. Windows marked with * need a group, a siege or something similar and are shown with example data.
+Almost every window of the TokaZerk UI, taken in the game. Windows marked with * need a group, a siege or something similar and are shown with example data. Windows marked with † are not taken in the game: they are drawn by the preview of the TokaZerk UI Manager, also with example data.
 
 ## Main Menu and Settings
 
-| Interface Elements | Main Menu |
+| Interface Elements† | Main Menu |
 |---|---|
 | ![Interface Elements](images/windows/interface-elements.jpg) | ![Main Menu](images/windows/main-menu.jpg) |
 
-| Game Options | Keyboard Configuration |
+| Game Options† | Keyboard Configuration |
 |---|---|
 | ![Game Options](images/windows/options.jpg) | ![Keyboard Configuration](images/windows/keyboard.jpg) |
 
-| Help | Menu Bar |
+| Help | Menu Bar† |
 |---|---|
 | ![Help](images/windows/help.jpg) | ![Menu Bar](images/windows/menu-bar.jpg) |
 
@@ -26,9 +26,9 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 |---|---|---|---|
 | ![Inventory Tab](images/windows/tab-inventory.jpg) | ![Bonuses](images/windows/bonuses.jpg) | ![Mini Stats](images/windows/mini-stats.jpg) | ![Mini Resists](images/windows/mini-resists.jpg) |
 
-| Player Title | Master Levels |
-|---|---|
-| ![Player Title](images/windows/title.jpg) | ![Master Levels](images/windows/master-levels.jpg) |
+| Player Title | Master Levels | Wallet† |
+|---|---|---|
+| ![Player Title](images/windows/title.jpg) | ![Master Levels](images/windows/master-levels.jpg) | ![Wallet](images/windows/wallet.jpg) |
 
 | Training | Train (simple)* | Subclassing* |
 |---|---|---|
@@ -90,11 +90,11 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 
 ## Maps and Realm War
 
-| Map | Warmap Albion | Warmap Hibernia |
+| Map† | Warmap Albion† | Warmap Hibernia† |
 |---|---|---|
 | ![Map](images/windows/map.jpg) | ![Warmap Albion](images/windows/warmap-albion.jpg) | ![Warmap Hibernia](images/windows/warmap-hibernia.jpg) |
 
-| Warmap Midgard | Warmap Ellan Vannin | Warmap Key |
+| Warmap Midgard† | Warmap Ellan Vannin† | Warmap Key† |
 |---|---|---|
 | ![Warmap Midgard](images/windows/warmap-midgard.jpg) | ![Warmap Ellan Vannin](images/windows/warmap-ev.jpg) | ![Warmap Key](images/windows/warmap-key.jpg) |
 
