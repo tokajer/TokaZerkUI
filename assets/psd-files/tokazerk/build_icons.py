@@ -1,7 +1,9 @@
 """Icon-Tafeln im Hauptordner (Zauber, Items, Waffen, Kampf) als SVG.
 
 Aufruf: python3 assets/psd-files/tokazerk/build_icons.py           svg/icons/*.svgz -> BMP und PSD (Pillow, resvg-py)
-        python3 assets/psd-files/tokazerk/build_icons.py --trace   die SVGs neu aus den alten BMPs erzeugen (zusaetzlich vtracer)
+        python3 assets/psd-files/tokazerk/build_icons.py --trace   die SVGs neu aus den alten BMPs erzeugen (zusaetzlich vtracer, numpy)
+        python3 assets/psd-files/tokazerk/build_icons.py --mend    nur verlorene Einzelpunkte in die vorhandenen SVGs einsetzen (zusaetzlich numpy)
+Dahinter koennen Namen stehen (wpn_900 wpn_1000), dann nur diese Tafeln.
 .svgz ist ein mit gzip gepacktes SVG, Inkscape oeffnet es direkt. Jedes Icon ist darin eine eigene Gruppe (r<Zeile>c<Spalte>).
 --trace liest die gemalten Originale aus Git (Stand ORIGINAL) und ueberschreibt von Hand geaenderte SVGs.
 """
@@ -42,18 +44,98 @@ def picture(t,w,h):
     import resvg_py
     return Image.open(io.BytesIO(bytes(resvg_py.svg_to_bytes(svg_string=t,width=w*Z,height=h*Z,skip_system_fonts=True)))).convert('RGB').resize((w,h),Image.Resampling.BOX)
 TRY=((4,8,1.),(4,4,1.),(3,8,None),(2,16,None),(2,4,.5),(1,24,None),(6,2,None),(2,1,None))   # filter_speckle, layer_difference, simplify
-def shapes(c,n,z):
+GLOW=8;KEY=(255,0,255)                          # so weit darf ein Bildpunkt vom Schein abweichen; Platzhalter fuer den Schein
+def glow(c):
+    """Runder Farbschein hinter dem Motiv: Mitte, Farbe je Abstand und welche Bildpunkte dazugehoeren. None = keiner da."""
+    import numpy as np
+    a=np.asarray(c).astype(float);n=a.shape[0];yy,xx=np.mgrid[:n,:n]+.5;tried={}
+    def fit(m):
+        if m not in tried:
+            r=np.hypot(xx-m[0],yy-m[1]);k=r.astype(int);p=[]
+            for i in range(k.max()+1):p.append(np.median(a[k==i],0) if (k==i).any() else p[-1] if p else a[n//2,n//2])
+            p=np.array(p);at=np.arange(len(p))+.5;g=np.stack([np.interp(r,at,p[:,j]) for j in range(3)],2);ok=abs(g-a).max(2)<=GLOW
+            tried[m]=(int(ok.sum()),m,p,ok,g)
+        return tried[m]
+    b=fit((n/2,n/2))
+    for d in(2,1,.5):
+        while True:
+            q=max((fit((b[1][0]+i*d,b[1][1]+j*d)) for i in(-1,0,1) for j in(-1,0,1) if max(abs(b[1][0]+i*d-n/2),abs(b[1][1]+j*d-n/2))<=n/6),key=lambda f:f[0])
+            if q[0]<=b[0]:break
+            b=q
+    ok,g=b[3],b[4]
+    return b if b[0]>.35*n*n and np.ptp(b[2],0).max()>40 and (ok&(g.max(2)>16)).sum()>.1*n*n else None
+def glow_shapes(c,n,z,i):
+    """Wie shapes, aber der Schein ist ein echter Verlauf und nur das Motiv davor wird nachgezeichnet."""
+    import numpy as np,vtracer
+    f=glow(c)
+    if not f:return None
+    (cx,cy),p,ok=f[1:4];a=np.asarray(c).astype(int);R=(len(p)-.5)*z
+    m=np.asarray(Image.fromarray((ok*255).astype('uint8')).resize((n*z,n*z),Image.Resampling.BICUBIC))>127
+    u=np.array(enlarge(c,z));u[m]=KEY;b=io.BytesIO();Image.fromarray(u).save(b,'PNG');best=None
+    stops=''.join(f'<stop offset="{num((k+.5)*z/R)}" stop-color="#{"%02x%02x%02x"%tuple(int(round(v)) for v in q)}"/>' for k,q in enumerate(p))
+    base=f'<radialGradient id="glow{i}" gradientUnits="userSpaceOnUse" cx="{num(cx*z)}" cy="{num(cy*z)}" r="{num(R)}">{stops}</radialGradient>'
+    for sp,ld,si in TRY:
+        t=vtracer.convert_bytes(b.getvalue(),vtracer.Config(filter_speckle=sp,color_precision=8,layer_difference=ld,path_precision=0,simplify=si,optimize=2))
+        d=[base];o=[f'<path fill="url(#glow{i})" d="{rect_d(0,0,n*z,n*z)}"/>']
+        for e in re.findall(r'<path[^>]*/>',t):
+            v=re.search(r'fill="#([0-9a-fA-F]{6})"',e);v=v and [int(v[1][k:k+2],16) for k in(0,2,4)]
+            if v and v[0]-v[1]>90 and v[2]-v[1]>90 and min(v[0],v[2])>170:   # Loch im Motiv: dort scheint der Verlauf durch
+                s=re.search(r'translate\(([-\d.]+)[ ,]*([-\d.]*)\)',e);j='glow'+i
+                if s:
+                    j=f'glow{i}_{len(d)}';d.append(f'<radialGradient id="{j}" xlink:href="#glow{i}" gradientTransform="translate({num(-float(s[1]))} {num(-float(s[2] or 0))})"/>')
+                e=re.sub(r'fill="[^"]*"',f'fill="url(#{j})"',e)
+            o.append(e)
+        t=f'viewBox="0 0 {n*z} {n*z}"><defs>{"".join(d)}</defs>{"".join(o)}</svg>'
+        t,g,e=mend(t,n,z,a)
+        if best is None or e<best[0]:best=(e,t)
+        if e<5:break
+    return *best,best[0]<5
+def mend(t,n,z,a):
+    """Verlorene Einzelpunkte (Abweichung ueber 45) als kleine Rechtecke in Originalfarbe obenauf setzen."""
+    import numpy as np
+    g,e,d=rate(t,n,a);k=[(int(x),int(y)) for y,x in np.argwhere(d>45)]
+    if not k:return t,g,e
+    px={(x,y):tuple(int(v) for v in a[y,x]) for x,y in k}
+    t=t[:-6]+''.join(f'<path {paint(c)} d="{rect_d(x*z,y*z,w*z,h*z)}"/>' for x,y,w,h,c in rects(px,k))+'</svg>'
+    return t,g,rate(t,n,a)[1]
+def rate(t,n,a):
+    """Abweichung vom Original: gut genug?, Fehlermass."""
+    import numpy as np
+    d=abs(np.asarray(picture(f'<svg xmlns="{SVGNS}" xmlns:xlink="{XL}" '+t,n,n)).astype(int)-a).max(2)
+    return d.max()<=45 and d.mean()<6,d.mean()+max(0,d.max()-40)/5,d
+def shapes(c,n,z,i):
     """Icon als Pfade. Der Umwandler laesst selten eine Flaeche weg: nachmessen und mit anderen Werten wiederholen."""
     import numpy as np,vtracer
+    f=glow_shapes(c,n,z,i)
+    if f and f[2]:return f[1]
     b=io.BytesIO();enlarge(c,z).save(b,'PNG');best=None;a=np.asarray(c).astype(int)
     for sp,ld,si in TRY:
         t=vtracer.convert_bytes(b.getvalue(),vtracer.Config(filter_speckle=sp,color_precision=8,layer_difference=ld,path_precision=0,simplify=si,optimize=2))
         t=f'viewBox="0 0 {n*z} {n*z}">'+''.join(re.findall(r'<path[^>]*/>',t))+'</svg>'
-        d=abs(np.asarray(picture(f'<svg xmlns="{SVGNS}" '+t,n,n)).astype(int)-a).max(2);e=d.mean()+max(0,d.max()-40)/5
+        t,g,e=mend(t,n,z,a)
         if best is None or e<best[0]:best=(e,t)
-        if d.max()<=45 and d.mean()<6:break
-    return best[1]
+        if g:break
+    return f[1] if f and f[0]<best[0] else best[1]
+def drawn(job):return shapes(*job)
 def trace(name):
+    """Erst alle Icons der Tafel sammeln, dann auf mehrere Prozesse verteilt nachzeichnen, dann zusammensetzen."""
+    jobs=[];sheet(name,lambda *j:jobs.append(j) or '');sheet_svg(name,*sheet(name,lambda *j,r=iter(each(drawn,jobs)):next(r)))
+def mend_sheet(name):
+    """Wie mend, aber fuer eine fertige Tafel: die Rechtecke kommen in das innere SVG ihres Icons."""
+    import numpy as np
+    a=parse(subprocess.run(['git','show',f'{ORIGINAL}:{name}.bmp'],capture_output=True,check=True).stdout)[3].convert('RGB');px=a.load()
+    f=f'{HERE}svg/icons/{name}.svgz';t=gzip.decompress(open(f,'rb').read()).decode();w,h=a.size;s=16 if name.lower().endswith('_s') else 32
+    d=abs(np.asarray(picture(t,w,h)).astype(int)-np.asarray(a).astype(int)).max(2);todo={}
+    for y,x in np.argwhere(d>45):todo.setdefault(f'r{y//s}c{x//s}',[]).append((int(x),int(y)))
+    L=t.split('\n');n=0
+    for i,l in enumerate(L):
+        m=re.match(r'<g id="(r\d+c\d+)">.*?<svg x="(\d+)" y="(\d+)" width="(\d+)" height="\d+" viewBox="0 0 (\d+) ',l)
+        if m and m[1] in todo and l.endswith('</svg></g>'):
+            x0,y0,q,v=map(int,m.groups()[1:]);z=v/q;n+=len(todo[m[1]])
+            L[i]=l[:-10]+''.join(f'<path {paint(c)} d="{rect_d((x-x0)*z,(y-y0)*z,b*z,g*z)}"/>' for x,y,b,g,c in rects(px,todo[m[1]]))+'</svg></g>'
+    if n:open(f,'wb').write(gzip.compress('\n'.join(L).encode(),9,mtime=0))
+    return name,n,sorted(todo)
+def sheet(name,draw):
     d=subprocess.run(['git','show',f'{ORIGINAL}:{name}.bmp'],capture_output=True,check=True).stdout
     im=parse(d)[3].convert('RGB');W_,H_=im.size;s=16 if name.lower().endswith('_s') else 32;b=2 if s==32 else 0
     F=[];I=[];seen={}
@@ -70,9 +152,9 @@ def trace(name):
                 if ring:g+=f'<g transform="translate({x} {y})">{path(ring)}</g>'
                 a=c.crop((e,e,s-e,s-e));col=a.getcolors(4)
                 g+=(f'<path {paint(col[0][1])} d="{rect_d(x+e,y+e,n,n)}"/>' if col and len(col)==1 else
-                    f'<svg x="{x+e}" y="{y+e}" width="{n}" height="{n}" {shapes(a,n,Z*32//s)}')
+                    f'<svg x="{x+e}" y="{y+e}" width="{n}" height="{n}" {draw(a,n,Z*32//s,i)}')
                 I.append(g+'</g>')
-    sheet_svg(name,im.size,F+I)
+    return im.size,F+I
 class Sheet:
     map={}
     def __init__(s,im):s.size=im.size;s.layers=[('Icons',im)]
@@ -141,5 +223,11 @@ def build(name):
 if __name__=='__main__':
     os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
     for k in('svg/icons','icons'):os.makedirs(HERE+k,exist_ok=True)
-    if '--trace' in sys.argv:each(trace,sorted(p[:-4] for p in glob.glob('*.bmp') if p[:-4] not in SIGNS));signs()
-    print(len(each(build,sorted(os.path.basename(p)[:-5] for p in glob.glob(HERE+'svg/icons/*.svgz')))),'Tafeln')
+    only=[a for a in sys.argv[1:] if a[:2]!='--'];want=lambda n:not only or n in only
+    if '--trace' in sys.argv:
+        for n in sorted(p[:-4] for p in glob.glob('*.bmp') if p[:-4] not in SIGNS and want(p[:-4])):trace(n)
+        if any(map(want,SIGNS)):signs()
+    if '--mend' in sys.argv:
+        for n,k,c in each(mend_sheet,sorted(p[:-4] for p in glob.glob('*.bmp') if p[:-4] not in SIGNS and want(p[:-4]))):
+            if c:print(n,k,'Punkte in',*c)
+    print(len(each(build,sorted(n for n in(os.path.basename(p)[:-5] for p in glob.glob(HERE+'svg/icons/*.svgz')) if want(n)))),'Tafeln')
