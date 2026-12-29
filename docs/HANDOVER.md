@@ -79,6 +79,7 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.
 - The surface has the size of the map picture: `Options/MapWindow` has `small_maps` (256 px), `large_maps` (512 px, a copy of the root file) and `xlarge_maps` (1024 px). Change all four files together. In the 4K version the root file has 1024 px, the variants keep their sizes.
 - Every release has `TokaZerkMaps-small`, `-large` and `-xlarge`, each with the maps and the matching `map_window.xml`. The 1024 px maps are not in the repo: `release.yml` takes them from the 4K package, which gets them in `build-4k.yml` (`MAPS_TAG`).
+- `maps`, `Options/Maps_large` (both 512 px) and `Options/Maps_small` (256 px) are the "labels" files of https://github.com/ZZerker/daoc-ui-maps, version v1.5.0. For newer maps update all three folders together with `MAPS_TAG` and `MAPS_SHA256` in `build-4k.yml`. `no_map.dds`, `map_gitter.dds` and `DirPlaceHolder.txt` are ours and stay.
 - The manager should copy the matching `map_window.xml` when it switches the map size.
 
 ## 4K version
