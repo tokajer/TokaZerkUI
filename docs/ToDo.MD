@@ -10,7 +10,7 @@ As of 2026-12-29, branch `main`
 
 - [ ] **4K version** on Eden: quickbars and inventory stay small, the inventory overlaps the tab icons (known, XML cannot change it)
 - [ ] **New zone maps and war maps** from the `daoc-ui-maps` release
-- [ ] **Icon sheets** from SVG: spells, items, weapons and combat styles in quickbars and inventory
+- [x] **Icon sheets** from SVG: seen in the real game, look fine
 
 These windows were only tested with sample values, not with a real group.
 
