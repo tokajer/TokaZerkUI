@@ -23,6 +23,7 @@
   - [Opening Windows](#opening-windows)
   - [Changing the Map Style](#changing-the-map-style)
   - [Other Variants](#other-variants)
+  - [4K Monitors](#4k-monitors)
   - [Free Window Slots](#free-window-slots)
   - [Eden Launcher Overlays and Window Alpha](#eden-launcher-overlays-and-window-alpha)
   - [TokaZerk Maps in the Eden Launcher (Linux)](#tokazerk-maps-in-the-eden-launcher-linux)
@@ -134,18 +135,19 @@ Windows without a title bar are moved with **Shift + left click**.
 
 The [manager](#installation) does this for you on its **Maps** page. By hand it works like this:
 
-The `maps` folder inside `custom` holds the active map style. Each release has both styles as separate downloads:
+The `maps` folder inside `custom` holds the active map style. Each release has three sizes as separate downloads:
 
-- `TokaZerkMaps-large-….zip` for **large maps** (512 px, default)
 - `TokaZerkMaps-small-….zip` for **small maps** (256 px)
+- `TokaZerkMaps-large-….zip` for **large maps** (512 px, default)
+- `TokaZerkMaps-xlarge-….zip` for **extra large maps** (1024 px)
 
-Close the game, unzip the one you want into the `ui` folder and overwrite the existing files. The matching map window is included. Do this again after every update of the UI, which brings back the large maps.
+Close the game, unzip the one you want into the `ui` folder and overwrite the existing files. The matching map window is included. Do this again after every update of the UI, which brings back the large maps. Do not use these downloads with the [4K package](#4k-monitors), it already has the 1024 px maps.
 
 **Linux, when updating from an older version:** delete the old `Maps` folder first. It is now called `maps`, and with both folders the game shows the wrong maps.
 
-Both styles are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
+The small and large maps are also included in the UI. To use them without another download, close the game, delete the `maps` folder, copy `Options/Maps_large` or `Options/Maps_small` into `custom` and rename the copy to `maps`.
 
-The map window has a dark surface behind the map, which must have the size of the maps. If you copy maps with another size than 512 px yourself, also copy the matching `map_window.xml` into `custom`: `Options/MapWindow/small_maps` for 256 px or `Options/MapWindow/xlarge_maps` for 1024 px.
+The map window has a dark surface behind the map, which must have the size of the maps. If you copy maps with another size than 512 px yourself, also copy the matching `map_window.xml` into `custom`: `Options/MapWindow/small_maps` for 256 px or `Options/MapWindow/xlarge_maps` for 1024 px. The 4K package is made for 1024 px and needs no other file for them.
 
 ### Other Variants
 
@@ -165,6 +167,25 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/MapWindow` | Map window for maps with 256 px (`small_maps`), 512 px (`large_maps`, default) or 1024 px (`xlarge_maps`) |
 | `Options/MapPointer` | Your own position on the map and the warmap: `pink` arrow (default), the same arrow in `red`, or `red_classic`, the old red drop. Copy the `assets` folder inside it into `custom` |
 | `Options/RealmWarSymbols` | Symbols on the warmap. New Frontiers uses the 3D symbols by default, `NF_Classic` brings back the old ones. Old Frontiers uses the old ones by default, `OF_3D` has the 3D symbols. To go back, copy `realmwar_key.xml` from `Options/RealmWar/NF` or `OF` |
+
+### 4K Monitors
+
+There are two ways to make the UI twice as large on a 3840 x 2160 monitor. Use only one of them.
+
+| | 4K package | `ui_scale` |
+|---|---|---|
+| Text and windows | Sharp | A bit pixelated |
+| Quickbars and inventory | Stay small, the game draws them at a fixed size | Twice as large |
+| Warmap and options window | Stay small, their content has fixed positions | Twice as large |
+| Channel and emote buttons in the chat line | Stay small | Twice as large |
+| Lists, list headings and chat tabs | Larger, but with a smaller font than the rest. Merchant and vault lists have the full size | Twice as large |
+| Zone map | Twice as large and sharp | Twice as large |
+
+With the 4K package, the inventory also overlaps the tab icons of its window. The UI files cannot change that.
+
+**4K package:** close the game, download `TokaZerkUI-4K-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and install it as in [Manual Installation](#manual-installation). Delete the old `custom` folder first. The large zone maps are included. Your windows have to be arranged once again. Manager versions up to 1.0.9-beta.1 do not know this package: updating with them brings back the normal version.
+
+**`ui_scale`:** keep the normal UI and close the game. Open `%APPDATA%\Electronic Arts\Dark Age of Camelot\eden\user.dat` in a text editor and change `ui_scale=1000` to `ui_scale=2000`. `1000` is the normal size.
 
 ### Free Window Slots
 

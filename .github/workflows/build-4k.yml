@@ -1,0 +1,90 @@
+name: 4K package
+
+# Called by release.yml for every release. It can also be started by hand (Actions > 4K package > Run workflow),
+# then the zip is only an artifact of that run and nothing is published.
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+env:
+  # Zone maps with 1024 px from https://github.com/ZZerker/daoc-ui-maps. For newer maps change the tag and the checksum.
+  MAPS_TAG: v1.5.0
+  MAPS_FILE: daoc-ui-maps-1024-labels.zip
+  MAPS_SHA256: bbec7e4c662831db18f4ea8719707d182a9b7dab562f6e3e49a5d31eb30a2a94
+
+jobs:
+  build:
+    name: Build 4K package
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Get the 1024 px maps
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/maps.zip" "https://github.com/ZZerker/daoc-ui-maps/releases/download/$MAPS_TAG/$MAPS_FILE"
+          echo "$MAPS_SHA256  $RUNNER_TEMP/maps.zip" | sha256sum -c -
+          unzip -qj "$RUNNER_TEMP/maps.zip" -d "$RUNNER_TEMP/maps"
+
+      - name: Build
+        run: |
+          pip install Pillow==12.3.0 resvg-py==0.6.0
+          python -B assets/psd-files/tokazerk/build_4k.py "$RUNNER_TEMP/4k" --maps "$RUNNER_TEMP/maps"
+          OUT="$RUNNER_TEMP/4k/custom"
+          VERSION="${GITHUB_REF_NAME#v}"
+          [ "$GITHUB_REF_TYPE" = tag ] || VERSION="0.0.0-test"
+          printf '{\n  "name": "TokaZerkUI",\n  "version": "%s",\n  "built": "%s"\n}\n' "$VERSION" "$(date -u +%Y-%m-%d)" > "$OUT/tokazerk.json"
+          sed "s/@VERSION@/$VERSION/" .github/versioninfo.txt > "$OUT/versioninfo.txt"
+
+      - name: Check
+        run: |
+          OUT="$RUNNER_TEMP/4k/custom"
+          python -c "import glob,sys,xml.etree.ElementTree as E; f=glob.glob(sys.argv[1]+'/**/*.xml',recursive=True); [E.parse(p) for p in f]; print(len(f),'XML files')" "$OUT"
+          for FILE in uimain.xml tokazerk.json versioninfo.txt LICENSE maps/no_map.dds maps/areas.dat maps/regions.dat assets/fonts/TokaFontBold.ttf assets/1x/tokazerk_frames.tga; do
+            [ -s "$OUT/$FILE" ] || { echo "4K package missing custom/$FILE"; exit 1; }
+          done
+          python - "$OUT" <<'PY'
+          import struct, sys
+          def width(path, offset, kind):
+              with open(path, 'rb') as f:
+                  return struct.unpack_from(kind, f.read(32), offset)[0]
+          old = width('assets/tokazerk/tokazerk_frames.tga', 12, '<H')
+          new = width(sys.argv[1] + '/assets/tokazerk/tokazerk_frames.tga', 12, '<H')
+          assert new == 2 * old, f'textures are not twice as large: {old} -> {new}'
+          size = width(sys.argv[1] + '/maps/z001.dds', 16, '<I')
+          assert size == 1024, f'maps have {size} px instead of 1024'
+          PY
+
+      # The name must not start with TokaZerkUI-nomaps-v: the manager installs that one as the normal UI.
+      - name: Create archives
+        run: |
+          REF="${GITHUB_REF_NAME//\//-}"
+          NAME="TokaZerkUI-4K-$REF.zip"
+          NOMAPS="TokaZerkUI-4K-nomaps-$REF.zip"
+          cd "$RUNNER_TEMP/4k"
+          zip -qr "$GITHUB_WORKSPACE/$NAME" custom
+          zip -qr "$GITHUB_WORKSPACE/$NOMAPS" custom -x 'custom/maps/[zr][0-9]*' 'custom/maps/*.dat'
+          cd "$GITHUB_WORKSPACE"
+          unzip -Z1 "$NOMAPS" > nomaps-4k.txt
+          if grep -E '^custom/(maps/([zr][0-9]|.*\.dat$)|Options/Maps_)' nomaps-4k.txt; then echo "$NOMAPS contains maps"; exit 1; fi
+          for FILE in tokazerk.json assets.xml uimain.xml maps/no_map.dds assets/1x/tokazerk_frames.tga; do
+            grep -qx "custom/$FILE" nomaps-4k.txt || { echo "$NOMAPS missing custom/$FILE"; exit 1; }
+          done
+          ls -l "$NAME" "$NOMAPS"
+
+      - name: Upload archives
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-4k
+          path: TokaZerkUI-4K-*.zip
+          compression-level: 0
+          if-no-files-found: error
