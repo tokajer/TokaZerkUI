@@ -171,6 +171,7 @@ def main():
     for p,t in options.items():
         if p.startswith(KEEP_OPTIONS):t=re.sub(r'(<File>\s*)custom/([^<]*?)(?=\s*</File>)',small,suffix(t,one-names(t),'_1x'))
         else:t=double(t)
+        if os.path.basename(p) in WIDE:t=t.replace('>listbox_nobg<','>listbox_wide_4k<')
         if p.startswith('Options/MapWindow/'):
             # the surface behind the map has the size of the map picture, which does not grow
             t,n=re.subn(r'(>tokazerk_map_back</TemplateName>\s*<Width>)(\d+)(</Width>\s*<Height>)(\d+)',lambda c:c[1]+str(int(c[2])//Z)+c[3]+str(int(c[4])//Z),t)

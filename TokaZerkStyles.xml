@@ -5287,24 +5287,24 @@
         <Texture>
             <TextureName>tokazerk_icons</TextureName>
             <Normal>
-                <X>140</X>
-                <Y>28</Y>
+                <X>168</X>
+                <Y>112</Y>
             </Normal>
             <Pressed>
-                <X>140</X>
-                <Y>56</Y>
+                <X>168</X>
+                <Y>140</Y>
             </Pressed>
             <NormalHighlit>
-                <X>140</X>
-                <Y>56</Y>
+                <X>168</X>
+                <Y>140</Y>
             </NormalHighlit>
             <PressedHighlit>
-                <X>140</X>
-                <Y>56</Y>
+                <X>168</X>
+                <Y>140</Y>
             </PressedHighlit>
             <Disabled>
-                <X>140</X>
-                <Y>28</Y>
+                <X>168</X>
+                <Y>112</Y>
             </Disabled>
         </Texture>
     </ButtonTemplate>
@@ -6406,6 +6406,636 @@
         <Height>64</Height>
         <MaxLevels>28</MaxLevels>
         <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_compass_small</Name>
+        <File>custom/assets/tokazerk/tokazerk_compass_small.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>tokazerk_compass_large</Name>
+        <File>custom/assets/tokazerk/tokazerk_compass_large.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>tokazerk_minigroup_mirrored</Name>
+        <File>custom/assets/tokazerk/tokazerk_minigroup_mirrored.tga</File>
+    </Texture>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_health_11_fill</Name>
+        <Height>11</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_health</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>22</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>22</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>22</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_health_11</Name>
+        <ForegroundHResizeTemplate>tokazerk_health_11_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_11</BackgroundHResizeTemplate>
+        <Height>11</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_target_13_fill</Name>
+        <Height>13</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_target</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>54</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>54</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>54</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_target_13</Name>
+        <ForegroundHResizeTemplate>tokazerk_target_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_13</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_endurance_13</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_endurance_13.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_endurance_13</Name>
+        <TextureName>tokazerk_round_endurance_13</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_power_13</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_power_13.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_power_13</Name>
+        <TextureName>tokazerk_round_power_13</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>200</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_health_small</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_health_small.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_health_small</Name>
+        <TextureName>tokazerk_round_health_small</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>11</Height>
+        <MaxLevels>93</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_endurance_small</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_endurance_small.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_endurance_small</Name>
+        <TextureName>tokazerk_round_endurance_small</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>11</Height>
+        <MaxLevels>93</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_power_small</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_power_small.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_power_small</Name>
+        <TextureName>tokazerk_round_power_small</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>11</Height>
+        <MaxLevels>93</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_attackmode_sizes</Name>
+        <File>custom/assets/tokazerk/tokazerk_attackmode_sizes.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_attackmode_wide</Name>
+        <TextureName>tokazerk_attackmode_sizes</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>506</Width>
+        <Height>27</Height>
+        <MaxLevels>2</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_attackmode_compact</Name>
+        <TextureName>tokazerk_attackmode_sizes</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>64</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>19</Height>
+        <MaxLevels>2</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_target_blue_13_fill</Name>
+        <Height>13</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_bars</TextureName>
+            <Left>
+                <X>192</X>
+                <Y>74</Y>
+            </Left>
+            <Repeat>
+                <X>196</X>
+                <Y>74</Y>
+            </Repeat>
+            <Right>
+                <X>250</X>
+                <Y>74</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_target_blue_light_13</Name>
+        <ForegroundHResizeTemplate>tokazerk_target_blue_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_xp_back_13</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_target_wide</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_target_wide.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_target_wide</Name>
+        <TextureName>tokazerk_round_target_wide</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>500</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_target_compact</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_target_compact.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_target_compact</Name>
+        <TextureName>tokazerk_round_target_compact</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>13</Height>
+        <MaxLevels>78</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_group_parts</Name>
+        <File>custom/assets/tokazerk/tokazerk_group_parts.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_power_box</Name>
+        <TextureName>tokazerk_group_parts</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>10</Width>
+        <Height>14</Height>
+        <MaxLevels>16</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_endurance_box</Name>
+        <TextureName>tokazerk_group_parts</TextureName>
+        <TextureStart>
+            <X>16</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>10</Width>
+        <Height>14</Height>
+        <MaxLevels>16</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_dead</Name>
+        <TextureName>tokazerk_group_parts</TextureName>
+        <TextureStart>
+            <X>32</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>16</Width>
+        <Height>16</Height>
+        <MaxLevels>64</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_tile</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_tile.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_tile</Name>
+        <TextureName>tokazerk_round_group_tile</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_slim</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_slim.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_slim</Name>
+        <TextureName>tokazerk_round_group_slim</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>140</Width>
+        <Height>17</Height>
+        <MaxLevels>60</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_power.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_power</Name>
+        <TextureName>tokazerk_round_group_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_endurance.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_endurance</Name>
+        <TextureName>tokazerk_round_group_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_group_frames</Name>
+        <File>custom/assets/tokazerk/tokazerk_group_frames.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_frame_healer</Name>
+        <TextureName>tokazerk_group_frames</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>128</Width>
+        <Height>43</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_frame_columns</Name>
+        <TextureName>tokazerk_group_frames</TextureName>
+        <TextureStart>
+            <X>128</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>158</Width>
+        <Height>43</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_frame_rows</Name>
+        <TextureName>tokazerk_group_frames</TextureName>
+        <TextureStart>
+            <X>288</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>128</Width>
+        <Height>49</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_group_frames_slim</Name>
+        <File>custom/assets/tokazerk/tokazerk_group_frames_slim.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_frame_slim</Name>
+        <TextureName>tokazerk_group_frames_slim</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>140</Width>
+        <Height>17</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_status_stun</Name>
+        <TextureName>tokazerk_group_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>72</Y>
+        </TextureStart>
+        <Width>18</Width>
+        <Height>18</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_tile_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_tile_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_tile_inverted</Name>
+        <TextureName>tokazerk_round_group_tile_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_slim_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_slim_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_slim_inverted</Name>
+        <TextureName>tokazerk_round_group_slim_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>140</Width>
+        <Height>17</Height>
+        <MaxLevels>60</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_group_health_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_group_health_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_group_health_inverted</Name>
+        <TextureName>tokazerk_round_group_health_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>235</Width>
+        <Height>17</Height>
+        <MaxLevels>60</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_group_tile_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_group_tile_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_group_tile_inverted</Name>
+        <TextureName>tokazerk_square_group_tile_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_group_slim_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_group_slim_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_group_slim_inverted</Name>
+        <TextureName>tokazerk_square_group_slim_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>140</Width>
+        <Height>17</Height>
+        <MaxLevels>60</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_group_health_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_group_health_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_group_health_inverted</Name>
+        <TextureName>tokazerk_square_group_health_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>235</Width>
+        <Height>17</Height>
+        <MaxLevels>60</MaxLevels>
+        <Horizontal>false</Horizontal>
     </StatusIconTemplate>
 
 

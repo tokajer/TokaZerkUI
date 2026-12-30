@@ -1,0 +1,839 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ Editiert mit dem DAoC User Interface Editor v1.80 -->
+<!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
+
+
+    <IconSetTemplate>
+        <Name>group_buffs_iconset</Name>
+        <CellPadding>0</CellPadding>
+        <LinePadding>0</LinePadding>
+        <IconTemplate>plain_icon_small</IconTemplate>
+    </IconSetTemplate>
+
+
+    <WindowTemplate>
+        <Name>group_buffs</Name>
+        <WindowId></WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>true</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>206</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>206</Width>
+        <Height>541</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>206</Width>
+            <Height>541</Height>
+        </FullResizeImageDef>
+
+
+        <!-- Second layer: Eden starts this window at alpha 68, two layers bring it back to 75 %. See docs/COLOURS.md -->
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>206</Width>
+            <Height>541</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>71</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>138</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>205</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>272</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>339</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>406</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>4</X>
+                <Y>473</Y>
+            </Position>
+            <TemplateName>tokazerk_field</TemplateName>
+            <Width>198</Width>
+            <Height>64</Height>
+        </FullResizeImageDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>7</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 0</Data>
+            <ColorAdapter>group_color0</ColorAdapter>
+            <Adapter>group_name0</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>19</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 0</Data>
+            <Adapter>group_class0</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>19</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level0</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>32</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_0icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>7</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember0</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>74</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 1</Data>
+            <ColorAdapter>group_color1</ColorAdapter>
+            <Adapter>group_name1</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>86</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 1</Data>
+            <Adapter>group_class1</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>86</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level1</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>99</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_1icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>74</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember1</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>141</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 2</Data>
+            <ColorAdapter>group_color2</ColorAdapter>
+            <Adapter>group_name2</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>153</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 2</Data>
+            <Adapter>group_class2</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>153</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level2</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>166</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_2icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>141</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember2</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>208</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 3</Data>
+            <ColorAdapter>group_color3</ColorAdapter>
+            <Adapter>group_name3</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>220</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 3</Data>
+            <Adapter>group_class3</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>220</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level3</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>233</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_3icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>208</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember3</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>275</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 4</Data>
+            <ColorAdapter>group_color4</ColorAdapter>
+            <Adapter>group_name4</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>287</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 4</Data>
+            <Adapter>group_class4</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>287</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level4</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>300</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_4icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>275</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember4</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>342</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 5</Data>
+            <ColorAdapter>group_color5</ColorAdapter>
+            <Adapter>group_name5</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>354</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 5</Data>
+            <Adapter>group_class5</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>354</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level5</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>367</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_5icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>342</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember5</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>409</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 6</Data>
+            <ColorAdapter>group_color6</ColorAdapter>
+            <Adapter>group_name6</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>421</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 6</Data>
+            <Adapter>group_class6</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>421</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level6</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>434</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_6icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>409</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember6</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>476</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaMediumBold</FontName>
+            <Width>192</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group member 7</Data>
+            <ColorAdapter>group_color7</ColorAdapter>
+            <Adapter>group_name7</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>7</X>
+                <Y>488</Y>
+            </Position>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>168</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Group class 7</Data>
+            <Adapter>group_class7</Adapter>
+        </LabelDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>183</X>
+                <Y>488</Y>
+            </Position>
+            <FontName>TokaSmall</FontName>
+            <Width>160</Width>
+            <Height>16</Height>
+            <MaxCharacters>128</MaxCharacters>
+             <Color>
+                <R>229</R>
+                <G>229</G>
+                <B>229</B>
+                <A>229</A>
+            </Color>
+            <Adapter>group_level7</Adapter>
+            <DontDrawWhenZero>true</DontDrawWhenZero>
+        </ScalarLabelDef>
+
+
+        <IconSetDef>
+            <Position>
+                <X>7</X>
+                <Y>501</Y>
+            </Position>
+            <TemplateName>group_buffs_iconset</TemplateName>
+            <Rows>2</Rows>
+            <Columns>12</Columns>
+            <BaseAdapterName>group_7icon</BaseAdapterName>
+        </IconSetDef>
+
+
+        <InvisibleButtonDef>
+            <Position>
+                <X>7</X>
+                <Y>476</Y>
+            </Position>
+            <Label></Label>
+            <OnClickEvent>SelectGroupMember7</OnClickEvent>
+            <Width>192</Width>
+            <Height>57</Height>
+        </InvisibleButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

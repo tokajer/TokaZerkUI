@@ -8,17 +8,17 @@
     <WindowTemplate>
         <Name>custom9_window</Name>
         <WindowId>custom9_window</WindowId>
-        <CloseButton>true</CloseButton>
-        <MoveButton>true</MoveButton>
+        <CloseButton>false</CloseButton>
+        <MoveButton>false</MoveButton>
         <TopRightResizeButton>false</TopRightResizeButton>
         <BottomRightResizeButton>false</BottomRightResizeButton>
         <BottomLeftResizeButton>false</BottomLeftResizeButton>
         <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
         <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
-        <TitleWidth>240</TitleWidth>
-        <TitleHeight>18</TitleHeight>
-        <Width>240</Width>
-        <Height>90</Height>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>256</Width>
+        <Height>17</Height>
         <ResizeableWidth>0</ResizeableWidth>
         <ResizeableHeight>0</ResizeableHeight>
         <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
@@ -29,79 +29,161 @@
 
 
         <FullResizeImageDef>
-            <ControlId>Background</ControlId>
             <Position>
                 <X>0</X>
                 <Y>0</Y>
             </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
             <TemplateName>tokazerk_window</TemplateName>
-            <Width>240</Width>
-            <Height>90</Height>
+            <Width>256</Width>
+            <Height>17</Height>
         </FullResizeImageDef>
 
 
-        <HorizontalResizeImageDef>
+        <ImageAreaDef>
             <Position>
-                <X>0</X>
-                <Y>0</Y>
+                <X>6</X>
+                <Y>4</Y>
             </Position>
-            <TemplateName>tokazerk_titlebar</TemplateName>
-            <Width>240</Width>
-        </HorizontalResizeImageDef>
-
-
-        <FullResizeImageDef>
-            <Position>
-                <X>8</X>
-                <Y>34</Y>
-            </Position>
-            <TemplateName>tokazerk_field</TemplateName>
-            <Width>224</Width>
-            <Height>48</Height>
-        </FullResizeImageDef>
+            <TemplateName>mithril_decal</TemplateName>
+        </ImageAreaDef>
 
 
         <LabelDef>
             <Position>
-                <X>0</X>
-                <Y>5</Y>
+                <X>22</X>
+                <Y>2</Y>
             </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
             <Color>
                 <R>255</R>
                 <G>255</G>
                 <B>255</B>
                 <A>255</A>
             </Color>
-            <FontName>TokaLargeBold</FontName>
-            <Width>240</Width>
-            <Height>16</Height>
-            <MaxCharacters>50</MaxCharacters>
-            <Data>FREE</Data>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_mithril</Adapter>
         </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>56</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>platinum_decal</TemplateName>
+        </ImageAreaDef>
 
 
         <LabelDef>
             <Position>
-                <X>0</X>
-                <Y>51</Y>
+                <X>72</X>
+                <Y>2</Y>
             </Position>
-            <Alignment>
-                <CenterHorizontally>true</CenterHorizontally>
-            </Alignment>
             <Color>
-                <R>204</R>
-                <G>205</G>
-                <B>210</B>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
-            <Width>240</Width>
+            <Width>32</Width>
             <Height>14</Height>
-            <MaxCharacters>50</MaxCharacters>
-            <Data>Placeholder: custom9_window.xml</Data>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_platinum</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>106</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>gold_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>122</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_gold</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>156</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>silver_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>172</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_silver</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>206</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>copper_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>222</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_copper</Adapter>
         </LabelDef>
 
 

@@ -48,10 +48,10 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 - **One consistent look:** Flat, dark windows with silver icons and a single gold tone, including the windows built into the client, such as the inventory, quickbars and dialogs.
 - **Everything in one place:** **Interface Elements** opens almost every window, sorted into groups.
 - **Font-based text:** TokaZerk uses true fonts instead of text drawn as images, so text stays crisp and readable.
-- **Group windows:** Group Helper, Group Helper V2, Healers Helper and Mini Group.
+- **Group windows:** Group Helper, Healers Helper and Mini Group.
 - **In-game guides:** Crafting Journal, Realm Rank Chart, Armor Resists and Target Resists.
 - **Switchable maps:** Choose between **large** and **small** map layouts.
-- **Variants and free slots:** Swap single windows for another version, or build your own in three free window slots.
+- **Variants and free slots:** Swap single windows for another version, or build your own in two free window slots.
 
 ---
 
@@ -63,9 +63,9 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 **Group windows** (example data)
 
-| Healers Helper | Group Helper | Group Helper V2 |
+| Healers Helper | Healers Helper, wide tiles | Group Helper |
 |---|---|---|
-| ![Healers Helper](docs/images/windows/healers-helper.jpg) | ![Group Helper](docs/images/windows/group-helper.jpg) | ![Group Helper V2](docs/images/windows/group-helper-v2.jpg) |
+| ![Healers Helper](docs/images/windows/healers-helper.jpg) | ![Healers Helper, wide tiles](docs/images/windows/group-helper-v2.jpg) | ![Group Helper](docs/images/windows/group-helper.jpg) |
 
 **Crafting Journal**
 
@@ -159,15 +159,26 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/Summary/Compact` | Compact Summary window: target on top, health below it, endurance and power side by side. `square` has the same window with square ends, `purple` a purple target bar |
 | `Options/Summary/purple` | The normal Summary window with a purple target bar |
 | `Options/Summary/Wide` | Wide Summary window (522 px) without gaps: target on top, health below it, endurance and power side by side. Target bar in `blue` or `purple` |
-| `Options/floatTargetWindow` | Floating target (the default version) |
-| `Options/TargetWindow` | Target health, in blue (default) or purple |
+| `Options/floatTargetWindow` | Floating target without buttons: `Compact` has the name above a narrow bar (120 px), `Wide` is one long bar (500 px). `square` has square ends. The normal window has the buttons Face, Follow, Stick, Invite, Assist and Attack |
+| `Options/TargetWindow` | Target Window, in blue (default) or purple |
 | `Options/FloatingBars/square` | Floating health, endurance, power, target and experience bars and both Summary windows with square ends instead of round ones |
+| `Options/GroupWindow` | Floating group window as tiles or a short list: `Healer` is a 3 x 3 block with large health bars and yourself in the middle, `Columns` has two columns with the classes, `Rows` has two rows with health, power and endurance bars and a skull for the dead, `Slim` is the list without class and level. `Inverted` inside each folder (and in `List` for the normal list) shows only the missing health in red, at 100 % the bar is invisible. A coloured frame and symbol show mez, stun (Eden only), disease, poison and nearsight. `square` has square ends |
 | `Options/GroupBuffs/wide` | Group Buffs in landscape format: four members side by side in two rows, ten buffs per row, no title bar. Move it with Shift + left click, open and close it with **GROUP BUFFS** in Interface Elements |
-| `Options/HealersHelper` | Healers Helper (`custom10`): `Buffs` has larger tiles that also show the buffs of each member, `Target` is a 3 x 3 block with your target in the middle (click it to face it), `Colorblind` shows the health levels in grey, yellow with diagonal stripes and blue with vertical stripes, dead members have a skull |
+| `Options/HealersHelper` | Healers Helper (`custom10`): `Wide` has flat tiles in two rows with symbols for mez, stun, disease, poison and nearsight (formerly Group Helper V2, `custom1`), `Buffs` has larger tiles that also show the buffs of each member, `Target` is a 3 x 3 block with your target in the middle (click it to face it), `Colorblind` shows the health levels in grey, yellow with diagonal stripes and blue with vertical stripes, dead members have a skull |
 | `Options/MiniGroup` | Mini group with four members side by side in two rows (`Horizontal`) or all eight in one column (`Vertical`) |
-| `Options/floatTargetWindow/Buttons` | Floating target as a small window with the buttons Face, Follow, Stick, Invite, Assist and Attack. `square` has square ends |
 | `Options/PetWindow` | Pet window in `Small` (health, Attack, Release and four effects) or `Wide` (everything in one flat block). `square` has square ends |
 | `Options/MiniStats/SingleColumn` | Mini Stats and Mini Resists in one column each |
+| `Options/GroupBuffs/horizontal`, `vertical` | Group Buffs with all members in one row or one column, no title bar |
+| `Options/MiniGroup/Mirrored`, `VerticalMirrored` | Mini group for the right edge of the screen: bars on the right, missing health grows from the left. In two columns or one |
+| `Options/FloatingBars/Medium`, `Small` | Smaller floating health, endurance and power bars. `square` has square ends |
+| `Options/Experience` | Experience bars in one line (`Compact`, `square` has square ends) or only the ten segments (`Segments`) |
+| `Options/Compass` | `Small` (48 px) or `Large` (96 px) compass, the normal one has 64 px |
+| `Options/Concentration` | Concentration window: `Small` without title bar, `Long` for ten spells, `Transparent` without background, `Bar` only the bar. All of them show the value as a number |
+| `Options/Merchant/Long` | Merchant window 216 px longer, so you scroll less |
+| `Options/Commands` | Commands in two rows (`Horizontal`) or one column (`Vertical`), no title bar |
+| `Options/Pulse/Small`, `Options/Status/Small` | Pulse icon with 16 px and the status window with symbols only |
+| `Options/Clock` | `Small` or `Large` clock |
+| `Options/Money/Large` | Larger money window. The normal one is `custom9_window.xml`, open it with **MONEY** in Interface Elements |
 | `Options/Performance` | Performance meter with signal bars |
 | `Options/RealmWar` | Warmap for New Frontiers (`NF`, e.g. Eden, active by default) or Old Frontiers (`OF`, e.g. Blackthorn). On the New Frontiers maps, click the small round switch beside the realm symbol to show or hide the lines between the keeps |
 | `Options/MapWindow` | Map window for maps with 256 px (`small_maps`), 512 px (`large_maps`, default) or 1024 px (`xlarge_maps`) |
@@ -195,7 +206,7 @@ With the 4K package, the inventory also overlaps the tab icons of its window. Th
 
 ### Free Window Slots
 
-Three custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
+Two custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
 
 ### Eden Launcher Overlays and Window Alpha
 

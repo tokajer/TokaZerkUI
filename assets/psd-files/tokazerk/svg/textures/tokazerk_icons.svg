@@ -5,6 +5,8 @@
 <mask id="mask54" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28"><path fill="#fff" d="M0 0h28v28H0Z"/><path fill="#000" d="M8.8 8a5.2 5.2 0 0 1 10.4 0a5.2 5.2 0 0 1 -10.4 0Z"/><path fill="#000" d="M9.08 9.6L18.92 9.6L14 19.2Z"/></mask>
 <filter id="relief_38a59d" filterUnits="userSpaceOnUse" x="0" y="0" width="28" height="28" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation=".8" result="s"/><feOffset in="s" dx=".75" dy=".75" result="t"/><feComposite operator="arithmetic" in="s" in2="t" k2="1" k3="-1" result="l"/><feComposite operator="arithmetic" in="t" in2="s" k2="1" k3="-1" result="d"/><feColorMatrix in="l" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 4.25 0" result="Aa"/><feFlood flood-color="#38a59d"/><feComposite operator="in" in2="Aa"/><feComposite operator="in" in2="SourceAlpha" result="A"/><feColorMatrix in="l" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.386 -0.09" result="Ba"/><feFlood flood-color="#ffffff"/><feComposite operator="in" in2="Ba"/><feComposite operator="in" in2="SourceAlpha" result="B"/><feColorMatrix in="d" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.64 0" result="Da"/><feFlood flood-color="#000000"/><feComposite operator="in" in2="Da"/><feComposite operator="in" in2="SourceAlpha" result="D"/><feOffset in="SourceAlpha" dx="1" dy="1"/><feGaussianBlur stdDeviation=".7"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .667 0" result="S"/><feMerge><feMergeNode in="S"/><feMergeNode in="SourceGraphic"/><feMergeNode in="A"/><feMergeNode in="B"/><feMergeNode in="D"/></feMerge></filter>
 <mask id="mask56" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28"><path fill="#fff" d="M0 0h28v28H0Z"/><path fill="#000" d="M8.8 8a5.2 5.2 0 0 1 10.4 0a5.2 5.2 0 0 1 -10.4 0Z"/><path fill="#000" d="M9.08 9.6L18.92 9.6L14 19.2Z"/></mask>
+<mask id="mask70" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28"><path fill="#fff" d="M0 0h28v28H0Z"/><path fill="#000" d="M7.1 4.8h9.3a3.8 3.8 0 0 1 3.8 3.8v4.3a3.8 3.8 0 0 1 -3.8 3.8h-9.3a3.8 3.8 0 0 1 -3.8 -3.8v-4.3a3.8 3.8 0 0 1 3.8 -3.8Z"/><path fill="#000" d="M5.6 13.8L13.2 13.8L5.6 21.52Z"/></mask>
+<mask id="mask72" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28"><path fill="#fff" d="M0 0h28v28H0Z"/><path fill="#000" d="M7.1 4.8h9.3a3.8 3.8 0 0 1 3.8 3.8v4.3a3.8 3.8 0 0 1 -3.8 3.8h-9.3a3.8 3.8 0 0 1 -3.8 -3.8v-4.3a3.8 3.8 0 0 1 3.8 -3.8Z"/><path fill="#000" d="M5.6 13.8L13.2 13.8L5.6 21.52Z"/></mask>
 <clipPath id="clip96"><path clip-rule="evenodd" d="M222 222h9v9h-9ZM222 247h9v9h-9ZM247 222h9v9h-9ZM247 247h9v9h-9Z"/></clipPath>
 </defs>
 <g inkscape:groupmode="layer" inkscape:label="Ring">
@@ -1483,82 +1485,26 @@
   <path fill="none" stroke="#41a9a2" stroke-width="0.95" stroke-linecap="round" stroke-linejoin="round" d="M14.5 14L16.7 11"/>
   <ellipse cx="14.5" cy="14" rx="0.75" ry="0.85" fill="#52b1aa"/>
 </svg>
-<svg x="168" y="112" width="28" height="28" viewBox="0 0 28 28">
-  <defs>
-    <g id="friends_70_shape" stroke="currentColor" stroke-linecap="round"><path fill="none" stroke-width="1.25" d="M12.4 9.3C11 9.8 10.6 10.6 9.5 11.2C8.6 11.7 7.8 11.6 6.9 12"/><path fill="none" stroke-width="1.2" d="M16.4 9.2C18 9.2 19.2 9.8 19.6 10.6C19.9 11.6 19 12.6 18.5 13.7"/><path fill="none" stroke-width="1.35" d="M13.4 14.4C12 15.4 11 16.4 10.5 17.8C10 19.2 9.6 20.4 9.5 22"/><path fill="none" stroke-width="1.5" d="M15 14.4C14.9 16 14.8 17.4 15 18.5C15.6 19.6 16.4 20.4 16.5 21.6"/><path stroke="none" d="M11.6 8.8C12.6 8 16 8 17 8.8L16.2 10L16 15.2C14.8 15.8 13.2 15.6 12.4 14.6C13 13.4 13 12 12.9 10.2ZM12.85 5.9C12.85 4.94 13.31 4.300000000000001 14 4.300000000000001C14.69 4.300000000000001 15.15 4.94 15.15 5.9C15.15 6.86 14.69 7.5 14 7.5C13.31 7.5 12.85 6.86 12.85 5.9ZM15 22.9C15 22 15.8 21.4 16.8 21.2C17.6 21.4 18 22 17.9 22.9Z"/></g>
-    <filter id="friends_70_soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
-    <filter id="friends_70_glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
-    <filter id="friends_70_b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
-    <filter id="friends_70_b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
-    <filter id="friends_70_b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
-    <linearGradient id="friends_70_arm" gradientUnits="userSpaceOnUse" x1="6.4" y1="0" x2="12.4" y2="0"><stop offset="0" stop-color="#7a7a7d"/><stop offset="0.3" stop-color="#9c9ca0"/><stop offset="0.5" stop-color="#e3e3e7"/><stop offset="1" stop-color="#d3d3d8"/></linearGradient>
-    <linearGradient id="friends_70_tor" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="16.2" y2="0"><stop offset="0" stop-color="#d3d3d8"/><stop offset="0.4" stop-color="#e1e1e6"/><stop offset="0.7" stop-color="#e0e0e4"/><stop offset="1" stop-color="#7a7a7d"/></linearGradient>
-    <linearGradient id="friends_70_head" gradientUnits="userSpaceOnUse" x1="0" y1="4.3" x2="0" y2="7.6"><stop offset="0" stop-color="#c5c5c9"/><stop offset="0.3" stop-color="#e0e0e5"/><stop offset="1" stop-color="#97979a"/></linearGradient>
-    <clipPath id="friends_70_t"><path d="M11.6 8.8C12.6 8 16 8 17 8.8L16.2 10L16 15.2C14.8 15.8 13.2 15.6 12.4 14.6C13 13.4 13 12 12.9 10.2Z"/></clipPath>
-  </defs>
-  <!-- shadow: wide glow, then the dark edge at the lower right -->
-  <use xlink:href="#friends_70_shape" x=".5" y=".5" fill="#232324" color="#232324" opacity=".5" filter="url(#friends_70_glow)"/>
-  <use xlink:href="#friends_70_shape" x=".95" y=".95" fill="#111111" color="#111111" opacity=".85" filter="url(#friends_70_soft)"/>
-  <path fill="none" stroke="url(#friends_70_arm)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M12.4 9.3C11 9.8 10.6 10.6 9.5 11.2C8.6 11.7 7.8 11.6 6.9 12"/>
-  <path fill="none" stroke="#c5c5c9" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M16.4 9.2C18 9.2 19.2 9.8 19.6 10.6C19.9 11.6 19 12.6 18.5 13.7"/>
-  <path fill="none" stroke="#e0e0e4" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M17.2 9.4L19 10" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#e0e0e5" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M18.6 13L18.5 13.6" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#747477" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M19.8 11.2L19.4 12.2" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#c9c9cd" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M13.4 14.4C12 15.4 11 16.4 10.5 17.8C10 19.2 9.6 20.4 9.5 22"/>
-  <path fill="none" stroke="#e3e3e7" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M12.2 15.2L10.9 16.8" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#68686a" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" d="M10.2 20C10 21 9.9 21.6 9.8 22" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#acacb0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M15 14.4C14.9 16 14.8 17.4 15 18.5C15.6 19.6 16.4 20.4 16.5 21.6"/>
-  <path fill="none" stroke="#69696b" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M15.6 15V18" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#e1e1e5" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M16.2 20L16.4 21" filter="url(#friends_70_b2)"/>
-  <path fill="#7a7a7d" d="M15 22.9C15 22 15.8 21.4 16.8 21.2C17.6 21.4 18 22 17.9 22.9Z"/>
-  <path fill="url(#friends_70_tor)" d="M11.6 8.8C12.6 8 16 8 17 8.8L16.2 10L16 15.2C14.8 15.8 13.2 15.6 12.4 14.6C13 13.4 13 12 12.9 10.2Z"/>
-  <path fill="url(#friends_70_head)" d="M12.85 5.9C12.85 4.94 13.31 4.300000000000001 14 4.300000000000001C14.69 4.300000000000001 15.15 4.94 15.15 5.9C15.15 6.86 14.69 7.5 14 7.5C13.31 7.5 12.85 6.86 12.85 5.9Z"/>
-  <g clip-path="url(#friends_70_t)">
-  <path fill="none" stroke="#e3e3e7" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M11.8 9.4C13 9 15 9.2 16.8 9.4" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#8c8c8f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M12 8.3H16.6" filter="url(#friends_70_b2)"/>
-  <path fill="none" stroke="#e3e3e7" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M13.6 12.4L13.2 14.2" filter="url(#friends_70_b4)"/>
-  <path fill="none" stroke="#727275" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M15.8 10.4V15.4" filter="url(#friends_70_b2)"/>
-  </g>
-  <ellipse cx="14.3" cy="5.5" rx="0.5" ry="0.5" fill="#e3e3e7" filter="url(#friends_70_b2)"/>
-</svg>
-<svg x="168" y="140" width="28" height="28" viewBox="0 0 28 28">
-  <defs>
-    <g id="friends_72_shape" stroke="currentColor" stroke-linecap="round"><path fill="none" stroke-width="1.25" d="M12.4 9.3C11 9.8 10.6 10.6 9.5 11.2C8.6 11.7 7.8 11.6 6.9 12"/><path fill="none" stroke-width="1.2" d="M16.4 9.2C18 9.2 19.2 9.8 19.6 10.6C19.9 11.6 19 12.6 18.5 13.7"/><path fill="none" stroke-width="1.35" d="M13.4 14.4C12 15.4 11 16.4 10.5 17.8C10 19.2 9.6 20.4 9.5 22"/><path fill="none" stroke-width="1.5" d="M15 14.4C14.9 16 14.8 17.4 15 18.5C15.6 19.6 16.4 20.4 16.5 21.6"/><path stroke="none" d="M11.6 8.8C12.6 8 16 8 17 8.8L16.2 10L16 15.2C14.8 15.8 13.2 15.6 12.4 14.6C13 13.4 13 12 12.9 10.2ZM12.85 5.9C12.85 4.94 13.31 4.300000000000001 14 4.300000000000001C14.69 4.300000000000001 15.15 4.94 15.15 5.9C15.15 6.86 14.69 7.5 14 7.5C13.31 7.5 12.85 6.86 12.85 5.9ZM15 22.9C15 22 15.8 21.4 16.8 21.2C17.6 21.4 18 22 17.9 22.9Z"/></g>
-    <filter id="friends_72_soft" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".55"/></filter>
-    <filter id="friends_72_glow" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation="1.1"/></filter>
-    <filter id="friends_72_b2" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".22"/></filter>
-    <filter id="friends_72_b4" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".4"/></filter>
-    <filter id="friends_72_b7" filterUnits="userSpaceOnUse" x="-4" y="-4" width="36" height="36"><feGaussianBlur stdDeviation=".7"/></filter>
-    <linearGradient id="friends_72_arm" gradientUnits="userSpaceOnUse" x1="6.4" y1="0" x2="12.4" y2="0"><stop offset="0" stop-color="#1f5a56"/><stop offset="0.3" stop-color="#27746e"/><stop offset="0.5" stop-color="#50b0a9"/><stop offset="1" stop-color="#359c95"/></linearGradient>
-    <linearGradient id="friends_72_tor" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="16.2" y2="0"><stop offset="0" stop-color="#359c95"/><stop offset="0.4" stop-color="#45aba3"/><stop offset="0.7" stop-color="#3ba79f"/><stop offset="1" stop-color="#1f5a56"/></linearGradient>
-    <linearGradient id="friends_72_head" gradientUnits="userSpaceOnUse" x1="0" y1="4.3" x2="0" y2="7.6"><stop offset="0" stop-color="#31918a"/><stop offset="0.3" stop-color="#3ca79f"/><stop offset="1" stop-color="#266f6a"/></linearGradient>
-    <clipPath id="friends_72_t"><path d="M11.6 8.8C12.6 8 16 8 17 8.8L16.2 10L16 15.2C14.8 15.8 13.2 15.6 12.4 14.6C13 13.4 13 12 12.9 10.2Z"/></clipPath>
-  </defs>
-  <!-- shadow: wide glow, then the dark edge at the lower right -->
-  <use xlink:href="#friends_72_shape" x=".5" y=".5" fill="#091a19" color="#091a19" opacity=".5" filter="url(#friends_72_glow)"/>
-  <use xlink:href="#friends_72_shape" x=".95" y=".95" fill="#040c0c" color="#040c0c" opacity=".85" filter="url(#friends_72_soft)"/>
-  <path fill="none" stroke="url(#friends_72_arm)" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" d="M12.4 9.3C11 9.8 10.6 10.6 9.5 11.2C8.6 11.7 7.8 11.6 6.9 12"/>
-  <path fill="none" stroke="#31918a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" d="M16.4 9.2C18 9.2 19.2 9.8 19.6 10.6C19.9 11.6 19 12.6 18.5 13.7"/>
-  <path fill="none" stroke="#3ba79f" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M17.2 9.4L19 10" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#3fa8a0" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round" d="M18.6 13L18.5 13.6" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#1d5652" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M19.8 11.2L19.4 12.2" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#32948d" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" d="M13.4 14.4C12 15.4 11 16.4 10.5 17.8C10 19.2 9.6 20.4 9.5 22"/>
-  <path fill="none" stroke="#50b0a9" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M12.2 15.2L10.9 16.8" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#1a4d49" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round" d="M10.2 20C10 21 9.9 21.6 9.8 22" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#2b7f79" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" d="M15 14.4C14.9 16 14.8 17.4 15 18.5C15.6 19.6 16.4 20.4 16.5 21.6"/>
-  <path fill="none" stroke="#1a4d4a" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M15.6 15V18" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#42a9a2" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M16.2 20L16.4 21" filter="url(#friends_72_b2)"/>
-  <path fill="#1f5a56" d="M15 22.9C15 22 15.8 21.4 16.8 21.2C17.6 21.4 18 22 17.9 22.9Z"/>
-  <path fill="url(#friends_72_tor)" d="M11.6 8.8C12.6 8 16 8 17 8.8L16.2 10L16 15.2C14.8 15.8 13.2 15.6 12.4 14.6C13 13.4 13 12 12.9 10.2Z"/>
-  <path fill="url(#friends_72_head)" d="M12.85 5.9C12.85 4.94 13.31 4.300000000000001 14 4.300000000000001C14.69 4.300000000000001 15.15 4.94 15.15 5.9C15.15 6.86 14.69 7.5 14 7.5C13.31 7.5 12.85 6.86 12.85 5.9Z"/>
-  <g clip-path="url(#friends_72_t)">
-  <path fill="none" stroke="#50b0a9" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M11.8 9.4C13 9 15 9.2 16.8 9.4" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#236762" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round" d="M12 8.3H16.6" filter="url(#friends_72_b2)"/>
-  <path fill="none" stroke="#50b0a9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" d="M13.6 12.4L13.2 14.2" filter="url(#friends_72_b4)"/>
-  <path fill="none" stroke="#1d5551" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round" d="M15.8 10.4V15.4" filter="url(#friends_72_b2)"/>
-  </g>
-  <ellipse cx="14.3" cy="5.5" rx="0.5" ry="0.5" fill="#50b0a9" filter="url(#friends_72_b2)"/>
-</svg>
+<g transform="translate(168 112)">
+<g filter="url(#relief_dfdfe4)">
+<g mask="url(#mask70)">
+<path fill="#cbcbcf" d="M13.9 11h7.2a2.4 2.4 0 0 1 2.4 2.4v3.8a2.4 2.4 0 0 1 -2.4 2.4h-7.2a2.4 2.4 0 0 1 -2.4 -2.4v-3.8a2.4 2.4 0 0 1 2.4 -2.4Z"/>
+<path fill="#cbcbcf" d="M17.2 19L21.6 19L21.6 22.8Z"/>
+</g>
+<path fill="#cbcbcf" fill-rule="evenodd" d="M7.1 6h9.3a2.6 2.6 0 0 1 2.6 2.6v4.3a2.6 2.6 0 0 1 -2.6 2.6h-9.3a2.6 2.6 0 0 1 -2.6 -2.6v-4.3a2.6 2.6 0 0 1 2.6 -2.6ZM6.95 10.75a1.25 1.25 0 0 1 2.5 0a1.25 1.25 0 0 1 -2.5 0ZM10.5 10.75a1.25 1.25 0 0 1 2.5 0a1.25 1.25 0 0 1 -2.5 0ZM14.05 10.75a1.25 1.25 0 0 1 2.5 0a1.25 1.25 0 0 1 -2.5 0Z"/>
+<path fill="#cbcbcf" d="M6.8 15L12 15L6.8 19.6Z"/>
+</g>
+</g>
+<g transform="translate(168 140)">
+<g filter="url(#relief_38a59d)">
+<g mask="url(#mask72)">
+<path fill="#33968f" d="M13.9 11h7.2a2.4 2.4 0 0 1 2.4 2.4v3.8a2.4 2.4 0 0 1 -2.4 2.4h-7.2a2.4 2.4 0 0 1 -2.4 -2.4v-3.8a2.4 2.4 0 0 1 2.4 -2.4Z"/>
+<path fill="#33968f" d="M17.2 19L21.6 19L21.6 22.8Z"/>
+</g>
+<path fill="#33968f" fill-rule="evenodd" d="M7.1 6h9.3a2.6 2.6 0 0 1 2.6 2.6v4.3a2.6 2.6 0 0 1 -2.6 2.6h-9.3a2.6 2.6 0 0 1 -2.6 -2.6v-4.3a2.6 2.6 0 0 1 2.6 -2.6ZM6.95 10.75a1.25 1.25 0 0 1 2.5 0a1.25 1.25 0 0 1 -2.5 0ZM10.5 10.75a1.25 1.25 0 0 1 2.5 0a1.25 1.25 0 0 1 -2.5 0ZM14.05 10.75a1.25 1.25 0 0 1 2.5 0a1.25 1.25 0 0 1 -2.5 0Z"/>
+<path fill="#33968f" d="M6.8 15L12 15L6.8 19.6Z"/>
+</g>
+</g>
 <svg x="196" y="112" width="28" height="28" viewBox="0 0 28 28">
   <defs>
     <path id="command_74_shape" fill-rule="evenodd" d="M9.2 7C9.4 6.2 10 6 10.6 6C11.6 6 12 6.6 12 7.4L11.9 10.4L13.6 12.6L18.3 17.2C19.4 17.2 21 16.9 21.9 16.9L22 22L20.6 20.8L17.6 18.4L12.2 13.4L10.4 13.1L8.9 14.6C8.2 15.2 7.2 15.1 6.7 14.4C6 13.4 5.9 12 6.3 11ZM10.4 8L8 12.6C7.8 13.2 8.2 13.3 8.7 12.9L10.2 11Z"/>

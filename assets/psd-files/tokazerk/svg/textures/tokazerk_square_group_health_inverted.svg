@@ -1,0 +1,243 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="256" height="1024" viewBox="0 0 256 1024">
+<title>tokazerk_square_group_health_inverted</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M0 0h235v17h-235Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M3.9831 17h231.0169v17h-231.0169Z"/></clipPath>
+<clipPath id="clip3"><path clip-rule="evenodd" d="M7.9661 34h227.0339v17h-227.0339Z"/></clipPath>
+<clipPath id="clip4"><path clip-rule="evenodd" d="M11.9492 51h223.0508v17h-223.0508Z"/></clipPath>
+<clipPath id="clip5"><path clip-rule="evenodd" d="M15.9322 68h219.0678v17h-219.0678Z"/></clipPath>
+<clipPath id="clip6"><path clip-rule="evenodd" d="M19.9153 85h215.0847v17h-215.0847Z"/></clipPath>
+<clipPath id="clip7"><path clip-rule="evenodd" d="M23.8983 102h211.1017v17h-211.1017Z"/></clipPath>
+<clipPath id="clip8"><path clip-rule="evenodd" d="M27.8814 119h207.1186v17h-207.1186Z"/></clipPath>
+<clipPath id="clip9"><path clip-rule="evenodd" d="M31.8644 136h203.1356v17h-203.1356Z"/></clipPath>
+<clipPath id="clip10"><path clip-rule="evenodd" d="M35.8475 153h199.1525v17h-199.1525Z"/></clipPath>
+<clipPath id="clip11"><path clip-rule="evenodd" d="M39.8305 170h195.1695v17h-195.1695Z"/></clipPath>
+<clipPath id="clip12"><path clip-rule="evenodd" d="M43.8136 187h191.1864v17h-191.1864Z"/></clipPath>
+<clipPath id="clip13"><path clip-rule="evenodd" d="M47.7966 204h187.2034v17h-187.2034Z"/></clipPath>
+<clipPath id="clip14"><path clip-rule="evenodd" d="M51.7797 221h183.2203v17h-183.2203Z"/></clipPath>
+<clipPath id="clip15"><path clip-rule="evenodd" d="M55.7627 238h179.2373v17h-179.2373Z"/></clipPath>
+<clipPath id="clip16"><path clip-rule="evenodd" d="M59.7458 255h175.2542v17h-175.2542Z"/></clipPath>
+<clipPath id="clip17"><path clip-rule="evenodd" d="M63.7288 272h171.2712v17h-171.2712Z"/></clipPath>
+<clipPath id="clip18"><path clip-rule="evenodd" d="M67.7119 289h167.2881v17h-167.2881Z"/></clipPath>
+<clipPath id="clip19"><path clip-rule="evenodd" d="M71.6949 306h163.3051v17h-163.3051Z"/></clipPath>
+<clipPath id="clip20"><path clip-rule="evenodd" d="M75.678 323h159.322v17h-159.322Z"/></clipPath>
+<clipPath id="clip21"><path clip-rule="evenodd" d="M79.661 340h155.339v17h-155.339Z"/></clipPath>
+<clipPath id="clip22"><path clip-rule="evenodd" d="M83.6441 357h151.3559v17h-151.3559Z"/></clipPath>
+<clipPath id="clip23"><path clip-rule="evenodd" d="M87.6271 374h147.3729v17h-147.3729Z"/></clipPath>
+<clipPath id="clip24"><path clip-rule="evenodd" d="M91.6102 391h143.3898v17h-143.3898Z"/></clipPath>
+<clipPath id="clip25"><path clip-rule="evenodd" d="M95.5932 408h139.4068v17h-139.4068Z"/></clipPath>
+<clipPath id="clip26"><path clip-rule="evenodd" d="M99.5763 425h135.4237v17h-135.4237Z"/></clipPath>
+<clipPath id="clip27"><path clip-rule="evenodd" d="M103.5593 442h131.4407v17h-131.4407Z"/></clipPath>
+<clipPath id="clip28"><path clip-rule="evenodd" d="M107.5424 459h127.4576v17h-127.4576Z"/></clipPath>
+<clipPath id="clip29"><path clip-rule="evenodd" d="M111.5254 476h123.4746v17h-123.4746Z"/></clipPath>
+<clipPath id="clip30"><path clip-rule="evenodd" d="M115.5085 493h119.4915v17h-119.4915Z"/></clipPath>
+<clipPath id="clip31"><path clip-rule="evenodd" d="M119.4915 510h115.5085v17h-115.5085Z"/></clipPath>
+<clipPath id="clip32"><path clip-rule="evenodd" d="M123.4746 527h111.5254v17h-111.5254Z"/></clipPath>
+<clipPath id="clip33"><path clip-rule="evenodd" d="M127.4576 544h107.5424v17h-107.5424Z"/></clipPath>
+<clipPath id="clip34"><path clip-rule="evenodd" d="M131.4407 561h103.5593v17h-103.5593Z"/></clipPath>
+<clipPath id="clip35"><path clip-rule="evenodd" d="M135.4237 578h99.5763v17h-99.5763Z"/></clipPath>
+<clipPath id="clip36"><path clip-rule="evenodd" d="M139.4068 595h95.5932v17h-95.5932Z"/></clipPath>
+<clipPath id="clip37"><path clip-rule="evenodd" d="M143.3898 612h91.6102v17h-91.6102Z"/></clipPath>
+<clipPath id="clip38"><path clip-rule="evenodd" d="M147.3729 629h87.6271v17h-87.6271Z"/></clipPath>
+<clipPath id="clip39"><path clip-rule="evenodd" d="M151.3559 646h83.6441v17h-83.6441Z"/></clipPath>
+<clipPath id="clip40"><path clip-rule="evenodd" d="M155.339 663h79.661v17h-79.661Z"/></clipPath>
+<clipPath id="clip41"><path clip-rule="evenodd" d="M159.322 680h75.678v17h-75.678Z"/></clipPath>
+<clipPath id="clip42"><path clip-rule="evenodd" d="M163.3051 697h71.6949v17h-71.6949Z"/></clipPath>
+<clipPath id="clip43"><path clip-rule="evenodd" d="M167.2881 714h67.7119v17h-67.7119Z"/></clipPath>
+<clipPath id="clip44"><path clip-rule="evenodd" d="M171.2712 731h63.7288v17h-63.7288Z"/></clipPath>
+<clipPath id="clip45"><path clip-rule="evenodd" d="M175.2542 748h59.7458v17h-59.7458Z"/></clipPath>
+<clipPath id="clip46"><path clip-rule="evenodd" d="M179.2373 765h55.7627v17h-55.7627Z"/></clipPath>
+<clipPath id="clip47"><path clip-rule="evenodd" d="M183.2203 782h51.7797v17h-51.7797Z"/></clipPath>
+<clipPath id="clip48"><path clip-rule="evenodd" d="M187.2034 799h47.7966v17h-47.7966Z"/></clipPath>
+<clipPath id="clip49"><path clip-rule="evenodd" d="M191.1864 816h43.8136v17h-43.8136Z"/></clipPath>
+<clipPath id="clip50"><path clip-rule="evenodd" d="M195.1695 833h39.8305v17h-39.8305Z"/></clipPath>
+<clipPath id="clip51"><path clip-rule="evenodd" d="M199.1525 850h35.8475v17h-35.8475Z"/></clipPath>
+<clipPath id="clip52"><path clip-rule="evenodd" d="M203.1356 867h31.8644v17h-31.8644Z"/></clipPath>
+<clipPath id="clip53"><path clip-rule="evenodd" d="M207.1186 884h27.8814v17h-27.8814Z"/></clipPath>
+<clipPath id="clip54"><path clip-rule="evenodd" d="M211.1017 901h23.8983v17h-23.8983Z"/></clipPath>
+<clipPath id="clip55"><path clip-rule="evenodd" d="M215.0847 918h19.9153v17h-19.9153Z"/></clipPath>
+<clipPath id="clip56"><path clip-rule="evenodd" d="M219.0678 935h15.9322v17h-15.9322Z"/></clipPath>
+<clipPath id="clip57"><path clip-rule="evenodd" d="M223.0508 952h11.9492v17h-11.9492Z"/></clipPath>
+<clipPath id="clip58"><path clip-rule="evenodd" d="M227.0339 969h7.9661v17h-7.9661Z"/></clipPath>
+<clipPath id="clip59"><path clip-rule="evenodd" d="M231.0169 986h3.9831v17h-3.9831Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Fill">
+<g clip-path="url(#clip1)">
+<path fill="#2a0808" d="M0 0h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip2)">
+<path fill="#721010" d="M0 17h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip3)">
+<path fill="#721010" d="M0 34h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip4)">
+<path fill="#721010" d="M0 51h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip5)">
+<path fill="#721010" d="M0 68h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip6)">
+<path fill="#721010" d="M0 85h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip7)">
+<path fill="#721010" d="M0 102h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip8)">
+<path fill="#721010" d="M0 119h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip9)">
+<path fill="#721010" d="M0 136h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip10)">
+<path fill="#721010" d="M0 153h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip11)">
+<path fill="#721010" d="M0 170h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip12)">
+<path fill="#721010" d="M0 187h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip13)">
+<path fill="#721010" d="M0 204h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip14)">
+<path fill="#721010" d="M0 221h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip15)">
+<path fill="#721010" d="M0 238h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip16)">
+<path fill="#721010" d="M0 255h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip17)">
+<path fill="#721010" d="M0 272h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip18)">
+<path fill="#721010" d="M0 289h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip19)">
+<path fill="#721010" d="M0 306h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip20)">
+<path fill="#721010" d="M0 323h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip21)">
+<path fill="#721010" d="M0 340h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip22)">
+<path fill="#721010" d="M0 357h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip23)">
+<path fill="#721010" d="M0 374h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip24)">
+<path fill="#721010" d="M0 391h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip25)">
+<path fill="#721010" d="M0 408h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip26)">
+<path fill="#721010" d="M0 425h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip27)">
+<path fill="#721010" d="M0 442h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip28)">
+<path fill="#721010" d="M0 459h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip29)">
+<path fill="#721010" d="M0 476h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip30)">
+<path fill="#721010" d="M0 493h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip31)">
+<path fill="#721010" d="M0 510h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip32)">
+<path fill="#721010" d="M0 527h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip33)">
+<path fill="#721010" d="M0 544h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip34)">
+<path fill="#721010" d="M0 561h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip35)">
+<path fill="#721010" d="M0 578h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip36)">
+<path fill="#721010" d="M0 595h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip37)">
+<path fill="#721010" d="M0 612h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip38)">
+<path fill="#721010" d="M0 629h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip39)">
+<path fill="#721010" d="M0 646h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip40)">
+<path fill="#721010" d="M0 663h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip41)">
+<path fill="#721010" d="M0 680h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip42)">
+<path fill="#721010" d="M0 697h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip43)">
+<path fill="#721010" d="M0 714h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip44)">
+<path fill="#721010" d="M0 731h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip45)">
+<path fill="#721010" d="M0 748h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip46)">
+<path fill="#721010" d="M0 765h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip47)">
+<path fill="#721010" d="M0 782h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip48)">
+<path fill="#721010" d="M0 799h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip49)">
+<path fill="#721010" d="M0 816h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip50)">
+<path fill="#721010" d="M0 833h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip51)">
+<path fill="#721010" d="M0 850h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip52)">
+<path fill="#721010" d="M0 867h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip53)">
+<path fill="#721010" d="M0 884h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip54)">
+<path fill="#721010" d="M0 901h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip55)">
+<path fill="#721010" d="M0 918h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip56)">
+<path fill="#721010" d="M0 935h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip57)">
+<path fill="#721010" d="M0 952h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip58)">
+<path fill="#721010" d="M0 969h235v17h-235Z"/>
+</g>
+<g clip-path="url(#clip59)">
+<path fill="#721010" d="M0 986h235v17h-235Z"/>
+</g>
+</g>
+</svg>

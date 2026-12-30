@@ -26,8 +26,8 @@ Coloured text:
 
 | Used for | Colour |
 |---|---|
-| Endurance number in the Healers Helper and Group Helper V2 | `#3C9A46` |
-| Power number in the Healers Helper and Group Helper V2 | `#F1D032` |
+| Endurance number in the Healers Helper | `#3C9A46` |
+| Power number in the Healers Helper | `#F1D032` |
 | Hp, Af and Ws in Mini Stats; body, energy and spirit in Mini Resists | `#9999FF` |
 | Target name, until the server sends its own colour | `#F1D032` |
 | Armor Resists: resistant / neutral / vulnerable | `#CCCDD2` / `#808080` / `#FD8F4D` |
@@ -107,6 +107,7 @@ One flat colour per tile, depending on the value.
 | Effect | Colour |
 |---|---|
 | Mez | `#00FFFF` |
+| Stun (Eden only) | `#FFFF00` |
 | Disease | `#FD8F4D` |
 | Poison | `#9BFF85` |
 | Nearsight | `#D19DFB` |

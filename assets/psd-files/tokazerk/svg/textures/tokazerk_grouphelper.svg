@@ -19,5 +19,6 @@
 <path fill="#cccdd2" fill-rule="evenodd" d="M115 100h54a5 5 0 0 1 5 5v54a5 5 0 0 1 -5 5h-54a5 5 0 0 1 -5 -5v-54a5 5 0 0 1 5 -5ZM115 101h54a4 4 0 0 1 4 4v54a4 4 0 0 1 -4 4h-54a4 4 0 0 1 -4 -4v-54a4 4 0 0 1 4 -4Z"/>
 <path fill="#ffffff" fill-opacity="0.1098" d="M115 240h124a5 5 0 0 1 5 5v78a5 5 0 0 1 -5 5h-124a5 5 0 0 1 -5 -5v-78a5 5 0 0 1 5 -5Z"/>
 <path fill="#cccdd2" fill-rule="evenodd" d="M115 240h124a5 5 0 0 1 5 5v78a5 5 0 0 1 -5 5h-124a5 5 0 0 1 -5 -5v-78a5 5 0 0 1 5 -5ZM115 241h124a4 4 0 0 1 4 4v78a4 4 0 0 1 -4 4h-124a4 4 0 0 1 -4 -4v-78a4 4 0 0 1 4 -4Z"/>
+<path fill="#cccdd2" fill-rule="evenodd" d="M113 430h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12a3 3 0 0 1 3 -3ZM113 431h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2v-12a2 2 0 0 1 2 -2Z"/>
 </g>
 </svg>

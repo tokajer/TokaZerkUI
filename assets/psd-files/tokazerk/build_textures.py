@@ -133,6 +133,9 @@ R.cell('notches',0,248,200,6);R.L('Notches')
 for i in range(1,10):h=5 if i==5 else 3;rr(R,'Notches',i*20-1,254-h,1,h,0,C('FFFFFF',150))
 # Roter Rahmen im Angriffsmodus (custom2): Stufe 0 leer, Stufe 1 Umriss 3 px um den 200x21-Balken
 A=Atlas('tokazerk_attackmode',(256,64));A.cell('off',0,0,206,27);A.cell('on',0,27,206,27);rr(A,'Outline',0,27,206,27,7,C('C22F2F'),2)
+# derselbe Kampfrahmen fuer Options/floatTargetWindow/Wide und Compact
+AS=Atlas('tokazerk_attackmode_sizes',(512,128))
+for n,y,w,h in(('wide',0,506,27),('compact',64,126,19)):AS.cell(n+'_off',0,y,w,h);AS.cell(n+'_on',0,y+h,w,h);rr(AS,'Outline',0,y+h,w,h,7,C('C22F2F'),2)
 # Summary als breiter Block (Options/Summary/Wide): glatte Farbflaechen ohne Rundung, dazu der Angriffsrahmen
 WB=Atlas('tokazerk_wide',(64,128));WB.L('Track');WB.L('Fill')
 WB.cell('empty',0,0,62,26);WB.cell('back',0,27,62,16);rr(WB,'Track',0,27,62,16,0,C('000000',213))
@@ -143,7 +146,7 @@ def fill(name,col):
     a=Atlas(name,(64,128));a.L('Fill')
     for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
     return a
-# HUD-Boegen (float_target_window): 21 Stufen je 40x256, Stufe 0-20 nebeneinander
+# HUD-Boegen (Options/HUD): 21 Stufen je 40x256, Stufe 0-20 nebeneinander
 def arc(level,right,x0):
     q=5.25;bot=251-q;top=min(bot,251-12.5*level+q)   # Kreisbogen, Radius 337
     X=lambda y:x0+(lambda x:41.5-x if right else x)(10.5+337-(337**2-(y-126)**2)**.5)
@@ -184,6 +187,12 @@ def _bonus(l,c):  # Bonuses: Schild mit Plus
 def _anvil(l,c):  # Crafting Journal: Amboss mit Hammer
     l.path(poly_d(((4.5,12.6),(9,12.6),(9,11.6),(22.5,11.6),(22.5,14),(18.5,15.6),(17,18),(19.6,20.4),(19.6,22.2),(9.4,22.2),(9.4,20.4),(12,18),(11,15.8),(7,15))),c)
     l.path(poly_d(((9.67,8.76),(17.67,5.56),(18.33,7.24),(10.33,10.44))),c);l.path(poly_d(((16.2,4.2),(19.4,3.2),(21.4,8.4),(18.2,9.6))),c)
+def _social(l,c):  # Social: zwei Sprechblasen, damit es nicht wie die Gruppe in der Charakterleiste aussieht
+    def front(g):return rr_d(4.5-g,6-g,14.5+2*g,9.5+2*g,2.6+g),poly_d(((6.8-g,15-g),(12+g,15-g),(6.8-g,19.6+g*1.6)))
+    i=f'mask{l.a.uid()}';l.a.defs.append(f'<mask id="{i}" maskUnits="userSpaceOnUse" x="0" y="0" width="28" height="28"><path fill="#fff" d="M0 0h28v28H0Z"/>'+''.join(f'<path fill="#000" d="{d}"/>' for d in front(1.2))+'</mask>')
+    with l.group(f'mask="url(#{i})"'):   # hintere Blase, mit Luft um die vordere
+        l.path(rr_d(11.5,11,12,8.6,2.4),c);l.path(poly_d(((17.2,19),(21.6,19),(21.6,22.8))),c)
+    l.path(front(0)[0]+''.join(dot_d(x,10.75,1.25) for x in(8.2,11.75,15.3)),c,True);l.path(front(0)[1],c)
 def relief(l,x,y,draw,c):
     """Neues Symbol 28x28: Licht von links oben und Schatten wie bei den alten Formen, als SVG-Filter."""
     i='relief_%02x%02x%02x'%c[:3]
@@ -212,7 +221,7 @@ def icons():
     for i,n in enumerate('tg'):
         put(f'index_{n}_normal',176+i*16,0,14,n.upper(),SILVER,None)
         put(f'index_{n}_hover',176+i*16,16,14,n.upper(),TEAL,'ring_small')
-    new={'map':_map,'bonuses':_bonus,'mljournal':_anvil}  # hier gezeichnet statt in svg/
+    new={'friends':_social,'map':_map,'bonuses':_bonus,'mljournal':_anvil}  # hier gezeichnet statt in svg/
     for i,n in enumerate(BAR):
         u,v=i%9*28,112+i//9*56;im=new.get(n,n)
         put(f'bar_{n}_normal',u,v,28,im,*((SILVER,None) if n.startswith('group_') else (SILVER_HI,'ring')))  # Menueleiste silber mit Kreis, beim Drueberfahren tuerkis; Gruppenleiste silber, dann gold
@@ -306,24 +315,31 @@ def realms():
     RW.cell('ev',200,0,29,28);RW.L('Text').text((214,14),'EV',18,SILVER)
     return RW
 # Kompass: 32 Blickrichtungen je 64x64 (0=N, 8=E, 16=S, 24=W), darunter Ring mit DAoC-Logo (Stufe 0 ruhig, 1 Kampf)
-def compass():
+def compass(name='tokazerk_compass',size=(2048,256),q=1,aside=False):  # q = Groesse zum normalen Kompass, aside = Ring rechts statt unter den Richtungen
     from math import sin,cos,pi
-    K=Atlas('tokazerk_compass',(2048,256))
+    K=Atlas(name,size);d=round(64*q)
     for n in('Flaeche','Kreis','Punkte','Buchstaben','Ring','Logo'):K.L(n)
     for i in range(32):
-        x=i*64;K.cell(f'dir_{i}',x,0,64,64);at=lambda j,r:(x+32+r*sin((j*4-i)*pi/16),32-r*cos((j*4-i)*pi/16))
+        x=i*d;K.cell(f'dir_{i}',x,0,d,d);at=lambda j,r:(x+q*(32+r*sin((j*4-i)*pi/16)),q*(32-r*cos((j*4-i)*pi/16)))
         col=GOLD if i%8==0 else SILVER
-        K.L('Flaeche').path(dot_d(x+32,32,30.5),C('0A0A0A',150))
-        K.L('Kreis').path(dot_d(x+32,12.5,10),C('0A0A0A',235))
-        K.L('Kreis').path(dot_d(x+32,12.5,10)+dot_d(x+32,12.5,8.8),col,True)
-        for j in(1,3,5,7):K.L('Punkte').path(dot_d(*at(j,21),1.4),C('CCCDD2',170))
-        for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):K.L('Buchstaben').text(at(j,19.5),t,12,GOLD if i%8==0 and j*4==i else SILVER,8)
+        K.L('Flaeche').path(dot_d(x+32*q,32*q,30.5*q),C('0A0A0A',150))
+        K.L('Kreis').path(dot_d(x+32*q,12.5*q,10*q),C('0A0A0A',235))
+        K.L('Kreis').path(dot_d(x+32*q,12.5*q,10*q)+dot_d(x+32*q,12.5*q,10*q-1.2),col,True)
+        for j in(1,3,5,7):K.L('Punkte').path(dot_d(*at(j,21),1.4*q),C('CCCDD2',170))
+        for j,t in((0,'N'),(2,'E'),(4,'S'),(6,'W')):K.L('Buchstaben').text(at(j,19.5),t,round(12*q),GOLD if i%8==0 and j*4==i else SILVER,8)
+    X,Y=(32*d,0) if aside else (0,d)
     for i,c in enumerate((SILVER,C('C22F2F'))):
-        y=64+i*66;K.cell(('idle','combat')[i],0,y,66,66)
-        rr(K,'Ring',1,y+1,64,64,32,SILVER,1.5)
+        y=Y+i*(d+2);K.cell(('idle','combat')[i],X,y,d+2,d+2)
+        rr(K,'Ring',X+1,y+1,d,d,d/2,SILVER,1.5)
         # DAoC-Logo in der Mitte: ruhig silber, im Kampf rot
-        logo(K.L('Logo'),24,y+26,18,16,c,5)
+        logo(K.L('Logo'),X+24*q,y+26*q,18*q,16*q,c,5)
     return K
+def minigroup_mirrored():  # wie health_levels in tokazerk_minigroup, die fehlenden Punkte wachsen aber von links (Options/MiniGroup/Mirrored)
+    a=Atlas('tokazerk_minigroup_mirrored',(128,1024));a.L('Health')
+    for i in range(34):
+        y=i*26
+        with a.L('Health').clip(0,y,100-i*3,26):rr(a,'Health',0,y,100,26,4,C('721010' if i else '2A0808'))
+    a.cell('health_levels',0,0,100,34*26);return a
 # Gruppenhelfer (custom7): Warnrahmen um alle drei Balken, Stufe 0-2 rot, 3-5 gelb, 6-8 blau, 9 grau, 10 leer; rechts Hover-Flaeche
 GH=Atlas('tokazerk_grouphelper',(256,512))
 for n in('Rahmen','Hover'):GH.L(n)
@@ -335,6 +351,8 @@ GH.cell('hover',110,0,106,45);rr(GH,'Hover',110,0,106,45,6,C('FFFFFF',28));rr(GH
 GH.cell('healer_hover',110,100,64,64);rr(GH,'Hover',110,100,64,64,5,C('FFFFFF',28));rr(GH,'Hover',110,100,64,64,5,SILVER,1);GH.cell('healer_normal',110,172,64,64)
 # dasselbe fuer die Heilerhilfe mit Buffs (Options/HealersHelper/Buffs)
 GH.cell('buffs_hover',110,240,134,88);rr(GH,'Hover',110,240,134,88,5,C('FFFFFF',28));rr(GH,'Hover',110,240,134,88,5,SILVER,1);GH.cell('buffs_normal',110,332,134,88)
+# dasselbe fuer das kleine Pulse-Symbol (Options/Pulse/Small)
+GH.cell('pulse_hover',110,430,18,18);rr(GH,'Hover',110,430,18,18,3,SILVER,1);GH.cell('pulse_normal',134,430,18,18)
 # Heilerhilfe: 28 Stufen Lebenspunkte 64x64. 0 = leerer Rahmen, 27 = voll; Farben wie die Balken (Leben, Mana, Ziel)
 def healer():
     a=Atlas('tokazerk_healer',(2048,64))
@@ -388,7 +406,18 @@ def healer_colorblind():  # ohne Rot und Gruen, jede Stufe auch am Muster erkenn
                         a.L('Pattern').path(rect_d(x+k+6,0,6,64) if low else poly_d(((x+k,64),(x+k+7,64),(x+k+71,0),(x+k+64,0))),C('000000',90))
     a.L('Skull').path(dot_d(32,22,7)+rr_d(28,26,8,7,1.5),SILVER).path(dot_d(29.2,23,1.9)+dot_d(34.8,23,1.9)+poly_d(((32,25),(30.9,27.4),(33.1,27.4)))+rect_d(30.2,30,.8,3)+rect_d(33,30,.8,3),C('0A0A0A'))
     return a
-# Gruppenhilfe V2 (custom1): 31 Stufen Lebenspunkte 93x46, waagrecht. 0 = tot, 30 = voll; dahinter leeres Feld, Hover- und Klickrahmen
+def groupparts():  # Gruppenfenster (Options/GroupWindow): Kaestchen fuer Mana und Ausdauer in 16 Stufen, Totenkopf nur auf Stufe 0 von 64
+    a=Atlas('tokazerk_group_parts',(64,1024))
+    for n in('Track','Fill','Skull'):a.L(n)
+    for x,n,c in((0,'power','F1D032'),(16,'endurance','1C7507')):
+        for i in range(16):
+            y=i*14;rr(a,'Track',x,y,10,14,2,C('000000',213))
+            if i:
+                with a.L('Fill').clip(x,y+14-14*i/15,10,14*i/15):rr(a,'Fill',x,y,10,14,2,C(c))
+        a.cell(n,x,0,10,224)
+    a.L('Skull').path(dot_d(40,6.6,6)+rr_d(36.6,10,6.8,5.4,1.3),SILVER).path(dot_d(37.6,7.4,1.6)+dot_d(42.4,7.4,1.6)+rect_d(38.5,12.6,.8,2.6)+rect_d(40.8,12.6,.8,2.6),C('0A0A0A'))
+    a.cell('dead',32,0,16,1024);return a
+# Heilerhilfe mit breiten Kacheln (Options/HealersHelper/Wide): 31 Stufen Lebenspunkte 93x46, waagrecht. 0 = tot, 30 = voll; dahinter leeres Feld, Hover- und Klickrahmen
 def grouptile():
     a=Atlas('tokazerk_grouptile',(4096,64))
     for n in('Track','Fill','Outline','Field'):a.L(n)
@@ -405,6 +434,8 @@ def grouptile():
 # Statussymbole aus den Zauberboegen SPL_0/SPL_400 (dieselben Bilder wie die Zauber im Spiel). Je Zeile ein Zustand,
 # die Spalte ist die Stufe, die der Client meldet (1 bis 4): mez 1, diz (Krankheit) 2, psn 3, ns 4
 STATUS=(('mez','SPL_0',49,'MEZ','00FFFF'),('diz','SPL_0',94,'DIS','FD8F4D'),('psn','SPL_0',86,'PSN','9BFF85'),('ns','SPL_400',20,'NS','D19DFB'))
+# Stun meldet nur der Eden-Client, als Stufe 8 (Name dann >Name< in Gelb)
+STUN=('stun','SPL_200',4,'STN','FFFF00')
 def status_symbol(l,f,i,x,y,z,grey=None):
     """Zauberbild aus svg/icons als Pfade in ein Feld z x z, Schwarz wird durchsichtig. grey = einfarbig in dieser Farbe."""
     t=gzip.decompress(open(f'{HERE}svg/icons/{f}.svgz','rb').read()).decode();r,c=divmod(i,10)
@@ -420,9 +451,15 @@ def status_symbol(l,f,i,x,y,z,grey=None):
 def groupstatus():
     a=Atlas('tokazerk_group_status',(512,128))
     for n in('Field','Symbol'):a.L(n)
-    for r,(n,f,i,_,_) in enumerate(STATUS):
-        x=(r+1)*18;y=r*18;a.cell(n,x,y,18,18);rr(a,'Field',x,y,18,18,4,C('0A0A0A',235));status_symbol(a.L('Symbol'),f,i,x+1,y+1,16)
+    for r,(n,f,i,_,_) in enumerate(STATUS+(STUN,)):
+        x=(8 if n=='stun' else r+1)*18;y=r*18;a.cell(n,x,y,18,18);rr(a,'Field',x,y,18,18,4,C('0A0A0A',235));status_symbol(a.L('Symbol'),f,i,x+1,y+1,16)
     return a
+def groupframes():  # Rahmen um die Kacheln der Gruppenfenster (Options/GroupWindow), Zeile = Stufe 1 bis 4 wie oben und 8 = Stun, alle anderen bleiben leer
+    a=Atlas('tokazerk_group_frames',(512,2048));b=Atlas('tokazerk_group_frames_slim',(256,1024))
+    for t,x,w,h,r in((a,0,128,43,6),(a,128,158,43,6),(a,288,128,49,6),(b,0,140,17,4)):
+        for i,(n,_,_,_,c) in (*enumerate(STATUS,1),(8,STUN)):
+            y=i*h;t.cell(f'{n}_{w}x{h}',x,y,w,h);t.L('Glow');rr(t,'Glow',x,y,w,h,r,C(c,40));t.L('Frame');rr(t,'Frame',x,y,w,h,r,C(c),2)
+    return a,b
 # Statusfenster (custom4): Kacheln 54x28 mit Symbol und Kuerzel, Rahmen und Schrift in der Spielfarbe des Zustands; ab y 128 dieselben im Ruhezustand.
 # Rechts der vier Zustaende muss alles leer bleiben: im RvR meldet der Client auch hoehere Stufen und liest dann weiter rechts
 def statustile():
@@ -468,5 +505,5 @@ def parts():
 BARS={'health':'721010','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
-    A_=[F,B,R,A,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),healer_buffs(),healer_target(),healer_colorblind(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
+    A_=[F,B,R,A,AS,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),healer_buffs(),healer_target(),healer_colorblind(),compass('tokazerk_compass_small',(2048,128),.75,True),compass('tokazerk_compass_large',(4096,256),1.5,True),minigroup_mirrored(),groupparts(),*groupframes(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
     each(export,A_);json.dump({a.name:a.map for a in A_},open(HERE+'cells.json','w'),indent=1)

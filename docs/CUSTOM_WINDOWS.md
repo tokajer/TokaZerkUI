@@ -1,17 +1,17 @@
 # Custom Windows
 
 The game offers 20 custom windows, `custom0` to `custom19`. Three of them are free and can be used for something new.
-As of 2026-12-23.
+As of 2026-12-30.
 
 ## Free slots
 
 | Window | File | Command | Used to be |
 |---|---|---|---|
 | `custom0` | [custom0_window.xml](../custom0_window.xml) | `ToggleCustom0` | UI manager, now part of Interface Elements |
-| `custom9` | [custom9_window.xml](../custom9_window.xml) | `ToggleCustom9` | Icon bar, now `menu_bar_window.xml` |
+| `custom1` | [custom1_window.xml](../custom1_window.xml) | `ToggleCustom1` | Group Helper V2, now `Options/HealersHelper/Wide` |
 | `custom19` | [custom19_window.xml](../custom19_window.xml) | `ToggleCustom19` | Eden info, now in the launcher |
 
-All three are identical placeholders: a small window titled **FREE** that shows its own file name. They are linked only in Interface Elements, under "Free Slots:".
+They are identical placeholders: a small window titled **FREE** that shows its own file name. They are linked only in Interface Elements, under "Free Slots:".
 
 ### Using a free slot
 
@@ -28,15 +28,15 @@ The name is the button label in Interface Elements.
 
 | Window | Name |
 |---|---|
-| `custom1` | Group Helper V2 |
-| `custom2` | Target Health (variants in `Options/TargetWindow`) |
+| `custom2` | Target Window (variants in `Options/TargetWindow`) |
 | `custom3` | RR Chart |
 | `custom4` | Status Window |
 | `custom5` | Health (Float) |
 | `custom6` | Mini Stats |
 | `custom7` | Group Helper |
 | `custom8` | Mini Toolbar |
-| `custom10` | Healers Helper |
+| `custom9` | Money (variant in `Options/Money`) |
+| `custom10` | Healers Helper (variants in `Options/HealersHelper`) |
 | `custom11` | Wallet |
 | `custom12` | Target Resists |
 | `custom13` | Armor Resists |

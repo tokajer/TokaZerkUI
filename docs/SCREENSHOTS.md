@@ -40,9 +40,9 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 |---|---|---|
 | ![Summary](images/windows/summary.jpg) | ![New Summary](images/windows/new-summary.jpg) | ![Floating Target](images/windows/float-bars.jpg) |
 
-| Target Health | Quickbars | Level and Realm XP | Clock | Compass |
+| Target Window | Quickbars | Level and Realm XP | Clock | Compass |
 |---|---|---|---|---|
-| ![Target Health](images/windows/target-health.jpg) | ![Quickbars](images/windows/quickbars.jpg) | ![Level and Realm XP](images/windows/xp-bars.jpg) | ![Clock](images/windows/clock.jpg) | ![Compass](images/windows/compass.jpg) |
+| ![Target Window](images/windows/target-health.jpg) | ![Quickbars](images/windows/quickbars.jpg) | ![Level and Realm XP](images/windows/xp-bars.jpg) | ![Clock](images/windows/clock.jpg) | ![Compass](images/windows/compass.jpg) |
 
 | Performance | Chat |
 |---|---|
@@ -58,9 +58,9 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 
 ## Group
 
-| Group Helper* | Group Helper V2* |
+| Group Helper* | Healers Helper, wide tiles* |
 |---|---|
-| ![Group Helper](images/windows/group-helper.jpg) | ![Group Helper V2](images/windows/group-helper-v2.jpg) |
+| ![Group Helper](images/windows/group-helper.jpg) | ![Healers Helper, wide tiles](images/windows/group-helper-v2.jpg) |
 
 | Healers Helper* | Mini Group* | Floating Group* |
 |---|---|---|
