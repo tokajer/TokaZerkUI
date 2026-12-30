@@ -1,0 +1,3 @@
+[submodule "external/tokazerk-ui-manager"]
+	path = external/tokazerk-ui-manager
+	url = https://github.com/ZZerker/tokazerk-ui-manager.git

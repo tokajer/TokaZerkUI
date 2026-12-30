@@ -133,6 +133,12 @@ R.cell('notches',0,248,200,6);R.L('Notches')
 for i in range(1,10):h=5 if i==5 else 3;rr(R,'Notches',i*20-1,254-h,1,h,0,C('FFFFFF',150))
 # Roter Rahmen im Angriffsmodus (custom2): Stufe 0 leer, Stufe 1 Umriss 3 px um den 200x21-Balken
 A=Atlas('tokazerk_attackmode',(256,64));A.cell('off',0,0,206,27);A.cell('on',0,27,206,27);rr(A,'Outline',0,27,206,27,7,C('C22F2F'),2)
+# Summary als breiter Block (Options/Summary/Wide): glatte Farbflaechen ohne Rundung, dazu der Angriffsrahmen
+WB=Atlas('tokazerk_wide',(64,128));WB.L('Track');WB.L('Fill')
+WB.cell('empty',0,0,62,26);WB.cell('back',0,27,62,16);rr(WB,'Track',0,27,62,16,0,C('000000',213))
+for n,y,h,k in(('target_blue',44,25,'1F4169'),('target_purple',70,25,'800080')):WB.cell(n,0,y,62,h);rr(WB,'Fill',0,y,62,h,0,C(k))
+for n,y,x,w,h,k in(('health',96,0,62,14,'721010'),('endurance',111,0,30,10,'0B6132'),('power',111,32,30,10,'F1D032')):WB.cell(n,x,y,w,h);rr(WB,'Fill',x,y,w,h,0,C(k))
+WA=Atlas('tokazerk_wide_attack',(1024,64));WA.cell('off',0,0,526,31);WA.cell('on',0,31,526,31);rr(WA,'Outline',0,31,526,31,0,C('C22F2F'),2)
 def fill(name,col):
     a=Atlas(name,(64,128));a.L('Fill')
     for h,y,r in ys():a.cell(f'fill{h}',0,y,62,h);rr(a,'Fill',0,y,62,h,r,col)
@@ -327,6 +333,8 @@ for i in range(11):
 GH.cell('hover',110,0,106,45);rr(GH,'Hover',110,0,106,45,6,C('FFFFFF',28));rr(GH,'Hover',110,0,106,45,6,SILVER,1);GH.cell('normal',110,50,106,45)
 # Heilerhilfe (custom10): Hover-Rahmen, darunter das leere Feld
 GH.cell('healer_hover',110,100,64,64);rr(GH,'Hover',110,100,64,64,5,C('FFFFFF',28));rr(GH,'Hover',110,100,64,64,5,SILVER,1);GH.cell('healer_normal',110,172,64,64)
+# dasselbe fuer die Heilerhilfe mit Buffs (Options/HealersHelper/Buffs)
+GH.cell('buffs_hover',110,240,134,88);rr(GH,'Hover',110,240,134,88,5,C('FFFFFF',28));rr(GH,'Hover',110,240,134,88,5,SILVER,1);GH.cell('buffs_normal',110,332,134,88)
 # Heilerhilfe: 28 Stufen Lebenspunkte 64x64. 0 = leerer Rahmen, 27 = voll; Farben wie die Balken (Leben, Mana, Ziel)
 def healer():
     a=Atlas('tokazerk_healer',(2048,64))
@@ -339,6 +347,46 @@ def healer():
         if 0<i<27:
             c=C('721010' if i<12 else 'F1D032' if i<22 else '0B6132');h=round(i*64/27)
             with a.L('Fill').clip(x,64-h,64,h):rr(a,'Fill',x,0,64,64,5,c)
+    return a
+# Varianten der Heilerhilfe in Options/HealersHelper, Stufen wie oben
+def healer_buffs():  # Kacheln 134x88, Platz fuer 3 Reihen Buffs; Felder fuer Ausdauer und Mana unten rechts
+    a=Atlas('tokazerk_healer_buffs',(4096,128))
+    for n in('Track','Fill','Outline','Field'):a.L(n)
+    for i in range(28):
+        x=i*134;a.cell(f'level{i}',x,0,134,88)
+        if i:rr(a,'Track',x,0,134,88,5,C('000000',105 if i==27 else 191))
+        rr(a,'Outline',x,0,134,88,5,SILVER[:3]+(140,) if i==0 else W+(36,),1)
+        for f in(73,102) if i else():rr(a,'Field',x+f,69,27,15,4,NUMBER)
+        if 0<i<27:
+            h=round(i*88/27)
+            with a.L('Fill').clip(x,88-h,134,h):rr(a,'Fill',x,0,134,88,5,C('721010' if i<12 else 'F1D032' if i<22 else '0B6132'))
+    return a
+def healer_target():  # mittlere Kachel mit dem Ziel, blau wie das Ziel in der Summary, ohne Zahlenfelder
+    a=Atlas('tokazerk_healer_target',(2048,64))
+    for n in('Track','Fill','Outline'):a.L(n)
+    for i in range(28):
+        x=i*64;a.cell(f'level{i}',x,0,64,64)
+        rr(a,'Track',x,0,64,64,5,C('000000',191 if i else 83));rr(a,'Outline',x,0,64,64,5,W+(36,),1)
+        if i:
+            h=round(i*64/27)
+            with a.L('Fill').clip(x,64-h,64,h):rr(a,'Fill',x,0,64,64,5,C('1F4169'))
+    return a
+def healer_colorblind():  # ohne Rot und Gruen, jede Stufe auch am Muster erkennbar: grau glatt, gelb schraeg, blau senkrecht, tot mit Totenkopf (leere Plaetze zeichnet der Client nicht)
+    a=Atlas('tokazerk_healer_colorblind',(2048,64))
+    for n in('Track','Fill','Pattern','Outline','Field','Skull'):a.L(n)
+    for i in range(28):
+        x=i*64;a.cell(f'level{i}',x,0,64,64)
+        rr(a,'Track',x,0,64,64,5,C('000000',105 if i==27 else 191))
+        rr(a,'Outline',x,0,64,64,5,SILVER[:3]+(140,) if i==0 else W+(36,),1)
+        for f in(4,33) if i else():rr(a,'Field',x+f,33,27,15,4,NUMBER)
+        if 0<i<27:
+            h=round(i*64/27);low,mid=i<12,i<22
+            with a.L('Fill').clip(x,64-h,64,h):rr(a,'Fill',x,0,64,64,5,C('3F6FD8' if low else 'F1D032' if mid else '808080'))
+            if mid:
+                with a.L('Pattern').clip(x,64-h,64,h),a.L('Pattern').cut(rr_d(x,0,64,64,5)):
+                    for k in range(0,64,12) if low else range(-64,64,16):
+                        a.L('Pattern').path(rect_d(x+k+6,0,6,64) if low else poly_d(((x+k,64),(x+k+7,64),(x+k+71,0),(x+k+64,0))),C('000000',90))
+    a.L('Skull').path(dot_d(32,22,7)+rr_d(28,26,8,7,1.5),SILVER).path(dot_d(29.2,23,1.9)+dot_d(34.8,23,1.9)+poly_d(((32,25),(30.9,27.4),(33.1,27.4)))+rect_d(30.2,30,.8,3)+rect_d(33,30,.8,3),C('0A0A0A'))
     return a
 # Gruppenhilfe V2 (custom1): 31 Stufen Lebenspunkte 93x46, waagrecht. 0 = tot, 30 = voll; dahinter leeres Feld, Hover- und Klickrahmen
 def grouptile():
@@ -420,5 +468,5 @@ def parts():
 BARS={'health':'721010','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
-    A_=[F,B,R,A,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
+    A_=[F,B,R,A,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),GH,healer(),healer_buffs(),healer_target(),healer_colorblind(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
     each(export,A_);json.dump({a.name:a.map for a in A_},open(HERE+'cells.json','w'),indent=1)

@@ -129,6 +129,8 @@ jobs:
             --exclude=".git" \
             --exclude=".github" \
             --exclude="/docs" \
+            --exclude="/external" \
+            --exclude="/.gitmodules" \
             --exclude="/assets/psd-files" \
             --exclude="/assets/.psd" \
             --exclude="/maps/[zr][0-9]*" \

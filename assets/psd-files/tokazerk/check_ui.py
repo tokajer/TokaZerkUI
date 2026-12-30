@@ -33,3 +33,12 @@ if opt!=['390','600','170','485','generic_check','One','35','215','485','generic
 for c in w:
     y=int(c.findtext('Position/Y') or 0)
     if y>=485 and c.findtext('ControlId') not in('1017','1018','1019') and (y<497 or c.tag not in('LabelDef','ButtonDef','CheckBoxDef')):print('OPTIONEN: Element stoert die vierte Quickbar',c.tag,y)
+# Jede Variante in Options muss auch im Manager waehlbar sein (Submodul, siehe docs/HANDOVER.md)
+M='external/tokazerk-ui-manager/src/Domain/'
+if not os.path.exists(M+'Variant.cs'):print('Manager nicht geprueft, zuerst: git submodule update --init --recursive')
+else:
+    known=set(re.findall(r'"(Options/[^"]+)"',''.join(open(f,encoding='utf-8').read() for f in glob.glob(M+'*.cs'))))
+    # floatTargetWindow ist nur eine Kopie des Standards, NF und OF_3D sind Standard der Server, MapWindow waehlt die Kartengroesse
+    known|={'Options/floatTargetWindow','Options/RealmWar/NF'}|set(glob.glob('Options/MapWindow/*'))
+    print('fehlt im Manager',sorted({os.path.dirname(p) for p in glob.glob('Options/**/*.xml',recursive=True)}-known))
+    print('nur im Manager',sorted(f for f in known if not os.path.isdir(f)))

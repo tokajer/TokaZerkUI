@@ -79,7 +79,7 @@ The same tones everywhere: warmap symbols, Armor Resists, Target Resists and Rea
 | Power | `#F1D032` |
 | Target | `#0B6132` |
 | Target in the summary and the HUD arcs | `#1F4169` |
-| Target, purple variant | `#800080` |
+| Target, purple variants of the target window and the summary | `#800080` |
 | Pet | `#93541C` |
 | Experience: level | `#1F4169` |
 | Experience: realm | `#9F5627`, alpha 180 |
@@ -99,6 +99,8 @@ One flat colour per tile, depending on the value.
 | Low | `#721010` |
 | Medium | `#F1D032` |
 | High | `#0B6132` |
+
+`Options/HealersHelper/Colorblind` avoids red and green, and the pattern alone tells the levels apart: low is `#3F6FD8` with vertical stripes, medium `#F1D032` with diagonal stripes, high plain `#808080`. The target tile in `Options/HealersHelper/Target` is `#1F4169`.
 
 ## Status effects
 

@@ -6,8 +6,9 @@ The client always draws the end caps of a normal bar, even at 0 %. These bars ar
 finished pictures instead, one per level, so level 0 is really empty. Every picture is
 drawn as SVG (svg/textures) and rendered from it, see svgkit.py.
 The windows are made from the ones in Options/FloatingBars/square: change those and run
-this again. It writes the main folder, both variants in Options/TargetWindow and
-Options/Summary/Compact, whose source is its own square folder.
+this again. It writes the main folder, both variants in Options/TargetWindow, the
+purple Summary and Options/Summary/Compact, Options/PetWindow and
+Options/floatTargetWindow/Buttons, whose sources are their own square folders.
 """
 import os,re
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
@@ -34,9 +35,13 @@ WINDOWS={
  'float_level_exp_window':{'tokazerk_xp_level_13':'xp_level'},'float_realm_exp_window':{'tokazerk_xp_realm_13':'xp_realm'},'float_champ_exp_window':{'tokazerk_xp_champion_13':'xp_champion'},
  'summary':{T:'target','tokazerk_health_23':'health_23','tokazerk_target_11':'endurance_11','tokazerk_power_11':'power_11'},
  'Options/Summary/Compact/summary':{T:'target','tokazerk_health_13':'health_13','tokazerk_endurance_9':'endurance_half','tokazerk_power_9':'power_half'},
+ 'Options/Summary/purple/summary':{T:'target_purple','tokazerk_health_23':'health_23','tokazerk_target_11':'endurance_11','tokazerk_power_11':'power_11'},
+ 'Options/Summary/Compact/purple/summary':{T:'target_purple','tokazerk_health_13':'health_13','tokazerk_endurance_9':'endurance_half','tokazerk_power_9':'power_half'},
  'new_summary_window':{'tokazerk_health_9':'health_9','tokazerk_endurance_9':'endurance_9','tokazerk_power_9':'power_9'},
  'custom7_window':{'tokazerk_health_21':'tile_health','tokazerk_endurance_9':'tile_endurance','tokazerk_power_9':'tile_power'},
  'new_group_window':{'tokazerk_health_17':'group_health'},'minipet_window':{'tokazerk_health_21':'pet_health'},
+ 'Options/PetWindow/Small/minipet_window':{'tokazerk_health_21':'pet_health'},'Options/PetWindow/Wide/minipet_window':{'tokazerk_health_21':'pet_health'},
+ 'Options/floatTargetWindow/Buttons/float_target_window':{T:'target'},
  'stats_group_window':{'tokazerk_health_13':'tab_health','tokazerk_endurance_13':'tab_endurance','tokazerk_power_13':'tab_power'}}
 def bar(l,y,w,h,c):
     if w>0:l.path(rr_d(0,y,w,h,min(4,h//3,w/2)),c)
@@ -84,6 +89,7 @@ for win,names in WINDOWS.items():
         if old not in names:return m[0]
         return '<StatusIconDef>'+re.sub(r'[ \t]*<Width>\d+</Width>\r?\n','',b.replace(f'>{old}<',f'>tokazerk_round_{names[old]}<'))+'</StatusIconDef>'
     # a square folder beside the window is its own source, otherwise Options/FloatingBars/square
-    own=os.path.join(os.path.dirname(win),'square',os.path.basename(win)+'.xml')
-    src=own if os.path.dirname(win) and os.path.exists(own) else SRC+os.path.basename(win)+'.xml'
+    # (Options/Summary/Compact/purple uses the one of Compact)
+    d=os.path.dirname(win);own=[p for p in(f'{x}/square/{os.path.basename(win)}.xml' for x in(d,os.path.dirname(d)) if x) if os.path.exists(p)]
+    src=own[0] if own else SRC+os.path.basename(win)+'.xml'
     wr(win+'.xml',re.sub(r'<StatusBarDef>(.*?)</StatusBarDef>',swap,rd(src),flags=re.S))

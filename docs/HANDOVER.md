@@ -14,7 +14,7 @@ What you need to know to keep working on the TokaZerk UI, for Claude and for peo
    xmllint --noout *.xml Options/*/*.xml Options/*/*/*.xml
    python3 -B assets/psd-files/tokazerk/check_ui.py
    ```
-   The only expected finding is `no_map` in `map_window.xml`.
+   The only expected finding is `no_map` in `map_window.xml`. The check of the manager needs its submodule, see [Manager](#manager).
 4. Start Claude in this folder and write: **"Read docs/HANDOVER.md, docs/ToDo.MD and docs/notes and continue from there."**
 
 ## Working rules
@@ -87,6 +87,9 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 
 ## Manager
 
+- The [manager](https://github.com/ZZerker/tokazerk-ui-manager) is included as a submodule in `external/tokazerk-ui-manager`, so a new variant in `Options` and its entry in the manager can be made together. After cloning run `git submodule update --init --recursive`, for the newest version `git submodule update --remote external/tokazerk-ui-manager`. It is not part of the release packages.
+- **New variant in `Options`:** add it in the submodule to `VariantTable` in `src/Domain/Variant.cs` (a new kind also needs `VariantKind` and `VariantSelection.cs`) and to the table in its `README.md`. `check_ui.py` lists variants that the manager does not know. Test with .NET 10: `TOKAZERK_UI_PACKAGE=<this folder> dotnet test TokaZerkUIConfig.slnx`.
+- The submodule is its own repository: commit and push there first, then commit the new submodule version here. Release the UI before the manager, because the manager can only offer variants that the installed UI has.
 - The manager recognises the UI by `tokazerk.json`, which only the release build writes. In a cloned folder it says "Another UI is installed" and shows no maps, fonts and windows. `python3 assets/psd-files/tokazerk/manager_files.py` writes it with the version of the newest tag, together with `versioninfo.txt`. Git ignores both. Run it again after a new release.
 - It does not install or update the UI in a Git folder. **Apply** on the pages Maps and Fonts & Windows does change files there. `git status` shows them, do not commit them.
 
@@ -119,7 +122,7 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - Text is centred about 7 px below the Y value of its label.
 - In edit boxes 26 px high, the text offset Y must not exceed 6, otherwise the text is invisible.
 - For a `StatusIconDef`, the column in the image is the reported level. Group status: 1 mez, 2 disease (`diz`), 3 poison, 4 nearsight. In RvR the client also reports higher levels, so everything to the right of these columns must stay empty.
-- The client draws the end caps of a bar fill even at 0 %. Fills therefore have `LeftWidth` and `RightWidth` 0 and square ends, only the background is rounded. The floating bars and the bars in both Summary windows are round without that problem: each level is a finished picture. Change them in `Options/FloatingBars/square` and run `build_round_bars.py`, it writes the main folder and `Options/TargetWindow`. `Options/Summary/Compact` has its own square source in `Options/Summary/Compact/square`.
+- The client draws the end caps of a bar fill even at 0 %. Fills therefore have `LeftWidth` and `RightWidth` 0 and square ends, only the background is rounded. The floating bars and the bars in both Summary windows are round without that problem: each level is a finished picture. Change them in `Options/FloatingBars/square` and run `build_round_bars.py`, it writes the main folder and `Options/TargetWindow`. `Options/Summary/Compact` and its `purple` folder have their own square source in `Options/Summary/Compact/square`. `Options/Summary/Wide` is not generated: change `blue` and `purple` together, they differ only in the target template. Its bars (`tokazerk_wide_*`) have an empty background, the dark track is one picture behind the whole block. `Options/PetWindow/Small`, `Options/PetWindow/Wide` and `Options/floatTargetWindow/Buttons` are round too: change their `square` folder and run the script.
 - Many Eden features come from `eden_crash_handler.dll`, not from XML: the fourth quickbar and its switches in the options window, item popups, emoji and chat links. The test client does not load this DLL, so they can only be checked in the real game.
 - **Options window:** Eden adds the fourth quickbar only to layouts it knows. Ours must stay 390 x 600 with the checkboxes 1017 to 1019 at y 485, x 170 / 215 / 290, with their labels, widths and `generic_check`. Nothing else may start at y 485 to 496, and below that only labels, buttons and checkboxes are allowed. Eden then moves everything below down by 52 px, so the background is split into a fixed top and a bottom part with `OffsetBottom`. `check_ui.py` checks this.
 - Frames and images cannot take a colour from the server, only text can, through `ColorAdapter`.

@@ -156,10 +156,18 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | Folder | Changes |
 |---|---|
 | `Options/HUD` | New Summary window |
-| `Options/Summary/Compact` | Compact Summary window: target on top, health below it, endurance and power side by side. `square` has the same window with square ends |
+| `Options/Summary/Compact` | Compact Summary window: target on top, health below it, endurance and power side by side. `square` has the same window with square ends, `purple` a purple target bar |
+| `Options/Summary/purple` | The normal Summary window with a purple target bar |
+| `Options/Summary/Wide` | Wide Summary window (522 px) without gaps: target on top, health below it, endurance and power side by side. Target bar in `blue` or `purple` |
 | `Options/floatTargetWindow` | Floating target (the default version) |
 | `Options/TargetWindow` | Target health, in blue (default) or purple |
 | `Options/FloatingBars/square` | Floating health, endurance, power, target and experience bars and both Summary windows with square ends instead of round ones |
+| `Options/GroupBuffs/wide` | Group Buffs in landscape format: four members side by side in two rows, ten buffs per row, no title bar. Move it with Shift + left click, open and close it with **GROUP BUFFS** in Interface Elements |
+| `Options/HealersHelper` | Healers Helper (`custom10`): `Buffs` has larger tiles that also show the buffs of each member, `Target` is a 3 x 3 block with your target in the middle (click it to face it), `Colorblind` shows the health levels in grey, yellow with diagonal stripes and blue with vertical stripes, dead members have a skull |
+| `Options/MiniGroup` | Mini group with four members side by side in two rows (`Horizontal`) or all eight in one column (`Vertical`) |
+| `Options/floatTargetWindow/Buttons` | Floating target as a small window with the buttons Face, Follow, Stick, Invite, Assist and Attack. `square` has square ends |
+| `Options/PetWindow` | Pet window in `Small` (health, Attack, Release and four effects) or `Wide` (everything in one flat block). `square` has square ends |
+| `Options/MiniStats/SingleColumn` | Mini Stats and Mini Resists in one column each |
 | `Options/Performance` | Performance meter with signal bars |
 | `Options/RealmWar` | Warmap for New Frontiers (`NF`, e.g. Eden, active by default) or Old Frontiers (`OF`, e.g. Blackthorn). On the New Frontiers maps, click the small round switch beside the realm symbol to show or hide the lines between the keeps |
 | `Options/MapWindow` | Map window for maps with 256 px (`small_maps`), 512 px (`large_maps`, default) or 1024 px (`xlarge_maps`) |
