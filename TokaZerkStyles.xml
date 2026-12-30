@@ -7039,4 +7039,44 @@
     </StatusIconTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_round_tile_health_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tile_health_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tile_health_inverted</Name>
+        <TextureName>tokazerk_round_tile_health_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_tile_health_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_tile_health_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_tile_health_inverted</Name>
+        <TextureName>tokazerk_square_tile_health_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>

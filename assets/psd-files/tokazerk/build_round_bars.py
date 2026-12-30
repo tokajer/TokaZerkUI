@@ -8,7 +8,7 @@ drawn as SVG (svg/textures) and rendered from it, see svgkit.py.
 The windows are made from the ones in Options/FloatingBars/square: change those and run
 this again. It writes the main folder, both variants in Options/TargetWindow, the
 purple Summary and Options/Summary/Compact, Options/PetWindow, Options/FloatingBars/Medium
-and Small, Options/Experience/Compact, Options/GroupWindow and Options/floatTargetWindow, whose sources are their own square folders.
+and Small, Options/Experience/Compact, Options/GroupWindow, Options/GroupHelper and Options/floatTargetWindow, whose sources are their own square folders.
 """
 import os,re
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
@@ -32,7 +32,7 @@ BARS={
 'endurance_half':(128,99,9,GREEN,DARK,True),'power_half':(128,99,9,YELLOW,DARK,True),
  'tab_health':(128,98,13,RED,DARK,True),'tab_endurance':(32,30,13,C('1C7507'),DARK,True),'tab_power':(64,46,13,YELLOW,DARK,True)}
 # inverted health bars: only the missing health is drawn, 100 % is invisible, level 0 (dead) is dark. (texture width, bar width, height)
-INVERTED={f'tokazerk_{s}_{n}_inverted':(s,*v) for s in('round','square') for n,v in(('group_tile',(128,120,21)),('group_slim',(256,140,17)),('group_health',(256,235,17)))}
+INVERTED={f'tokazerk_{s}_{n}_inverted':(s,*v) for s in('round','square') for n,v in(('group_tile',(128,120,21)),('group_slim',(256,140,17)),('group_health',(256,235,17)),('tile_health',(128,100,21)))}
 # window written: {template in the square window: round template}
 T='tokazerk_target_blue_light_21'
 WINDOWS={
@@ -115,10 +115,11 @@ for win,names in WINDOWS.items():
     d=os.path.dirname(win);own=[p for p in(f'{x}/square/{os.path.basename(win)}.xml' for x in(d,os.path.dirname(d)) if x) if os.path.exists(p)]
     src=own[0] if own else SRC+os.path.basename(win)+'.xml'
     wr(win+'.xml',convert(rd(src),names))
-# Options/GroupWindow/*/Inverted, round and square, from the square window of each variant
-for v,health in(('List',{'tokazerk_health_17':'group_health'}),('Healer',{'tokazerk_health_21':'group_tile'}),('Columns',{'tokazerk_health_21':'group_tile'}),('Rows',{'tokazerk_health_21':'group_tile'}),('Slim',{'tokazerk_health_17':'group_slim'})):
-    src=rd(SRC+'new_group_window.xml' if v=='List' else f'Options/GroupWindow/{v}/square/new_group_window.xml')
+# the inverted windows, round and square, from the square window of each variant
+for v,health in(('GroupHelper',{'tokazerk_health_21':'tile_health'}),('List',{'tokazerk_health_17':'group_health'}),('Healer',{'tokazerk_health_21':'group_tile'}),('Columns',{'tokazerk_health_21':'group_tile'}),('Rows',{'tokazerk_health_21':'group_tile'}),('Slim',{'tokazerk_health_17':'group_slim'})):
+    helper=v=='GroupHelper';win='custom7_window.xml' if helper else 'new_group_window.xml';base='Options/GroupHelper' if helper else f'Options/GroupWindow/{v}'
+    src=rd(SRC+win if helper or v=='List' else f'{base}/square/{win}')
     for shape,folder in(('round',''),('square','square/')):
         t=convert(src,{k:n+'_inverted' for k,n in health.items()},f'tokazerk_{shape}_')
-        if shape=='round':t=convert(t,{'tokazerk_power_9':'group_power','tokazerk_endurance_9':'group_endurance'})
-        d=f'Options/GroupWindow/{v}/Inverted/{folder}';os.makedirs(d,exist_ok=True);wr(d+'new_group_window.xml',t)
+        if shape=='round':t=convert(t,{f'tokazerk_{k}_9':('tile_' if helper else 'group_')+k for k in('power','endurance')})
+        d=f'{base}/Inverted/{folder}';os.makedirs(d,exist_ok=True);wr(d+win,t)

@@ -33,7 +33,7 @@ The name is the button label in Interface Elements.
 | `custom4` | Status Window |
 | `custom5` | Health (Float) |
 | `custom6` | Mini Stats |
-| `custom7` | Group Helper |
+| `custom7` | Group Helper (variant in `Options/GroupHelper`) |
 | `custom8` | Mini Toolbar |
 | `custom9` | Money (variant in `Options/Money`) |
 | `custom10` | Healers Helper (variants in `Options/HealersHelper`) |
