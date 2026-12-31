@@ -7,7 +7,8 @@ in the launcher's overlay folder. Run it again after every launcher update:
 an override that stays behind goes stale, because it replaces the newer file.
 
 It also gives characters whose windows are all at the client's built-in alpha 100
-the values of Eden's default.ini, which our windows are made for.
+the values of Eden's default.ini, which our windows are made for. The Summary
+window gets 100 when a character still has Eden's defaults, there it is at 68.
 
     python3 assets/overlay/build_overlay.py --dry-run        # show what it would do
     python3 assets/overlay/build_overlay.py                  # find the launcher, apply
@@ -667,7 +668,9 @@ def write_options(folder):
 # default.ini. Characters the client set up without that file have its built-in 100 in
 # every window and look much darker. Only that untouched pattern is changed: one window at
 # another value means the player has chosen, and the file stays as it is.
-# The summary (CharInfo) and target (Custom2) windows stay at 100 on purpose: solid bars.
+# The summary (CharInfo) and target (Custom2) windows belong at 100: solid bars. Eden's
+# default.ini has the summary at 68. It is raised while all other windows still have
+# Eden's values, so a new character gets it and own settings stay.
 # {window: {field after "=": alpha}}, the same in all resolutions of Eden's default.ini
 WINDOW_ALPHA = {
     **{w: {3: 68} for w in ('MiniGroup', 'MiniConc', 'MiniFriends', 'MiniPet', 'GroupFinder',
@@ -676,11 +679,12 @@ WINDOW_ALPHA = {
     'Stats': {4: 68, 5: 80, 6: 68, 7: 68, 8: 68, 9: 68, 18: 68},
     'TimeDisplay': {3: 38},
 }
+SUMMARY, SUMMARY_FIELD, SUMMARY_ALPHA = 'CharInfo', 3, ('68', '100')  # Eden's value, ours
 CHAT_ALPHA = {'Main': 58, 'Combat': 38}
 CHAT_FIELD = 5  # ChatWindowN=name,x,y,width,height,alpha,font alpha,...
 
 def eden_alpha(data):
-    """The character file with Eden's window alphas, or None when it needs no change."""
+    """The character file with the window alphas our windows are made for, or None when it needs no change."""
     lines = data.decode('latin-1').split('\n')
     section, found = '', {}
     for i, line in enumerate(lines):
@@ -688,12 +692,16 @@ def eden_alpha(data):
         if text.startswith('['): section = text
         elif '=' in text:
             key, value = text.split('=', 1)
-            if section == '[Panels]' and key in WINDOW_ALPHA: found[key] = (i, value.split(','))
+            if section == '[Panels]' and (key in WINDOW_ALPHA or key == SUMMARY): found[key] = (i, value.split(','))
             elif re.fullmatch(r'ChatWindow\d+', key): found[key] = (i, value.split(','))
     panels = [k for k in found if k in WINDOW_ALPHA and k != 'TimeDisplay']
-    untouched = len(panels) >= 10 and all(
-        all(n < len(found[k][1]) and found[k][1][n] == '100' for n in WINDOW_ALPHA[k]) for k in panels)
-    if untouched:
+    def all_at(value):
+        return len(panels) >= 10 and all(
+            n < len(found[k][1]) and found[k][1][n] == (value or str(a)) for k in panels for n, a in WINDOW_ALPHA[k].items())
+    if all_at(None) and SUMMARY in found:
+        f = found[SUMMARY][1]
+        if len(f) > SUMMARY_FIELD and f[SUMMARY_FIELD] == SUMMARY_ALPHA[0]: f[SUMMARY_FIELD] = SUMMARY_ALPHA[1]
+    if all_at('100'):
         for k, (i, f) in found.items():
             want = WINDOW_ALPHA.get(k) or ({CHAT_FIELD: CHAT_ALPHA[f[0]]} if f[0] in CHAT_ALPHA else {})
             for n, a in want.items():
@@ -745,16 +753,16 @@ def write_window_alpha(dirs, dry_run):
             if not p.name.startswith('BACKUP_') and (new := eden_alpha(p.read_bytes())): todo[p] = new
         if not todo: print('window alphas: nothing to change'); continue
         if dry_run:
-            print(f'would set Eden\'s window alphas for {len(todo)} characters:', ', '.join(p.stem for p in todo))
+            print(f'would set the window alphas for {len(todo)} characters:', ', '.join(p.stem for p in todo))
             continue
         if game_running():
             print(f'! the game is running and would write its values back: {len(todo)} characters still have '
-                  'window alpha 100. Close the game and run this again.'); return
+                  'the wrong window alpha. Close the game and run this again.'); return
         backup = d.with_name(f'{d.name}-backup-{time.strftime("%Y-%m-%d-%H%M%S")}')
         backup.mkdir()
         for p, new in todo.items():
             shutil.copy2(p, backup / p.name); p.write_bytes(new)
-        print(f'window alphas: Eden\'s defaults set for {len(todo)} characters, backup: {backup}')
+        print(f'window alphas: set for {len(todo)} characters, backup: {backup}')
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
