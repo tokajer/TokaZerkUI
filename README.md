@@ -217,22 +217,76 @@ The `Options` folder has other versions of some windows. To use one, close the g
 
 ### 4K Monitors
 
-There are two ways to make the UI twice as large on a 3840 x 2160 monitor. Use only one of them.
+On a 3840 x 2160 monitor the normal UI is very small. There are two ways to make it twice as large. Both have a drawback, and you can only use one of them:
 
-| | 4K package | `ui_scale` |
+- **4K package:** another version of this UI, drawn in double size. Everything it enlarges is sharp, but the game keeps some parts small.
+- **`ui_scale`:** a setting of the game that enlarges the picture of the normal UI. Everything gets larger, also the quickbars and the inventory, but text looks pixelated.
+
+**Which one?** Take the 4K package if you want sharp text and can live with small quickbars. Take `ui_scale` if you want large quickbars and a large inventory.
+
+All pictures here were taken in the game at 3840 x 2160, with the same windows in the same places. Click a picture and open it in its full size to see the difference.
+
+#### The normal UI on a 4K monitor
+
+![Normal UI at 3840 x 2160, all windows are very small](docs/images/4k/normal.jpg)
+
+#### With the 4K package
+
+The marked parts stay as small as in the normal UI:
+
+![4K package at 3840 x 2160, the parts that stay small are marked](docs/images/4k/package.jpg)
+
+| Part | What happens | Why |
 |---|---|---|
-| Text and windows | Sharp | A bit pixelated |
-| Quickbars and inventory | Stay small, the game draws them at a fixed size | Twice as large |
-| Warmap and options window | Stay small, their content has fixed positions | Twice as large |
-| Channel and emote buttons in the chat line | Stay small | Twice as large |
-| Lists, list headings and chat tabs | Larger, but with a smaller font than the rest. Merchant and vault lists have the full size | Twice as large |
-| Zone map | Twice as large and sharp | Twice as large |
+| Quickbars, buff icons | Stay small | The game draws them itself, always in the same size |
+| Inventory | Stays small and slides under the tab icons of its window, which are large | Same reason. The icons cover part of its top row |
+| Warmap, options window | Stay small as a whole | The game puts their content at fixed places. In a larger window it would be in the wrong spot |
+| Chat tabs, channel and emote buttons | Stay small, or almost. The chat itself is large | The game sets their places |
+| Lists, such as friends or skills | Larger, but the text less than elsewhere | The game sets the width of the columns. Merchant and vault have only one wide column, so their text has the full size |
+| All other windows and the zone map | Twice as large and sharp | |
 
-With the 4K package, the inventory also overlaps the tab icons of its window. The UI files cannot change that.
+No file of the UI can change the small parts.
 
-**4K package:** the [manager](#installation) (1.0.9 or newer) offers it above the install button. By hand: close the game, download `TokaZerkUI-4K-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and install it as in [Manual Installation](#manual-installation). Delete the old `custom` folder first. The large zone maps are included. Your windows have to be arranged once again. Manager versions up to 1.0.9-beta.1 do not know this package: updating with them brings back the normal version.
+#### With `ui_scale`
 
-**`ui_scale`:** keep the normal UI and close the game. Open `%APPDATA%\Electronic Arts\Dark Age of Camelot\eden\user.dat` in a text editor and change `ui_scale=1000` to `ui_scale=2000`. `1000` is the normal size.
+The game draws the normal UI in its small size first and then makes every pixel twice as large. The world behind it stays in sharp 4K.
+
+![ui_scale at 3840 x 2160, everything is twice as large](docs/images/4k/ui-scale.jpg)
+
+- Everything has the same proportions as on a Full HD monitor, nothing stays small.
+- Letters and icons have visible steps at the edges, and the zone map is softer. Another font or font size does not change that.
+- There is as much room for windows as on a Full HD monitor (1920 x 1080).
+
+#### The difference up close
+
+Text and bars. Left the 4K package, right `ui_scale`:
+
+![Text is smooth with the 4K package and has steps with ui_scale](docs/images/4k/sharpness.png)
+
+Inventory. Left small and under the tab icons, right in double size:
+
+![Inventory, small with the 4K package and large with ui_scale](docs/images/4k/inventory.png)
+
+#### Installing the 4K package
+
+**With the [manager](#installation)** (1.0.9 or newer): choose the 4K version above the install button.
+
+**By hand:**
+
+1. Close the game and delete the old `custom` folder.
+2. Download `TokaZerkUI-4K-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and install it as in [Manual Installation](#manual-installation). The large zone maps are included.
+3. Arrange your windows once again.
+
+Leave `ui_scale` at `1000`. Manager versions up to 1.0.9-beta.1 do not know this package: updating with them brings back the normal version.
+
+#### Turning on `ui_scale`
+
+1. Keep the normal UI and close the game.
+2. Open `%APPDATA%\Electronic Arts\Dark Age of Camelot\eden\user.dat` in a text editor.
+3. Change `ui_scale=1000` to `ui_scale=2000`. `1000` is the normal size.
+4. Start the game and arrange your windows once again.
+
+Do not combine it with the 4K package, the pictures of the windows would be cut out wrongly.
 
 ### Free Window Slots
 
