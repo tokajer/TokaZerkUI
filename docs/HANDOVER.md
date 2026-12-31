@@ -76,6 +76,12 @@ Fixed requests:
 
 Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `tokazerk_field`, `tokazerk_editbox`, `tokazerk_combobox`, `tokazerk_menu_button`, `tokazerk_tabs`, `tokazerk_tabs_82`, `tokazerk_check_silver`.
 
+## Summary window
+
+- Eden's `default.ini` starts the window at alpha 68. All eight `summary.xml` files therefore draw each bar three times in the same place (`_2`, `_3`), so the bars are solid without a change by the player.
+- A square bar draws its dark back again in every layer, which darkens the colour. The square files have two more layers with the `_top` templates, which have an empty back (`tokazerk_wide_empty_*`). `build_round_bars.py` leaves these layers out of the round windows.
+- Move or resize all layers of a bar together.
+
 ## Map window
 
 - The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.

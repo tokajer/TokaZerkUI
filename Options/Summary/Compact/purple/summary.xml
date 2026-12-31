@@ -71,6 +71,34 @@
         </StatusIconDef>
 
 
+        <StatusIconDef>
+            <ControlId>summary_targethp_2</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>-23</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_target_purple</TemplateName>
+            <AdapterName>summary_target_hits</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>summary_targethp_3</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>-23</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_target_purple</TemplateName>
+            <AdapterName>summary_target_hits</AdapterName>
+        </StatusIconDef>
+
+
         <ScalarLabelDef>
             <Position>
                 <X>14</X>
@@ -130,6 +158,34 @@
         </StatusIconDef>
 
 
+        <StatusIconDef>
+            <ControlId>summary_selfhp_2</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_health_13</TemplateName>
+            <AdapterName>summary_player_hits</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>summary_selfhp_3</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_health_13</TemplateName>
+            <AdapterName>summary_player_hits</AdapterName>
+        </StatusIconDef>
+
+
         <ScalarLabelDef>
             <Position>
                 <X>14</X>
@@ -168,6 +224,34 @@
         </StatusIconDef>
 
 
+        <StatusIconDef>
+            <ControlId>summary_selfend_2</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_endurance_half</TemplateName>
+            <AdapterName>summary_player_end</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>summary_selfend_3</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_endurance_half</TemplateName>
+            <AdapterName>summary_player_end</AdapterName>
+        </StatusIconDef>
+
+
         <ScalarLabelDef>
             <Position>
                 <X>14</X>
@@ -194,6 +278,34 @@
 
         <StatusIconDef>
             <ControlId>summary_selfpower</ControlId>
+            <Position>
+                <X>112</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_power_half</TemplateName>
+            <AdapterName>summary_player_power</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>summary_selfpower_2</ControlId>
+            <Position>
+                <X>112</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_round_power_half</TemplateName>
+            <AdapterName>summary_player_power</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <ControlId>summary_selfpower_3</ControlId>
             <Position>
                 <X>112</X>
                 <Y>15</Y>

@@ -294,7 +294,7 @@ Three custom windows are empty and labelled **FREE** in Interface Elements. [CUS
 
 ### Eden Launcher Overlays and Window Alpha
 
-The Eden launcher draws its own overlays over the game (FCT, cast bar, compass, buffs, maps, shop and more). They can get the colours of this UI. The game windows are also made for the window alpha of Eden's `default.ini`. Characters that never got those values look darker. Only the Summary window should be solid, and `default.ini` makes it see-through on every new character. Both can be done by hand or with a script.
+The Eden launcher draws its own overlays over the game (FCT, cast bar, compass, buffs, maps, shop and more). They can get the colours of this UI. The game windows are also made for the window alpha of Eden's `default.ini`. Characters that never got those values look darker. Both can be done by hand or with a script.
 
 #### By hand
 
@@ -313,9 +313,11 @@ Right-click a window in the game, choose **Window Alpha** and set the value:
 | Window | Alpha |
 |---|---|
 | Most windows (group, pet, friends, character, map, menu bar …) | 68 |
-| Summary and target | 100 |
+| Target | 100 |
 | Chat tab Main | 58 |
 | Chat tab Combat and the clock | 38 |
+
+The Summary window needs no change. Its bars are solid at 68 and at 100.
 
 A chat window shows the alpha of the tab that is open. So click each tab (Group, Guild …) and give it the value of the Main or Combat tab in the same window. Otherwise the chat turns dark when you click it.
 
@@ -336,7 +338,7 @@ Run it again after every launcher update. The overlays change at the next game s
 
 It finds the launcher, the overlay folder and the character files on its own: on Windows in `%LOCALAPPDATA%`, `%APPDATA%` and `Program Files`, on Linux the AppImage and the Wine or Proton prefix of the launcher. If it does not find them, give them with `--asar PATH`, `--overlay PATH` or `--characters DIR`.
 
-It only changes the window alpha of characters whose windows are still at the game's built-in 100. On characters with Eden's unchanged defaults it makes the Summary window solid. Inactive chat tabs that are still at 100 get the value of the Main or Combat tab in the same window. Your own settings stay. Run it again after you have made a new character and logged out once. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
+It only changes the window alpha of characters whose windows are still at the game's built-in 100. Inactive chat tabs that are still at 100 get the value of the Main or Combat tab in the same window. Your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
 
 Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 

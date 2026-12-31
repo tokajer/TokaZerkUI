@@ -112,6 +112,8 @@ def convert(text,names,prefix='tokazerk_round_'):
         b=m[1];old=re.search('<TemplateName>(.*?)<',b)[1]
         if old not in names:return m[0]
         return '<StatusIconDef>'+re.sub(r'[ \t]*<Width>\d+</Width>\r?\n','',b.replace(f'>{old}<',f'>{prefix}{names[old]}<'))+'</StatusIconDef>'
+    # the colour-only layers (_top) are for the square bars, a round bar is one picture
+    text=re.sub(r'\s*<StatusBarDef>(?:(?!</StatusBarDef>).)*?_top</TemplateName>.*?</StatusBarDef>','',text,flags=re.S)
     return re.sub(r'<StatusBarDef>(.*?)</StatusBarDef>',swap,text,flags=re.S)
 for win,names in WINDOWS.items():
     # a square folder beside the window is its own source, otherwise Options/FloatingBars/square

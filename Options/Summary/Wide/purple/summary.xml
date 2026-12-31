@@ -58,8 +58,68 @@
         </FullResizeImageDef>
 
 
+        <FullResizeImageDef>
+            <ControlId>summary_back_2</ControlId>
+            <Position>
+                <X>10</X>
+                <Y>-27</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_back</TemplateName>
+            <Width>522</Width>
+            <Height>53</Height>
+        </FullResizeImageDef>
+
+
+        <FullResizeImageDef>
+            <ControlId>summary_back_3</ControlId>
+            <Position>
+                <X>10</X>
+                <Y>-27</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_back</TemplateName>
+            <Width>522</Width>
+            <Height>53</Height>
+        </FullResizeImageDef>
+
+
         <StatusBarDef>
             <ControlId>summary_targethp</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>-26</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_target_purple</TemplateName>
+            <AdapterName>summary_target_hits</AdapterName>
+            <Width>520</Width>
+        </StatusBarDef>
+
+
+        <StatusBarDef>
+            <ControlId>summary_targethp_2</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>-26</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_target_purple</TemplateName>
+            <AdapterName>summary_target_hits</AdapterName>
+            <Width>520</Width>
+        </StatusBarDef>
+
+
+        <StatusBarDef>
+            <ControlId>summary_targethp_3</ControlId>
             <Position>
                 <X>11</X>
                 <Y>-26</Y>
@@ -133,6 +193,36 @@
         </StatusBarDef>
 
 
+        <StatusBarDef>
+            <ControlId>summary_selfhp_2</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_health</TemplateName>
+            <AdapterName>summary_player_hits</AdapterName>
+            <Width>520</Width>
+        </StatusBarDef>
+
+
+        <StatusBarDef>
+            <ControlId>summary_selfhp_3</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_health</TemplateName>
+            <AdapterName>summary_player_hits</AdapterName>
+            <Width>520</Width>
+        </StatusBarDef>
+
+
         <ScalarLabelDef>
             <Position>
                 <X>14</X>
@@ -172,6 +262,36 @@
         </StatusBarDef>
 
 
+        <StatusBarDef>
+            <ControlId>summary_selfend_2</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_endurance</TemplateName>
+            <AdapterName>summary_player_end</AdapterName>
+            <Width>260</Width>
+        </StatusBarDef>
+
+
+        <StatusBarDef>
+            <ControlId>summary_selfend_3</ControlId>
+            <Position>
+                <X>11</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_endurance</TemplateName>
+            <AdapterName>summary_player_end</AdapterName>
+            <Width>260</Width>
+        </StatusBarDef>
+
+
         <ScalarLabelDef>
             <Position>
                 <X>14</X>
@@ -198,6 +318,36 @@
 
         <StatusBarDef>
             <ControlId>summary_selfpower</ControlId>
+            <Position>
+                <X>272</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_power</TemplateName>
+            <AdapterName>summary_player_power</AdapterName>
+            <Width>259</Width>
+        </StatusBarDef>
+
+
+        <StatusBarDef>
+            <ControlId>summary_selfpower_2</ControlId>
+            <Position>
+                <X>272</X>
+                <Y>15</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_wide_power</TemplateName>
+            <AdapterName>summary_player_power</AdapterName>
+            <Width>259</Width>
+        </StatusBarDef>
+
+
+        <StatusBarDef>
+            <ControlId>summary_selfpower_3</ControlId>
             <Position>
                 <X>272</X>
                 <Y>15</Y>

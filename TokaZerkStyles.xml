@@ -7674,4 +7674,88 @@
     </StatusIconTemplate>
 
 
+    <StatusBarTemplate>
+        <Name>tokazerk_own_target_21_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_target_21_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_25</BackgroundHResizeTemplate>
+        <Height>21</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_23_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_23_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_25</BackgroundHResizeTemplate>
+        <Height>23</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_13_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_14</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_endurance_11_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_endurance_11_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_14</BackgroundHResizeTemplate>
+        <Height>11</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_endurance_9_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_endurance_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_10</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_power_11_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_power_11_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_14</BackgroundHResizeTemplate>
+        <Height>11</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_power_9_top</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_power_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_wide_empty_10</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
 </Root_Element>
