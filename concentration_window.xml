@@ -90,7 +90,7 @@
 
         <LabelDef>
             <Position>
-                <X>12</X>
+                <X>2</X>
                 <Y>5</Y>
             </Position>
             <Alignment>
@@ -107,13 +107,14 @@
             <Height>16</Height>
             <MaxCharacters>64</MaxCharacters>
             <Data>Concentration</Data>
+            <TextCentered>true</TextCentered>
         </LabelDef>
 
 
         <StatusBarDef>
             <ControlId>1000</ControlId>
             <Position>
-                <X>16</X>
+                <X>8</X>
                 <Y>6</Y>
             </Position>
             <Alignment>
@@ -122,8 +123,33 @@
             </Alignment>
             <TemplateName>tokazerk_silver_9</TemplateName>
             <AdapterName>concentration</AdapterName>
-            <Width>96</Width>
+            <Width>84</Width>
         </StatusBarDef>
+
+
+        <ScalarLabelDef>
+            <Position>
+                <X>6</X>
+                <Y>3</Y>
+            </Position>
+            <Alignment>
+                <OffsetBottom>true</OffsetBottom>
+                <OffsetRight>true</OffsetRight>
+            </Alignment>
+            <FontName>TokaSmallBold</FontName>
+            <Width>26</Width>
+            <Height>15</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <Adapter>concentration</Adapter>
+            <TextCentered>true</TextCentered>
+            <DontDrawWhenNegOne>true</DontDrawWhenNegOne>
+        </ScalarLabelDef>
 
 
         <ListBoxDef>

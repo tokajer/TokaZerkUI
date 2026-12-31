@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="128" viewBox="0 0 128 128">
+<title>tokazerk_compass_bar_small_frame</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M5 69h118a5 5 0 0 1 5 5v12a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-12a5 5 0 0 1 5 -5Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M5 101h118a5 5 0 0 1 5 5v12a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-12a5 5 0 0 1 5 -5Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Flaeche">
+<path fill="#0a0a0a" fill-opacity="0.7451" d="M5 5h118a5 5 0 0 1 5 5v12a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-12a5 5 0 0 1 5 -5Z"/>
+<path fill="#0a0a0a" fill-opacity="0.7451" d="M5 37h118a5 5 0 0 1 5 5v12a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-12a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Rand">
+<g clip-path="url(#clip1)">
+<path fill="#0a0a0a" fill-opacity="0.9216" d="M0 69h1v22h-1ZM127 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8078" d="M1 69h1v22h-1ZM126 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.6902" d="M2 69h1v22h-1ZM125 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.5765" d="M3 69h1v22h-1ZM124 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.4627" d="M4 69h1v22h-1ZM123 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.3451" d="M5 69h1v22h-1ZM122 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.2314" d="M6 69h1v22h-1ZM121 69h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.1137" d="M7 69h1v22h-1ZM120 69h1v22h-1Z"/>
+</g>
+<path fill="#cccdd2" fill-opacity="0.5882" fill-rule="evenodd" d="M5 69h118a5 5 0 0 1 5 5v12a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-12a5 5 0 0 1 5 -5ZM5 70h118a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-118a4 4 0 0 1 -4 -4v-12a4 4 0 0 1 4 -4Z"/>
+<g clip-path="url(#clip2)">
+<path fill="#0a0a0a" fill-opacity="0.9216" d="M0 101h1v22h-1ZM127 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8078" d="M1 101h1v22h-1ZM126 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.6902" d="M2 101h1v22h-1ZM125 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.5765" d="M3 101h1v22h-1ZM124 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.4627" d="M4 101h1v22h-1ZM123 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.3451" d="M5 101h1v22h-1ZM122 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.2314" d="M6 101h1v22h-1ZM121 101h1v22h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.1137" d="M7 101h1v22h-1ZM120 101h1v22h-1Z"/>
+</g>
+<path fill="#c22f2f" fill-rule="evenodd" d="M5 101h118a5 5 0 0 1 5 5v12a5 5 0 0 1 -5 5h-118a5 5 0 0 1 -5 -5v-12a5 5 0 0 1 5 -5ZM5 102h118a4 4 0 0 1 4 4v12a4 4 0 0 1 -4 4h-118a4 4 0 0 1 -4 -4v-12a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Marke">
+<path fill="#e2b862" d="M60.26 69L67.74 69L64 73.114Z"/>
+<path fill="#c22f2f" d="M60.26 101L67.74 101L64 105.114Z"/>
+</g>
+</svg>

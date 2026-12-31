@@ -33,7 +33,7 @@
                 <X>0</X>
                 <Y>0</Y>
             </Position>
-            <TemplateName>tokazerk_health_11</TemplateName>
+            <TemplateName>tokazerk_own_health_11</TemplateName>
             <AdapterName>summary_player_hits</AdapterName>
             <Width>125</Width>
         </StatusBarDef>

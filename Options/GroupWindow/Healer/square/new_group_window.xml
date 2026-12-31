@@ -162,19 +162,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>4</X>
-                <Y>4</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status0</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>10</X>
                 <Y>24</Y>
             </Position>
@@ -234,6 +221,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status0</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>10</X>
+                <Y>24</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status0</AdapterName>
         </StatusIconDef>
 
@@ -357,19 +357,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>136</X>
-                <Y>4</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status1</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>142</X>
                 <Y>24</Y>
             </Position>
@@ -429,6 +416,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status1</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>142</X>
+                <Y>24</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status1</AdapterName>
         </StatusIconDef>
 
@@ -552,19 +552,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>268</X>
-                <Y>4</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status2</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>274</X>
                 <Y>24</Y>
             </Position>
@@ -624,6 +611,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status2</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>274</X>
+                <Y>24</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status2</AdapterName>
         </StatusIconDef>
 
@@ -747,19 +747,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>4</X>
-                <Y>51</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status3</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>10</X>
                 <Y>71</Y>
             </Position>
@@ -819,6 +806,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status3</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>10</X>
+                <Y>71</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status3</AdapterName>
         </StatusIconDef>
 
@@ -942,19 +942,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>268</X>
-                <Y>51</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status4</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>274</X>
                 <Y>71</Y>
             </Position>
@@ -1014,6 +1001,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status4</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>274</X>
+                <Y>71</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status4</AdapterName>
         </StatusIconDef>
 
@@ -1137,19 +1137,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>4</X>
-                <Y>98</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status5</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>10</X>
                 <Y>118</Y>
             </Position>
@@ -1209,6 +1196,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status5</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>10</X>
+                <Y>118</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status5</AdapterName>
         </StatusIconDef>
 
@@ -1332,19 +1332,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>136</X>
-                <Y>98</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status6</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>142</X>
                 <Y>118</Y>
             </Position>
@@ -1404,6 +1391,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status6</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>142</X>
+                <Y>118</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status6</AdapterName>
         </StatusIconDef>
 
@@ -1527,19 +1527,6 @@
 
         <StatusIconDef>
             <Position>
-                <X>268</X>
-                <Y>98</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <TemplateName>tokazerk_group_frame_healer</TemplateName>
-            <AdapterName>group_status7</AdapterName>
-        </StatusIconDef>
-
-
-        <StatusIconDef>
-            <Position>
                 <X>274</X>
                 <Y>118</Y>
             </Position>
@@ -1599,6 +1586,19 @@
                 <TopLeft>true</TopLeft>
             </Alignment>
             <TemplateName>tokazerk_group_status_stun</TemplateName>
+            <AdapterName>group_status7</AdapterName>
+        </StatusIconDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>274</X>
+                <Y>118</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_group_status_root</TemplateName>
             <AdapterName>group_status7</AdapterName>
         </StatusIconDef>
 

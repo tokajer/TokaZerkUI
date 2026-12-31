@@ -54,7 +54,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_target_blue_light_13</TemplateName>
+            <TemplateName>tokazerk_own_target_13</TemplateName>
             <AdapterName>summary_target_hits</AdapterName>
             <Width>120</Width>
         </StatusBarDef>

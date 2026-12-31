@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="512" height="128" viewBox="0 0 512 128">
+<title>tokazerk_compass_clear_large_frame</title>
+<g inkscape:groupmode="layer" inkscape:label="Rand">
+<path fill="#cccdd2" fill-opacity="0.5882" fill-rule="evenodd" d="M5 14h502a5 5 0 0 1 5 5v26a5 5 0 0 1 -5 5h-502a5 5 0 0 1 -5 -5v-26a5 5 0 0 1 5 -5ZM5 15h502a4 4 0 0 1 4 4v26a4 4 0 0 1 -4 4h-502a4 4 0 0 1 -4 -4v-26a4 4 0 0 1 4 -4Z"/>
+<path fill="#c22f2f" fill-rule="evenodd" d="M5 78h502a5 5 0 0 1 5 5v26a5 5 0 0 1 -5 5h-502a5 5 0 0 1 -5 -5v-26a5 5 0 0 1 5 -5ZM5 79h502a4 4 0 0 1 4 4v26a4 4 0 0 1 -4 4h-502a4 4 0 0 1 -4 -4v-26a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Marke">
+<path fill="#e2b862" d="M249.88 14L262.12 14L256 20.732Z"/>
+<path fill="#c22f2f" d="M249.88 78L262.12 78L256 84.732Z"/>
+</g>
+</svg>

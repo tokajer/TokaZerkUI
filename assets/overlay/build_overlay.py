@@ -113,7 +113,7 @@ def make_theme(P):
         'hidder.css': {'--color-text': TEAL},
         'cooldown.css': {'--bg-icon': RAISED, '--border-icon': EDGE, '--color-name': LGREY, '--color-timer': WHITE},
         'group-pets.css': {
-            '--gp-cc-mez': MEZ, '--gp-cc-stun': BLUE, '--gp-cc-root': POW, '--gp-cc-disease': DISEASE,
+            '--gp-cc-mez': MEZ, '--gp-cc-stun': P['midgard'], '--gp-cc-root': POW, '--gp-cc-disease': DISEASE,
             '--gp-cc-nearsight': NEARSIGHT, '--gp-cc-diffregion': SILVER,
             '--gp-dark-surf': BG, '--gp-dark-border': rgba(SILVER, 0.75), '--gp-dark-name': SILVER,
             '--gp-dark-lvl': WHITE, '--gp-dark-hi': HP, '--gp-dark-mid': HP, '--gp-dark-low': HP,

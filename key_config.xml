@@ -173,6 +173,20 @@
 
         <ButtonDef>
             <Position>
+                <X>100</X>
+                <Y>330</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_button_82x18</TemplateName>
+            <Label>Quickbinds</Label>
+            <OnClickEvent>QuickBind</OnClickEvent>
+        </ButtonDef>
+
+
+        <ButtonDef>
+            <Position>
                 <X>190</X>
                 <Y>330</Y>
             </Position>

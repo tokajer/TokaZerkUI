@@ -88,6 +88,15 @@ The same tones everywhere: warmap symbols, Armor Resists, Target Resists and Rea
 
 The power yellow is a bar colour, not a gold tone.
 
+Bars of your own and the target (floating bars, Summary, target windows): endurance `#0B6132`, target `#1F4169`. Colours to choose from in `Options/BarColors`:
+
+| Bar | Choices |
+|---|---|
+| Health | green `#0B6132`, blue `#1F4169`, purple `#800080` |
+| Power | blue `#3F6FD8`, purple `#800080` |
+| Endurance | yellow `#F1D032`, orange `#93541C` |
+| Target | purple `#800080`, red `#721010`, green `#0B6132`, orange `#93541C` |
+
 The four standard bars are set in `BARS` in `assets/psd-files/tokazerk/build_textures.py`. To change a colour, change the value there and run the script.
 
 ## Group tiles
@@ -102,12 +111,26 @@ One flat colour per tile, depending on the value.
 
 `Options/HealersHelper/Colorblind` avoids red and green, and the pattern alone tells the levels apart: low is `#3F6FD8` with vertical stripes, medium `#F1D032` with diagonal stripes, high plain `#808080`. The target tile in `Options/HealersHelper/Target` is `#1F4169`.
 
+**Colour-blind mode** (`Options/Colorblind`, made by `colourblind` in `svgkit.py` and `colourblind_atlases` in `build_textures.py`). The tones were chosen with a simulation of all three kinds of colour blindness, so that no two bars look alike and names stay readable on them:
+
+| Used for | Colour |
+|---|---|
+| Health, low health level | `#3F6FD8` |
+| Health in the mini group, where class names are grey | `#1F4169` |
+| Endurance | `#D07A28` |
+| Power, medium health level | `#F1D032` |
+| Target | `#505050` |
+| High health level | `#808080` |
+| Dead members, because the client writes their name in dark red | `#8C8C8C`, mini group `#D8D8D8` |
+| Group Helper warning frame, four levels | white 4 px, `#F1D032` 3 px, `#3F6FD8` 2 px, `#808080` 1 px |
+
 ## Status effects
 
 | Effect | Colour |
 |---|---|
 | Mez | `#00FFFF` |
-| Stun (Eden only) | `#FFFF00` |
+| Stun | `#3F6FD8` |
+| Root | `#F1D032` |
 | Disease | `#FD8F4D` |
 | Poison | `#9BFF85` |
 | Nearsight | `#D19DFB` |

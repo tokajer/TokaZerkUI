@@ -21,10 +21,16 @@ print('fehlende Texturen',{(p,t) for p,g,t in R if g=='TextureName' and t not in
 print('fehlende Templates',{(p,g,t) for p,g,t in R if ('emplate' in g) and t not in names and t not in('none','true','false') and not t.isdigit()})
 # eine Variante in Options darf dieselben Namen haben wie das Fenster, das sie ersetzt
 print('doppelt',[k for k in N if 'tokazerk' in k[1] and (sum(w[:2]==k for w in W)>1 or any(len(v)>len(set(v)) for w,v in W.items() if w[:2]==k))])
-for p in glob.glob('assets/**/tokazerk*.tga',recursive=True):
+for p in glob.glob('assets/**/tokazerk*.tga',recursive=True)+glob.glob('Options/**/*.tga',recursive=True):
     b=open(p,'rb').read();w,h=b[12]|b[13]<<8,b[14]|b[15]<<8
     if b[-18:-2]!=b'TRUEVISION-XFILE':print('TGA-KENNUNG FEHLT',p)
     if w&(w-1) or h&(h-1):print('KEINE ZWEIERPOTENZ',p,w,h)
+# Der Client kuerzt lange Texturnamen und verwechselt dann Bilder, deren Anfang gleich ist
+short=collections.defaultdict(set)
+for p in FS:
+    for n in re.findall(r'<Texture>\s*<Name>([^<]*)',open(p,encoding='latin-1').read()):short[n[:30]].add(n)
+for v in short.values():
+    if len(v)>1:print('TEXTURNAMEN ZU LANG, der Client verwechselt sie',sorted(v))
 # Eden baut die vierte Quickbar nur in dieses genaue Layout ein (siehe docs/HANDOVER.md)
 w=next(d for d in E.parse('options_window.xml').getroot() if d.tag=='WindowTemplate')
 opt=[w.findtext('Width'),w.findtext('Height')]
@@ -39,7 +45,7 @@ M='external/tokazerk-ui-manager/src/Domain/'
 if not os.path.exists(M+'Variant.cs'):print('Manager nicht geprueft, zuerst: git submodule update --init --recursive')
 else:
     known=set(re.findall(r'"(Options/[^"]+)"',''.join(open(f,encoding='utf-8').read() for f in glob.glob(M+'*.cs'))))
-    # NF und OF_3D sind Standard der Server, MapWindow waehlt die Kartengroesse
-    known|={'Options/RealmWar/NF'}|set(glob.glob('Options/MapWindow/*'))
-    print('fehlt im Manager',sorted({os.path.dirname(p) for p in glob.glob('Options/**/*.xml',recursive=True)}-known))
+    # NF, OF_3D und der Pfeil in Pink sind Standard, MapWindow waehlt die Kartengroesse
+    known|={'Options/RealmWar/NF','Options/MapPointer/pink'}|set(glob.glob('Options/MapWindow/*'))
+    print('fehlt im Manager',sorted(({os.path.dirname(p) for p in glob.glob('Options/**/*.xml',recursive=True)}|{p.split('/assets/')[0] for p in glob.glob('Options/**/assets/**/*.tga',recursive=True)})-known))
     print('nur im Manager',sorted(f for f in known if not os.path.isdir(f)))

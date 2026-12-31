@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="256" height="128" viewBox="0 0 256 128">
+<title>tokazerk_compass_bar_frame</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M5 66h246a5 5 0 0 1 5 5v18a5 5 0 0 1 -5 5h-246a5 5 0 0 1 -5 -5v-18a5 5 0 0 1 5 -5Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M5 98h246a5 5 0 0 1 5 5v18a5 5 0 0 1 -5 5h-246a5 5 0 0 1 -5 -5v-18a5 5 0 0 1 5 -5Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Flaeche">
+<path fill="#0a0a0a" fill-opacity="0.7451" d="M5 2h246a5 5 0 0 1 5 5v18a5 5 0 0 1 -5 5h-246a5 5 0 0 1 -5 -5v-18a5 5 0 0 1 5 -5Z"/>
+<path fill="#0a0a0a" fill-opacity="0.7451" d="M5 34h246a5 5 0 0 1 5 5v18a5 5 0 0 1 -5 5h-246a5 5 0 0 1 -5 -5v-18a5 5 0 0 1 5 -5Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Rand">
+<g clip-path="url(#clip1)">
+<path fill="#0a0a0a" fill-opacity="0.9216" d="M0 66h1v28h-1ZM255 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8627" d="M1 66h1v28h-1ZM254 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8078" d="M2 66h1v28h-1ZM253 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.749" d="M3 66h1v28h-1ZM252 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.6902" d="M4 66h1v28h-1ZM251 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.6353" d="M5 66h1v28h-1ZM250 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.5765" d="M6 66h1v28h-1ZM249 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.5176" d="M7 66h1v28h-1ZM248 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.4627" d="M8 66h1v28h-1ZM247 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.4039" d="M9 66h1v28h-1ZM246 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.3451" d="M10 66h1v28h-1ZM245 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.2863" d="M11 66h1v28h-1ZM244 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.2314" d="M12 66h1v28h-1ZM243 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.1725" d="M13 66h1v28h-1ZM242 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.1137" d="M14 66h1v28h-1ZM241 66h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.0588" d="M15 66h1v28h-1ZM240 66h1v28h-1Z"/>
+</g>
+<path fill="#cccdd2" fill-opacity="0.5882" fill-rule="evenodd" d="M5 66h246a5 5 0 0 1 5 5v18a5 5 0 0 1 -5 5h-246a5 5 0 0 1 -5 -5v-18a5 5 0 0 1 5 -5ZM5 67h246a4 4 0 0 1 4 4v18a4 4 0 0 1 -4 4h-246a4 4 0 0 1 -4 -4v-18a4 4 0 0 1 4 -4Z"/>
+<g clip-path="url(#clip2)">
+<path fill="#0a0a0a" fill-opacity="0.9216" d="M0 98h1v28h-1ZM255 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8627" d="M1 98h1v28h-1ZM254 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.8078" d="M2 98h1v28h-1ZM253 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.749" d="M3 98h1v28h-1ZM252 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.6902" d="M4 98h1v28h-1ZM251 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.6353" d="M5 98h1v28h-1ZM250 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.5765" d="M6 98h1v28h-1ZM249 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.5176" d="M7 98h1v28h-1ZM248 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.4627" d="M8 98h1v28h-1ZM247 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.4039" d="M9 98h1v28h-1ZM246 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.3451" d="M10 98h1v28h-1ZM245 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.2863" d="M11 98h1v28h-1ZM244 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.2314" d="M12 98h1v28h-1ZM243 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.1725" d="M13 98h1v28h-1ZM242 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.1137" d="M14 98h1v28h-1ZM241 98h1v28h-1Z"/>
+<path fill="#0a0a0a" fill-opacity="0.0588" d="M15 98h1v28h-1ZM240 98h1v28h-1Z"/>
+</g>
+<path fill="#c22f2f" fill-rule="evenodd" d="M5 98h246a5 5 0 0 1 5 5v18a5 5 0 0 1 -5 5h-246a5 5 0 0 1 -5 -5v-18a5 5 0 0 1 5 -5ZM5 99h246a4 4 0 0 1 4 4v18a4 4 0 0 1 -4 4h-246a4 4 0 0 1 -4 -4v-18a4 4 0 0 1 4 -4Z"/>
+</g>
+<g inkscape:groupmode="layer" inkscape:label="Marke">
+<path fill="#e2b862" d="M123.24 66L132.76 66L128 71.236Z"/>
+<path fill="#c22f2f" d="M123.24 98L132.76 98L128 103.236Z"/>
+</g>
+</svg>

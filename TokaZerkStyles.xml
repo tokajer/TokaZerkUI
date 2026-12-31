@@ -6104,18 +6104,18 @@
         <RepeatWidth>62</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>tokazerk_wide</TextureName>
+            <TextureName>tokazerk_own_target</TextureName>
             <Left>
-                <X>0</X>
-                <Y>44</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Left>
             <Repeat>
-                <X>0</X>
-                <Y>44</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Repeat>
             <Right>
-                <X>0</X>
-                <Y>44</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>
@@ -6152,18 +6152,18 @@
         <RepeatWidth>62</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>tokazerk_wide</TextureName>
+            <TextureName>tokazerk_own_health</TextureName>
             <Left>
-                <X>0</X>
-                <Y>96</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Left>
             <Repeat>
-                <X>0</X>
-                <Y>96</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Repeat>
             <Right>
-                <X>0</X>
-                <Y>96</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>
@@ -6176,18 +6176,18 @@
         <RepeatWidth>30</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>tokazerk_wide</TextureName>
+            <TextureName>tokazerk_own_endurance</TextureName>
             <Left>
-                <X>0</X>
-                <Y>111</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Left>
             <Repeat>
-                <X>0</X>
-                <Y>111</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Repeat>
             <Right>
-                <X>0</X>
-                <Y>111</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>
@@ -6200,18 +6200,18 @@
         <RepeatWidth>30</RepeatWidth>
         <RightWidth>0</RightWidth>
         <Texture>
-            <TextureName>tokazerk_wide</TextureName>
+            <TextureName>tokazerk_own_power</TextureName>
             <Left>
-                <X>32</X>
-                <Y>111</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Left>
             <Repeat>
-                <X>32</X>
-                <Y>111</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Repeat>
             <Right>
-                <X>32</X>
-                <Y>111</Y>
+                <X>64</X>
+                <Y>0</Y>
             </Right>
         </Texture>
     </HorizontalResizeImageTemplate>
@@ -6837,74 +6837,6 @@
     </StatusIconTemplate>
 
 
-    <Texture>
-        <Name>tokazerk_group_frames</Name>
-        <File>custom/assets/tokazerk/tokazerk_group_frames.tga</File>
-    </Texture>
-
-
-    <StatusIconTemplate>
-        <Name>tokazerk_group_frame_healer</Name>
-        <TextureName>tokazerk_group_frames</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>128</Width>
-        <Height>43</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>tokazerk_group_frame_columns</Name>
-        <TextureName>tokazerk_group_frames</TextureName>
-        <TextureStart>
-            <X>128</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>158</Width>
-        <Height>43</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
-
-
-    <StatusIconTemplate>
-        <Name>tokazerk_group_frame_rows</Name>
-        <TextureName>tokazerk_group_frames</TextureName>
-        <TextureStart>
-            <X>288</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>128</Width>
-        <Height>49</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
-
-
-    <Texture>
-        <Name>tokazerk_group_frames_slim</Name>
-        <File>custom/assets/tokazerk/tokazerk_group_frames_slim.tga</File>
-    </Texture>
-
-
-    <StatusIconTemplate>
-        <Name>tokazerk_group_frame_slim</Name>
-        <TextureName>tokazerk_group_frames_slim</TextureName>
-        <TextureStart>
-            <X>0</X>
-            <Y>0</Y>
-        </TextureStart>
-        <Width>140</Width>
-        <Height>17</Height>
-        <MaxLevels>106</MaxLevels>
-        <Horizontal>false</Horizontal>
-    </StatusIconTemplate>
-
-
     <StatusIconTemplate>
         <Name>tokazerk_group_status_stun</Name>
         <TextureName>tokazerk_group_status</TextureName>
@@ -7075,6 +7007,669 @@
         <Width>100</Width>
         <Height>21</Height>
         <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_status_stun</Name>
+        <TextureName>tokazerk_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>160</Y>
+        </TextureStart>
+        <Width>54</Width>
+        <Height>28</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_group_status_root</Name>
+        <TextureName>tokazerk_group_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>90</Y>
+        </TextureStart>
+        <Width>18</Width>
+        <Height>18</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_status_root</Name>
+        <TextureName>tokazerk_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>190</Y>
+        </TextureStart>
+        <Width>54</Width>
+        <Height>28</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <!-- the own bars, not the group: Options/BarColors has these textures in other colours -->
+    <Texture>
+        <Name>tokazerk_own_health</Name>
+        <File>custom/assets/tokazerk/tokazerk_own_health.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>tokazerk_own_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_own_endurance.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>tokazerk_own_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_own_power.tga</File>
+    </Texture>
+
+
+    <Texture>
+        <Name>tokazerk_own_target</Name>
+        <File>custom/assets/tokazerk/tokazerk_own_target.tga</File>
+    </Texture>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_endurance_11_fill</Name>
+        <Height>11</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_endurance</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>10</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>10</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>10</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_endurance_11</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_endurance_11_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_11</BackgroundHResizeTemplate>
+        <Height>11</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_endurance_13_fill</Name>
+        <Height>13</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_endurance</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>22</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>22</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>22</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_endurance_13</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_endurance_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_13</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_endurance_19_fill</Name>
+        <Height>19</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_endurance</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>54</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>54</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>54</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_endurance_19</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_endurance_19_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_19</BackgroundHResizeTemplate>
+        <Height>19</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_endurance_9_fill</Name>
+        <Height>9</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_endurance</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>0</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>0</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>0</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_endurance_9</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_endurance_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_9</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_health_11_fill</Name>
+        <Height>11</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_health</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>10</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>10</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>10</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_11</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_11_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_11</BackgroundHResizeTemplate>
+        <Height>11</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_health_13_fill</Name>
+        <Height>13</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_health</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>22</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>22</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>22</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_13</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_13</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_health_21_fill</Name>
+        <Height>21</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_health</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>74</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>74</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>74</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_21</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_21_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_21</BackgroundHResizeTemplate>
+        <Height>21</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_health_23_fill</Name>
+        <Height>23</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_health</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>96</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>96</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>96</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_23</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_23_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_23</BackgroundHResizeTemplate>
+        <Height>23</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_health_9_fill</Name>
+        <Height>9</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_health</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>0</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>0</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>0</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_health_9</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_health_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_9</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_power_11_fill</Name>
+        <Height>11</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_power</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>10</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>10</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>10</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_power_11</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_power_11_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_11</BackgroundHResizeTemplate>
+        <Height>11</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_power_13_fill</Name>
+        <Height>13</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_power</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>22</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>22</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>22</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_power_13</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_power_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_13</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_power_19_fill</Name>
+        <Height>19</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_power</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>54</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>54</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>54</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_power_19</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_power_19_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_19</BackgroundHResizeTemplate>
+        <Height>19</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_power_9_fill</Name>
+        <Height>9</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_power</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>0</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>0</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>0</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_power_9</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_power_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_9</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_target_13_fill</Name>
+        <Height>13</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_target</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>22</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>22</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>22</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_target_13</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_target_13_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_xp_back_13</BackgroundHResizeTemplate>
+        <Height>13</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_target_21_fill</Name>
+        <Height>21</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_target</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>74</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>74</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>74</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_target_21</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_target_21_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_light_21</BackgroundHResizeTemplate>
+        <Height>21</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <HorizontalResizeImageTemplate>
+        <Name>tokazerk_own_target_9_fill</Name>
+        <Height>9</Height>
+        <LeftWidth>0</LeftWidth>
+        <RepeatWidth>54</RepeatWidth>
+        <RightWidth>0</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_own_target</TextureName>
+            <Left>
+                <X>0</X>
+                <Y>0</Y>
+            </Left>
+            <Repeat>
+                <X>4</X>
+                <Y>0</Y>
+            </Repeat>
+            <Right>
+                <X>58</X>
+                <Y>0</Y>
+            </Right>
+        </Texture>
+    </HorizontalResizeImageTemplate>
+
+
+    <StatusBarTemplate>
+        <Name>tokazerk_own_target_9</Name>
+        <ForegroundHResizeTemplate>tokazerk_own_target_9_fill</ForegroundHResizeTemplate>
+        <BackgroundHResizeTemplate>tokazerk_bar_back_9</BackgroundHResizeTemplate>
+        <Height>9</Height>
+        <ForegroundOffset>
+            <X>0</X>
+            <Y>0</Y>
+        </ForegroundOffset>
+    </StatusBarTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_target_9</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_target_9.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_target_9</Name>
+        <TextureName>tokazerk_round_target_9</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>125</Width>
+        <Height>9</Height>
+        <MaxLevels>101</MaxLevels>
         <Horizontal>false</Horizontal>
     </StatusIconTemplate>
 

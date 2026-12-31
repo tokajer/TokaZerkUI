@@ -187,6 +187,22 @@
         </LabelDef>
 
 
+        <!-- a click opens the money selector -->
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Label></Label>
+            <OnClickEvent>MenuBarWithdraw</OnClickEvent>
+            <Width>316</Width>
+            <Height>23</Height>
+        </InvisibleButtonDef>
+
+
     </WindowTemplate>
 
 

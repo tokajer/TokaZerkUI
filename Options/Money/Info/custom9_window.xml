@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="ISO-8859-1"?>
+<Root_Element ID="DAOCUi">
+
+<!-- @@ Editiert mit dem DAoC User Interface Editor v1.80 -->
+<!-- @@ Kostenloser Download erhältlich auf http://www.bradtownsend.com/daoced -->
+
+
+    <StatusIconTemplate>
+        <Name>money_meter_icon</Name>
+        <TextureName>tokazerk_performance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>16</Width>
+        <Height>16</Height>
+        <MaxLevels>3</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <WindowTemplate>
+        <Name>custom9_window</Name>
+        <WindowId>custom9_window</WindowId>
+        <CloseButton>false</CloseButton>
+        <MoveButton>false</MoveButton>
+        <TopRightResizeButton>false</TopRightResizeButton>
+        <BottomRightResizeButton>false</BottomRightResizeButton>
+        <BottomLeftResizeButton>false</BottomLeftResizeButton>
+        <ResizeButtonOffsetX>0</ResizeButtonOffsetX>
+        <ResizeButtonOffsetY>0</ResizeButtonOffsetY>
+        <TitleWidth>0</TitleWidth>
+        <TitleHeight>0</TitleHeight>
+        <Width>354</Width>
+        <Height>17</Height>
+        <ResizeableWidth>0</ResizeableWidth>
+        <ResizeableHeight>0</ResizeableHeight>
+        <ResizeableTwoWayWidth>0</ResizeableTwoWayWidth>
+        <ResizeableTwoWayHeight>0</ResizeableTwoWayHeight>
+        <MinWidth>0</MinWidth>
+        <MinHeight>0</MinHeight>
+        <ContextTemplateName></ContextTemplateName>
+
+
+        <FullResizeImageDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>tokazerk_window</TemplateName>
+            <Width>354</Width>
+            <Height>17</Height>
+        </FullResizeImageDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>6</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>mithril_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>22</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_mithril</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>56</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>platinum_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>72</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_platinum</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>106</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>gold_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>122</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_gold</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>156</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>silver_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>172</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_silver</Adapter>
+        </LabelDef>
+
+
+        <ImageAreaDef>
+            <Position>
+                <X>206</X>
+                <Y>4</Y>
+            </Position>
+            <TemplateName>copper_decal</TemplateName>
+        </ImageAreaDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>222</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>32</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>999</Data>
+            <Adapter>merchant_copper</Adapter>
+        </LabelDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>262</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>26</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>Ping</Data>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>288</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>money_meter_icon</TemplateName>
+            <AdapterName>lag_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <LabelDef>
+            <Position>
+                <X>312</X>
+                <Y>2</Y>
+            </Position>
+            <Color>
+                <R>255</R>
+                <G>255</G>
+                <B>255</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>22</Width>
+            <Height>14</Height>
+            <MaxCharacters>128</MaxCharacters>
+            <Data>FPS</Data>
+        </LabelDef>
+
+
+        <StatusIconDef>
+            <Position>
+                <X>334</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>money_meter_icon</TemplateName>
+            <AdapterName>framerate_meter</AdapterName>
+        </StatusIconDef>
+
+
+        <!-- a click opens the money selector -->
+        <InvisibleButtonDef>
+            <Position>
+                <X>0</X>
+                <Y>0</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Label></Label>
+            <OnClickEvent>MenuBarWithdraw</OnClickEvent>
+            <Width>354</Width>
+            <Height>17</Height>
+        </InvisibleButtonDef>
+
+
+    </WindowTemplate>
+
+
+</Root_Element>

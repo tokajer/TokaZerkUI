@@ -96,6 +96,7 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 | Event | Action |
 |---|---|
 | `ShowKeyboardConfig` | Open keyboard config window |
+| `QuickBind` | Quickbinding window, the same as `/qbind` |
 
 ---
 
@@ -125,6 +126,7 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 |---|---|
 | `ComTabRefresh` | Refresh community tab |
 | `ComGuildWithdraw` | Withdraw from guild |
+| `MenuBarWithdraw` | Money selector (take coins out of your purse), works from any window |
 | `ComGuildCommands` | Guild commands panel |
 | `ComGuildMemberSelected` | Guild member selected |
 | `ComGuildMembersShowOffline` | Show offline guild members |
@@ -149,5 +151,7 @@ These are hardcoded engine event names — they are not arbitrary strings and ca
 
 - All events are **hardcoded in the game engine** — unknown event names are silently ignored
 - There is **no mechanism** to execute slash commands (e.g. `/chatlog`) from a button. Checked on 2026-12-23: no event for `/ecraft` (server command) or `/train` (`Train`, `NewTrain` and `TrainInfo` do not open the window)
+- `ValueChooserShiftDecrease` and `ValueChooserShiftIncrease` belong in `<OnShiftClickEvent>` (amount window)
+- `KeepUpgradeLevelDec`, `KeepUpgradeLevelInc` and `KeepUpgradeAccept` do nothing in the 1.129b client (tested 2026-12-31)
 - Empty `<OnClickEvent>` tags are valid — the engine manages the button behavior natively (used in chat_config_window, bazaar_query, etc.)
 - `Togglecustom14` appears lowercased in custom14_window.xml — event names appear to be case-insensitive in the engine

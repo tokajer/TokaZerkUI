@@ -238,7 +238,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_round_health_9</TemplateName>
+            <TemplateName>tokazerk_round_target_9</TemplateName>
             <AdapterName>summary_target_hits</AdapterName>
         </StatusIconDef>
 

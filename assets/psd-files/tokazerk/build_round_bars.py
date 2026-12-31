@@ -9,6 +9,8 @@ The windows are made from the ones in Options/FloatingBars/square: change those 
 this again. It writes the main folder, both variants in Options/TargetWindow, the
 purple Summary and Options/Summary/Compact, Options/PetWindow, Options/FloatingBars/Medium
 and Small, Options/Experience/Compact, Options/GroupWindow, Options/GroupHelper and Options/floatTargetWindow, whose sources are their own square folders.
+Options/BarColors gets the pictures of the own bars in other colours (OWN_BARS in svgkit.py), so run
+build_textures.py first when its bars change. The same goes for Options/Colorblind (colourblind in svgkit.py).
 """
 import os,re
 os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
@@ -19,7 +21,7 @@ H=1024
 BLUE,GREEN,RED,YELLOW=C('1F4169'),C('0B6132'),C('721010'),C('F1D032')
 BARS={
  'target':(256,200,21,BLUE,LIGHT,False),'target_purple':(256,200,21,C('800080'),LIGHT,False),
- 'target_wide':(512,500,21,BLUE,LIGHT,False),'target_compact':(128,120,13,BLUE,LIGHT,False),
+ 'target_wide':(512,500,21,BLUE,LIGHT,False),'target_compact':(128,120,13,BLUE,LIGHT,False),'target_9':(128,125,9,RED,DARK,True),
  'health':(512,300,21,RED,DARK,True),'endurance':(256,200,19,GREEN,DARK,True),'power':(256,200,19,YELLOW,DARK,True),
  'xp_level':(256,148,13,BLUE,LIGHT,True),'xp_realm':(256,148,13,C('9F5627',180),LIGHT,True),'xp_champion':(256,148,13,C('1C7507'),LIGHT,True),
  'health_23':(256,200,23,RED,DARK,True),'endurance_11':(256,200,11,GREEN,DARK,True),'power_11':(256,200,11,YELLOW,DARK,True),
@@ -34,23 +36,23 @@ BARS={
 # inverted health bars: only the missing health is drawn, 100 % is invisible, level 0 (dead) is dark. (texture width, bar width, height)
 INVERTED={f'tokazerk_{s}_{n}_inverted':(s,*v) for s in('round','square') for n,v in(('group_tile',(128,120,21)),('group_slim',(256,140,17)),('group_health',(256,235,17)),('tile_health',(128,100,21)))}
 # window written: {template in the square window: round template}
-T='tokazerk_target_blue_light_21'
+T='tokazerk_own_target_21'
 WINDOWS={
  'custom2_window':{T:'target'},'Options/TargetWindow/blue(TokaZerk)/custom2_window':{T:'target'},'Options/TargetWindow/purple/custom2_window':{T:'target_purple'},
- 'custom5_window':{'tokazerk_health_21':'health'},'custom16_window':{'tokazerk_target_19':'endurance'},'custom17_window':{'tokazerk_power_19':'power'},
+ 'custom5_window':{'tokazerk_own_health_21':'health'},'custom16_window':{'tokazerk_own_endurance_19':'endurance'},'custom17_window':{'tokazerk_own_power_19':'power'},
  'float_level_exp_window':{'tokazerk_xp_level_13':'xp_level'},'float_realm_exp_window':{'tokazerk_xp_realm_13':'xp_realm'},'float_champ_exp_window':{'tokazerk_xp_champion_13':'xp_champion'},
- 'summary':{T:'target','tokazerk_health_23':'health_23','tokazerk_target_11':'endurance_11','tokazerk_power_11':'power_11'},
- 'Options/Summary/Compact/summary':{T:'target','tokazerk_health_13':'health_13','tokazerk_endurance_9':'endurance_half','tokazerk_power_9':'power_half'},
- 'Options/Summary/purple/summary':{T:'target_purple','tokazerk_health_23':'health_23','tokazerk_target_11':'endurance_11','tokazerk_power_11':'power_11'},
- 'Options/Summary/Compact/purple/summary':{T:'target_purple','tokazerk_health_13':'health_13','tokazerk_endurance_9':'endurance_half','tokazerk_power_9':'power_half'},
- 'new_summary_window':{'tokazerk_health_9':'health_9','tokazerk_endurance_9':'endurance_9','tokazerk_power_9':'power_9'},
+ 'summary':{T:'target','tokazerk_own_health_23':'health_23','tokazerk_own_endurance_11':'endurance_11','tokazerk_own_power_11':'power_11'},
+ 'Options/Summary/Compact/summary':{T:'target','tokazerk_own_health_13':'health_13','tokazerk_own_endurance_9':'endurance_half','tokazerk_own_power_9':'power_half'},
+ 'Options/Summary/purple/summary':{T:'target_purple','tokazerk_own_health_23':'health_23','tokazerk_own_endurance_11':'endurance_11','tokazerk_own_power_11':'power_11'},
+ 'Options/Summary/Compact/purple/summary':{T:'target_purple','tokazerk_own_health_13':'health_13','tokazerk_own_endurance_9':'endurance_half','tokazerk_own_power_9':'power_half'},
+ 'new_summary_window':{'tokazerk_own_health_9':'health_9','tokazerk_own_target_9':'target_9','tokazerk_own_endurance_9':'endurance_9','tokazerk_own_power_9':'power_9'},
  'custom7_window':{'tokazerk_health_21':'tile_health','tokazerk_endurance_9':'tile_endurance','tokazerk_power_9':'tile_power'},
  'new_group_window':{'tokazerk_health_17':'group_health'},'minipet_window':{'tokazerk_health_21':'pet_health'},
  **{f'Options/GroupWindow/{d}/new_group_window':{'tokazerk_health_21':'group_tile','tokazerk_health_17':'group_slim','tokazerk_power_9':'group_power','tokazerk_endurance_9':'group_endurance'} for d in('Healer','Columns','Rows','Slim')},
  'Options/PetWindow/Small/minipet_window':{'tokazerk_health_21':'pet_health'},'Options/PetWindow/Wide/minipet_window':{'tokazerk_health_21':'pet_health'},
- 'float_target_window':{T:'target'},'Options/floatTargetWindow/Wide/float_target_window':{T:'target_wide'},'Options/floatTargetWindow/Compact/float_target_window':{'tokazerk_target_blue_light_13':'target_compact'},
- **{f'Options/FloatingBars/{d}/{w}_window':{a:b} for d,l in(('Medium',(('custom5','tokazerk_health_13','health_13'),('custom16','tokazerk_target_13','endurance_13'),('custom17','tokazerk_power_13','power_13'))),
-  ('Small',(('custom5','tokazerk_health_11','health_small'),('custom16','tokazerk_target_11','endurance_small'),('custom17','tokazerk_power_11','power_small')))) for w,a,b in l},
+ 'float_target_window':{T:'target'},'Options/floatTargetWindow/Wide/float_target_window':{T:'target_wide'},'Options/floatTargetWindow/Compact/float_target_window':{'tokazerk_own_target_13':'target_compact'},
+ **{f'Options/FloatingBars/{d}/{w}_window':{a:b} for d,l in(('Medium',(('custom5','tokazerk_own_health_13','health_13'),('custom16','tokazerk_own_endurance_13','endurance_13'),('custom17','tokazerk_own_power_13','power_13'))),
+  ('Small',(('custom5','tokazerk_own_health_11','health_small'),('custom16','tokazerk_own_endurance_11','endurance_small'),('custom17','tokazerk_own_power_11','power_small')))) for w,a,b in l},
  **{f'Options/Experience/Compact/float_{w}_exp_window':{f'tokazerk_xp_{n}_13':f'xp_{n}'} for w,n in(('level','level'),('realm','realm'),('champ','champion'))},
  'stats_group_window':{'tokazerk_health_13':'tab_health','tokazerk_endurance_13':'tab_endurance','tokazerk_power_13':'tab_power'}}
 def bar(l,y,w,h,c):
@@ -73,6 +75,8 @@ def inverted(item):
                 bar(a.L('Fill'),l*h,W,h,c) if shape=='round' else a.L('Fill').path(rect_d(0,l*h,W,h),c)
     print(export(a),n,'levels')
 each(inverted,INVERTED.items())
+print(own_colours('.'),'pictures in other colours')
+print(colourblind('.'),'pictures for the colour-blind mode')
 STY='TokaZerkStyles.xml';SRC='Options/FloatingBars/square/'
 rd=lambda p:open(p,'rb').read().decode('latin-1')
 def wr(p,t):open(p,'wb').write(t.encode('latin-1'))

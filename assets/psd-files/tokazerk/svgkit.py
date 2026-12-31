@@ -112,8 +112,11 @@ class Atlas:
         p=f'{HERE}svg/{s.folder}/{s.name}.svg';open(p,'w',encoding='utf-8',newline='\n').write(s.svg());return Picture(p,s.map)
 class Picture:
     """Gerenderte SVG-Datei: eine Pixelebene je SVG-Ebene, in Texturgroesse mal z."""
-    def __init__(s,path,cells={},z=1):
-        s.map=cells;r=ET.parse(path).getroot();s.size=tuple(round(float(v))*z for v in r.get('viewBox').split()[2:]);s.layers=[]
+    def __init__(s,path,cells={},z=1,colour=None):
+        # colour: alle Farben ausser Schwarz (der Spur) durch diese ersetzen
+        t=open(path,encoding='utf-8').read()
+        if colour:t=re.sub('(fill|stroke)="#(?!000000)[0-9a-f]{6}"',rf'\1="#{colour.lower()}"',t)
+        s.map=cells;r=ET.fromstring(t);s.size=tuple(round(float(v))*z for v in r.get('viewBox').split()[2:]);s.layers=[]
         ls=[g for g in r if g.get(f'{{{INK}}}groupmode')=='layer']
         for g in ls:
             q=ET.Element(r.tag,r.attrib);q.extend(e for e in r if e not in ls);q.append(g)
@@ -169,6 +172,49 @@ def each(fn,items):
     global _job;_job=fn
     with mp.get_context('fork').Pool(min(8,mp.cpu_count())) as p:return p.map(_run,list(items),1)
 def _run(i):return _job(i)
+# ---- Farben der eigenen Balken (Options/BarColors): dieselben Bilder in anderer Farbe
+OWN_BARS={
+ 'Health':('round_health','round_health_23','round_health_13','round_health_9','round_health_small','hud_health','own_health'),
+ 'Power':('round_power','round_power_11','round_power_13','round_power_9','round_power_small','round_power_half','hud_power','own_power'),
+ 'Endurance':('round_endurance','round_endurance_11','round_endurance_13','round_endurance_9','round_endurance_small','round_endurance_half','hud_endurance','own_endurance'),
+ 'Target':('round_target','round_target_wide','round_target_compact','round_target_9','hud_target','own_target')}
+OWN_COLOURS={
+ 'Health':{'green':'0B6132','blue':'1F4169','purple':'800080'},'Power':{'blue':'3F6FD8','purple':'800080'},
+ 'Endurance':{'yellow':'F1D032','orange':'93541C'},'Target':{'purple':'800080','red':'721010','green':'0B6132','orange':'93541C'}}
+def own_colours(out,z=1):
+    """Schreibt jeden Farbordner nach out. Gepackte TGAs, sonst waeren es mit 4K ueber 200 MB."""
+    import os
+    todo=[(b,c,h,n) for b,cs in OWN_COLOURS.items() for c,h in cs.items() for n in OWN_BARS[b]]
+    for b,c,_,_ in todo:os.makedirs(f'{out}/Options/BarColors/{b}/{c}/assets/tokazerk',exist_ok=True)
+    def one(j):
+        b,c,h,n=j;im=Picture(f'{HERE}svg/textures/tokazerk_{n}.svg',z=z,colour=h).flat()
+        im.save(f'{out}/Options/BarColors/{b}/{c}/assets/tokazerk/tokazerk_{n}.tga',compression='tga_rle',orientation=-1)
+    each(one,todo);return len(todo)
+# ---- Farbenblind-Modus (Options/Colorblind): dieselben Bilder ohne Rot und Gruen, svg/colorblind ist Ergebnis
+CB={'health':'3F6FD8','endurance':'D07A28','target':'505050','dead':'8C8C8C'}
+CB_FILL={**dict.fromkeys(('721010',),CB['health']),**dict.fromkeys(('1c7507','0b6132'),CB['endurance']),'2a0808':CB['dead']}
+CB_MINI={**CB_FILL,'721010':'1F4169','2a0808':'D8D8D8'}  # Mini Group: der Klassenname auf dem Balken ist grau
+CB_TARGET=(*OWN_BARS['Target'],'healer_target')
+CB_BARS=('health','endurance',*OWN_BARS['Health'],*OWN_BARS['Endurance'],'minigroup','minigroup_mirrored','group_parts',
+ *(f'round_{n}' for n in('tile_health','tile_endurance','group_health','group_tile','group_slim','group_endurance','pet_health','tab_health','tab_endurance')),
+ *(f'{s}_{n}_inverted' for s in('round','square') for n in('group_tile','group_slim','group_health','tile_health')))
+CB_DEAD=('round_tile_health','round_group_health','round_group_tile','round_group_slim')  # hier steht der Name auf dem Balken
+def colourblind(out,z=1,recolour=True):
+    """Faerbt die Balken um (recolour) und schreibt alle Bilder aus svg/colorblind nach out."""
+    import glob,os
+    d=f'{HERE}svg/colorblind/'
+    if recolour:
+        for n in CB_BARS+CB_TARGET:
+            t=open(f'{HERE}svg/textures/tokazerk_{n}.svg',encoding='utf-8').read()
+            if n in CB_TARGET:t=re.sub('#(?:721010|1f4169)','#'+CB['target'],t)
+            else:
+                c=CB_MINI if n.startswith('minigroup') else CB_FILL;t=re.sub('#('+'|'.join(c)+')',lambda m:'#'+c[m[1]],t)
+            # Stufe 0 = tot: helles Feld, der Client schreibt den Namen dort dunkelrot
+            if n in CB_DEAD:t,k=re.subn(r'(label="Track">\s*<path )fill="#000000" fill-opacity="[^"]*"',rf'\1fill="#{CB["dead"]}"',t);assert k==1,n
+            open(f'{d}tokazerk_{n}.svg','w',encoding='utf-8',newline='\n').write(t)
+    o=f'{out}/Options/Colorblind/assets/tokazerk';os.makedirs(o,exist_ok=True)
+    def one(p):Picture(p,z=z).flat().save(f'{o}/{os.path.basename(p)[:-4]}.tga',compression='tga_rle',orientation=-1)
+    fs=sorted(glob.glob(d+'*.svg'));each(one,fs);return len(fs)
 # ---- Grundformen
 def rr(a,layer,x,y,w,h,r,c,width=0):
     # rundes Rechteck; width>0 = nur Umriss nach innen

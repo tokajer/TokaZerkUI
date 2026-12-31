@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_power_11</TemplateName>
+            <TemplateName>tokazerk_own_power_11</TemplateName>
             <AdapterName>summary_player_power</AdapterName>
             <Width>125</Width>
         </StatusBarDef>

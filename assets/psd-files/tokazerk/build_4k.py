@@ -183,9 +183,14 @@ def main():
         used|={f[7:] for f in re.findall(r'<File>\s*(custom/[^<]*?)\s*</File>',rd(p)) if not f.startswith('custom/assets/1x/') and os.path.basename(p) not in KEEP}
         if os.path.basename(p) in KEEP:
             for f in re.findall(r'<File>\s*custom/([^<]*?)\s*</File>',rd(p)):os.makedirs(os.path.dirname(f'{OUT}/{f}'),exist_ok=True);shutil.copy(f,f'{OUT}/{f}')
+    # some variants bring pictures that no main window uses, for example the bar compass
+    for p in options:
+        if not p.startswith(KEEP_OPTIONS):used|={f[7:] for f in re.findall(r'<File>\s*(custom/assets/tokazerk/[^<]*?)\s*</File>',rd(f'{OUT}/{p}'))}
     for n in('pink','red','red_classic'):
         d=f'{OUT}/Options/MapPointer/{n}/assets';os.makedirs(d+'/tokazerk',exist_ok=True);tga(d+'/tokazerk/tokazerk_map_pointer.tga',redrawn('tokazerk_map_pointer_'+n))
         os.makedirs(d+'/1x',exist_ok=True);shutil.copy(f'Options/MapPointer/{n}/assets/tokazerk/tokazerk_map_pointer.tga',d+'/1x/')
+    svgkit.own_colours(OUT,Z)
+    svgkit.colourblind(OUT,Z,recolour=False)
     svg={os.path.basename(f)[:-4] for f in glob.glob(SVG+'*.svg')}
     todo=[f for f in sorted(used) if f.endswith('.tga')]
     names={f:os.path.basename(f)[:-4] for f in todo};names={f:'tokazerk_map_pointer_pink' if n=='tokazerk_map_pointer' else n for f,n in names.items()}

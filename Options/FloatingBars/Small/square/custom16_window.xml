@@ -37,7 +37,7 @@
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
-            <TemplateName>tokazerk_target_11</TemplateName>
+            <TemplateName>tokazerk_own_endurance_11</TemplateName>
             <AdapterName>summary_player_end</AdapterName>
             <Width>125</Width>
         </StatusBarDef>
