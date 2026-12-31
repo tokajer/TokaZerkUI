@@ -7758,4 +7758,110 @@
     </StatusBarTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_chat</Name>
+        <File>custom/assets/tokazerk/tokazerk_chat.tga</File>
+    </Texture>
+
+
+    <FullResizeImageTemplate>
+        <Name>tokazerk_chat_fill</Name>
+        <TopHeight>6</TopHeight>
+        <MiddleHeight>50</MiddleHeight>
+        <BottomHeight>6</BottomHeight>
+        <LeftWidth>6</LeftWidth>
+        <MiddleWidth>50</MiddleWidth>
+        <RightWidth>6</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_chat</TextureName>
+            <TopLeft>
+                <X>0</X>
+                <Y>0</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>6</X>
+                <Y>0</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>56</X>
+                <Y>0</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>0</X>
+                <Y>6</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>6</X>
+                <Y>6</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>56</X>
+                <Y>6</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>0</X>
+                <Y>56</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>6</X>
+                <Y>56</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>56</X>
+                <Y>56</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
+    <FullResizeImageTemplate>
+        <Name>tokazerk_chat_outline</Name>
+        <TopHeight>6</TopHeight>
+        <MiddleHeight>50</MiddleHeight>
+        <BottomHeight>6</BottomHeight>
+        <LeftWidth>6</LeftWidth>
+        <MiddleWidth>50</MiddleWidth>
+        <RightWidth>6</RightWidth>
+        <Texture>
+            <TextureName>tokazerk_chat</TextureName>
+            <TopLeft>
+                <X>64</X>
+                <Y>0</Y>
+            </TopLeft>
+            <TopMiddle>
+                <X>70</X>
+                <Y>0</Y>
+            </TopMiddle>
+            <TopRight>
+                <X>120</X>
+                <Y>0</Y>
+            </TopRight>
+            <MiddleLeft>
+                <X>64</X>
+                <Y>6</Y>
+            </MiddleLeft>
+            <MiddleMiddle>
+                <X>70</X>
+                <Y>6</Y>
+            </MiddleMiddle>
+            <MiddleRight>
+                <X>120</X>
+                <Y>6</Y>
+            </MiddleRight>
+            <BottomLeft>
+                <X>64</X>
+                <Y>56</Y>
+            </BottomLeft>
+            <BottomMiddle>
+                <X>70</X>
+                <Y>56</Y>
+            </BottomMiddle>
+            <BottomRight>
+                <X>120</X>
+                <Y>56</Y>
+            </BottomRight>
+        </Texture>
+    </FullResizeImageTemplate>
+
+
 </Root_Element>

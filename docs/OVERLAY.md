@@ -31,7 +31,7 @@ On Windows, with Python from python.org, use `py` instead of `python3` (`py -B a
 
 Before it writes, the script copies the folder to `overlay-backup-<date>` next to it. To undo, copy that folder back.
 
-**Window alpha of the game.** Our windows are made for the values of Eden's `default.ini` (68 for most windows, chat Main 58 and Combat 38, clock 38). Characters the client set up without them have its built-in 100 everywhere and look darker (about 94 % instead of 76 %). The script sets Eden's values for these characters. It only touches files in which all these windows are still at 100, so own settings stay. A chat window shows the alpha of its active tab, so every chat tab still at 100 also gets the alpha of the Main or Combat tab it shares a window with (same place and size). Without that the window turns dark as soon as you click Group or Guild. Close the game first, it writes its values back when a character logs out. The old files go to `eden-backup-<date>` next to the folder `eden`.
+**Window alpha of the game.** Our windows are made for the values of Eden's `default.ini` (68 for most windows, chat Main 58 and Combat 38, clock 38). Characters the client set up without them have its built-in 100 everywhere and look darker (about 94 % instead of 76 %). The script sets Eden's values for these characters. It only touches files in which all these windows are still at 100, so own settings stay. The other chat tabs stay at 100, as in `default.ini`; the chat looks the same in every tab. Close the game first, it writes its values back when a character logs out. The old files go to `eden-backup-<date>` next to the folder `eden`.
 
 ### Palette file
 

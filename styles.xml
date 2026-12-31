@@ -1011,7 +1011,7 @@
     <ChatControlTemplate>
         <Name>chat</Name>
         <FontName>TokaSmall</FontName>
-        <BackgroundTemplate>tokazerk_window</BackgroundTemplate>
+        <BackgroundTemplate>tokazerk_chat_outline</BackgroundTemplate>
         <ScrollbarTemplate>tokazerk_vscroll_inset</ScrollbarTemplate>
     </ChatControlTemplate>
 

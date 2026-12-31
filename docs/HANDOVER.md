@@ -82,6 +82,11 @@ Often used: `tokazerk_window`, `tokazerk_titlebar` (26 px high, title at y 5), `
 - A square bar draws its dark back again in every layer, which darkens the colour. The square files have two more layers with the `_top` templates, which have an empty back (`tokazerk_wide_empty_*`). `build_round_bars.py` leaves these layers out of the round windows.
 - Move or resize all layers of a bar together.
 
+## Chat window
+
+- Eden's `default.ini` gives the tab Main alpha 58, Combat 38 and all other tabs 100. The client draws the background of the `ChatControlDef` with the alpha of the open tab, but the other elements of the window keep theirs when the tab changes (tested 2026-12-31). So the control only has a border (`tokazerk_chat_outline`), and `chat_window.xml` draws the fill (`tokazerk_chat_fill`). Do not give the template `chat` in `styles.xml` a filled background again, or the chat turns dark in the side tabs.
+- The fill reaches to the bottom of the window, behind the entry line, because windows without an entry line (Combat) have a taller text area. The entry line is therefore only a border too.
+
 ## Map window
 
 - The client multiplies the zone map with the window alpha, and Eden starts it at 68. `map_window.xml` therefore draws `tokazerk_map_back` three times behind the map, so nothing shines through. A second `DynamicImageDef` for the map does not work, the client fills only one.

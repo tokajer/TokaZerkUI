@@ -699,13 +699,6 @@ def eden_alpha(data):
             want = WINDOW_ALPHA.get(k) or ({CHAT_FIELD: CHAT_ALPHA[f[0]]} if f[0] in CHAT_ALPHA else {})
             for n, a in want.items():
                 if n < len(f) and f[n] == '100': f[n] = str(a)
-    # A chat window shows the alpha of its active tab. Tabs of one window share its place
-    # and size; a tab still at 100 gets the alpha of the window's Main or Combat tab.
-    chats = [f for k, (i, f) in found.items() if k.startswith('ChatWindow') and len(f) > CHAT_FIELD]
-    for f in chats:
-        if f[CHAT_FIELD] != '100': continue
-        lead = next((g for g in chats if g[0] in CHAT_ALPHA and g[1:5] == f[1:5] and g[CHAT_FIELD] != '100'), None)
-        if lead: f[CHAT_FIELD] = lead[CHAT_FIELD]
     for k, (i, f) in found.items():
         end = '\r' if lines[i].endswith('\r') else ''
         lines[i] = f'{k}={",".join(f)}{end}'

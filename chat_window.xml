@@ -77,6 +77,23 @@
         </FullResizeImageDef>
 
 
+        <!-- The client draws the background of the chat control with the alpha of the open tab.
+             The window itself keeps one alpha, so the fill of the text area is drawn here. -->
+        <FullResizeImageDef>
+            <Position>
+                <X>5</X>
+                <Y>19</Y>
+            </Position>
+            <Alignment>
+                <GrowWidth>true</GrowWidth>
+                <GrowHeight>true</GrowHeight>
+            </Alignment>
+            <TemplateName>tokazerk_chat_fill</TemplateName>
+            <Width>340</Width>
+            <Height>178</Height>
+        </FullResizeImageDef>
+
+
         <ChatControlDef>
             <ControlId>1000</ControlId>
             <Position>
@@ -107,7 +124,7 @@
             <Alignment>
                 <GrowWidth>true</GrowWidth>
             </Alignment>
-            <TemplateName>tokazerk_window</TemplateName>
+            <TemplateName>tokazerk_chat_outline</TemplateName>
             <Width>343</Width>
             <Height>16</Height>
         </FullResizeImageDef>

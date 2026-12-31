@@ -32,6 +32,11 @@ frame('field',192,64,62,62,4,FIELD,FLINE)
 F.cell('titlebar',128,92,62,26);part(F,'Surface',128,92,62,36,5,C('000000',150),0,62,26);rect(F.L('Hairline'),128,117,62,1,W+(48,))
 F.cell('tab_active',64,90,62,18);rect(F.L('Accent'),64,106,62,2,TEAL)
 
+# Chat: fill and border of the text area apart, see chat_window.xml
+CH=Atlas('tokazerk_chat',(128,64))
+CH.cell('chat_fill',0,0,62,62);rr(CH,'Surface',0,0,62,62,5,PANEL)
+CH.cell('chat_outline',64,0,62,62);rr(CH,'Hairline',64,0,62,62,5,W+(36,),1)
+
 B=Atlas('tokazerk_buttons',(512,256))
 for n in('Container','State layer','Outline','Accent','Icons'):B.L(n)
 ST=('normal','hover','pressed','disabled')
@@ -596,6 +601,6 @@ def parts():
 BARS={'health':'721010','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
-    A_=[*compasses(),F,B,R,A,AS,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),grouphelper(),healer(),healer_buffs(),healer_target(),healer_colorblind(),compass('tokazerk_compass_small',(2048,128),.75,True),compass('tokazerk_compass_large',(4096,256),1.5,True),minigroup_mirrored(),groupparts(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*map(own,OWN),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
+    A_=[*compasses(),F,CH,B,R,A,AS,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),grouphelper(),healer(),healer_buffs(),healer_target(),healer_colorblind(),compass('tokazerk_compass_small',(2048,128),.75,True),compass('tokazerk_compass_large',(4096,256),1.5,True),minigroup_mirrored(),groupparts(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*map(own,OWN),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
     each(export,A_);os.makedirs(HERE+'svg/colorblind',exist_ok=True);each(lambda a:a.render() and None,colourblind_atlases())  # die Bilder daraus schreibt build_round_bars.py
     json.dump({a.name:a.map for a in A_},open(HERE+'cells.json','w'),indent=1)

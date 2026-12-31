@@ -2815,6 +2815,20 @@
    18
   ]
  },
+ "tokazerk_chat": {
+  "chat_fill": [
+   0,
+   0,
+   62,
+   62
+  ],
+  "chat_outline": [
+   64,
+   0,
+   62,
+   62
+  ]
+ },
  "tokazerk_buttons": {
   "button62x18_normal": [
    0,

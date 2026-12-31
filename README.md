@@ -319,7 +319,7 @@ Right-click a window in the game, choose **Window Alpha** and set the value:
 
 The Summary window needs no change. Its bars are solid at 68 and at 100.
 
-A chat window shows the alpha of the tab that is open. So click each tab (Group, Guild …) and give it the value of the Main or Combat tab in the same window. Otherwise the chat turns dark when you click it.
+The other chat tabs (Group, Guild …) need no change. The chat looks the same in every tab of a window.
 
 #### Automatic: the script
 
@@ -338,7 +338,7 @@ Run it again after every launcher update. The overlays change at the next game s
 
 It finds the launcher, the overlay folder and the character files on its own: on Windows in `%LOCALAPPDATA%`, `%APPDATA%` and `Program Files`, on Linux the AppImage and the Wine or Proton prefix of the launcher. If it does not find them, give them with `--asar PATH`, `--overlay PATH` or `--characters DIR`.
 
-It only changes the window alpha of characters whose windows are still at the game's built-in 100. Inactive chat tabs that are still at 100 get the value of the Main or Combat tab in the same window. Your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
+It only changes the window alpha of characters whose windows are still at the game's built-in 100. Your own settings stay. If the game is running, it leaves the character files alone, because the game would write its own values back when you log out. Backups go next to the overlay folder and next to the character folder.
 
 Details and all options are in [OVERLAY.md](docs/OVERLAY.md).
 
