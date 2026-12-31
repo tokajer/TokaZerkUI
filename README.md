@@ -4,7 +4,7 @@
 
 **Install it with the TokaZerk UI Manager:** [Download for Windows](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-win-x64.exe) | [Download for Linux](https://github.com/ZZerker/tokazerk-ui-manager/releases/latest/download/TokaZerkUIManager-linux-x64.AppImage) | [How to install](#installation)
 
-![TokaZerk UI in Camelot with the map, Interface Elements, Game Options and group windows open](docs/images/overview.jpg)
+![TokaZerk UI in Hibernia with the map, Interface Elements, a target and the group windows open](docs/images/overview.jpg)
 
 *Preview with example data, made with the TokaZerk UI Manager*
 
@@ -48,10 +48,15 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 - **One consistent look:** Flat, dark windows with silver icons and a single gold tone, including the windows built into the client, such as the inventory, quickbars and dialogs.
 - **Everything in one place:** **Interface Elements** opens almost every window, sorted into groups.
 - **Font-based text:** TokaZerk uses true fonts instead of text drawn as images, so text stays crisp and readable.
-- **Group windows:** Group Helper, Healers Helper and Mini Group.
+- **Group windows:** Floating group, Group Helper, Healers Helper and Mini Group, each in several layouts. Symbols show mez, stun, root, disease, poison and nearsight.
+- **Inverted bars:** The floating group and the Group Helper can show only the missing health, so the wounded stand out.
+- **Colours:** Choose the colours of your own bars and the target bar, or turn on the colour-blind mode.
+- **Many window versions:** Compass, Summary, target, pet, money, concentration, clock and more come in different shapes and sizes.
 - **In-game guides:** Crafting Journal, Realm Rank Chart, Armor Resists and Target Resists.
-- **Switchable maps:** Choose between **large** and **small** map layouts.
-- **Variants and free slots:** Swap single windows for another version, or build your own in two free window slots.
+- **Maps:** Zone maps in 256, 512 or 1024 px and war maps with zone names.
+- **4K package:** The whole UI in double size for 3840 x 2160 monitors.
+- **Easy setup:** The [TokaZerk UI Manager](https://github.com/ZZerker/tokazerk-ui-manager) installs and updates the UI and shows every version in a live preview.
+- **Free slots:** Build your own windows in three free window slots.
 
 ---
 
@@ -59,13 +64,35 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 **The whole UI** (preview with example data)
 
-![The UI with a group, a target, the warmap and chat](docs/images/hud.jpg)
+![The UI with a group, a pet, a target, the warmap and chat](docs/images/hud.jpg)
+
+This picture uses other window versions than the standard: the healer group, the Healers Helper with buffs, the inverted Group Helper, the wide Summary and pet windows, the bar compass and the money window with ping and FPS.
 
 **Group windows** (example data)
 
-| Healers Helper | Healers Helper, wide tiles | Group Helper |
+| Healers Helper | Floating group | Floating group, slim and inverted |
 |---|---|---|
-| ![Healers Helper](docs/images/windows/healers-helper.jpg) | ![Healers Helper, wide tiles](docs/images/windows/group-helper-v2.jpg) | ![Group Helper](docs/images/windows/group-helper.jpg) |
+| ![Healers Helper](docs/images/windows/healers-helper.jpg) | ![Floating group](docs/images/windows/floating-group.jpg) | ![Floating group, slim and inverted](docs/images/options/group-slim-inverted.jpg) |
+
+| Healers Helper with buffs | Floating group for healers |
+|---|---|
+| ![Healers Helper with buffs](docs/images/options/helper-buffs.jpg) | ![Floating group for healers](docs/images/options/group-healer.jpg) |
+
+**Colours** (example data)
+
+| Standard | Other bar colours | Colour-blind mode |
+|---|---|---|
+| ![Standard](docs/images/windows/summary.jpg) | ![Other bar colours](docs/images/options/colours-green.jpg) | ![Colour-blind mode](docs/images/options/cb-summary.jpg) |
+
+| Floating group, colour-blind | Healers Helper, colour-blind |
+|---|---|
+| ![Floating group, colour-blind](docs/images/options/cb-group.jpg) | ![Healers Helper, colour-blind](docs/images/options/cb-helper.jpg) |
+
+**Compass**
+
+| Round | 3D ring | Bar |
+|---|---|---|
+| ![Round](docs/images/windows/compass.jpg) | ![3D ring](docs/images/options/compass-ring.jpg) | ![Bar](docs/images/options/compass-bar.jpg) |
 
 **Crafting Journal**
 
@@ -79,7 +106,7 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 
 ![Armor Resists for all three realms](docs/images/armor-resists.png)
 
-More than 90 pictures of the other windows are in the [window gallery](docs/SCREENSHOTS.md).
+Pictures of almost every window and of the [window options](docs/SCREENSHOTS.md#window-options) are in the [window gallery](docs/SCREENSHOTS.md).
 
 ---
 
@@ -203,13 +230,13 @@ There are two ways to make the UI twice as large on a 3840 x 2160 monitor. Use o
 
 With the 4K package, the inventory also overlaps the tab icons of its window. The UI files cannot change that.
 
-**4K package:** close the game, download `TokaZerkUI-4K-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and install it as in [Manual Installation](#manual-installation). Delete the old `custom` folder first. The large zone maps are included. Your windows have to be arranged once again. Manager versions up to 1.0.9-beta.1 do not know this package: updating with them brings back the normal version.
+**4K package:** the [manager](#installation) (1.0.9 or newer) offers it above the install button. By hand: close the game, download `TokaZerkUI-4K-….zip` from the [latest release](https://github.com/tokajer/TokaZerkUI/releases/latest) and install it as in [Manual Installation](#manual-installation). Delete the old `custom` folder first. The large zone maps are included. Your windows have to be arranged once again. Manager versions up to 1.0.9-beta.1 do not know this package: updating with them brings back the normal version.
 
 **`ui_scale`:** keep the normal UI and close the game. Open `%APPDATA%\Electronic Arts\Dark Age of Camelot\eden\user.dat` in a text editor and change `ui_scale=1000` to `ui_scale=2000`. `1000` is the normal size.
 
 ### Free Window Slots
 
-Two custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
+Three custom windows are empty and labelled **FREE** in Interface Elements. [CUSTOM_WINDOWS.md](docs/CUSTOM_WINDOWS.md) explains how to build your own window in them.
 
 ### Eden Launcher Overlays and Window Alpha
 

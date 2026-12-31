@@ -2,13 +2,15 @@
 
 Almost every window of the TokaZerk UI, taken in the game. Windows marked with * need a group, a siege or something similar and are shown with example data. Windows marked with † are not taken in the game: they are drawn by the preview of the TokaZerk UI Manager, also with example data.
 
+Other versions of the windows are under [Window Options](#window-options).
+
 ## Main Menu and Settings
 
 | Interface Elements† | Main Menu |
 |---|---|
 | ![Interface Elements](images/windows/interface-elements.jpg) | ![Main Menu](images/windows/main-menu.jpg) |
 
-| Game Options† | Keyboard Configuration |
+| Game Options† | Keyboard Configuration† |
 |---|---|
 | ![Game Options](images/windows/options.jpg) | ![Keyboard Configuration](images/windows/keyboard.jpg) |
 
@@ -36,17 +38,17 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 
 ## HUD
 
-| Summary | New Summary | Floating Target |
+| Summary† | New Summary† | Floating Target† |
 |---|---|---|
-| ![Summary](images/windows/summary.jpg) | ![New Summary](images/windows/new-summary.jpg) | ![Floating Target](images/windows/float-bars.jpg) |
+| ![Summary](images/windows/summary.jpg) | ![New Summary](images/windows/new-summary.jpg) | ![Floating Target](images/windows/float-target.jpg) |
 
-| Target Window | Quickbars | Level and Realm XP | Clock | Compass |
+| Target Window | Quickbars | Champion, Level and Realm XP† | Clock | Compass† |
 |---|---|---|---|---|
-| ![Target Window](images/windows/target-health.jpg) | ![Quickbars](images/windows/quickbars.jpg) | ![Level and Realm XP](images/windows/xp-bars.jpg) | ![Clock](images/windows/clock.jpg) | ![Compass](images/windows/compass.jpg) |
+| ![Target Window](images/windows/target-health.jpg) | ![Quickbars](images/windows/quickbars.jpg) | ![Champion, Level and Realm XP](images/windows/xp-bars.jpg) | ![Clock](images/windows/clock.jpg) | ![Compass](images/windows/compass.jpg) |
 
-| Performance | Chat |
-|---|---|
-| ![Performance](images/windows/performance.jpg) | ![Chat](images/windows/chat.jpg) |
+| Performance | Money† | Chat |
+|---|---|---|
+| ![Performance](images/windows/performance.jpg) | ![Money](images/windows/money.jpg) | ![Chat](images/windows/chat.jpg) |
 
 | Health (Float) | Endurance (Float) | Power (Float) |
 |---|---|---|
@@ -58,15 +60,15 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 
 ## Group
 
-| Group Helper* | Healers Helper, wide tiles* |
-|---|---|
-| ![Group Helper](images/windows/group-helper.jpg) | ![Healers Helper, wide tiles](images/windows/group-helper-v2.jpg) |
+| Group Helper† |
+|---|
+| ![Group Helper](images/windows/group-helper.jpg) |
 
-| Healers Helper* | Mini Group* | Floating Group* |
+| Healers Helper† | Mini Group† | Floating Group† |
 |---|---|---|
 | ![Healers Helper](images/windows/healers-helper.jpg) | ![Mini Group](images/windows/mini-group.jpg) | ![Floating Group](images/windows/floating-group.jpg) |
 
-| Group Buffs* | Status Window* | Group Finder | Group Settings* |
+| Group Buffs* | Status Window† | Group Finder | Group Settings* |
 |---|---|---|---|
 | ![Group Buffs](images/windows/group-buffs.jpg) | ![Status Window](images/windows/status.jpg) | ![Group Finder](images/windows/group-finder.jpg) | ![Group Settings](images/windows/group-settings.jpg) |
 
@@ -134,13 +136,13 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 |---|---|---|
 | ![Item Info](images/windows/item-info.jpg) | ![Market Explorer](images/windows/market.jpg) | ![Storage Vault](images/windows/vault.jpg) |
 
-| Choose Quantity* | Quiver | Emblem Picker* |
+| Choose Quantity† | Quiver | Emblem Picker* |
 |---|---|---|
 | ![Choose Quantity](images/windows/quantity.jpg) | ![Quiver](images/windows/quiver.jpg) | ![Emblem Picker](images/windows/emblem.jpg) |
 
 ## Pets, Mounts and Buffs
 
-| Pet Window | Mount | Concentration |
+| Pet Window† | Mount | Concentration† |
 |---|---|---|
 | ![Pet Window](images/windows/pet.jpg) | ![Mount](images/windows/mount.jpg) | ![Concentration](images/windows/concentration.jpg) |
 
@@ -157,6 +159,142 @@ Almost every window of the TokaZerk UI, taken in the game. Windows marked with *
 | Target Resists |
 |---|
 | ![Target Resists](images/windows/target-resists.jpg) |
+
+## Window Options
+
+Other versions of the windows, from the `Options` folder. All pictures here are drawn by the preview of the TokaZerk UI Manager, with example data. The manager installs them on its **Fonts & Windows** page, the [README](../README.md#other-variants) lists the folders.
+
+### Floating Group
+
+| Healer | Two columns |
+|---|---|
+| ![Healer](images/options/group-healer.jpg) | ![Two columns](images/options/group-columns.jpg) |
+
+| Two rows | Slim list |
+|---|---|
+| ![Two rows](images/options/group-rows.jpg) | ![Slim list](images/options/group-slim.jpg) |
+
+Inverted: only the missing health is red.
+
+| List, inverted | Healer, inverted | Slim list, inverted |
+|---|---|---|
+| ![List, inverted](images/options/group-list-inverted.jpg) | ![Healer, inverted](images/options/group-healer-inverted.jpg) | ![Slim list, inverted](images/options/group-slim-inverted.jpg) |
+
+### Group Helper
+
+| Inverted |
+|---|
+| ![Inverted](images/options/group-helper-inverted.jpg) |
+
+### Healers Helper
+
+| With buffs | Target in the middle |
+|---|---|
+| ![With buffs](images/options/helper-buffs.jpg) | ![Target in the middle](images/options/helper-target.jpg) |
+
+| Wide tiles | Colour-blind |
+|---|---|
+| ![Wide tiles](images/options/helper-wide.jpg) | ![Colour-blind](images/options/helper-colorblind.jpg) |
+
+| One row |
+|---|
+| ![One row](images/options/helper-row.jpg) |
+
+### Status Symbols
+
+The group windows and Healers Helpers show a symbol for mez, stun, root, disease, poison and nearsight. In these pictures the whole group has the same effect.
+
+| Mez in the Healers Helper | Disease in the Floating Group |
+|---|---|
+| ![Mez in the Healers Helper](images/options/status-helper.jpg) | ![Disease in the Floating Group](images/options/status-group.jpg) |
+
+### Mini Group
+
+| Horizontal |
+|---|
+| ![Horizontal](images/options/mini-horizontal.jpg) |
+
+| One column | Mirrored |
+|---|---|
+| ![One column](images/options/mini-column.jpg) | ![Mirrored](images/options/mini-mirrored.jpg) |
+
+### Group Buffs
+
+| Wide | One column |
+|---|---|
+| ![Wide](images/options/buffs-wide.jpg) | ![One column](images/options/buffs-column.jpg) |
+
+| One row |
+|---|
+| ![One row](images/options/buffs-row.jpg) |
+
+### Summary
+
+| Compact | Purple target |
+|---|---|
+| ![Compact](images/options/summary-compact.jpg) | ![Purple target](images/options/summary-purple.jpg) |
+
+| Wide | Wide, purple target |
+|---|---|
+| ![Wide](images/options/summary-wide.jpg) | ![Wide, purple target](images/options/summary-wide-purple.jpg) |
+
+### Bar Colours
+
+Each bar has its own colour option. These are three examples.
+
+| Green, yellow, blue, orange target | Blue, orange, purple, red target | Purple, yellow, blue, green target |
+|---|---|---|
+| ![Green, yellow, blue, orange target](images/options/colours-green.jpg) | ![Blue, orange, purple, red target](images/options/colours-blue.jpg) | ![Purple, yellow, blue, green target](images/options/colours-purple.jpg) |
+
+### Colour-blind Mode
+
+| Floating Group | Healers Helper |
+|---|---|
+| ![Floating Group](images/options/cb-group.jpg) | ![Healers Helper](images/options/cb-helper.jpg) |
+
+| Group Helper | Mini Group | Summary |
+|---|---|---|
+| ![Group Helper](images/options/cb-grouphelper.jpg) | ![Mini Group](images/options/cb-mini.jpg) | ![Summary](images/options/cb-summary.jpg) |
+
+### Target and Pet
+
+| Compact target | Wide target |
+|---|---|
+| ![Compact target](images/options/target-compact.jpg) | ![Wide target](images/options/target-wide.jpg) |
+
+| Small pet window | Wide pet window |
+|---|---|
+| ![Small pet window](images/options/pet-small.jpg) | ![Wide pet window](images/options/pet-wide.jpg) |
+
+### Compass
+
+Each design also comes in a small and a large size.
+
+| Round, large | 3D ring | Transparent ring |
+|---|---|---|
+| ![Round, large](images/options/compass-large.jpg) | ![3D ring](images/options/compass-ring.jpg) | ![Transparent ring](images/options/compass-ring-clear.jpg) |
+
+| Bar | Transparent bar |
+|---|---|
+| ![Bar](images/options/compass-bar.jpg) | ![Transparent bar](images/options/compass-bar-clear.jpg) |
+
+### Other Windows
+
+| Mini stats, one column | Mini resists, one column | Small concentration | Transparent concentration | Concentration bar |
+|---|---|---|---|---|
+| ![Mini stats, one column](images/options/stats-column.jpg) | ![Mini resists, one column](images/options/resists-column.jpg) | ![Small concentration](images/options/conc-small.jpg) | ![Transparent concentration](images/options/conc-transparent.jpg) | ![Concentration bar](images/options/conc-bar.jpg) |
+
+| Experience, one line | Experience, segments only | Large clock |
+|---|---|---|
+| ![Experience, one line](images/options/xp-compact.jpg) | ![Experience, segments only](images/options/xp-segments.jpg) | ![Large clock](images/options/clock-large.jpg) |
+
+| Large money window | Money with ping and FPS |
+|---|---|
+| ![Large money window](images/options/money-large.jpg) | ![Money with ping and FPS](images/options/money-info.jpg) |
+
+| Commands, horizontal |
+|---|
+| ![Commands, horizontal](images/options/commands-horizontal.jpg) |
 
 ## Windows Drawn by the Game
 
