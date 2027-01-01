@@ -1,13 +1,12 @@
 # Custom Windows
 
-The game offers 20 custom windows, `custom0` to `custom19`. Three of them are free and can be used for something new.
-As of 2026-12-30.
+The game offers 20 custom windows, `custom0` to `custom19`. Two of them are free and can be used for something new.
+As of 2027-01-01.
 
 ## Free slots
 
 | Window | File | Command | Used to be |
 |---|---|---|---|
-| `custom0` | [custom0_window.xml](../custom0_window.xml) | `ToggleCustom0` | UI manager, now part of Interface Elements |
 | `custom1` | [custom1_window.xml](../custom1_window.xml) | `ToggleCustom1` | Group Helper V2, now `Options/HealersHelper/Wide` |
 | `custom19` | [custom19_window.xml](../custom19_window.xml) | `ToggleCustom19` | Eden info, now in the launcher |
 
@@ -28,6 +27,7 @@ The name is the button label in Interface Elements.
 
 | Window | Name |
 |---|---|
+| `custom0` | Caps & Eden Guide |
 | `custom2` | Target Window (variants in `Options/TargetWindow`) |
 | `custom3` | RR Chart |
 | `custom4` | Status Window |

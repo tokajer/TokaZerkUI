@@ -170,18 +170,18 @@
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>86</Height>
+            <Height>106</Height>
         </FullResizeImageDef>
 
 
         <FullResizeImageDef>
             <Position>
                 <X>350</X>
-                <Y>326</Y>
+                <Y>346</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>160</Width>
-            <Height>206</Height>
+            <Height>186</Height>
         </FullResizeImageDef>
 
 
@@ -557,12 +557,12 @@
 
         <HorizontalResizeButtonDef>
             <Position>
-                <X>341</X>
+                <X>27</X>
                 <Y>560</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FREE</Label>
-            <Width>152</Width>
+            <Width>230</Width>
             <OnClickEvent>ToggleCustom1</OnClickEvent>
         </HorizontalResizeButtonDef>
 
@@ -999,10 +999,22 @@
         </HorizontalResizeButtonDef>
 
 
+        <HorizontalResizeButtonDef>
+            <Position>
+                <X>367</X>
+                <Y>316</Y>
+            </Position>
+            <TemplateName>tokazerk_hr_button</TemplateName>
+            <Label>CAPS &amp; EDEN</Label>
+            <Width>125</Width>
+            <OnClickEvent>ToggleCustom0</OnClickEvent>
+        </HorizontalResizeButtonDef>
+
+
         <LabelDef>
             <Position>
                 <X>358</X>
-                <Y>330</Y>
+                <Y>350</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -1024,7 +1036,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>348</Y>
+                <Y>368</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MENU BAR</Label>
@@ -1036,7 +1048,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>368</Y>
+                <Y>388</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>MINI TOOLBAR</Label>
@@ -1048,7 +1060,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>388</Y>
+                <Y>408</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>COMMANDS</Label>
@@ -1060,7 +1072,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>408</Y>
+                <Y>428</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>PERFORMANCE</Label>
@@ -1072,7 +1084,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>428</Y>
+                <Y>448</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>KEY CONFIG</Label>
@@ -1084,7 +1096,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>448</Y>
+                <Y>468</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>OPTIONS</Label>
@@ -1096,7 +1108,7 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>367</X>
-                <Y>468</Y>
+                <Y>488</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>HELP</Label>
@@ -1130,18 +1142,6 @@
         <HorizontalResizeButtonDef>
             <Position>
                 <X>27</X>
-                <Y>560</Y>
-            </Position>
-            <TemplateName>tokazerk_hr_button</TemplateName>
-            <Label>FREE</Label>
-            <Width>152</Width>
-            <OnClickEvent>ToggleCustom0</OnClickEvent>
-        </HorizontalResizeButtonDef>
-
-
-        <HorizontalResizeButtonDef>
-            <Position>
-                <X>27</X>
                 <Y>232</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
@@ -1154,12 +1154,12 @@
 
         <HorizontalResizeButtonDef>
             <Position>
-                <X>184</X>
+                <X>263</X>
                 <Y>560</Y>
             </Position>
             <TemplateName>tokazerk_hr_button</TemplateName>
             <Label>FREE</Label>
-            <Width>152</Width>
+            <Width>230</Width>
             <OnClickEvent>ToggleCustom19</OnClickEvent>
         </HorizontalResizeButtonDef>
 
