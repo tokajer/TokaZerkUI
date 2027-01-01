@@ -274,7 +274,35 @@
             </TabControl>
             <TabControl>
                 <TabId>1</TabId>
-                <ControlId>1143</ControlId>
+                <ControlId>1144</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1145</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1146</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1147</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1148</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1149</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1150</ControlId>
+            </TabControl>
+            <TabControl>
+                <TabId>1</TabId>
+                <ControlId>1151</ControlId>
             </TabControl>
             <TabControl>
                 <TabId>2</TabId>
@@ -5852,11 +5880,11 @@
             <ControlId>1140</ControlId>
             <Position>
                 <X>20</X>
-                <Y>294</Y>
+                <Y>288</Y>
             </Position>
             <TemplateName>tokazerk_field</TemplateName>
             <Width>500</Width>
-            <Height>54</Height>
+            <Height>66</Height>
         </FullResizeImageDef>
 
 
@@ -5864,7 +5892,7 @@
             <ControlId>1141</ControlId>
             <Position>
                 <X>28</X>
-                <Y>301</Y>
+                <Y>293</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
@@ -5879,7 +5907,191 @@
             <Width>484</Width>
             <Height>14</Height>
             <MaxCharacters>999</MaxCharacters>
-            <Data>Eden Note</Data>
+            <Data>HP PER 1 CON (LEVEL 50)</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1144</ControlId>
+            <Position>
+                <X>28</X>
+                <Y>309</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>142</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Caster (T14)</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1145</ControlId>
+            <Position>
+                <X>174</X>
+                <Y>309</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>86</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>2.8 HP</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1146</ControlId>
+            <Position>
+                <X>272</X>
+                <Y>309</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>154</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Support / Stealth (T18)</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1147</ControlId>
+            <Position>
+                <X>430</X>
+                <Y>309</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>3.6 HP</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1148</ControlId>
+            <Position>
+                <X>28</X>
+                <Y>324</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>142</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Hybrid/SB/Skald (T19)</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1149</ControlId>
+            <Position>
+                <X>174</X>
+                <Y>324</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>86</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>3.8 HP</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1150</ControlId>
+            <Position>
+                <X>272</X>
+                <Y>324</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>204</R>
+                <G>205</G>
+                <B>210</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>154</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>Melee (T22) / +10% Tank</Data>
+        </LabelDef>
+
+
+        <LabelDef>
+            <ControlId>1151</ControlId>
+            <Position>
+                <X>430</X>
+                <Y>324</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <Color>
+                <R>226</R>
+                <G>184</G>
+                <B>98</B>
+                <A>255</A>
+            </Color>
+            <FontName>TokaSmall</FontName>
+            <Width>82</Width>
+            <Height>14</Height>
+            <MaxCharacters>999</MaxCharacters>
+            <Data>4.4 / 4.84 HP</Data>
         </LabelDef>
 
 
@@ -5887,45 +6099,22 @@
             <ControlId>1142</ControlId>
             <Position>
                 <X>28</X>
-                <Y>318</Y>
+                <Y>339</Y>
             </Position>
             <Alignment>
                 <TopLeft>true</TopLeft>
             </Alignment>
             <Color>
-                <R>204</R>
-                <G>205</G>
-                <B>210</B>
+                <R>128</R>
+                <G>128</G>
+                <B>128</B>
                 <A>255</A>
             </Color>
             <FontName>TokaSmall</FontName>
             <Width>484</Width>
             <Height>14</Height>
             <MaxCharacters>999</MaxCharacters>
-            <Data>Do not over-stack stats above caps. Verify live season / mythical</Data>
-        </LabelDef>
-
-
-        <LabelDef>
-            <ControlId>1143</ControlId>
-            <Position>
-                <X>28</X>
-                <Y>331</Y>
-            </Position>
-            <Alignment>
-                <TopLeft>true</TopLeft>
-            </Alignment>
-            <Color>
-                <R>204</R>
-                <G>205</G>
-                <B>210</B>
-                <A>255</A>
-            </Color>
-            <FontName>TokaSmall</FontName>
-            <Width>484</Width>
-            <Height>14</Height>
-            <MaxCharacters>999</MaxCharacters>
-            <Data>caps in-game with /bonuses or in the Eden planner (eden-daoc.net).</Data>
+            <Data>Lvl x Table x CON / 250 (+10% Arms/Hero/War). Check live caps with /bonuses.</Data>
         </LabelDef>
 
 
