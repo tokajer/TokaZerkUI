@@ -1,4 +1,5 @@
 # Local tooling
+.agents/
 .claude/
 graphify-out/
 
