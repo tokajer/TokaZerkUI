@@ -180,13 +180,43 @@ Inverted: only the missing health is red.
 |---|---|---|
 | ![List, inverted](images/options/group-list-inverted.jpg) | ![Healer, inverted](images/options/group-healer-inverted.jpg) | ![Slim list, inverted](images/options/group-slim-inverted.jpg) |
 
+With status colours: health bar and frame take the colour of the effect. In these pictures every member has another one: mez, disease, poison, nearsight, stun and root.
+
+| Healer, status colours | Two columns, status colours |
+|---|---|
+| ![Healer, status colours](images/options/group-healer-status.jpg) | ![Two columns, status colours](images/options/group-columns-status.jpg) |
+
+| Two rows, status colours |
+|---|
+| ![Two rows, status colours](images/options/group-rows-status.jpg) |
+
 ### Group Helper
 
-| Inverted |
-|---|
-| ![Inverted](images/options/group-helper-inverted.jpg) |
+| Inverted | Status colours |
+|---|---|
+| ![Inverted](images/options/group-helper-inverted.jpg) | ![Status colours](images/options/group-helper-status.jpg) |
 
 ### Healers Helper
+
+| Large tiles with bars | Large tiles with bars, inverted |
+|---|---|
+| ![Large tiles with bars](images/options/helper-large.jpg) | ![Large tiles with bars, inverted](images/options/helper-large-inverted.jpg) |
+
+| Small tiles with bars | Small tiles with bars, inverted |
+|---|---|
+| ![Small tiles with bars](images/options/helper-small.jpg) | ![Small tiles with bars, inverted](images/options/helper-small-inverted.jpg) |
+
+| Large tiles, status colours | Large tiles, inverted, status colours |
+|---|---|
+| ![Large tiles, status colours](images/options/helper-large-status.jpg) | ![Large tiles, inverted, status colours](images/options/helper-large-status-inverted.jpg) |
+
+| Small tiles, status colours | Small tiles, inverted, status colours |
+|---|---|
+| ![Small tiles, status colours](images/options/helper-small-status.jpg) | ![Small tiles, inverted, status colours](images/options/helper-small-status-inverted.jpg) |
+
+| Status colours |
+|---|
+| ![Status colours](images/options/helper-status.jpg) |
 
 | With buffs | Target in the middle |
 |---|---|

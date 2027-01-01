@@ -35,6 +35,12 @@ BARS={
  'tab_health':(128,98,13,RED,DARK,True),'tab_endurance':(32,30,13,C('1C7507'),DARK,True),'tab_power':(64,46,13,YELLOW,DARK,True)}
 # inverted health bars: only the missing health is drawn, 100 % is invisible, level 0 (dead) is dark. (texture width, bar width, height)
 INVERTED={f'tokazerk_{s}_{n}_inverted':(s,*v) for s in('round','square') for n,v in(('group_tile',(128,120,21)),('group_slim',(256,140,17)),('group_health',(256,235,17)),('tile_health',(128,100,21)))}
+# Status variants: the normal bar, over it a full bar per group_status level (STATUS_FILL in svgkit.py),
+# over that an opaque field for the missing health, so the length stays right
+STATUS_BARS={'tile':100,'gtile':120}   # Group Helper, tiles of the floating group: bar width
+STATUS_FRAMES={'tokazerk_tile_frame_status':(106,45),'tokazerk_healer_frame_status':(64,64),
+ 'tokazerk_g128_frame_status':(128,43),'tokazerk_g158_frame_status':(158,43),'tokazerk_g128b_frame_status':(128,49)}
+SHAPES=('round','square')
 # window written: {template in the square window: round template}
 T='tokazerk_own_target_21'
 WINDOWS={
@@ -75,13 +81,32 @@ def inverted(item):
                 bar(a.L('Fill'),l*h,W,h,c) if shape=='round' else a.L('Fill').path(rect_d(0,l*h,W,h),c)
     print(export(a),n,'levels')
 each(inverted,INVERTED.items())
+def shaped(a,shape,y,w,h,c):
+    bar(a.L('Fill'),y,w,h,c) if shape=='round' else a.L('Fill').path(rect_d(0,y,w,h),c)
+def status(item):
+    shape,(tile,width)=item
+    a=Atlas(f'tokazerk_{shape}_{tile}_status',(128,2048))
+    for l,c in STATUS_FILL.items():shaped(a,shape,l*21,width,21,C(c))
+    print(export(a))
+    a=Atlas(f'tokazerk_{shape}_{tile}_missing',(128,H));n=H//21
+    for l in range(n):
+        x=width*l/(n-1)
+        if x<width:
+            with a.L('Fill').clip(x,l*21,width-x,21):shaped(a,shape,l*21,width,21,C('2A0808' if l==0 else '000000'))
+    print(export(a),n,'levels')
+each(status,[(s,v) for s in SHAPES for v in STATUS_BARS.items()])
+def frame(item):
+    name,(w,h)=item;a=Atlas(name,(256 if w>128 else 128,2048))
+    for l,c in STATUS_FRAME.items():rr(a,'Rahmen',0,l*h,w,h,6,C(c),3)
+    print(export(a))
+each(frame,STATUS_FRAMES.items())
 print(own_colours('.'),'pictures in other colours')
 print(colourblind('.'),'pictures for the colour-blind mode')
 STY='TokaZerkStyles.xml';SRC='Options/FloatingBars/square/'
 rd=lambda p:open(p,'rb').read().decode('latin-1')
 def wr(p,t):open(p,'wb').write(t.encode('latin-1'))
-for new,W,h in[*(('tokazerk_round_'+k,v[1],v[2]) for k,v in BARS.items()),*((k,v[2],v[3]) for k,v in INVERTED.items())]:
-    n=min(H//h,101)
+for new,W,h in[*(('tokazerk_round_'+k,v[1],v[2]) for k,v in BARS.items()),*((k,v[2],v[3]) for k,v in INVERTED.items()),*((f'tokazerk_{s}_{b}_{k}',w,21) for s in SHAPES for b,w in STATUS_BARS.items() for k in('status','missing')),*((k,*v) for k,v in STATUS_FRAMES.items())]:
+    n=STATUS_LEVELS if new.endswith('_status') else min(H//h,101)
     c=rd(STY);nl='\r\n' if '\r\n' in c else '\n'
     if f'<Name>{new}<' in c:continue
     head=f"""    <Texture>
@@ -129,3 +154,50 @@ for v,health in(('GroupHelper',{'tokazerk_health_21':'tile_health'}),('List',{'t
         t=convert(src,{k:n+'_inverted' for k,n in health.items()},f'tokazerk_{shape}_')
         if shape=='round':t=convert(t,{f'tokazerk_{k}_9':('tile_' if helper else 'group_')+k for k in('power','endurance')})
         d=f'{base}/Inverted/{folder}';os.makedirs(d,exist_ok=True);wr(d+win,t)
+# the variants with status colours, round and square
+def icon(x,y,template,adapter,name=''):
+    return f'''
+
+
+        <StatusIconDef>{name and f'''
+            <ControlId>{name}</ControlId>'''}
+            <Position>
+                <X>{x}</X>
+                <Y>{y}</Y>
+            </Position>
+            <Alignment>
+                <TopLeft>true</TopLeft>
+            </Alignment>
+            <TemplateName>{template}</TemplateName>
+            <AdapterName>{adapter}</AdapterName>
+        </StatusIconDef>'''
+xy=lambda b:(re.search(r'<X>(\d+)<',b)[1],re.search(r'<Y>(\d+)<',b)[1])
+def after(text,tag,find,add):
+    # add(x, y, member) behind each of the eight elements of this kind
+    def put(m):
+        i=re.search(r'group_health(\d)<',m[0]);return m[0]+add(*xy(m[0]),i and i[1]).replace('\n','\r\n' if '\r\n' in text else '\n')
+    t,n=re.subn(rf'<{tag}>(?:(?!</{tag}>).)*?>{find}</TemplateName>\s*<AdapterName>group_health\d<.*?</{tag}>',put,text,flags=re.S);assert n==8,(find,n);return t
+def bars(text,shape,tile,times=1):
+    # times=2 for windows that start at alpha 68: one layer would let the red bar and the status colour shine through
+    return after(text,'StatusBarDef','tokazerk_health_21',lambda x,y,i:''.join(icon(x,y,f'tokazerk_{shape}_{tile}_{k}',a+i,f'member_{i}_{k}' if times==1 else '') for k,a in(('status','group_status'),('missing','group_health')) for _ in range(times)))
+def write_status(base,win,text,names,make):
+    for shape,folder in(('round',''),('square','square/')):
+        t=make(text,shape)
+        if shape=='round':t=convert(t,names)
+        d=f'{base}/Status/{folder}';os.makedirs(d,exist_ok=True);wr(d+win,t)
+write_status('Options/GroupHelper','custom7_window.xml',rd(SRC+'custom7_window.xml'),WINDOWS['custom7_window'],
+    lambda t,shape:bars(after(t,'StatusIconDef','tokazerk_group_warning',lambda x,y,i:icon(x,y,'tokazerk_tile_frame_status','group_status'+i,f'member_{i}_frame_status')),shape,'tile'))
+def group_frames(text,template):
+    # the frame belongs to the field below the click area of the member
+    for m in re.findall(r'<InvisibleButtonDef>.*?</InvisibleButtonDef>',text,re.S):
+        i=re.search(r'SelectGroupMember(\d)',m)
+        if not i:continue
+        x,y=xy(m);f=re.compile(rf'(<FullResizeImageDef>\s*<Position>\s*<X>{x}</X>\s*<Y>{y}</Y>(?:(?!</FullResizeImageDef>).)*?>tokazerk_field<.*?</FullResizeImageDef>)',re.S)
+        text,n=f.subn(lambda k:k[1]+icon(x,y,template,'group_status'+i[1]).replace('\n','\r\n' if '\r\n' in text else '\n'),text);assert n==1,(x,y,n)
+    return text
+for v,template in(('Healer','tokazerk_g128_frame_status'),('Columns','tokazerk_g158_frame_status'),('Rows','tokazerk_g128b_frame_status')):
+    base=f'Options/GroupWindow/{v}'
+    write_status(base,'new_group_window.xml',rd(f'{base}/square/new_group_window.xml'),WINDOWS[base+'/new_group_window'],lambda t,shape:bars(group_frames(t,template),shape,'gtile',2))
+# Healers Helper: only the frame, the colour of the tile already shows the health
+os.makedirs('Options/HealersHelper/Status',exist_ok=True)
+wr('Options/HealersHelper/Status/custom10_window.xml',after(rd('custom10_window.xml'),'StatusIconDef','tokazerk_healer_tile',lambda x,y,i:icon(x,y,'tokazerk_healer_frame_status','group_status'+i)))

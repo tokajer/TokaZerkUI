@@ -7864,4 +7864,624 @@
     </FullResizeImageTemplate>
 
 
+    <Texture>
+        <Name>tokazerk_round_tile_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tile_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tile_status</Name>
+        <TextureName>tokazerk_round_tile_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_tile_missing</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_tile_missing.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_tile_missing</Name>
+        <TextureName>tokazerk_round_tile_missing</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_tile_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_tile_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_tile_status</Name>
+        <TextureName>tokazerk_square_tile_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_tile_missing</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_tile_missing.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_tile_missing</Name>
+        <TextureName>tokazerk_square_tile_missing</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>100</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_tile_frame_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_tile_frame_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_tile_frame_status</Name>
+        <TextureName>tokazerk_tile_frame_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>106</Width>
+        <Height>45</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_large</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_large.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_large</Name>
+        <TextureName>tokazerk_healer_large</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>108</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_large_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_large_power.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_large_power</Name>
+        <TextureName>tokazerk_healer_large_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>14</Height>
+        <MaxLevels>73</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_large_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_large_endurance.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_large_endurance</Name>
+        <TextureName>tokazerk_healer_large_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>14</Height>
+        <MaxLevels>73</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_gtile_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_gtile_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_gtile_status</Name>
+        <TextureName>tokazerk_round_gtile_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_round_gtile_missing</Name>
+        <File>custom/assets/tokazerk/tokazerk_round_gtile_missing.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_round_gtile_missing</Name>
+        <TextureName>tokazerk_round_gtile_missing</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_gtile_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_gtile_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_gtile_status</Name>
+        <TextureName>tokazerk_square_gtile_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_square_gtile_missing</Name>
+        <File>custom/assets/tokazerk/tokazerk_square_gtile_missing.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_square_gtile_missing</Name>
+        <TextureName>tokazerk_square_gtile_missing</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>120</Width>
+        <Height>21</Height>
+        <MaxLevels>48</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_frame_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_frame_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_frame_status</Name>
+        <TextureName>tokazerk_healer_frame_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>64</Width>
+        <Height>64</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_g128_frame_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_g128_frame_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_g128_frame_status</Name>
+        <TextureName>tokazerk_g128_frame_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>128</Width>
+        <Height>43</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_g158_frame_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_g158_frame_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_g158_frame_status</Name>
+        <TextureName>tokazerk_g158_frame_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>158</Width>
+        <Height>43</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_g128b_frame_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_g128b_frame_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_g128b_frame_status</Name>
+        <TextureName>tokazerk_g128b_frame_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>128</Width>
+        <Height>49</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_large_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_large_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_large_inverted</Name>
+        <TextureName>tokazerk_healer_large_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>108</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_small</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_small.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_small</Name>
+        <TextureName>tokazerk_healer_small</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>75</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_small_power</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_small_power.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_small_power</Name>
+        <TextureName>tokazerk_healer_small_power</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>90</Width>
+        <Height>12</Height>
+        <MaxLevels>73</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_small_endurance</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_small_endurance.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_small_endurance</Name>
+        <TextureName>tokazerk_healer_small_endurance</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>90</Width>
+        <Height>12</Height>
+        <MaxLevels>73</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_healer_small_inverted</Name>
+        <File>custom/assets/tokazerk/tokazerk_healer_small_inverted.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_healer_small_inverted</Name>
+        <TextureName>tokazerk_healer_small_inverted</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>75</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_large_base</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_large_base.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_large_base</Name>
+        <TextureName>tokazerk_htile_large_base</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>108</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_large_top</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_large_top.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_large_top</Name>
+        <TextureName>tokazerk_htile_large_top</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>108</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_large_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_large_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_large_status</Name>
+        <TextureName>tokazerk_htile_large_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>70</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_large_frame</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_large_frame.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_large_frame</Name>
+        <TextureName>tokazerk_htile_large_frame</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>108</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_large_topinv</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_large_topinv.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_large_topinv</Name>
+        <TextureName>tokazerk_htile_large_topinv</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>126</Width>
+        <Height>108</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_small_base</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_small_base.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_small_base</Name>
+        <TextureName>tokazerk_htile_small_base</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>75</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_small_top</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_small_top.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_small_top</Name>
+        <TextureName>tokazerk_htile_small_top</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>75</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_small_status</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_small_status.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_small_status</Name>
+        <TextureName>tokazerk_htile_small_status</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>43</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_small_frame</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_small_frame.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_small_frame</Name>
+        <TextureName>tokazerk_htile_small_frame</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>75</Height>
+        <MaxLevels>106</MaxLevels>
+        <Horizontal>false</Horizontal>
+    </StatusIconTemplate>
+
+
+    <Texture>
+        <Name>tokazerk_htile_small_topinv</Name>
+        <File>custom/assets/tokazerk/tokazerk_htile_small_topinv.tga</File>
+    </Texture>
+
+
+    <StatusIconTemplate>
+        <Name>tokazerk_htile_small_topinv</Name>
+        <TextureName>tokazerk_htile_small_topinv</TextureName>
+        <TextureStart>
+            <X>0</X>
+            <Y>0</Y>
+        </TextureStart>
+        <Width>96</Width>
+        <Height>75</Height>
+        <MaxLevels>28</MaxLevels>
+        <Horizontal>true</Horizontal>
+    </StatusIconTemplate>
+
+
 </Root_Element>

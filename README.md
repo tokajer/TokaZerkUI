@@ -49,6 +49,7 @@ Crafted by **Tokajer** and **Zerker**, this UI combines modern readability and s
 - **Everything in one place:** **Interface Elements** opens almost every window, sorted into groups.
 - **Font-based text:** TokaZerk uses true fonts instead of text drawn as images, so text stays crisp and readable.
 - **Group windows:** Floating group, Group Helper, Healers Helper and Mini Group, each in several layouts. Symbols show mez, stun, root, disease, poison and nearsight.
+- **Status colours:** The floating group, the Group Helper and the Healers Helper can glow in the colour of the effect, so you see at once who needs a cure.
 - **Inverted bars:** The floating group and the Group Helper can show only the missing health, so the wounded stand out.
 - **Colours:** Choose the colours of your own bars and the target bar, or turn on the colour-blind mode.
 - **Many window versions:** Compass, Summary, target, pet, money, concentration, clock and more come in different shapes and sizes.
@@ -77,6 +78,18 @@ This picture uses other window versions than the standard: the healer group, the
 | Healers Helper with buffs | Floating group for healers |
 |---|---|
 | ![Healers Helper with buffs](docs/images/options/helper-buffs.jpg) | ![Floating group for healers](docs/images/options/group-healer.jpg) |
+
+| Healers Helper with large tiles | Group Helper with status colours |
+|---|---|
+| ![Healers Helper with large tiles](docs/images/options/helper-large.jpg) | ![Group Helper with status colours](docs/images/options/group-helper-status.jpg) |
+
+| Healers Helper with large tiles and status colours | Healers Helper with small tiles, inverted |
+|---|---|
+| ![Healers Helper with large tiles and status colours](docs/images/options/helper-large-status.jpg) | ![Healers Helper with small tiles, inverted](docs/images/options/helper-small-inverted.jpg) |
+
+| Healers Helper with status colours | Floating group with status colours |
+|---|---|
+| ![Healers Helper with status colours](docs/images/options/helper-status.jpg) | ![Floating group with status colours](docs/images/options/group-healer-status.jpg) |
 
 **Colours** (example data)
 
@@ -192,7 +205,14 @@ The `Options` folder has other versions of some windows. To use one, close the g
 | `Options/GroupWindow` | Floating group window as tiles or a short list: `Healer` is a 3 x 3 block with large health bars and yourself in the middle, `Columns` has two columns with the classes, `Rows` has two rows with health, power and endurance bars and a skull for the dead, `Slim` is the list without class and level. `Inverted` inside each folder (and in `List` for the normal list) shows only the missing health in red, at 100 % the bar is invisible. A symbol shows mez, stun, root, disease, poison and nearsight, also in the normal list. `square` has square ends |
 | `Options/GroupBuffs/wide` | Group Buffs in landscape format: four members side by side in two rows, ten buffs per row, no title bar. Move it with Shift + left click, open and close it with **GROUP BUFFS** in Interface Elements |
 | `Options/GroupHelper/Inverted` | Group Helper (`custom7`) that shows only the missing health in red, at 100 % the bar is invisible. `square` has square ends |
+| `Options/GroupHelper/Status` | Group Helper (`custom7`) whose health bar and frame take the colour of the status: mez, stun, root, disease, poison or nearsight. Without a status the frame shows the health warning as usual. Its length still shows the health. With several effects the game reports only one. `square` has square ends |
 | `Options/HealersHelper` | Healers Helper (`custom10`): `Wide` has flat tiles in two rows with symbols for mez, stun, root, disease, poison and nearsight (formerly Group Helper V2, `custom1`), `Buffs` has larger tiles that also show the buffs of each member, `Target` is a 3 x 3 block with your target in the middle (click it to face it), `Row` puts all eight members in one row, `Colorblind` shows the health levels in grey, yellow with diagonal stripes and blue with vertical stripes, dead members have a skull. The normal window and the other ones show the same symbols at the top of each tile |
+| `Options/HealersHelper/Large` | Healers Helper with large tiles (510 x 218 px): name, class and health in percent, power and endurance as bars with numbers. The red field above the bars is as high as the health, at 100 % it disappears. The layout follows WarUI |
+| `Options/HealersHelper/Small` | The same with small tiles (390 x 152 px) |
+| `Options/HealersHelper/Large/Inverted`, `Small/Inverted` | The same tiles, but only the missing health is red. It grows from the top |
+| `Options/HealersHelper/Large/Status`, `Small/Status` | The same tiles, but the health field and a frame take the colour of the status. The tiles are not see-through. `Inverted` inside them colours the missing health |
+| `Options/HealersHelper/Status` | The normal Healers Helper with a frame in the colour of the status |
+| `Options/GroupWindow/Healer/Status`, `Columns/Status`, `Rows/Status` | The same tiles, but health bar and frame take the colour of the status. In `Healer` your own tile in the middle stays red. `square` has square ends |
 | `Options/MiniGroup` | Mini group with four members side by side in two rows (`Horizontal`) or all eight in one column (`Vertical`) |
 | `Options/PetWindow` | Pet window in `Small` (health, Attack, Release and four effects) or `Wide` (everything in one flat block). `square` has square ends |
 | `Options/MiniStats/SingleColumn` | Mini Stats and Mini Resists in one column each |

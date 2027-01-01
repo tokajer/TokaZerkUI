@@ -437,6 +437,56 @@ def healer_buffs():  # Kacheln 134x88, Platz fuer 3 Reihen Buffs; Felder fuer Au
             h=round(i*88/27)
             with a.L('Fill').clip(x,88-h,134,h):rr(a,'Fill',x,0,134,88,5,C('721010' if i<12 else 'F1D032' if i<22 else '0B6132'))
     return a
+# Kacheln mit Balken (Options/HealersHelper/Large und Small): Breite, Hoehe, Hoehe des Lebensfelds ueber den Balken, Prozentzeichen x/y/Groesse, Balken Breite/Hoehe, Zahlenfeld.
+# Die Fenster dazu schreibt build_healer_tiles.py
+HEALER_TILES={'large':(126,108,70,(79,44,14),(92,14),26),'small':(96,75,43,(60,34,12),(66,12),22)}
+def healer_tiles(size,inverted=False):  # eine Farbe; das Prozentzeichen ist im Bild, weil der Client es nur vor die Zahl schreibt. inverted: nur das fehlende Leben, von oben
+    w,h,area,(px,py,ps),_,_=HEALER_TILES[size];a=Atlas(f'tokazerk_healer_{size}'+('_inverted' if inverted else ''),(4096,128))
+    for n in('Track','Fill','Outline','Text','Hover'):a.L(n)
+    for i in range(28):
+        x=i*w;a.cell(f'level{i}',x,0,w,h)
+        rr(a,'Track',x,0,w,h,5,C('2A0808') if i==0 else C('000000',105 if i==27 else 191));rr(a,'Outline',x,0,w,h,5,W+(36,),1)
+        if 0<i<27:
+            q=round(i*area/27)
+            with a.L('Fill').clip(x,0 if inverted else area-q,w,area-q if inverted else q):rr(a,'Fill',x,0,w,h,5,C('721010'))
+        if i:
+            d=text_d(x+px,py,'%','assets/fonts/TokaFontBold.ttf',ps)
+            a.L('Text').line(d,C('000000'),2).path(d,W+(255,))
+    a.cell('hover',3700,0,w,h);rr(a,'Hover',3700,0,w,h,5,C('FFFFFF',28));rr(a,'Hover',3700,0,w,h,5,SILVER,1);a.cell('normal',3840,0,w,h)
+    return a
+# dieselben Kacheln mit Statusfarben (Ordner Status): unten base (Leben rot), darueber status (volles Feld je Zustand), darueber top (deckt ab, was nicht gefuellt ist, mit Rand und Prozentzeichen), zuletzt frame
+def healer_status_tiles(size):
+    w,h,area,(px,py,ps),_,_=HEALER_TILES[size];SOLID=C('0A0A0A');n=f'tokazerk_htile_{size}_'
+    base=Atlas(n+'base',(4096,128));base.L('Track');base.L('Fill')
+    for i in range(28):
+        x=i*w;rr(base,'Track',x,0,w,h,5,SOLID)
+        if 0<i<27:
+            with base.L('Fill').clip(x,0,w,area):rr(base,'Fill',x,0,w,h,5,C('721010'))
+    tops=[]
+    for inverted in(False,True):
+        a=Atlas(n+('topinv' if inverted else 'top'),(4096,128));tops.append(a)
+        for k in('Cover','Outline','Text'):a.L(k)
+        for i in range(28):
+            x=i*w;q=round(i*area/27);y,c=(area-q,q) if inverted else (0,area-q)   # abgedeckt: das vorhandene oder das fehlende Leben
+            if i==0:rr(a,'Cover',x,0,w,h,5,C('2A0808'))
+            elif c:
+                with a.L('Cover').clip(x,y,w,c):rr(a,'Cover',x,0,w,h,5,SOLID)
+            rr(a,'Outline',x,0,w,h,5,W+(36,),1)
+            if i:
+                d=text_d(x+px,py,'%','assets/fonts/TokaFontBold.ttf',ps);a.L('Text').line(d,C('000000'),2).path(d,W+(255,))
+    status=Atlas(n+'status',(128,2048));frame=Atlas(n+'frame',(128,2048))
+    for l,c in STATUS_FILL.items():
+        with status.L('Fill').clip(0,l*area,w,area):rr(status,'Fill',0,l*area,w,area+10,5,C(c))
+    for l,c in STATUS_FRAME.items():rr(frame,'Rahmen',0,l*h,w,h,6,C(c),3)
+    return[base,*tops,status,frame]
+def healer_tile_bar(size,kind,c):  # Mana und Ausdauer dazu: 73 Stufen, rechts das Feld fuer die Zahl
+    (w,h),f=HEALER_TILES[size][4:];a=Atlas(f'tokazerk_healer_{size}_{kind}',(128,1024))
+    for n in('Track','Fill','Field'):a.L(n)
+    for i in range(73):
+        y=i*h;rr(a,'Track',0,y,w,h,3,C('000000',213));rr(a,'Field',w+2,y,f,h,3,NUMBER)
+        if i:
+            with a.L('Fill').clip(0,y,w*i/72,h):rr(a,'Fill',0,y,w,h,3,C(c))
+    a.cell('levels',0,0,w+2+f,73*h);return a
 def healer_target():  # mittlere Kachel mit dem Ziel, blau wie das Ziel in der Summary, ohne Zahlenfelder
     a=Atlas('tokazerk_healer_target',(2048,64))
     for n in('Track','Fill','Outline'):a.L(n)
@@ -601,6 +651,6 @@ def parts():
 BARS={'health':'721010','endurance':'1C7507','power':'F1D032','target':'0B6132'}
 if __name__=='__main__':
     import os;os.chdir(os.path.join(os.path.dirname(os.path.abspath(__file__)),'../../..'))
-    A_=[*compasses(),F,CH,B,R,A,AS,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),grouphelper(),healer(),healer_buffs(),healer_target(),healer_colorblind(),compass('tokazerk_compass_small',(2048,128),.75,True),compass('tokazerk_compass_large',(4096,256),1.5,True),minigroup_mirrored(),groupparts(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*map(own,OWN),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
+    A_=[*compasses(),F,CH,B,R,A,AS,WB,WA,icons(),parts(),SEL,MG,PF,realms(),compass(),grouphelper(),healer(),healer_buffs(),*(healer_tiles(s,v) for s in HEALER_TILES for v in(False,True)),*(a for s in HEALER_TILES for a in healer_status_tiles(s)),*(healer_tile_bar(s,k,BARS[k]) for s in HEALER_TILES for k in('power','endurance')),healer_target(),healer_colorblind(),compass('tokazerk_compass_small',(2048,128),.75,True),compass('tokazerk_compass_large',(4096,256),1.5,True),minigroup_mirrored(),groupparts(),grouptile(),groupstatus(),statustile(),*map(hud,HUD),*map(own,OWN),*(fill('tokazerk_'+k,C(h)) for k,h in BARS.items())]
     each(export,A_);os.makedirs(HERE+'svg/colorblind',exist_ok=True);each(lambda a:a.render() and None,colourblind_atlases())  # die Bilder daraus schreibt build_round_bars.py
     json.dump({a.name:a.map for a in A_},open(HERE+'cells.json','w'),indent=1)

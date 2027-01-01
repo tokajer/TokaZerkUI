@@ -135,6 +135,17 @@ One flat colour per tile, depending on the value.
 | Poison | `#9BFF85` |
 | Nearsight | `#D19DFB` |
 
+The health bars in the `Status` folders of `Options/GroupHelper`, `Options/GroupWindow` and `Options/HealersHelper/Large` and `Small` use darker colours of the palette, because the client writes the name in the bright colour on top of them. They are set in `STATUS_FILL` in `svgkit.py`. The frame of the tile, also in `Options/HealersHelper/Status`, has the bright colour of the table above (`STATUS_FRAME`).
+
+| Effect | Bar |
+|---|---|
+| Mez | `#1C534F`, the teal accent at half brightness |
+| Stun | `#1F4169` |
+| Root | `#6E5F17`, the yellow darkened |
+| Disease | `#93541C` |
+| Poison | `#0B6132` |
+| Nearsight | `#800080` |
+
 ## Warnings and signals
 
 | Purpose | Colour |

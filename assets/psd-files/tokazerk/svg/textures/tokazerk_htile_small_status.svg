@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="128" height="2048" viewBox="0 0 128 2048">
+<title>tokazerk_htile_small_status</title>
+<defs>
+<clipPath id="clip1"><path clip-rule="evenodd" d="M0 43h96v43h-96Z"/></clipPath>
+<clipPath id="clip2"><path clip-rule="evenodd" d="M0 86h96v43h-96Z"/></clipPath>
+<clipPath id="clip3"><path clip-rule="evenodd" d="M0 129h96v43h-96Z"/></clipPath>
+<clipPath id="clip4"><path clip-rule="evenodd" d="M0 172h96v43h-96Z"/></clipPath>
+<clipPath id="clip5"><path clip-rule="evenodd" d="M0 301h96v43h-96Z"/></clipPath>
+<clipPath id="clip6"><path clip-rule="evenodd" d="M0 344h96v43h-96Z"/></clipPath>
+</defs>
+<g inkscape:groupmode="layer" inkscape:label="Fill">
+<g clip-path="url(#clip1)">
+<path fill="#1c534f" d="M5 43h86a5 5 0 0 1 5 5v43a5 5 0 0 1 -5 5h-86a5 5 0 0 1 -5 -5v-43a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip2)">
+<path fill="#93541c" d="M5 86h86a5 5 0 0 1 5 5v43a5 5 0 0 1 -5 5h-86a5 5 0 0 1 -5 -5v-43a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip3)">
+<path fill="#0b6132" d="M5 129h86a5 5 0 0 1 5 5v43a5 5 0 0 1 -5 5h-86a5 5 0 0 1 -5 -5v-43a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip4)">
+<path fill="#800080" d="M5 172h86a5 5 0 0 1 5 5v43a5 5 0 0 1 -5 5h-86a5 5 0 0 1 -5 -5v-43a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip5)">
+<path fill="#1f4169" d="M5 301h86a5 5 0 0 1 5 5v43a5 5 0 0 1 -5 5h-86a5 5 0 0 1 -5 -5v-43a5 5 0 0 1 5 -5Z"/>
+</g>
+<g clip-path="url(#clip6)">
+<path fill="#6e5f17" d="M5 344h86a5 5 0 0 1 5 5v43a5 5 0 0 1 -5 5h-86a5 5 0 0 1 -5 -5v-43a5 5 0 0 1 5 -5Z"/>
+</g>
+</g>
+</svg>

@@ -172,6 +172,12 @@ def each(fn,items):
     global _job;_job=fn
     with mp.get_context('fork').Pool(min(8,mp.cpu_count())) as p:return p.map(_run,list(items),1)
 def _run(i):return _job(i)
+# ---- Statusfarben je Stufe von group_status: 1 mez, 2 Krankheit, 3 Gift, 4 Nearsight, 7 Stun, 8 Root
+# Fuellung: Farben der Palette (docs/COLOURS.md); Tuerkis und Gelb abgedunkelt, weil der Client den Namen in Cyan und Gelb darauf schreibt
+STATUS_FILL={1:'1C534F',2:'93541C',3:'0B6132',4:'800080',7:'1F4169',8:'6E5F17'}
+# Rahmen, 3 px breit, damit er den Warnrahmen darunter verdeckt
+STATUS_FRAME={1:'00FFFF',2:'FD8F4D',3:'9BFF85',4:'D19DFB',7:'3F6FD8',8:'F1D032'}
+STATUS_LEVELS=106  # der Client rechnet die Stufe auf 100 um, mit weniger Zeilen traefe er die falsche. Zeilen ohne Farbe bleiben leer
 # ---- Farben der eigenen Balken (Options/BarColors): dieselben Bilder in anderer Farbe
 OWN_BARS={
  'Health':('round_health','round_health_23','round_health_13','round_health_9','round_health_small','hud_health','own_health'),
@@ -197,7 +203,8 @@ CB_MINI={**CB_FILL,'721010':'1F4169','2a0808':'D8D8D8'}  # Mini Group: der Klass
 CB_TARGET=(*OWN_BARS['Target'],'healer_target')
 CB_BARS=('health','endurance',*OWN_BARS['Health'],*OWN_BARS['Endurance'],'minigroup','minigroup_mirrored','group_parts',
  *(f'round_{n}' for n in('tile_health','tile_endurance','group_health','group_tile','group_slim','group_endurance','pet_health','tab_health','tab_endurance')),
- *(f'{s}_{n}_inverted' for s in('round','square') for n in('group_tile','group_slim','group_health','tile_health')))
+ *(f'{s}_{n}_inverted' for s in('round','square') for n in('group_tile','group_slim','group_health','tile_health')),
+ 'round_tile_missing','square_tile_missing','round_gtile_missing','square_gtile_missing',*(f'healer_{s}{k}' for s in('large','small') for k in('','_inverted','_endurance')),*(f'htile_{s}_{k}' for s in('large','small') for k in('base','top','topinv')))
 CB_DEAD=('round_tile_health','round_group_health','round_group_tile','round_group_slim')  # hier steht der Name auf dem Balken
 def colourblind(out,z=1,recolour=True):
     """Faerbt die Balken um (recolour) und schreibt alle Bilder aus svg/colorblind nach out."""
